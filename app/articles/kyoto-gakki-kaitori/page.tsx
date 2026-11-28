@@ -344,7 +344,7 @@ export default function KyotoGakkiKaitoriPage() {
 
         <RelatedArticles
           currentSlug="kyoto-gakki-kaitori"
-          relatedSlugs={["guitar-kaitori-kyoto", "kyoto-shijo-gakki-kaitori", "osaka-gakki-kaitori", "kobe-gakki-kaitori", "umeda-gakki-kaitori", "piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku"]}
+          relatedSlugs={["guitar-kaitori-kyoto", "kyoto-shijo-gakki-kaitori", "osaka-gakki-kaitori", "kobe-gakki-kaitori", "umeda-gakki-kaitori", "piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "denshi-piano-kaitori-kyoto"]}
         />
       </article>
     </>

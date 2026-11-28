@@ -224,6 +224,46 @@
     "category": "region"
   },
   {
+    "slug": "denshi-piano-kaitori-kyoto",
+    "title": "京都で電子ピアノを売るには？",
+    "shortTitle": "京都の電子ピアノ買取",
+    "badge": "京都府",
+    "description": "京都府に出張する電子ピアノ買取3社の対象地域（府北部の扱い）と、京都市の大型ごみ手数料。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-saitama",
+    "title": "埼玉で電子ピアノを売るには？",
+    "shortTitle": "埼玉の電子ピアノ買取",
+    "badge": "埼玉県",
+    "description": "埼玉県に出張する電子ピアノ買取3社の条件と、さいたま市の粗大ごみの条件・手数料。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-kumamoto",
+    "title": "熊本で電子ピアノを売るには？",
+    "shortTitle": "熊本の電子ピアノ買取",
+    "badge": "熊本県",
+    "description": "熊本県に出張する電子ピアノ買取3社の対象地域と、熊本市の処理施設での扱い。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-okayama",
+    "title": "岡山で電子ピアノを売るには？",
+    "shortTitle": "岡山の電子ピアノ買取",
+    "badge": "岡山県",
+    "description": "岡山県に出張する電子ピアノ買取2社の条件（島村楽器は対象外）と、岡山市の粗大ごみの扱い。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-gunma",
+    "title": "群馬で電子ピアノを売るには？",
+    "shortTitle": "群馬の電子ピアノ買取",
+    "badge": "群馬県",
+    "description": "群馬県に出張する電子ピアノ買取2社の条件（島村楽器は対象外）と、前橋市の粗大ごみの扱い。",
+    "category": "region"
+  },
+  {
     "slug": "dj-kizai-kaitori",
     "title": "DJ機材買取相場ガイド",
     "shortTitle": "DJ機材買取相場ガイド",
