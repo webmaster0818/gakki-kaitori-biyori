@@ -983,3 +983,12 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - `/articles/denshi-piano-hakobu/`（運ぶ・56）: 質量7機種＝ヤマハ P-145BT 11.1kg（取説）・CLP-835 57/845 60/875 71/885 87kg（つや出し +3kg。CLP-885/875/845/835 取説 data.yamaha.com …/CLP-885_owners_manual_Ja_B0.pdf。⚠️ jp.yamaha.com・usa の URL は 404/301、data.yamaha.com で取得）・カワイ CA401 58.0kg（梱包 80.0kg）・ローランド HP704 59.5kg（PE 61.0）。取説の「楽器の移動と設置」（2人以上・水平・底面を持つ・アジャスターを床から離す・ケーブルを外す・設置後ネジ確認・引っ越しは組み立て/解体どちらでも可）。中央区「70kgまで」を CLP-875/885 が超える。カシオ公式は 403（回避せず不使用）
 - 導線: relatedSlugs 末尾に追加（tokyo→東京、yokohama・kawasaki→神奈川、chiba→千葉、hiroshima→広島、denshi-piano-kaitori→5本、denshi-piano-sodaigomi・hikkoshi-gakki-shobun→運ぶ）。gen-related-groups.py の変化は新規5本の追加のみ
 - sitemap 510→515。precheck 全項目OK（631ページ）・trust-audit check_page 新規5本の指摘0・heading-lint 新規分0。t.felmat out 6826（新規10本×8 で 11/25 の 6746 から＋80）。本番 5本 200・h1 一致・本番 sitemap 515・tokyo から導線あり。Indexing は親がまとめて送る
+
+### 2026-11-29 深夜04時の回 kwexp（競合 epco-inc.co.jp・3回目）：新規5本（src a6f6fb98 / deploy 42aed61a7c）
+- queue の status 空欄12語を上から（京都・埼玉・鹿児島・熊本・岡山・群馬）。decisions-20261128.json の check どおり。重複は own-pages・GSC 90日・app/ で確認（いずれも電子ピアノの専用ページなし）
+- skip:「電子ピアノ 買取 鹿児島」＝公式で確認できたのは楽器の買取屋さん（県全域・鹿児島店）の1社のみ。島村 /used/gakki/digital-piano/ の対象地域に鹿児島なし・高く売れるドットコム /flow/visit/ の九州は福岡・佐賀・長崎・大分・熊本
+- 業者2社以上の条件：京都・埼玉・熊本＝島村・楽器の買取屋さん・高く売れるドットコムの3社（⚠️島村は京都府「船井郡、綾部市、福知山市、宮津市、京丹後市、与謝郡を除く」→楽器の買取屋さん /area/kyoto/ はうち4市を対象の市に掲載）。岡山・群馬＝島村の対象外（中国は広島のみ・関東は東京/千葉/埼玉/神奈川のみ）→楽器の買取屋さん＋高く売れるドットコムの2社
+- 実績：高く売れるドットコム /gakki/denshi-piano/ の京都府 PX-S1100WE 2025年製 10,000（11/4）のみ。埼玉・熊本・岡山・群馬は高く売れるドットコム3ページ・楽器の買取屋さん各県ページとも電子ピアノの事例なし＝「該当なし」と明記（熊本は福岡の実績へ誘導）
+- 自治体：京都市告示第19号（R8.4.1 適用）電子ピアノ・電子オルガン・エレクトーン 脚付 2,000円／さいたま市 家庭ごみの出し方マニュアル R8 版＝電子ピアノ 粗大 ★5「鍵盤が2段までの大人2人で運べるものに限ります」・戸別 1品550円・持込 180円/10kg（R8.12まで）→240円（R9.1から）／熊本市 処理施設持込ページ（2025/9/8）＝扇田の受け入れない例に「電子ピアノ、エレクトーン、オルガン（事業ごみに限る。）」・家庭の大型ごみ手数料は取れず（書かない）／岡山市 粗大ごみの出し方＝戸別有料・持込無料・100kg超/1.8m超は断る場合・「ピアノ」は収集又は持込みできないもの／前橋市 ごみ分別ガイドブック（20250826修正版）＝電子ピアノの行なし・エレクトーン/オルガン 粗大・戸別1回3点まで無料
+- 導線: relatedSlugs 末尾に追加（denshi-piano-kaitori→5本、kyoto/saitama-ken/kumamoto/gunma-gakki-kaitori→各県、denshi-piano-kaitori-hiroshima→岡山、-fukuoka→熊本、-tokyo→埼玉、-osaka→京都）。okayama-gakki-kaitori は noindex・RelatedArticles なしで未変更。gen-related-groups.py の変化は新規5本の追加のみ
+- sitemap 515→520（lastmod 11-29 は新規5＋導線7本）。precheck 全項目OK（636ページ）・trust-audit check_page 新規5本の指摘0・heading-lint 新規分0。本番 5本 200・h1 一致・本番 sitemap 520・denshi-piano-kaitori から導線あり。Indexing は親がまとめて送る
