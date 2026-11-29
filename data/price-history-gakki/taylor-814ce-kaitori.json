@@ -141,15 +141,22 @@
       "sample_n": 8,
       "raw_n": 8,
       "dedup": true
+    },
+    {
+      "date": "2026-11-30",
+      "median_jpy": 295350,
+      "sample_n": 8,
+      "raw_n": 8,
+      "dedup": true
     }
   ],
   "latest": {
-    "date": "2026-11-23",
-    "median_jpy": 302500,
-    "sample_n": 7,
-    "raw_n": 7,
+    "date": "2026-11-30",
+    "median_jpy": 295350,
+    "sample_n": 8,
+    "raw_n": 8,
     "dedup": true,
-    "insufficient": true
+    "insufficient": false
   },
   "note": "週次自動更新で履歴を蓄積中。"
 }

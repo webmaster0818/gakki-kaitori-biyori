@@ -155,13 +155,20 @@
       "sample_n": 115,
       "raw_n": 143,
       "dedup": true
+    },
+    {
+      "date": "2026-11-30",
+      "median_jpy": 68165,
+      "sample_n": 120,
+      "raw_n": 148,
+      "dedup": true
     }
   ],
   "latest": {
-    "date": "2026-11-23",
-    "median_jpy": 69300,
-    "sample_n": 115,
-    "raw_n": 143,
+    "date": "2026-11-30",
+    "median_jpy": 68165,
+    "sample_n": 120,
+    "raw_n": 148,
     "dedup": true,
     "insufficient": false
   },
