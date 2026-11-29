@@ -264,6 +264,46 @@
     "category": "region"
   },
   {
+    "slug": "denshi-piano-kaitori-oita",
+    "title": "大分で電子ピアノを売るには？",
+    "shortTitle": "大分の電子ピアノ買取",
+    "badge": "大分県",
+    "description": "大分県に出張する電子ピアノ買取2社の条件（島村楽器は対象外）と、大分市の有料収集の条件。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-nara",
+    "title": "奈良で電子ピアノを売るには？",
+    "shortTitle": "奈良の電子ピアノ買取",
+    "badge": "奈良県",
+    "description": "奈良県に出張する電子ピアノ買取3社の対象地域（吉野郡・宇陀市・五條市の扱い）と、奈良市の大型ごみの扱い。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-shiga",
+    "title": "滋賀で電子ピアノを売るには？",
+    "shortTitle": "滋賀の電子ピアノ買取",
+    "badge": "滋賀県",
+    "description": "滋賀県に出張する電子ピアノ買取2社の条件（島村楽器は対象外）と、大津市の重さ別の大型ごみ料金。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-niigata",
+    "title": "新潟で電子ピアノを売るには？",
+    "shortTitle": "新潟の電子ピアノ買取",
+    "badge": "新潟県",
+    "description": "新潟県に出張する電子ピアノ買取2社の条件（佐渡市の扱い）と、新潟市の粗大ごみの条件。",
+    "category": "region"
+  },
+  {
+    "slug": "denshi-piano-kaitori-ibaraki",
+    "title": "茨城で電子ピアノを売るには？",
+    "shortTitle": "茨城の電子ピアノ買取",
+    "badge": "茨城県",
+    "description": "茨城県に出張する電子ピアノ買取2社の条件（島村楽器は対象外）と、水戸市の粗大ごみ（50kgまで）の条件。",
+    "category": "region"
+  },
+  {
     "slug": "dj-kizai-kaitori",
     "title": "DJ機材買取相場ガイド",
     "shortTitle": "DJ機材買取相場ガイド",

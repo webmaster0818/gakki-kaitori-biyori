@@ -15,6 +15,7 @@
   "area:中部": {
    "label": "中部地方のほかの地域の楽器買取",
    "members": [
+    "denshi-piano-kaitori-niigata",
     "niigata-gakki-kaitori",
     "toyama-gakki-kaitori",
     "kanazawa-gakki-kaitori",
@@ -32,6 +33,7 @@
     "karatsu-gakki-kaitori",
     "denshi-piano-kaitori-kumamoto",
     "kumamoto-gakki-kaitori",
+    "denshi-piano-kaitori-oita",
     "oita-gakki-kaitori",
     "miyazaki-gakki-kaitori",
     "hyuga-gakki-kaitori",
@@ -73,12 +75,14 @@
    "members": [
     "yokkaichi-gakki-kaitori",
     "suzuka-gakki-kaitori",
+    "denshi-piano-kaitori-nara",
     "nara-gakki-kaitori"
    ]
   },
   "area:関東": {
    "label": "関東地方のほかの地域の楽器買取",
    "members": [
+    "denshi-piano-kaitori-ibaraki",
     "hitachi-gakki-kaitori",
     "mito-gakki-kaitori",
     "utsunomiya-gakki-kaitori",
@@ -668,6 +672,7 @@
   "pref:滋賀県": {
    "label": "滋賀県のほかの地域の楽器買取",
    "members": [
+    "denshi-piano-kaitori-shiga",
     "shiga-gakki-kaitori",
     "otsu-gakki-kaitori",
     "hikone-gakki-kaitori",
@@ -765,6 +770,7 @@
   "denshi-piano-kaitori-okayama": "岡山の電子ピアノ買取",
   "kurashiki-gakki-kaitori": "倉敷の楽器買取",
   "tsuyama-gakki-kaitori": "楽器買取 津山市おすすめ3選",
+  "denshi-piano-kaitori-niigata": "新潟の電子ピアノ買取",
   "niigata-gakki-kaitori": "新潟の楽器買取",
   "toyama-gakki-kaitori": "楽器買取 富山おすすめ3選",
   "kanazawa-gakki-kaitori": "楽器買取 金沢おすすめ3選",
@@ -777,6 +783,7 @@
   "karatsu-gakki-kaitori": "楽器買取 唐津市おすすめ3選",
   "denshi-piano-kaitori-kumamoto": "熊本の電子ピアノ買取",
   "kumamoto-gakki-kaitori": "楽器買取 熊本おすすめ3選",
+  "denshi-piano-kaitori-oita": "大分の電子ピアノ買取",
   "oita-gakki-kaitori": "大分の楽器買取",
   "miyazaki-gakki-kaitori": "宮崎の楽器買取",
   "hyuga-gakki-kaitori": "楽器買取 日向市おすすめ3選",
@@ -803,7 +810,9 @@
   "koriyama-gakki-kaitori": "郡山の楽器買取",
   "yokkaichi-gakki-kaitori": "四日市の楽器買取",
   "suzuka-gakki-kaitori": "鈴鹿の楽器買取",
+  "denshi-piano-kaitori-nara": "奈良の電子ピアノ買取",
   "nara-gakki-kaitori": "奈良の楽器買取",
+  "denshi-piano-kaitori-ibaraki": "茨城の電子ピアノ買取",
   "hitachi-gakki-kaitori": "楽器買取 日立市おすすめ3選",
   "mito-gakki-kaitori": "水戸の楽器買取",
   "utsunomiya-gakki-kaitori": "宇都宮の楽器買取",
@@ -1208,6 +1217,7 @@
   "toshima-gakki-kaitori": "楽器買取 豊島区おすすめ3選",
   "adachi-gakki-kaitori": "楽器買取 足立区おすすめ3選",
   "ome-gakki-kaitori": "楽器買取 青梅市おすすめ3選",
+  "denshi-piano-kaitori-shiga": "滋賀の電子ピアノ買取",
   "shiga-gakki-kaitori": "滋賀県の楽器買取",
   "otsu-gakki-kaitori": "大津の楽器買取",
   "hikone-gakki-kaitori": "楽器買取 彦根市おすすめ3選",
