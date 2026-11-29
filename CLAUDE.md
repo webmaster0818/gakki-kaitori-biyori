@@ -992,3 +992,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 自治体：京都市告示第19号（R8.4.1 適用）電子ピアノ・電子オルガン・エレクトーン 脚付 2,000円／さいたま市 家庭ごみの出し方マニュアル R8 版＝電子ピアノ 粗大 ★5「鍵盤が2段までの大人2人で運べるものに限ります」・戸別 1品550円・持込 180円/10kg（R8.12まで）→240円（R9.1から）／熊本市 処理施設持込ページ（2025/9/8）＝扇田の受け入れない例に「電子ピアノ、エレクトーン、オルガン（事業ごみに限る。）」・家庭の大型ごみ手数料は取れず（書かない）／岡山市 粗大ごみの出し方＝戸別有料・持込無料・100kg超/1.8m超は断る場合・「ピアノ」は収集又は持込みできないもの／前橋市 ごみ分別ガイドブック（20250826修正版）＝電子ピアノの行なし・エレクトーン/オルガン 粗大・戸別1回3点まで無料
 - 導線: relatedSlugs 末尾に追加（denshi-piano-kaitori→5本、kyoto/saitama-ken/kumamoto/gunma-gakki-kaitori→各県、denshi-piano-kaitori-hiroshima→岡山、-fukuoka→熊本、-tokyo→埼玉、-osaka→京都）。okayama-gakki-kaitori は noindex・RelatedArticles なしで未変更。gen-related-groups.py の変化は新規5本の追加のみ
 - sitemap 515→520（lastmod 11-29 は新規5＋導線7本）。precheck 全項目OK（636ページ）・trust-audit check_page 新規5本の指摘0・heading-lint 新規分0。本番 5本 200・h1 一致・本番 sitemap 520・denshi-piano-kaitori から導線あり。Indexing は親がまとめて送る
+
+### 2026-11-29 朝ルーチン（P1 点検「データが10日より古い」ikebe・ティファナ注記）
+- `/articles/ikebe-gakki-kaitori/`：公式3ページ（買取方法 reuse_purchase_method.aspx・買取価格一覧 sax/trumpet）を11/29に curl で取得し、記事の全項目（4方式の支払い・注記、手数料20%/80%・最長3か月・約1週間、4店舗の住所、出張エリア全市名、18歳未満不可、買取不可品、本人確認書類4種、古物商許可番号2つ、掲示価格6件の金額と掲示日、件数 sax128/trumpet43、キャンペーン特典の文言）を照合→**食い違い0**。ASOF・dateModified を 2026-11-29 に更新。
+- ティファナ宅配停止：tifana.net/shipping/ に「システムリニューアルのため一時停止」のお知らせが継続、online.tifana.net は 503（メンテナンス）→停止継続と判断し `scripts/update-tifana-pause-date.py . 2026年11月29日 --apply`（388ファイル・リテラル922＋JSON-LDエスケープ232）＋生成器の CHECKED を11/29に。
+- 点検 /author/ C3 は「個人の執筆者や経歴ではなく…」という運営方針の説明への誤検知。変更なし。
+- Indexing API は tomomi-2 の枠切れ（0/55）のため sitemap 再送信（204）で代替。
