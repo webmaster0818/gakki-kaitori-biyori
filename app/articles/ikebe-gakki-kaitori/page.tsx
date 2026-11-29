@@ -3,12 +3,12 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-14）「イケベ楽器 買取」。
-// ⚠️ 本文の事実はすべてイケベ楽器店の公式サイト（2026-11-14 取得）から。
+// ⚠️ 本文の事実はすべてイケベ楽器店の公式サイト（2026-11-14 取得・2026-11-29 全項目を再照合し変更なし）から。
 //    買取方法: https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx
 //    買取価格一覧: https://www.ikebe-gakki.com/wants/category/sax/ ・ /wants/category/trumpet/
 //    口コミ・評価は載せない。価格は公式に掲示された「通常買取価格」を、掲示日つきでそのまま写す。
 
-const ASOF = "2026年11月14日";
+const ASOF = "2026年11月29日";
 const SRC = "https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx";
 const PRICE_SAX = "https://www.ikebe-gakki.com/wants/category/sax/";
 const PRICE_TP = "https://www.ikebe-gakki.com/wants/category/trumpet/";
@@ -43,7 +43,7 @@ const SHOPS: { name: string; addr: string }[] = [
   { name: "イケベリユースOSAKA", addr: "大阪府大阪市中央区西心斎橋1-9-17 田万ビル 1F" },
 ];
 
-// 公式「買取価格一覧」に掲示された通常買取価格（新品に近い状態・付属品欠品なしの目安）。2026-11-14 に確認
+// 公式「買取価格一覧」に掲示された通常買取価格（新品に近い状態・付属品欠品なしの目安）。2026-11-14 に確認・2026-11-29 に再確認（金額・掲示日とも変化なし）
 const PRICES: { model: string; price: number; posted: string; src: string }[] = [
   { model: "Selmer Paris アルトサックス Reference AGL/ABS", price: 340000, posted: "2026-07-27 更新", src: PRICE_SAX },
   { model: "YAMAHA テナーサックス YTS-875(II)/875EX(II)", price: 320000, posted: "2026-07-27 更新", src: PRICE_SAX },
@@ -122,7 +122,7 @@ export default function Page() {
         "@type": "Article",
         headline: "イケベ楽器の買取（イケベリユース）とは？3つの買取方法・委託手数料・掲示買取価格を公式情報で整理",
         datePublished: "2026-11-14",
-        dateModified: "2026-11-14",
+        dateModified: "2026-11-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/ikebe-gakki-kaitori/",
       },
