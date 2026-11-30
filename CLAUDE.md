@@ -1014,3 +1014,8 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 自治体：静岡市 ごみの分け方早見表 /gomi/hinmoku/02616.html＝電子ピアノ 葵区・駿河区／清水区とも「不燃・粗大ごみ」（エレクトーン 00399 も同じ・ピアノ 03192 は収集不可）。/gomi/s000679.html＝戸別収集（安倍6地区は集積所）・収集日の1週間前まで・1回7点まで。手数料の記載は見当たらず＝金額は書かない。早見表本体は JS（/gomi_product.xml）で品目URLを引いた
 - 導線: relatedSlugs 末尾に追加（denshi-piano-kaitori・shizuoka-gakki-kaitori・hamamatsu-gakki-kaitori・denshi-piano-kaitori-kanagawa）。gen-related-groups.py の変化は新規1本の追加のみ
 - sitemap 525→526（変更4本＋新規が 11-30。11/29 の related-groups コミット分で region 約270本の lastmod が 11-28→11-29 に）。precheck 全項目OK（642ページ）・trust-audit check_page 指摘0・heading-lint 0。deploy は set -e スクリプトで dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。本番 02:06 200・h1 一致・本番 sitemap 526・denshi-piano-kaitori から導線あり。Indexing は親がまとめて送る
+
+### 2026-11-30 朝ルーチン（P1 点検「データが10日より古い」gunma・ティファナ注記）
+- `/articles/gunma-gakki-kaitori/`（確認日 11/16）：公式を11/30に curl で再照合。ハードオフ 群馬9店（店名・住所・出張○×）・/sell/tentou/（予約不要・その場で現金）、島村 /shop/ 群馬3店（買取受付・太田は中古取扱 off）・/used/flow/visit/（群馬含む・単品3万/複数各2万）・/used/（店舗5%UP）・/used/flow/shop/（振込のみ）、楽器の買取屋さん /area/gunma/（県全域・出張は現金）・/kaitori/shop/（群馬桐生店）、イケベ・ティファナの出張エリアに群馬なし → 一致。**食い違い2点を公式どおりに**：①楽器の買取屋さんの事例は新しい順12件の掲載で、11/23 前橋市 YAMAHA その他の管楽器 46,000 が加わり 2/19 渋川市 Selmer 280,000 が外れた→表・FAQ（金額幅 〜265,000・品目）・「12件のうち8件（渋川1件）」②全国ハードオフ店舗検索（?t1=on 全15ページ）が 441件中○228件（旧 440/229）。ASOF・dateModified 11/30。⚠️ hardoff-gakki-kaitori の 440/229 は未変更（同じ数え直しが要る）
+- ティファナ宅配停止：/shipping/ の「システムリニューアルのため一時停止」継続・online.tifana.net 503 → `update-tifana-pause-date.py . 2026年11月30日 --apply`（388ファイル・1154か所）＋生成器 CHECKED 11/30
+- /author/ C3 は運営方針の説明への誤検知（変更なし）。計測リンク t.felmat 6914/634ページ 前後一致。precheck 全項目OK（642ページ）
