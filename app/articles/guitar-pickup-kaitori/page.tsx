@@ -79,12 +79,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/guitar-pickup-kaitori/" },
-  title: "ギターピックアップの買取相場｜落札254件のブランド別集計と買い取る楽器店【2026年11月】",
+  title: "ギターピックアップの買取相場｜落札254件のブランド別集計と買い取る楽器店【2026年12月】",
   description:
     "交換して外したギターピックアップの買取相場を、ヤフオクのピックアップ単体の落札254件からブランド別（ギブソン・EMG・ディマジオ・セイモアダンカン・フェンダー）に集計しました。ピックアップの買取を明記している楽器店も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ギターピックアップの買取相場｜落札254件のブランド別集計【2026年11月】",
+    title: "ギターピックアップの買取相場｜落札254件のブランド別集計【2026年12月】",
     description: "全体の中央値10,500円。ギブソン21,500円・EMG 14,900円。セットは17,500円。",
   },
 };
@@ -97,7 +97,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ギターピックアップの買取相場｜落札254件のブランド別集計と買い取る楽器店",
         datePublished: "2026-11-25",
-        dateModified: "2026-11-25",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/guitar-pickup-kaitori/",
       },

@@ -101,12 +101,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/bookoff-gakki-kaitori/" },
-  title: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店・買取対象外の楽器【2026年11月】",
+  title: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店・買取対象外の楽器【2026年12月】",
   description:
     "ブックオフで楽器を売れる店舗を公式の店舗検索で数えると、全779店のうち137店でした。業態・都道府県別の内訳、ピアノやバイオリンなど買取対象外の楽器、支払い方法を公式情報で整理し、楽器店2社の条件とも比べています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店【2026年11月】",
+    title: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店【2026年12月】",
     description: "楽器を買い取る店舗の数と内訳、買取対象外の楽器、支払い方法。",
   },
 };
@@ -119,7 +119,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店・買取対象外の楽器",
         datePublished: "2026-11-19",
-        dateModified: "2026-11-19",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/bookoff-gakki-kaitori/",
       },

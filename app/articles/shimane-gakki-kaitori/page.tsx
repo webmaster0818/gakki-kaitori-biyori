@@ -92,12 +92,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/shimane-gakki-kaitori/" },
-  title: "島根県の楽器買取はどこがいい？ハードオフ2店と県全域の出張・ピアノの買取地域を比較【2026年11月】",
+  title: "島根県の楽器買取はどこがいい？ハードオフ2店と県全域の出張・ピアノの買取地域を比較【2026年12月】",
   description:
     "島根県で楽器を売れる店と出張買取を、各社の公式情報で整理しました。ハードオフ2店（松江・出雲）、買取を受け付けていない島村楽器出雲店の扱い、県全域に出張する業者と島根県の買取事例12件、ピアノの買取対象地域を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "島根県の楽器買取｜持ち込める店と出張の対象地域【2026年11月】",
+    title: "島根県の楽器買取｜持ち込める店と出張の対象地域【2026年12月】",
     description: "島根県の楽器買取店と出張の対象地域、ピアノの買取地域を公式情報で比較。",
   },
 };
@@ -110,7 +110,7 @@ export default function Page() {
         "@type": "Article",
         headline: "島根県の楽器買取はどこがいい？ハードオフ2店と県全域の出張・ピアノの買取地域を比較",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shimane-gakki-kaitori/",
       },

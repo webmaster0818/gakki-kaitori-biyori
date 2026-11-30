@@ -118,12 +118,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/hammond-organ-kaitori/" },
-  title: "ハモンドオルガンの買取相場｜機種の系統別の落札価格と島村楽器の掲示7型番【2026年11月】",
+  title: "ハモンドオルガンの買取相場｜機種の系統別の落札価格と島村楽器の掲示7型番【2026年12月】",
   description:
     "ハモンドオルガンの買取相場を、ヤフオクの落札31件を B-3・SK・XK・XB・家庭用・レスリーの系統別に集計して整理しました。島村楽器が掲示している7型番の買取価格と、オルガンを扱わない楽器店の条件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ハモンドオルガンの買取相場｜系統別の落札価格と島村楽器の掲示7型番【2026年11月】",
+    title: "ハモンドオルガンの買取相場｜系統別の落札価格と島村楽器の掲示7型番【2026年12月】",
     description: "B-3・SK・XK・XB・家庭用・レスリーの落札価格と、ハモンドを買い取る業者・扱わない楽器店。",
   },
 };
@@ -136,7 +136,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ハモンドオルガンの買取相場｜機種の系統別の落札価格と島村楽器の掲示7型番",
         datePublished: "2026-11-19",
-        dateModified: "2026-11-19",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/hammond-organ-kaitori/",
       },

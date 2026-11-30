@@ -5,9 +5,9 @@ import SameGroupArticles from "@/components/SameGroupArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/okazaki-gakki-kaitori/' },
-  title: "岡崎市の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年11月】",
+  title: "岡崎市の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年12月】",
   description: "岡崎市で楽器を持ち込むなら？ハードオフ岡崎六名店・岡崎上里店と島村楽器イオンモール岡崎店の行き方・受付時間・品目・支払い方法を公式で確認した早見表、ピアノの出張買取、おすすめ3社の比較を解説します。",
-  openGraph: { images: ["/og-image.png"], title: "岡崎市の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年11月】", description: "岡崎市で楽器を持ち込むなら？ハードオフ岡崎六名店・岡崎上里店と島村楽器イオンモール岡崎店の行き方・受付時間・品目・支払い方法を公式で確認した早見表、ピアノの出張買取、おすすめ3社の比較を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "岡崎市の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年12月】", description: "岡崎市で楽器を持ち込むなら？ハードオフ岡崎六名店・岡崎上里店と島村楽器イオンモール岡崎店の行き方・受付時間・品目・支払い方法を公式で確認した早見表、ピアノの出張買取、おすすめ3社の比較を解説します。" },
 };
 
 function Schema() {
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">岡崎市の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社</h1>
           <p className="text-warm-gray text-sm leading-relaxed">岡崎（愛知県岡崎市）で楽器の買取を検討している方へ。本記事では、岡崎エリアで利用できる買取方法・おすすめ業者3社・買取相場の地域差・近隣エリア（安城・豊田・幸田）の状況まで解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月18日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="hayami" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

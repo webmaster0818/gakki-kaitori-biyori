@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kumamoto/" },
-  title: "熊本で電子ピアノを売るには？出張買取3社の対象地域と、熊本市の処理施設での扱い【2026年11月】",
+  title: "熊本で電子ピアノを売るには？出張買取3社の対象地域と、熊本市の処理施設での扱い【2026年12月】",
   description:
     "熊本県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムを公式情報で比較。県内に3社とも店舗がなく、近い拠点は福岡県・鹿児島県です。熊本市の処理施設（扇田環境センター）での電子ピアノの扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "熊本で電子ピアノを売るには？出張買取3社の対象地域【2026年11月】",
+    title: "熊本で電子ピアノを売るには？出張買取3社の対象地域【2026年12月】",
     description: "熊本県に出張する3社の対象地域と、熊本市の処理施設での扱い。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "熊本で電子ピアノを売るには？出張買取3社の対象地域と熊本市での処分",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kumamoto/",
       },

@@ -77,12 +77,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamaha-flute-kaitori/" },
-  title: "ヤマハのフルートの買取相場｜YFL シリーズ別と島村楽器の掲示92行【2026年11月】",
+  title: "ヤマハのフルートの買取相場｜YFL シリーズ別と島村楽器の掲示92行【2026年12月】",
   description:
     "ヤマハのフルートの買取相場を、型番の百の位（200〜800番台）ごとに、ヤマハ公式の材質、島村楽器の掲示買取価格92行、ヤフオクの落札中央値で整理しました。H足部管の有無による掲示の差と、楽器の買取屋さんの事例29件も確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ヤマハのフルートの買取相場｜YFL シリーズ別と島村楽器の掲示【2026年11月】",
+    title: "ヤマハのフルートの買取相場｜YFL シリーズ別と島村楽器の掲示【2026年12月】",
     description: "200〜800番台の材質・掲示買取価格・落札中央値と、H足部管の有無による差。",
   },
 };
@@ -95,7 +95,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤマハのフルートの買取相場｜YFL シリーズ別と島村楽器の掲示92行",
         datePublished: "2026-11-23",
-        dateModified: "2026-11-23",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-flute-kaitori/",
       },

@@ -7,7 +7,7 @@ import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/bass-kaitori/' },
-  title: "ベース買取はどこがいい？おすすめ3社と実勢相場・高く売るコツ【2026年11月】",
+  title: "ベース買取はどこがいい？おすすめ3社と実勢相場・高く売るコツ【2026年12月】",
   description:
     "アコースティックベースの掲示買取価格はFender Kingman Bass SCEが島村楽器で1.2万〜2.7万円、イシバシ楽器で2.5万〜3.2万円（2026年11月18日確認）。エレキ・アップライトの相場、ブランド別の目安、おすすめ3社の比較、高く売るコツまで解説します。",
   openGraph: { images: ["/og-image.png"], 
@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ベース買取おすすめ3社比較｜相場・高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-11-18",
+    dateModified: "2026-12-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -112,7 +112,7 @@ export default function BassKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             エレキベースやアコースティックベースを売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、ベース買取の人気3サービスを比較し、エレキベース・アコースティックベース・アップライトベースの買取相場、ブランド別の相場目安、そして少しでも高く売るためのコツを詳しく解説します。ベースはギターと比べて中古市場の流通量が少ないため、業者選びが買取価格を大きく左右します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月18日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="acoustic-kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

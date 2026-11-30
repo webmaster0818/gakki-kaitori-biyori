@@ -10,7 +10,7 @@
     "min": 12800,
     "max": 40997,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "YAMAHA U1",
     "note": "Yahoo Auctions では本体出品が少なく、検索結果に鍵盤・サイレント装置・楽譜・部品等が含まれるため中古市場の実勢価格を反映していません。買取相場は無料査定でご確認ください。"
   },
@@ -25,7 +25,7 @@
     "min": 15500,
     "max": 110000,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "YAMAHA U3",
     "note": "Yahoo Auctions では本体出品が少なく、検索結果に鍵盤・サイレント装置・楽譜・部品等が含まれるため中古市場の実勢価格を反映していません。買取相場は無料査定でご確認ください。"
   },
@@ -35,8 +35,8 @@
     "filtered_n": 0,
     "median": null,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
-    "title_excluded_n": 136,
+    "fetched_at": "2026-12-01",
+    "title_excluded_n": 139,
     "label": "YAMAHA YUS5",
     "note": "Yahoo Auctions では本体出品が少なく、検索結果に鍵盤・サイレント装置・楽譜・部品等が含まれるため中古市場の実勢価格を反映していません。買取相場は無料査定でご確認ください。"
   },
@@ -44,13 +44,13 @@
     "query_used": "ヤマハ YAS-62 アルトサックス",
     "pages_fetched": 3,
     "raw_n": 150,
-    "filtered_n": 130,
-    "median": 205755,
-    "mean": 212834,
+    "filtered_n": 131,
+    "median": 205700,
+    "mean": 213111,
     "min": 100320,
-    "max": 330660,
+    "max": 334400,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "YAMAHA YAS-62"
   },
   "gibson-lespaul-standard-kaitori": {
@@ -63,7 +63,7 @@
     "min": 93000,
     "max": 340000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson Les Paul Standard"
   },
   "gibson-lespaul-custom-kaitori": {
@@ -76,7 +76,7 @@
     "min": 3700,
     "max": 637001,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson Les Paul Custom"
   },
   "gibson-sg-kaitori": {
@@ -89,7 +89,7 @@
     "min": 102200,
     "max": 193600,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson SG"
   },
   "fender-stratocaster-kaitori": {
@@ -97,12 +97,12 @@
     "pages_fetched": 3,
     "raw_n": 149,
     "filtered_n": 141,
-    "median": 137000,
-    "mean": 127647,
-    "min": 1500,
+    "median": 137500,
+    "mean": 127574,
+    "min": 1200,
     "max": 285780,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Stratocaster"
   },
   "fender-telecaster-kaitori": {
@@ -115,20 +115,20 @@
     "min": 560,
     "max": 321201,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Telecaster"
   },
   "fender-jazzbass-kaitori": {
     "query_used": "Fender USA Jazz Bass",
     "pages_fetched": 3,
     "raw_n": 150,
-    "filtered_n": 143,
-    "median": 149600,
-    "mean": 151687,
+    "filtered_n": 145,
+    "median": 150000,
+    "mean": 154971,
     "min": 1981,
-    "max": 377000,
+    "max": 401700,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Jazz Bass"
   },
   "fender-twinreverb-kaitori": {
@@ -141,7 +141,7 @@
     "min": 800,
     "max": 172953,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Twin Reverb"
   },
   "ibanez-ts9-kaitori": {
@@ -154,7 +154,7 @@
     "min": 4600,
     "max": 13800,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Ibanez TS9 Tube Screamer"
   },
   "boss-ds1-kaitori": {
@@ -163,24 +163,24 @@
     "raw_n": 142,
     "filtered_n": 133,
     "median": 6000,
-    "mean": 7268,
+    "mean": 7412,
     "min": 529,
-    "max": 20000,
+    "max": 20999,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "BOSS DS-1"
   },
   "marshall-jcm800-kaitori": {
     "query_used": "Marshall JCM800 ギターアンプ",
     "pages_fetched": 2,
-    "raw_n": 28,
-    "filtered_n": 28,
-    "median": 108572,
-    "mean": 105386,
+    "raw_n": 27,
+    "filtered_n": 27,
+    "median": 104444,
+    "mean": 102974,
     "min": 500,
     "max": 232100,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Marshall JCM800"
   },
   "pearl-masters-kaitori": {
@@ -193,20 +193,20 @@
     "min": 2200,
     "max": 176001,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Pearl Masters"
   },
   "selmer-markvi-kaitori": {
     "query_used": "Selmer Mark VI サックス",
     "pages_fetched": 3,
     "raw_n": 74,
-    "filtered_n": 67,
-    "median": 570020,
-    "mean": 598005,
+    "filtered_n": 68,
+    "median": 574393,
+    "mean": 597722,
     "min": 390500,
     "max": 908662,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Selmer Mark VI"
   },
   "selmer-series2-kaitori": {
@@ -219,7 +219,7 @@
     "min": 262800,
     "max": 517000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Selmer Series II"
   },
   "bach-stradivarius-kaitori": {
@@ -232,7 +232,7 @@
     "min": 44100,
     "max": 283000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Bach Stradivarius"
   },
   "kawai-k300-kaitori": {
@@ -241,8 +241,8 @@
     "filtered_n": 0,
     "median": null,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
-    "title_excluded_n": 148,
+    "fetched_at": "2026-12-01",
+    "title_excluded_n": 137,
     "label": "KAWAI K-300",
     "note": "Yahoo Auctions では本体出品が少なく、検索結果に鍵盤・サイレント装置・楽譜・部品等が含まれるため中古市場の実勢価格を反映していません。買取相場は無料査定でご確認ください。"
   },
@@ -252,7 +252,7 @@
     "filtered_n": 0,
     "median": null,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "title_excluded_n": 148,
     "label": "Steinway B-211",
     "note": "Yahoo Auctions では本体出品が少なく、検索結果に鍵盤・サイレント装置・楽譜・部品等が含まれるため中古市場の実勢価格を反映していません。買取相場は無料査定でご確認ください。"
@@ -267,7 +267,7 @@
     "min": 179900,
     "max": 375000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson ES-335"
   },
   "gibson-explorer-kaitori": {
@@ -280,7 +280,7 @@
     "min": 146300,
     "max": 166936,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson Explorer"
   },
   "gibson-flyingv-kaitori": {
@@ -293,7 +293,7 @@
     "min": 1300,
     "max": 231001,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson Flying V"
   },
   "gibson-firebird-kaitori": {
@@ -306,7 +306,7 @@
     "min": 88000,
     "max": 404141,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson Firebird"
   },
   "fender-precisionbass-kaitori": {
@@ -319,7 +319,7 @@
     "min": 5250,
     "max": 398000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Precision Bass"
   },
   "fender-jazzmaster-kaitori": {
@@ -332,7 +332,7 @@
     "min": 1000,
     "max": 271700,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Jazzmaster"
   },
   "fender-jaguar-kaitori": {
@@ -346,46 +346,46 @@
     "min": 151000,
     "max": 264000,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Jaguar"
   },
   "fender-mustang-kaitori": {
     "query_used": "Fender USA Mustang ギター",
     "pages_fetched": 2,
-    "raw_n": 23,
-    "filtered_n": 18,
-    "median": 140800,
-    "mean": 160552,
+    "raw_n": 24,
+    "filtered_n": 19,
+    "median": 139700,
+    "mean": 157741,
     "min": 70400,
     "max": 289000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Mustang"
   },
   "fender-deluxereverb-kaitori": {
     "query_used": "Fender Deluxe Reverb アンプ",
     "pages_fetched": 2,
-    "raw_n": 46,
-    "filtered_n": 37,
+    "raw_n": 45,
+    "filtered_n": 33,
     "median": 110000,
-    "mean": 110450,
-    "min": 7000,
-    "max": 221100,
+    "mean": 110860,
+    "min": 36500,
+    "max": 204600,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Fender Deluxe Reverb"
   },
   "prs-custom24-kaitori": {
     "query_used": "PRS Custom 24 ギター",
     "pages_fetched": 3,
-    "raw_n": 148,
-    "filtered_n": 120,
-    "median": 68165,
-    "mean": 75101,
+    "raw_n": 146,
+    "filtered_n": 119,
+    "median": 68260,
+    "mean": 75682,
     "min": 1650,
     "max": 260400,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "PRS Custom 24"
   },
   "prs-se-kaitori": {
@@ -394,37 +394,37 @@
     "raw_n": 150,
     "filtered_n": 145,
     "median": 58600,
-    "mean": 61066,
+    "mean": 61106,
     "min": 2530,
     "max": 128000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "PRS SE"
   },
   "martin-d28-kaitori": {
     "query_used": "Martin D-28 アコースティックギター",
     "pages_fetched": 3,
-    "raw_n": 115,
-    "filtered_n": 97,
-    "median": 217888,
-    "mean": 218856,
+    "raw_n": 116,
+    "filtered_n": 98,
+    "median": 217899,
+    "mean": 219245,
     "min": 95000,
     "max": 342100,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Martin D-28"
   },
   "martin-d45-kaitori": {
     "query_used": "Martin D-45 アコースティックギター",
     "pages_fetched": 2,
-    "raw_n": 24,
-    "filtered_n": 17,
-    "median": 804100,
-    "mean": 789051,
-    "min": 437800,
+    "raw_n": 25,
+    "filtered_n": 19,
+    "median": 799700,
+    "mean": 733166,
+    "min": 199500,
     "max": 1078777,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Martin D-45"
   },
   "martin-000-kaitori": {
@@ -437,7 +437,7 @@
     "min": 130900,
     "max": 361500,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Martin 000-28"
   },
   "taylor-814ce-kaitori": {
@@ -450,7 +450,7 @@
     "min": 182598,
     "max": 348000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Taylor 814ce"
   },
   "gibson-j45-kaitori": {
@@ -458,12 +458,12 @@
     "pages_fetched": 3,
     "raw_n": 137,
     "filtered_n": 126,
-    "median": 194650,
-    "mean": 171701,
+    "median": 193855,
+    "mean": 170195,
     "min": 600,
     "max": 340000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gibson J-45"
   },
   "rickenbacker-330-kaitori": {
@@ -477,7 +477,7 @@
     "min": 95150,
     "max": 232800,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Rickenbacker 330"
   },
   "rickenbacker-4003-kaitori": {
@@ -490,7 +490,7 @@
     "min": 93000,
     "max": 338000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Rickenbacker 4003"
   },
   "gretsch-6120-kaitori": {
@@ -503,7 +503,7 @@
     "min": 1000,
     "max": 297999,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Gretsch 6120"
   },
   "esp-horizon-kaitori": {
@@ -516,7 +516,7 @@
     "min": 19250,
     "max": 328000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "ESP Horizon"
   },
   "ibanez-rg-kaitori": {
@@ -529,7 +529,7 @@
     "min": 195250,
     "max": 268000,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Ibanez RG"
   },
   "ibanez-jem-kaitori": {
@@ -542,20 +542,20 @@
     "min": 59400,
     "max": 301401,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Ibanez JEM"
   },
   "musicman-stingray-kaitori": {
     "query_used": "Music Man StingRay ベース",
     "pages_fetched": 3,
-    "raw_n": 93,
-    "filtered_n": 88,
-    "median": 126050,
-    "mean": 118763,
+    "raw_n": 94,
+    "filtered_n": 89,
+    "median": 126100,
+    "mean": 119339,
     "min": 2500,
     "max": 320100,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Music Man StingRay"
   },
   "warwick-thumb-kaitori": {
@@ -568,7 +568,7 @@
     "min": 59405,
     "max": 326700,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Warwick Thumb"
   },
   "vox-ac30-kaitori": {
@@ -582,20 +582,20 @@
     "min": 10990,
     "max": 135850,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "VOX AC30"
   },
   "roland-jc120-kaitori": {
     "query_used": "Roland JC-120 ジャズコーラス アンプ",
     "pages_fetched": 2,
-    "raw_n": 28,
-    "filtered_n": 27,
-    "median": 34650,
-    "mean": 34051,
-    "min": 4000,
+    "raw_n": 27,
+    "filtered_n": 26,
+    "median": 34925,
+    "mean": 35207,
+    "min": 5000,
     "max": 95000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Roland JC-120"
   },
   "mesaboogie-markv-kaitori": {
@@ -608,7 +608,7 @@
     "min": 220000,
     "max": 281111,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Mesa Boogie Mark V"
   },
   "boss-bd2-kaitori": {
@@ -621,7 +621,7 @@
     "min": 4000,
     "max": 13500,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "BOSS BD-2"
   },
   "ibanez-ts808-kaitori": {
@@ -634,33 +634,33 @@
     "min": 9438,
     "max": 19800,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Ibanez TS808"
   },
   "ehx-bigmuff-kaitori": {
     "query_used": "Electro-Harmonix Big Muff エフェクター",
     "pages_fetched": 3,
-    "raw_n": 96,
-    "filtered_n": 80,
-    "median": 10000,
-    "mean": 10234,
+    "raw_n": 95,
+    "filtered_n": 77,
+    "median": 9980,
+    "mean": 9791,
     "min": 3809,
-    "max": 19800,
+    "max": 18050,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Electro-Harmonix Big Muff"
   },
   "yamaha-ytr8335-kaitori": {
     "query_used": "ヤマハ YTR-8335 トランペット",
     "pages_fetched": 3,
     "raw_n": 150,
-    "filtered_n": 145,
-    "median": 166100,
-    "mean": 163463,
+    "filtered_n": 144,
+    "median": 165500,
+    "mean": 162138,
     "min": 72710,
-    "max": 276100,
+    "max": 270000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "YAMAHA YTR-8335"
   },
   "yamaha-c3-kaitori": {
@@ -674,7 +674,7 @@
     "min": 528000,
     "max": 528000,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "YAMAHA C3",
     "note": "Yahoo Auctions では本体出品が少なく、検索結果に鍵盤・サイレント装置・楽譜・部品等が含まれるため中古市場の実勢価格を反映していません。買取相場は無料査定でご確認ください。"
   },
@@ -688,7 +688,7 @@
     "min": 5000,
     "max": 271000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Buffet Crampon R13"
   },
   "muramatsu-flute-kaitori": {
@@ -701,7 +701,7 @@
     "min": 522,
     "max": 458000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Muramatsu Flute"
   },
   "bach-42-trombone-kaitori": {
@@ -714,7 +714,7 @@
     "min": 74900,
     "max": 278300,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Bach 42 Trombone"
   },
   "tama-starclassic-kaitori": {
@@ -727,7 +727,7 @@
     "min": 31350,
     "max": 220000,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "TAMA Starclassic"
   },
   "dw-collectors-kaitori": {
@@ -740,7 +740,7 @@
     "min": 321999,
     "max": 1000000,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "DW Collector's"
   },
   "ludwig-supraphonic-kaitori": {
@@ -753,7 +753,7 @@
     "min": 44566,
     "max": 110000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Ludwig Supraphonic"
   },
   "roland-juno-kaitori": {
@@ -761,12 +761,12 @@
     "pages_fetched": 3,
     "raw_n": 149,
     "filtered_n": 144,
-    "median": 56327,
-    "mean": 59458,
+    "median": 56100,
+    "mean": 58833,
     "min": 3000,
     "max": 159500,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Roland Juno"
   },
   "nord-stage-kaitori": {
@@ -779,7 +779,7 @@
     "min": 9800,
     "max": 550000,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Nord Stage"
   },
   "moog-subsequent37-kaitori": {
@@ -792,7 +792,7 @@
     "min": 232547,
     "max": 335412,
     "insufficient": true,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "Moog Subsequent 37"
   },
   "korg-minilogue-kaitori": {
@@ -805,7 +805,7 @@
     "min": 3300,
     "max": 64900,
     "insufficient": false,
-    "fetched_at": "2026-11-30",
+    "fetched_at": "2026-12-01",
     "label": "KORG minilogue"
   }
 }

@@ -99,12 +99,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/dagakki-kaitori/" },
-  title: "打楽器の買取｜種類別の落札相場と、コンガ・ティンパニを扱う業者・扱わない楽器店【2026年11月】",
+  title: "打楽器の買取｜種類別の落札相場と、コンガ・ティンパニを扱う業者・扱わない楽器店【2026年12月】",
   description:
     "打楽器の買取相場を、ティンパニ・ビブラフォン・コンガ・ジャンベ・グロッケン・ボンゴのヤフオク落札から種類別に集計しました。島村楽器の掲示8,073行の内訳と、パーカッションの買取事例を公開している業者を公式情報で整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "打楽器の買取｜種類別の落札相場と、扱う業者・扱わない楽器店【2026年11月】",
+    title: "打楽器の買取｜種類別の落札相場と、扱う業者・扱わない楽器店【2026年12月】",
     description: "6種類の打楽器の落札相場と直接引取の割合、楽器店ごとの打楽器の扱い。",
   },
 };
@@ -117,7 +117,7 @@ export default function Page() {
         "@type": "Article",
         headline: "打楽器の買取｜種類別の落札相場と、コンガ・ティンパニを扱う業者・扱わない楽器店",
         datePublished: "2026-11-19",
-        dateModified: "2026-11-19",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/dagakki-kaitori/",
       },

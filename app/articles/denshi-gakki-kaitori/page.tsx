@@ -141,12 +141,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-gakki-kaitori/" },
-  title: "電子楽器の買取で断られる条件は？PSE表示・DTMソフト・付属品の扱いを楽器店7社の公式情報で比較【2026年11月】",
+  title: "電子楽器の買取で断られる条件は？PSE表示・DTMソフト・付属品の扱いを楽器店7社の公式情報で比較【2026年12月】",
   description:
     "シンセサイザー・電子ピアノ・電子ドラムなど電子楽器の買取について、PSE表示のない機器、DTMソフト、電源アダプターなどの付属品、ライセンス解除の扱いを、島村楽器・イケベ楽器・ハードオフ・イシバシ楽器・クロサワ楽器・楽器の買取屋さん・ロッキンの公式情報で比較しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "電子楽器の買取｜PSE表示・DTMソフト・付属品の扱いを7社で比較【2026年11月】",
+    title: "電子楽器の買取｜PSE表示・DTMソフト・付属品の扱いを7社で比較【2026年12月】",
     description: "電子楽器を売る前に確認したい各社の買取条件を、公式情報で比較。",
   },
 };
@@ -159,7 +159,7 @@ export default function Page() {
         "@type": "Article",
         headline: "電子楽器の買取で断られる条件は？PSE表示・DTMソフト・付属品の扱いを楽器店7社の公式情報で比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-11-18",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-gakki-kaitori/",
       },

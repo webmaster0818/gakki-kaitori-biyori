@@ -83,12 +83,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/iwate-gakki-kaitori/" },
-  title: "岩手県の楽器買取はどこがいい？ハードオフ3店・島村楽器・中古楽器堂の店舗と県全域の出張を比較【2026年11月】",
+  title: "岩手県の楽器買取はどこがいい？ハードオフ3店・島村楽器・中古楽器堂の店舗と県全域の出張を比較【2026年12月】",
   description:
     "岩手県で楽器を売れる店と出張買取を、各社の公式情報で整理しました。ハードオフ3店（盛岡・奥州・一関）、島村楽器イオンモール盛岡南店、中古楽器堂 岩手盛岡店と、県全域に出張する業者、岩手県の買取事例12件を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "岩手県の楽器買取｜持ち込める店と出張の対象地域【2026年11月】",
+    title: "岩手県の楽器買取｜持ち込める店と出張の対象地域【2026年12月】",
     description: "岩手県の楽器買取店と出張の対象地域、支払い方法を公式情報で比較。",
   },
 };
@@ -101,7 +101,7 @@ export default function Page() {
         "@type": "Article",
         headline: "岩手県の楽器買取はどこがいい？ハードオフ3店・島村楽器・中古楽器堂の店舗と県全域の出張を比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-11-18",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/iwate-gakki-kaitori/",
       },

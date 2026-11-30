@@ -128,12 +128,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/miki-gakki-kaitori/" },
-  title: "三木楽器の買取とは？楽器・ピアノ・防音室の窓口と条件、ピアノの標準買取価格を公式情報で整理【2026年11月】",
+  title: "三木楽器の買取とは？楽器・ピアノ・防音室の窓口と条件、ピアノの標準買取価格を公式情報で整理【2026年12月】",
   description:
     "三木楽器の買取について、楽器（店舗持ち込み・宅配・下取り・委託販売）、ピアノ買取センター、防音室の3つの窓口の条件と支払い方法、受付店舗10店、ピアノの買取対象地域と標準買取価格一覧の内容を公式サイトで確認して整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "三木楽器の買取とは？3つの窓口とピアノの標準買取価格【2026年11月】",
+    title: "三木楽器の買取とは？3つの窓口とピアノの標準買取価格【2026年12月】",
     description: "公式サイトの内容を整理。楽器・ピアノ・防音室の窓口、受付店舗、ピアノの対象地域と標準買取価格。",
   },
 };
@@ -146,7 +146,7 @@ export default function Page() {
         "@type": "Article",
         headline: "三木楽器の買取とは？楽器・ピアノ・防音室の窓口と条件、ピアノの標準買取価格を公式情報で整理",
         datePublished: "2026-11-17",
-        dateModified: "2026-11-17",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/miki-gakki-kaitori/",
       },

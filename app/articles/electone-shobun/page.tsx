@@ -110,12 +110,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/electone-shobun/" },
-  title: "エレクトーンの処分方法と費用｜粗大ごみ手数料を4市で比較・売れない場合の選択肢【2026年11月】",
+  title: "エレクトーンの処分方法と費用｜粗大ごみ手数料を4市で比較・売れない場合の選択肢【2026年12月】",
   description:
     "エレクトーン（電子オルガン）は多くの自治体で粗大ごみとして出せます。名古屋市・相模原市・京都市・広島市の手数料（1,250〜2,500円）を公式ページで比較し、買取・譲渡との違いと、楽器店で買い取ってもらえない場合を整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "エレクトーンの処分方法と費用｜粗大ごみ手数料を4市で比較【2026年11月】",
+    title: "エレクトーンの処分方法と費用｜粗大ごみ手数料を4市で比較【2026年12月】",
     description: "電子オルガンの粗大ごみ手数料を4市の公式ページで比較。買取・譲渡との違い。",
   },
 };
@@ -128,7 +128,7 @@ export default function Page() {
         "@type": "Article",
         headline: "エレクトーンの処分方法と費用｜粗大ごみ手数料を4市で比較・売れない場合の選択肢",
         datePublished: "2026-11-14",
-        dateModified: "2026-11-14",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/electone-shobun/",
       },

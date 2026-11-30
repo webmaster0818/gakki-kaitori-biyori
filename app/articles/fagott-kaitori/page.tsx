@@ -85,12 +85,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/fagott-kaitori/" },
-  title: "ファゴット（バスーン）の買取相場｜島村楽器の掲示30行とブランド別の落札30件【2026年11月】",
+  title: "ファゴット（バスーン）の買取相場｜島村楽器の掲示30行とブランド別の落札30件【2026年12月】",
   description:
     "ファゴットの買取相場を、島村楽器が掲示するヤマハ・フォックス・シュライバーなど30行の買取価格と、ヤフオクの本体の落札30件のブランド別集計で整理しました。ボーカル単体の落札価格と、楽器の買取屋さんの事例5件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ファゴット（バスーン）の買取相場｜ブランド別の掲示買取価格と落札価格【2026年11月】",
+    title: "ファゴット（バスーン）の買取相場｜ブランド別の掲示買取価格と落札価格【2026年12月】",
     description: "ヤマハ・フォックス・クルスペなどブランド別の買取価格・落札価格と、ボーカル単体の相場。",
   },
 };
@@ -103,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ファゴット（バスーン）の買取相場｜島村楽器の掲示30行とブランド別の落札30件",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/fagott-kaitori/",
       },

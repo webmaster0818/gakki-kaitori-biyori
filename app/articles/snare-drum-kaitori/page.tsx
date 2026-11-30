@@ -115,12 +115,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/snare-drum-kaitori/" },
-  title: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札125件をブランド別に集計【2026年11月】",
+  title: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札125件をブランド別に集計【2026年12月】",
   description:
     "スネアドラムの買取価格を、島村楽器の買取価格検索に掲示された2,914型番とヤフオク落札125件からブランド別に集計しました。ヴィンテージで掲示額と落札額が大きく離れる例や、査定で見られる項目も整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "スネアドラムの買取価格｜掲示2,914型番と落札125件をブランド別に集計【2026年11月】",
+    title: "スネアドラムの買取価格｜掲示2,914型番と落札125件をブランド別に集計【2026年12月】",
     description: "島村楽器の掲示額とヤフオク落札をブランド別に比較。ヴィンテージの扱いと査定の確認項目。",
   },
 };
@@ -133,7 +133,7 @@ export default function Page() {
         "@type": "Article",
         headline: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札125件をブランド別に集計",
         datePublished: "2026-11-19",
-        dateModified: "2026-11-19",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/snare-drum-kaitori/",
       },

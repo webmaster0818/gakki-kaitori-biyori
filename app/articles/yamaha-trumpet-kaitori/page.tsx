@@ -91,12 +91,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamaha-trumpet-kaitori/" },
-  title: "ヤマハのトランペットの買取相場｜YTR 型番別と島村楽器の掲示64行【2026年11月】",
+  title: "ヤマハのトランペットの買取相場｜YTR 型番別と島村楽器の掲示64行【2026年12月】",
   description:
     "ヤマハのトランペットの買取相場を、島村楽器の掲示買取価格64行（Xeno・カスタムなど）と、YTR-135・1335・2335 など入門機種のヤフオク落札の中央値で型番別に整理しました。楽器の買取屋さんの事例100件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ヤマハのトランペットの買取相場｜YTR 型番別と島村楽器の掲示【2026年11月】",
+    title: "ヤマハのトランペットの買取相場｜YTR 型番別と島村楽器の掲示【2026年12月】",
     description: "上位機種は島村楽器の掲示64行、入門機種はヤフオク落札の中央値で型番別に整理。",
   },
 };
@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤマハのトランペットの買取相場｜YTR 型番別と島村楽器の掲示64行",
         datePublished: "2026-11-23",
-        dateModified: "2026-11-23",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-trumpet-kaitori/",
       },

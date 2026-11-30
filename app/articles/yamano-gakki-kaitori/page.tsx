@@ -98,12 +98,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamano-gakki-kaitori/" },
-  title: "山野楽器の買取は何が売れる？対象の楽器・実施9店舗・支払い方法を公式情報で整理【2026年11月】",
+  title: "山野楽器の買取は何が売れる？対象の楽器・実施9店舗・支払い方法を公式情報で整理【2026年12月】",
   description:
     "山野楽器の中古買い取りは店頭のみで、対象はギター・ベース・アンプ・エフェクターなど。管楽器・弦楽器・鍵盤楽器は対象外です。実施9店舗、振込までの日数、持ち物を公式情報で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "山野楽器の買取は何が売れる？対象の楽器・実施9店舗・支払い方法【2026年11月】",
+    title: "山野楽器の買取は何が売れる？対象の楽器・実施9店舗・支払い方法【2026年12月】",
     description: "公式の中古買い取りページの内容を整理。対象外の楽器、実施店舗、振込までの日数。",
   },
 };
@@ -116,7 +116,7 @@ export default function Page() {
         "@type": "Article",
         headline: "山野楽器の買取は何が売れる？対象の楽器・実施9店舗・支払い方法を公式情報で整理",
         datePublished: "2026-11-14",
-        dateModified: "2026-11-14",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamano-gakki-kaitori/",
       },

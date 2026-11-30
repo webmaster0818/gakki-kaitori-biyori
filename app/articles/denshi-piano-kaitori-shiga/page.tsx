@@ -86,12 +86,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shiga/" },
-  title: "滋賀で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と大津市の重さ別の大型ごみ料金【2026年11月】",
+  title: "滋賀で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と大津市の重さ別の大型ごみ料金【2026年12月】",
   description:
     "滋賀県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は滋賀県が対象地域に入っていません。大津市の大型ごみは重さで料金が決まるため、メーカー公式の重さ7機種で料金区分を当てはめました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "滋賀で電子ピアノを売るには？出張買取2社の対応【2026年11月】",
+    title: "滋賀で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
     description: "滋賀県に出張する2社の条件と、大津市の重さ別の大型ごみ料金。",
   },
 };
@@ -104,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "滋賀で電子ピアノを売るには？出張買取2社の対応と大津市の大型ごみ料金",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shiga/",
       },

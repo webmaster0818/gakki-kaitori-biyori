@@ -91,12 +91,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/biwa-kaitori/" },
-  title: "琵琶の買取相場｜薩摩・筑前の落札114件を集計と買い取る業者【2026年11月】",
+  title: "琵琶の買取相場｜薩摩・筑前の落札114件を集計と買い取る業者【2026年12月】",
   description:
     "琵琶の買取相場を、ヤフオクの琵琶本体の落札114件から薩摩琵琶・筑前琵琶・弦の数・撥の単品に分けて集計しました。琵琶を買取の対象に挙げている業者と、主要な楽器店の掲載状況を公式サイトで確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "琵琶の買取相場｜薩摩・筑前の落札114件を集計【2026年11月】",
+    title: "琵琶の買取相場｜薩摩・筑前の落札114件を集計【2026年12月】",
     description: "琵琶本体の落札中央値27,740円。薩摩琵琶50,750円・筑前琵琶20,000円。撥の単品は13,500円。",
   },
 };
@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "琵琶の買取相場｜薩摩・筑前の落札114件を集計と買い取る業者",
         datePublished: "2026-11-25",
-        dateModified: "2026-11-25",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/biwa-kaitori/",
       },

@@ -133,12 +133,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/rockin-kaitori/" },
-  title: "ロッキン（平野楽器）の楽器買取とは？店頭・出張・宅配・委託の条件と東海5店舗【2026年11月】",
+  title: "ロッキン（平野楽器）の楽器買取とは？店頭・出張・宅配・委託の条件と東海5店舗【2026年12月】",
   description:
     "東海地区の楽器店ロッキン（有限会社平野楽器）の買取について、店頭・出張・宅配・委託販売の条件と支払い方法、宅配の送料が無料になる金額、買い取らない楽器、5店舗それぞれの取扱いの違いを公式サイトの内容で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ロッキン（平野楽器）の楽器買取｜店頭・出張・宅配・委託の条件【2026年11月】",
+    title: "ロッキン（平野楽器）の楽器買取｜店頭・出張・宅配・委託の条件【2026年12月】",
     description: "ロッキンの買取方法ごとの条件と支払い、東海5店舗の取扱いを公式情報で整理。",
   },
 };
@@ -151,7 +151,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ロッキン（平野楽器）の楽器買取とは？店頭・出張・宅配・委託の条件と東海5店舗",
         datePublished: "2026-11-18",
-        dateModified: "2026-11-18",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/rockin-kaitori/",
       },

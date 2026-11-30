@@ -116,12 +116,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/furui-denshi-piano-kaitori/" },
-  title: "古い電子ピアノは買取できる？各社の年式の基準（5年・8年）と製造8年以上の買取実績11件【2026年11月】",
+  title: "古い電子ピアノは買取できる？各社の年式の基準（5年・8年）と製造8年以上の買取実績11件【2026年12月】",
   description:
     "古い電子ピアノの買取条件を公式で比較。島村楽器は製造8年以上、ブックオフは製造5年以上を対象外とする一方、高く売れるドットコムの公開実績には製造8〜19年の電子ピアノ11件（5,000〜25,000円）がありました。製造年の確認方法と、売れない場合の選択肢も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "古い電子ピアノは買取できる？各社の年式の基準と製造8年以上の買取実績【2026年11月】",
+    title: "古い電子ピアノは買取できる？各社の年式の基準と製造8年以上の買取実績【2026年12月】",
     description: "島村楽器8年・ブックオフ5年の基準と、製造8〜19年の買取実績11件。",
   },
 };
@@ -134,7 +134,7 @@ export default function Page() {
         "@type": "Article",
         headline: "古い電子ピアノは買取できる？各社の年式の基準と製造8年以上の買取実績",
         datePublished: "2026-11-28",
-        dateModified: "2026-11-28",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/furui-denshi-piano-kaitori/",
       },

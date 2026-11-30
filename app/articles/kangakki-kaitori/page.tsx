@@ -116,12 +116,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kangakki-kaitori/" },
-  title: "管楽器の買取はどこがいい？落札相場と業者の掲示買取価格を型番別に比較【2026年11月】",
+  title: "管楽器の買取はどこがいい？落札相場と業者の掲示買取価格を型番別に比較【2026年12月】",
   description:
     "サックス・トランペット・フルートなど管楽器の型番別の中古落札の中央値（当サイト集計・週次更新）と、楽器店が公式に掲示する買取価格を並べて比較。管楽器を買い取る店・買い取らない店も公式情報で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "管楽器の買取はどこがいい？落札相場と業者の掲示買取価格を型番別に比較【2026年11月】",
+    title: "管楽器の買取はどこがいい？落札相場と業者の掲示買取価格を型番別に比較【2026年12月】",
     description: "管楽器の型番別の落札中央値（週次集計）と公式の掲示買取価格を比較。買い取る店・買い取らない店。",
   },
 };
@@ -139,7 +139,7 @@ export default function Page() {
         "@type": "Article",
         headline: "管楽器の買取はどこがいい？落札相場と業者の掲示買取価格を型番別に比較",
         datePublished: "2026-11-14",
-        dateModified: "2026-11-14",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kangakki-kaitori/",
       },

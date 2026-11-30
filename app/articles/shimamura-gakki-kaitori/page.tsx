@@ -108,12 +108,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/shimamura-gakki-kaitori/" },
-  title: "島村楽器の買取とは？店舗・出張・宅配・委託の条件と買い取らない楽器を公式情報で整理【2026年11月】",
+  title: "島村楽器の買取とは？店舗・出張・宅配・委託の条件と買い取らない楽器を公式情報で整理【2026年12月】",
   description:
     "島村楽器の楽器買取について、店舗・出張・宅配・委託販売の利用条件、支払いが振込のみであること、買取の対象外となる楽器、出張の対象地域、買取を受け付ける店舗数を公式サイトの内容で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "島村楽器の買取とは？4つの方法の条件と買い取らない楽器【2026年11月】",
+    title: "島村楽器の買取とは？4つの方法の条件と買い取らない楽器【2026年12月】",
     description: "公式サイトの内容を整理。店舗・出張・宅配・委託の条件、支払い方法、対象外の楽器、出張エリア。",
   },
 };
@@ -126,7 +126,7 @@ export default function Page() {
         "@type": "Article",
         headline: "島村楽器の買取とは？店舗・出張・宅配・委託の条件と買い取らない楽器を公式情報で整理",
         datePublished: "2026-11-16",
-        dateModified: "2026-11-16",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shimamura-gakki-kaitori/",
       },

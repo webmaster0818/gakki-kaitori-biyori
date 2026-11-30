@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/minzoku-gakki-kaitori/" },
-  title: "民族楽器の買取相場と売り先｜シタール・チャランゴ・バグパイプなど7種類の落札を集計【2026年11月】",
+  title: "民族楽器の買取相場と売り先｜シタール・チャランゴ・バグパイプなど7種類の落札を集計【2026年12月】",
   description:
     "民族楽器の中古相場を、ヤフオクの落札データからシタール・チャランゴ・バグパイプ・ディジュリドゥ・バラライカ・カリンバの種類別に集計しました。民族楽器を取り扱う買取業者と、区分のない楽器店・対象外とする店を各社の公式情報で整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "民族楽器の買取相場と売り先｜7種類の落札を集計【2026年11月】",
+    title: "民族楽器の買取相場と売り先｜7種類の落札を集計【2026年12月】",
     description: "シタール・チャランゴ・バグパイプなどの落札中央値と、民族楽器を取り扱う業者。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "民族楽器の買取相場と売り先｜シタール・チャランゴ・バグパイプなど7種類の落札を集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/minzoku-gakki-kaitori/",
       },

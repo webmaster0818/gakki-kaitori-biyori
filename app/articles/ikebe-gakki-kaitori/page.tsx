@@ -104,12 +104,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/ikebe-gakki-kaitori/" },
-  title: "イケベ楽器の買取（イケベリユース）とは？3つの買取方法・委託手数料・掲示買取価格を公式情報で整理【2026年11月】",
+  title: "イケベ楽器の買取（イケベリユース）とは？3つの買取方法・委託手数料・掲示買取価格を公式情報で整理【2026年12月】",
   description:
     "イケベ楽器店の楽器買取「イケベリユース」の店頭・宅配・出張の違い、預かり代行販売の手数料20%、出張エリア、公式に掲示された通常買取価格の例を、公式サイトの内容だけで整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "イケベ楽器の買取（イケベリユース）とは？買取方法・委託手数料・掲示買取価格【2026年11月】",
+    title: "イケベ楽器の買取（イケベリユース）とは？買取方法・委託手数料・掲示買取価格【2026年12月】",
     description: "公式サイトの内容を整理。店頭・宅配・出張・委託販売の違いと、掲示された通常買取価格の例。",
   },
 };
@@ -122,7 +122,7 @@ export default function Page() {
         "@type": "Article",
         headline: "イケベ楽器の買取（イケベリユース）とは？3つの買取方法・委託手数料・掲示買取価格を公式情報で整理",
         datePublished: "2026-11-14",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/ikebe-gakki-kaitori/",
       },

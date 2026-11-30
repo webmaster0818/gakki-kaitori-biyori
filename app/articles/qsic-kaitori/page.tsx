@@ -87,12 +87,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/qsic-kaitori/" },
-  title: "Qsic（キュージック）の買取方法と条件｜宅配の送料・出張エリア・4店舗を公式情報で整理【2026年11月】",
+  title: "Qsic（キュージック）の買取方法と条件｜宅配の送料・出張エリア・4店舗を公式情報で整理【2026年12月】",
   description:
     "神戸・大阪の楽器店Qsic（キュージック）の買取を公式情報で整理しました。宅配・店頭・出張の違い、宅配の送料無料の範囲、2026年11月に関東4都県が加わった出張エリア、下取りの10%アップ条件、運営会社と古物商許可を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "Qsic（キュージック）の買取方法と条件【2026年11月】",
+    title: "Qsic（キュージック）の買取方法と条件【2026年12月】",
     description: "宅配の送料、出張エリア、店舗、下取りの条件、運営会社を公式情報で整理。",
   },
 };
@@ -105,7 +105,7 @@ export default function Page() {
         "@type": "Article",
         headline: "Qsic（キュージック）の買取方法と条件｜宅配の送料・出張エリア・4店舗を公式情報で整理",
         datePublished: "2026-11-15",
-        dateModified: "2026-11-15",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/qsic-kaitori/",
       },

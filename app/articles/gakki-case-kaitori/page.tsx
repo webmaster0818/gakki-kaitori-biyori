@@ -86,12 +86,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/gakki-case-kaitori/" },
-  title: "楽器ケースだけでも買取してもらえる？ケース単体の落札相場106件と、買取価格を公開している店【2026年11月】",
+  title: "楽器ケースだけでも買取してもらえる？ケース単体の落札相場106件と、買取価格を公開している店【2026年12月】",
   description:
     "楽器ケースを単体で売る場合の目安を、ヤフオクのケース単体の落札106件（ギター用・ベース用・管楽器用・弦楽器用）とイシバシ楽器が公開している買取価格で整理しました。ケースを買い取ると明記している店、楽器と一緒に出したほうがよい理由も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "楽器ケースだけでも買取してもらえる？落札相場106件と公開買取価格【2026年11月】",
+    title: "楽器ケースだけでも買取してもらえる？落札相場106件と公開買取価格【2026年12月】",
     description: "ケース単体の落札106件を種類別に集計。ケースを買い取る店と、楽器と一緒に出したほうがよい理由。",
   },
 };
@@ -104,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "楽器ケースだけでも買取してもらえる？ケース単体の落札相場106件と、買取価格を公開している店",
         datePublished: "2026-11-17",
-        dateModified: "2026-11-28",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/gakki-case-kaitori/",
       },

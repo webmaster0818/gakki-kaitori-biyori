@@ -114,12 +114,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/marimba-kaitori/" },
-  title: "マリンバの買取相場と売り先｜落札61件のメーカー別集計と、買い取る業者・買い取らない楽器店【2026年11月】",
+  title: "マリンバの買取相場と売り先｜落札61件のメーカー別集計と、買い取る業者・買い取らない楽器店【2026年12月】",
   description:
     "マリンバの中古相場を、ヤフオクの落札61件からメーカー別（コオロギ・ヤマハ・斎藤楽器など）に集計しました。7割近くが引取限定で取引されている実態と、買取事例を公開している業者・メーカーの相談窓口・買取対象外の楽器店を公式情報で整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "マリンバの買取相場と売り先｜落札61件をメーカー別に集計【2026年11月】",
+    title: "マリンバの買取相場と売り先｜落札61件をメーカー別に集計【2026年12月】",
     description: "ヤフオク落札61件の中央値とメーカー別の価格帯、マリンバを買い取る業者・買い取らない楽器店。",
   },
 };
@@ -132,7 +132,7 @@ export default function Page() {
         "@type": "Article",
         headline: "マリンバの買取相場と売り先｜落札61件のメーカー別集計と、買い取る業者・買い取らない楽器店",
         datePublished: "2026-11-17",
-        dateModified: "2026-11-17",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/marimba-kaitori/",
       },

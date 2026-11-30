@@ -5,11 +5,11 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/fukuoka-gakki-kaitori/' },
-  title: "福岡・博多の楽器買取はどこがいい？天神の持ち込み店と出張・宅配の選び方【2026年11月】",
+  title: "福岡・博多の楽器買取はどこがいい？天神の持ち込み店と出張・宅配の選び方【2026年12月】",
   description:
     "福岡で楽器を売るならどこがいい？博多駅直結の島村楽器・天神のイシバシ楽器など持ち込める5店の住所・受付時間・支払い方法（現金／振込）を早見表に（2026年11月14日 公式確認）。出張・宅配の選び方とおすすめ3社も比較します。",
   openGraph: { images: ["/og-image.png"], 
-    title: "福岡の楽器買取はどこがいい？相場とおすすめ3社を比較【2026年11月】",
+    title: "福岡の楽器買取はどこがいい？相場とおすすめ3社を比較【2026年12月】",
     description: "福岡で楽器を売るなら。買取相場の目安とおすすめ3社の比較、高く売るコツを解説します。",
   },
 };
@@ -77,9 +77,9 @@ function FaqSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "【2026年11月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較",
+    headline: "【2026年12月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較",
     datePublished: "2026-04-26",
-    dateModified: "2026-11-14",
+    dateModified: "2026-12-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -87,7 +87,7 @@ function FaqSchema() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年11月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較\", \"item\": \"https://gakkikaitori-biyori.com/articles/fukuoka-gakki-kaitori/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較\", \"item\": \"https://gakkikaitori-biyori.com/articles/fukuoka-gakki-kaitori/\"}]}" }} />
     </>
   );
 }
@@ -104,12 +104,12 @@ export default function FukuokaGakkiKaitoriPage() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">
-            【2026年11月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較
+            【2026年12月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較
           </h1>
           <p className="text-warm-gray text-sm leading-relaxed">
             福岡で楽器を売りたいものの、どの業者を選べばよいかわからない方へ。本記事では、福岡エリア対応の楽器買取おすすめ3社を比較します。天神・博多エリア別の特徴から、出張買取・店頭買取・宅配買取それぞれのメリット・デメリット、福岡ならではの高く売るためのコツまで詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月14日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="mochikomi" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

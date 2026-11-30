@@ -5,9 +5,9 @@ import SameGroupArticles from "@/components/SameGroupArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/mitaka-gakki-kaitori/' },
-  title: "三鷹市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年11月】",
+  title: "三鷹市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年12月】",
   description: "三鷹市で楽器を持ち込むなら？市内のハードオフ三鷹深大寺店と吉祥寺の島村楽器の駅からの行き方・受付時間・支払い方法を公式で確認した早見表と、出張・宅配の選び方、おすすめ3社の比較を解説します。",
-  openGraph: { images: ["/og-image.png"], title: "三鷹市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年11月】", description: "三鷹市で楽器を持ち込むなら？市内のハードオフ三鷹深大寺店と吉祥寺の島村楽器の駅からの行き方・受付時間・支払い方法を公式で確認した早見表と、出張・宅配の選び方、おすすめ3社の比較を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "三鷹市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年12月】", description: "三鷹市で楽器を持ち込むなら？市内のハードオフ三鷹深大寺店と吉祥寺の島村楽器の駅からの行き方・受付時間・支払い方法を公式で確認した早見表と、出張・宅配の選び方、おすすめ3社の比較を解説します。" },
 };
 
 function Schema() {
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">三鷹市の楽器買取おすすめ3社｜地域密着 vs 全国対応</h1>
           <p className="text-warm-gray text-sm leading-relaxed">三鷹市（東京都三鷹市）で楽器の買取を検討している方へ。本記事では、三鷹市エリアで利用できる買取方法・おすすめ業者3社・買取相場の地域差・近隣エリア（武蔵野・調布・杉並）の状況まで解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月20日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="hayami" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

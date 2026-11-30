@@ -83,12 +83,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/mouthpiece-kaitori/" },
-  title: "マウスピースの買取相場｜落札345件のブランド別集計と買い取る楽器店【2026年11月】",
+  title: "マウスピースの買取相場｜落札345件のブランド別集計と買い取る楽器店【2026年12月】",
   description:
     "サックス・トランペットのマウスピースの買取相場を、ヤフオクのマウスピース単体の落札345件からブランド別（オットーリンク・メイヤー・セルマー・バック・ヤマハなど）に集計しました。マウスピースの買取を明記している楽器店と、掲示のない店も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "マウスピースの買取相場｜落札345件のブランド別集計【2026年11月】",
+    title: "マウスピースの買取相場｜落札345件のブランド別集計【2026年12月】",
     description: "サックス用の中央値14,800円・トランペット用3,970円。ブランド別の落札中央値と売り先。",
   },
 };
@@ -101,7 +101,7 @@ export default function Page() {
         "@type": "Article",
         headline: "マウスピースの買取相場｜落札345件のブランド別集計と買い取る楽器店",
         datePublished: "2026-11-23",
-        dateModified: "2026-11-23",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/mouthpiece-kaitori/",
       },

@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kanagawa/" },
-  title: "神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と県内の買取実績【2026年11月】",
+  title: "神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と県内の買取実績【2026年12月】",
   description:
     "神奈川県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費を公式情報で比較。神奈川県でのクラビノーバの買取実績2件と、横浜市の粗大ごみの申し込み方法も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "神奈川で電子ピアノを売るには？出張買取3社の比較【2026年11月】",
+    title: "神奈川で電子ピアノを売るには？出張買取3社の比較【2026年12月】",
     description: "神奈川県に出張する3社の対象地域・年式の基準と、県内の買取実績。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kanagawa/",
       },

@@ -115,12 +115,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/lacquer-silver-plate-kaitori/" },
-  title: "ラッカーと銀メッキの違いで買取価格は変わる？｜島村楽器の掲示36組を比較【2026年11月】",
+  title: "ラッカーと銀メッキの違いで買取価格は変わる？｜島村楽器の掲示36組を比較【2026年12月】",
   description:
     "管楽器のラッカー仕上げと銀メッキ仕上げで買取価格がどう違うかを、島村楽器の掲示買取価格から同じ型番・同じ製造期間の36組を突き合わせて整理しました。ヤマハのサックス・トランペットとヤナギサワで傾向が異なる点、新品の価格差との比較も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ラッカーと銀メッキの違いで買取価格は変わる？｜島村楽器の掲示36組を比較【2026年11月】",
+    title: "ラッカーと銀メッキの違いで買取価格は変わる？｜島村楽器の掲示36組を比較【2026年12月】",
     description: "同じ型番・同じ製造期間の36組で、銀メッキが高い25組・同額6組・低い5組。",
   },
 };
@@ -133,7 +133,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ラッカーと銀メッキの違いで買取価格は変わる？｜島村楽器の掲示36組を比較",
         datePublished: "2026-11-23",
-        dateModified: "2026-11-23",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/lacquer-silver-plate-kaitori/",
       },

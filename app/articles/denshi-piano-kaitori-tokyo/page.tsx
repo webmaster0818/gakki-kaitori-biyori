@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-tokyo/" },
-  title: "東京で電子ピアノを売るには？出張買取3社の条件と都内の買取実績6件・粗大ごみ手数料【2026年11月】",
+  title: "東京で電子ピアノを売るには？出張買取3社の条件と都内の買取実績6件・粗大ごみ手数料【2026年12月】",
   description:
     "東京都で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費、支払い方法を公式情報で比較。都内の買取実績6件（6,000〜30,000円・製造2013〜2022年）と、中央区の粗大ごみ手数料も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "東京で電子ピアノを売るには？出張買取3社と都内の買取実績【2026年11月】",
+    title: "東京で電子ピアノを売るには？出張買取3社と都内の買取実績【2026年12月】",
     description: "東京都に出張する3社の条件と、都内の電子ピアノ買取実績6件。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "東京で電子ピアノを売るには？出張買取3社の条件と都内の買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-tokyo/",
       },

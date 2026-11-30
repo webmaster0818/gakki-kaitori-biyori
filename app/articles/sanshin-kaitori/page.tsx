@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/sanshin-kaitori/" },
-  title: "三線の買取相場｜落札49件を本皮・人工皮別に集計と買い取る業者【2026年11月】",
+  title: "三線の買取相場｜落札49件を本皮・人工皮別に集計と買い取る業者【2026年12月】",
   description:
     "沖縄三線の買取相場を、ヤフオクの三線本体の落札49件から本皮・人工皮・棹材の表記別に集計しました。三線を取扱いカテゴリーに挙げている楽器店と、査定で見られる点（棹の素材・胴・皮・付属品）を公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "三線の買取相場｜落札49件を本皮・人工皮別に集計【2026年11月】",
+    title: "三線の買取相場｜落札49件を本皮・人工皮別に集計【2026年12月】",
     description: "三線本体の落札中央値16,500円。本皮25,280円・人工皮10,890円。棹材の表記ありは45,000円。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "三線の買取相場｜落札49件を本皮・人工皮別に集計と買い取る業者",
         datePublished: "2026-11-25",
-        dateModified: "2026-11-25",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/sanshin-kaitori/",
       },

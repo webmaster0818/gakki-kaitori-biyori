@@ -81,12 +81,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/silent-guitar-kaitori/" },
-  title: "サイレントギターの買取相場｜ヤマハ SLG の型番別・島村楽器の掲示と落札139件【2026年11月】",
+  title: "サイレントギターの買取相場｜ヤマハ SLG の型番別・島村楽器の掲示と落札139件【2026年12月】",
   description:
     "ヤマハのサイレントギター（SLG100〜SLG200）の買取相場を型番別に整理しました。島村楽器が掲示する15型番の買取価格と、ヤフオクの落札139件の中央値、発売年、付属品の扱いを公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "サイレントギターの買取相場｜ヤマハ SLG の型番別【2026年11月】",
+    title: "サイレントギターの買取相場｜ヤマハ SLG の型番別【2026年12月】",
     description: "SLG200S・SLG200N・SLG100 など型番別の掲示買取価格と落札価格、付属品の扱い。",
   },
 };
@@ -99,7 +99,7 @@ export default function Page() {
         "@type": "Article",
         headline: "サイレントギターの買取相場｜ヤマハ SLG の型番別・島村楽器の掲示と落札139件",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/silent-guitar-kaitori/",
       },

@@ -6,7 +6,7 @@ import KaitoriyasanInfo from "@/components/KaitoriyasanInfo";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kawasaki-gakki-kaitori/' },
-  title: "川崎の楽器買取はどこがいい？川崎駅・武蔵小杉の店頭と出張・宅配の選び方【2026年11月】",
+  title: "川崎の楽器買取はどこがいい？川崎駅・武蔵小杉の店頭と出張・宅配の選び方【2026年12月】",
   description:
     "楽器の買取屋さんは川崎市内に店舗がなく、川崎市は出張買取の対象（最寄りは横浜店・10〜19時。出張費・キャンセル料無料）。川崎駅近くの島村楽器（振込のみ）・ウリエル川崎店（現金・要予約）も公式で確認した早見表。",
   openGraph: { images: ["/og-image.png"], 
@@ -80,7 +80,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】楽器買取 川崎おすすめ3選｜出張・店頭・宅配を比較",
     datePublished: "2026-04-26",
-    dateModified: "2026-11-23",
+    dateModified: "2026-12-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,7 +110,7 @@ export default function Page() {
           <p className="text-warm-gray text-sm leading-relaxed">
             川崎で楽器を売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、川崎エリア対応の楽器買取おすすめ3社（ヒカカク！・ティファナ・ウリエル）を比較し、川崎・武蔵小杉・溝の口など主要エリアの買取事情から、高く売るコツまで詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月23日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <p className="text-sm bg-cream border border-warm-border rounded-lg px-4 py-3 mb-6"><strong>「楽器の買取屋さん（川崎）」の答え：</strong>川崎市内に店舗はありません。川崎市を含む神奈川県全域が出張買取の対象で、出張費・査定料は無料、査定額に納得できない場合のキャンセル料もかかりません。持ち込むなら最寄りは横浜店（横浜市中区万代町1丁目2-3 座間ビル3F・10:00〜19:00・来店前に電話）です。公式の地域ページには川崎市の買取事例が12件載っています（楽器の買取屋さん公式で2026年11月23日に確認）。 <a href="#kaitoriyasan-info" className="text-accent underline hover:opacity-80">運営会社・宅配の条件・買取事例を見る</a></p>
@@ -258,7 +258,7 @@ export default function Page() {
           <CtaBox />
 
           <h2 id="local-shops">川崎の主要楽器買取店ガイド（店頭・出張・宅配）</h2>
-          <p>川崎で楽器を売れる主な買取店を、2026年11月時点で各社公式の店舗情報から整理しました。価格・在庫・担当状況は変わるため、来店・依頼前に各公式で最新をご確認ください。</p>
+          <p>川崎で楽器を売れる主な買取店を、2026年12月時点で各社公式の店舗情報から整理しました。価格・在庫・担当状況は変わるため、来店・依頼前に各公式で最新をご確認ください。</p>
           <h3>島村楽器 川崎ルフロン店 ── JR川崎駅東口徒歩2分・川崎ルフロン7F</h3>
           <p>買取方式：店頭。楽器専門店の店頭買取。査定無料。買取代金は銀行振込で、現金での支払いは実施していないと公式に案内されています（<a href="https://www.shimamura.co.jp/shop/kawasaki/used/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>島村楽器 ラゾーナ川崎店 ── 2026年9月23日に閉店</h3>

@@ -121,12 +121,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/hardoff-gakki-kaitori/" },
-  title: "ハードオフの楽器買取とは？4つの買取方法・出張を受ける店舗の数・宅配で送れない楽器を公式情報で整理【2026年11月】",
+  title: "ハードオフの楽器買取とは？4つの買取方法・出張を受ける店舗の数・宅配で送れない楽器を公式情報で整理【2026年12月】",
   description:
     "ハードオフで楽器を売る方法（店頭・出張・宅配・オファー買取）の違い、出張買取を受け付ける店舗の数（440件中229件・当サイト集計）、宅配で送れない楽器の条件を公式サイトの内容で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ハードオフの楽器買取とは？買取方法・出張受付店の数・宅配の条件【2026年11月】",
+    title: "ハードオフの楽器買取とは？買取方法・出張受付店の数・宅配の条件【2026年12月】",
     description: "公式サイトの内容を整理。店頭・出張・宅配・オファー買取の違いと、都道府県別の店舗数・出張受付の集計。",
   },
 };
@@ -141,7 +141,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ハードオフの楽器買取とは？4つの買取方法・出張を受ける店舗の数・宅配で送れない楽器を公式情報で整理",
         datePublished: "2026-11-16",
-        dateModified: "2026-11-16",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/hardoff-gakki-kaitori/",
       },

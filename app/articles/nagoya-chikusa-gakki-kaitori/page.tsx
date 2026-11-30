@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">名古屋市千種区の楽器買取おすすめ3社｜地域密着 vs 全国対応</h1>
           <p className="text-warm-gray text-sm leading-relaxed">名古屋市千種区（愛知県名古屋市千種区）で楽器の買取を検討している方へ。本記事では、名古屋市千種区エリアで利用できる買取方法・おすすめ業者3社・買取相場の地域差・近隣エリア（東・昭和・名東・守山）の状況まで解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月7日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="hayami" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

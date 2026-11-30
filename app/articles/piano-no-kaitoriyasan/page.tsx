@@ -79,12 +79,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-no-kaitoriyasan/" },
-  title: "ピアノの買取屋さんとは？運営会社・出張エリア・費用の条件を公式情報で確認【2026年11月】",
+  title: "ピアノの買取屋さんとは？運営会社・出張エリア・費用の条件を公式情報で確認【2026年12月】",
   description:
     "ピアノの買取屋さんの運営会社（UNISOUND株式会社）、古物商許可番号、出張対応エリア33都府県、搬出費用と特殊作業料金、支払い方法を公式サイトの記載で整理しました。口コミの転載は行っていません。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノの買取屋さんの運営会社・出張エリア・費用の条件【2026年11月】",
+    title: "ピアノの買取屋さんの運営会社・出張エリア・費用の条件【2026年12月】",
     description: "公式サイトに記載の運営会社・古物商許可・出張対応エリア・費用・支払い方法。",
   },
 };
@@ -97,7 +97,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの買取屋さんとは？運営会社・出張エリア・費用の条件を公式情報で確認",
         datePublished: "2026-11-15",
-        dateModified: "2026-11-15",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-no-kaitoriyasan/",
       },

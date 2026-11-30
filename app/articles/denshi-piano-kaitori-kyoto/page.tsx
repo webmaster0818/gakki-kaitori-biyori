@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kyoto/" },
-  title: "京都で電子ピアノを売るには？出張買取3社の対象地域（府北部の扱い）と京都市の大型ごみ2,000円【2026年11月】",
+  title: "京都で電子ピアノを売るには？出張買取3社の対象地域（府北部の扱い）と京都市の大型ごみ2,000円【2026年12月】",
   description:
     "京都府で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域を公式情報で比較。島村楽器は福知山市・綾部市・宮津市・京丹後市・船井郡・与謝郡を対象外としています。京都府での買取実績（10,000円）と、京都市の大型ごみ手数料（脚付き電子ピアノ2,000円）も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "京都で電子ピアノを売るには？出張買取3社の対象地域【2026年11月】",
+    title: "京都で電子ピアノを売るには？出張買取3社の対象地域【2026年12月】",
     description: "京都府に出張する3社の対象地域と、京都市の大型ごみ手数料。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "京都で電子ピアノを売るには？出張買取3社の対象地域と京都市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kyoto/",
       },

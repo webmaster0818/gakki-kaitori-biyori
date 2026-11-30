@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/behringer-kaitori/" },
-  title: "ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件【2026年11月】",
+  title: "ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件【2026年12月】",
   description:
     "ベリンガー（BEHRINGER）の買取価格を、島村楽器の買取価格検索に掲示されたシンセサイザー21型番・PA機器16型番と、ヤフオクの落札189件から整理しました。シンセサイザーとミキサー・エフェクターで価格帯が大きく異なります。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件【2026年11月】",
+    title: "ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件【2026年12月】",
     description: "掲示の中央値はシンセ22,000円・PA機器11,000円。落札はシンセ以外の中央値4,000円。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件",
         datePublished: "2026-11-25",
-        dateModified: "2026-11-25",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/behringer-kaitori/",
       },

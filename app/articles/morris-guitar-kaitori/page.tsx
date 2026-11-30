@@ -107,12 +107,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/morris-guitar-kaitori/" },
-  title: "モーリス（Morris）ギターの買取相場｜島村楽器の掲示509型番とヤフオク落札201件をシリーズ別に集計【2026年11月】",
+  title: "モーリス（Morris）ギターの買取相場｜島村楽器の掲示509型番とヤフオク落札201件をシリーズ別に集計【2026年12月】",
   description:
     "モーリス（Morris）のアコースティックギターの買取相場を、島村楽器の買取価格検索509型番とヤフオクの落札201件からシリーズ別に集計しました。Sシリーズと W・MD など旧型番の差、状態ランクによる下がり幅、メーカーの修理受付の状況を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "モーリスギターの買取相場｜掲示509型番と落札201件【2026年11月】",
+    title: "モーリスギターの買取相場｜掲示509型番と落札201件【2026年12月】",
     description: "島村楽器の掲示買取価格とヤフオク落札をシリーズ別に集計。",
   },
 };
@@ -125,7 +125,7 @@ export default function Page() {
         "@type": "Article",
         headline: "モーリス（Morris）ギターの買取相場｜島村楽器の掲示509型番とヤフオク落札201件をシリーズ別に集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/morris-guitar-kaitori/",
       },

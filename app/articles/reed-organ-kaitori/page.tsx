@@ -93,12 +93,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/reed-organ-kaitori/" },
-  title: "リードオルガン（足踏みオルガン）の買取相場｜落札22件と楽器店の対応【2026年11月】",
+  title: "リードオルガン（足踏みオルガン）の買取相場｜落札22件と楽器店の対応【2026年12月】",
   description:
     "リードオルガン（足踏みオルガン）の買取相場を、ヤフオクの落札22件をヤマハ・ベビーオルガン・ほかのメーカー別に集計して整理しました。島村楽器・イシバシ楽器がオルガンを買取対象外としている点や、引取限定の出品が多い理由も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "リードオルガン（足踏みオルガン）の買取相場｜落札22件と楽器店の対応【2026年11月】",
+    title: "リードオルガン（足踏みオルガン）の買取相場｜落札22件と楽器店の対応【2026年12月】",
     description: "足踏みオルガンの落札価格と、オルガンを扱わない楽器店・引取限定が多い理由。",
   },
 };
@@ -111,7 +111,7 @@ export default function Page() {
         "@type": "Article",
         headline: "リードオルガン（足踏みオルガン）の買取相場｜落札22件と楽器店の対応",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/reed-organ-kaitori/",
       },

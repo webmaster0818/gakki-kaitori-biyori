@@ -6,9 +6,9 @@ import KaitoriyasanInfo from "@/components/KaitoriyasanInfo";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kawaguchi-gakki-kaitori/' },
-  title: "川口の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年11月】",
+  title: "川口の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年12月】",
   description: "川口で楽器を持ち込むなら？島村楽器かわぐちキャスティ店・ティファナ川口店など4店の早見表、ピアノの出張買取、楽器の買取屋さん（市内に店舗なし・川口は出張対象・最寄りは大宮店）の条件を公式で確認してまとめました。",
-  openGraph: { images: ["/og-image.png"], title: "川口の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年11月】", description: "川口で楽器を持ち込むなら？島村楽器かわぐちキャスティ店・ティファナ川口店など4店の早見表、ピアノの出張買取、楽器の買取屋さん（市内に店舗なし・川口は出張対象・最寄りは大宮店）の条件を公式で確認してまとめました。" },
+  openGraph: { images: ["/og-image.png"], title: "川口の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社【2026年12月】", description: "川口で楽器を持ち込むなら？島村楽器かわぐちキャスティ店・ティファナ川口店など4店の早見表、ピアノの出張買取、楽器の買取屋さん（市内に店舗なし・川口は出張対象・最寄りは大宮店）の条件を公式で確認してまとめました。" },
 };
 
 function Schema() {
@@ -40,7 +40,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">川口の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ3社</h1>
           <p className="text-warm-gray text-sm leading-relaxed">川口（埼玉県川口市）で楽器の買取を検討している方へ。本記事では、近くの楽器買取店への持ち込み（店頭買取）・出張買取・宅配買取の選び方、おすすめ業者3社、買取相場の地域差、近隣エリア（蕨・戸田・赤羽）の状況まで解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月19日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
           <p className="text-sm bg-cream border border-warm-border rounded-lg px-4 py-3 mt-4">「楽器の買取屋さん」を探している方へ：川口市内に店舗はなく、川口市は出張買取の対象（埼玉県全域）です。埼玉県内の店舗は大宮店のみ。運営はUNI SOUND株式会社で、本記事のおすすめに出てくるウリエル（株式会社クオーレ）とは別の会社です（各社の公式サイトで2026年11月19日に確認）。 <a href="#kaitoriyasan-info" className="text-accent underline hover:opacity-80">楽器の買取屋さんの基本情報へ</a></p>
         </header>
 

@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤマハピアノの製造番号で何年製か調べる方法｜番号の場所と製造年の対応表",
         datePublished: "2026-11-14",
-        dateModified: "2026-11-14",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-piano-seizou-bangou/",
       },

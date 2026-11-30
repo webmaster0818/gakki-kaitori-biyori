@@ -89,12 +89,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piccolo-kaitori/" },
-  title: "ピッコロの買取相場｜ヤマハ YPC の型番別と島村楽器の掲示69行【2026年11月】",
+  title: "ピッコロの買取相場｜ヤマハ YPC の型番別と島村楽器の掲示69行【2026年12月】",
   description:
     "ピッコロの買取相場を、ヤマハ YPC-32・62・81 などの型番別に、島村楽器の掲示買取価格とヤフオクの落札97件の中央値で整理しました。パウエル・ハンミッヒ・バーカートなどブランド別の掲示と、楽器の買取屋さんの事例19件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピッコロの買取相場｜ヤマハ YPC の型番別とブランド別の掲示【2026年11月】",
+    title: "ピッコロの買取相場｜ヤマハ YPC の型番別とブランド別の掲示【2026年12月】",
     description: "YPC-32・62・81 の掲示買取価格と落札価格、パウエル・ハンミッヒなどブランド別の掲示。",
   },
 };
@@ -107,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピッコロの買取相場｜ヤマハ YPC の型番別と島村楽器の掲示69行",
         datePublished: "2026-11-20",
-        dateModified: "2026-11-20",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piccolo-kaitori/",
       },

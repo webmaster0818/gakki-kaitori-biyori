@@ -115,12 +115,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/wagakki-kaitori/" },
-  title: "和楽器の買取はどこができる？5社の対応と公開されている買取事例を比較【2026年11月】",
+  title: "和楽器の買取はどこができる？5社の対応と公開されている買取事例を比較【2026年12月】",
   description:
     "三味線・琴・尺八などの和楽器を買い取る業者と、買い取らない楽器店を公式情報で比較しました。ウリエル・ティファナ・楽器の買取屋さんは対象、島村楽器は対象外です。公開されている買取事例7件の金額も掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "和楽器の買取はどこができる？5社の対応と買取事例【2026年11月】",
+    title: "和楽器の買取はどこができる？5社の対応と買取事例【2026年12月】",
     description: "和楽器を買い取る業者・買い取らない楽器店の公式記載と、公開されている買取事例。",
   },
 };
@@ -133,7 +133,7 @@ export default function Page() {
         "@type": "Article",
         headline: "和楽器の買取はどこができる？5社の対応と公開されている買取事例を比較",
         datePublished: "2026-11-15",
-        dateModified: "2026-11-15",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/wagakki-kaitori/",
       },

@@ -7,7 +7,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 // ⚠️ 事実の出典（2026-11-28 取得）:
 //   ヤマハ＝P-145BT 取扱説明書 PDF「補修用性能部品の最低保有期間…製造終了後8年」・有寿命部品の例
 //   カワイ＝電子楽器の修理依頼ページ「製造打切後5ヶ年間」
-//   ローランド＝「補修対応に関して」（製造完了後6年〜8年）／「機種別経過年数＆修理対応期間一覧」（2026年11月現在）
+//   ローランド＝「補修対応に関して」（製造完了後6年〜8年）／「機種別経過年数＆修理対応期間一覧」（2026年12月現在）
 //   カシオ＝修理サービスご利用規約 第12条の表（ピアノ8年・木製鍵盤ピアノ10年）
 //   ローランド一覧の集計は当サイト：性能部品保有期間が8年の家庭用・ポータブル電子ピアノ系の型番（HP/HPi/LX/RP/F/DP/FP/GP/KF。色違いは別型番として数える）307型番
 // 「電子ピアノの寿命は○年」という一般論の年数は書かない（メーカーの公式な記載がない）。
@@ -45,7 +45,7 @@ const MAKERS: { maker: string; period: string; note: string; src: string; srcNam
   },
 ];
 
-// ローランド「機種別経過年数＆修理対応期間一覧」（2026年11月現在）を当サイトで集計
+// ローランド「機種別経過年数＆修理対応期間一覧」（2026年12月現在）を当サイトで集計
 const ROLAND: { end: string; total: number; ok: number; ng: number; other: string }[] = [
   { end: "2014年以前", total: 175, ok: 0, ng: 175, other: "" },
   { end: "2015年", total: 10, ok: 0, ng: 10, other: "" },
@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-jumyou/" },
-  title: "電子ピアノの寿命は何年？メーカー4社の部品保有期間とローランド307型番の修理受付状況【2026年11月】",
+  title: "電子ピアノの寿命は何年？メーカー4社の部品保有期間とローランド307型番の修理受付状況【2026年12月】",
   description:
     "電子ピアノの「寿命」の目安になる補修用性能部品の保有期間を、ヤマハ（8年）・カワイ（5年）・ローランド（6〜8年）・カシオ（8年／木製鍵盤10年）の公式記載で比較。ローランドの機種別一覧307型番を製造完了年別に集計し、修理受付が終わる時期を示しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "電子ピアノの寿命は何年？メーカー4社の部品保有期間【2026年11月】",
+    title: "電子ピアノの寿命は何年？メーカー4社の部品保有期間【2026年12月】",
     description: "補修用性能部品の保有期間を4社の公式記載で比較。ローランド307型番の修理受付状況を集計。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "電子ピアノの寿命は何年？メーカー4社の部品保有期間とローランド307型番の修理受付状況",
         datePublished: "2026-11-28",
-        dateModified: "2026-11-28",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-jumyou/",
       },
@@ -216,7 +216,7 @@ export default function Page() {
           <a href="https://www.roland.com/jp/support/service_repair/1708080000/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">
             機種別経過年数＆修理対応期間一覧
           </a>
-          （2026年11月現在）から、性能部品の保有期間が8年とされている家庭用・ポータブルの電子ピアノ系型番（HP・HPi・LX・RP・F・DP・FP・GP・KF の各シリーズ）を抜き出し、製造完了年ごとに修理対応の〇×を数えました。色違いの型番は別々に数えています。
+          （2026年12月現在）から、性能部品の保有期間が8年とされている家庭用・ポータブルの電子ピアノ系型番（HP・HPi・LX・RP・F・DP・FP・GP・KF の各シリーズ）を抜き出し、製造完了年ごとに修理対応の〇×を数えました。色違いの型番は別々に数えています。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">

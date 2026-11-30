@@ -4,7 +4,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kawai-rx2-kaitori/' },
-  title: "KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年11月】",
+  title: "KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年12月】",
   description: "KAWAI（カワイ）のグランドピアノ RX-2の買取価格は、ピアノワンの掲示で50万〜65万円。公開実績は1996年製53万円・1999年製55万円・2006年製67万円（2026年11月16日確認）。製造番号の場所と査定の注意点も解説。",
 };
 
@@ -28,11 +28,11 @@ function FaqSchema() {
       { "@type": "Question", name: "古いRXでも値段がつきますか？", acceptedAnswer: { "@type": "Answer", text: "状態次第です。公開されている買取実績には1996年製（RX2MR）で53万円の例があります（ピアノワン・2026年11月16日確認）。一方でカワイ公式は、製造年数が古いピアノや壊れているピアノは査定額がつかず有料の廃棄になる可能性があると案内しています。型番と製造番号を控えて査定を依頼してください。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社の査定料・キャンセル料は無料です。グランドピアノの搬出費用の扱いは申込時に確認してください。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年11月】", datePublished: "2026-06-05", dateModified: "2026-11-16", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
-    { "@type": "ListItem", position: 3, name: "KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年11月】", item: "https://gakkikaitori-biyori.com/articles/kawai-rx2-kaitori/" },
+    { "@type": "ListItem", position: 3, name: "KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年12月】", item: "https://gakkikaitori-biyori.com/articles/kawai-rx2-kaitori/" },
   ] };
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
@@ -68,9 +68,9 @@ export default function KawaiRx2KaitoriPage() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">カワイ RX-2買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年11月】</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">KAWAI（カワイ）RX-2の買取価格｜掲示50万〜65万円・年式別の買取実績【2026年12月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">KAWAI RX-2（カワイRX-2）を売りたい方へ。奥行き178cm前後のグランドピアノで、ヤマハC3と並ぶ家庭・教室向けの定番です。本記事では製造番号による年式判定、年代別の価値、外装・内部の状態や搬出環境が査定に与える影響を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月16日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

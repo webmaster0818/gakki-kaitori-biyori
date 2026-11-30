@@ -94,12 +94,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/studio-kizai-kaitori/" },
-  title: "スタジオ機材の買取相場｜島村楽器の掲示866行をマイク・モニター・アウトボード別に集計【2026年11月】",
+  title: "スタジオ機材の買取相場｜島村楽器の掲示866行をマイク・モニター・アウトボード別に集計【2026年12月】",
   description:
     "スタジオ機材（マイク・モニタースピーカー・プリアンプやコンプレッサー・ミキサー・ヘッドホン）の買取相場を、島村楽器の買取価格検索「PA機器・音響機器」866行から区分別・ブランド別に集計しました。買取の対象外になる機器と、事例を公開している業者も確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "スタジオ機材の買取相場｜島村楽器の掲示866行を区分別に集計【2026年11月】",
+    title: "スタジオ機材の買取相場｜島村楽器の掲示866行を区分別に集計【2026年12月】",
     description: "アウトボードの中央値37,000円・ミキサー26,000円・スピーカー24,000円・マイク21,000円（Aランク）。",
   },
 };
@@ -112,7 +112,7 @@ export default function Page() {
         "@type": "Article",
         headline: "スタジオ機材の買取相場｜島村楽器の掲示866行をマイク・モニター・アウトボード別に集計",
         datePublished: "2026-11-25",
-        dateModified: "2026-11-25",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/studio-kizai-kaitori/",
       },

@@ -124,12 +124,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kurosawa-gakki-kaitori/" },
-  title: "クロサワ楽器の買取とは？店頭・宅配・出張の条件と店舗ごとの買取対象楽器を公式情報で整理【2026年11月】",
+  title: "クロサワ楽器の買取とは？店頭・宅配・出張の条件と店舗ごとの買取対象楽器を公式情報で整理【2026年12月】",
   description:
     "クロサワ楽器店の楽器買取（KAIKURO）について、店頭・宅配・出張の手順と支払い方法、19店舗それぞれが買い取る楽器の種類、出張の対応エリア、買い取らない楽器を公式サイトの内容で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "クロサワ楽器の買取とは？店舗ごとの買取対象楽器と3つの方法【2026年11月】",
+    title: "クロサワ楽器の買取とは？店舗ごとの買取対象楽器と3つの方法【2026年12月】",
     description: "公式サイトの内容を整理。店頭・宅配・出張の条件、19店舗の買取対象楽器、出張エリア、対象外の楽器。",
   },
 };
@@ -142,7 +142,7 @@ export default function Page() {
         "@type": "Article",
         headline: "クロサワ楽器の買取とは？店頭・宅配・出張の条件と店舗ごとの買取対象楽器を公式情報で整理",
         datePublished: "2026-11-17",
-        dateModified: "2026-11-17",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kurosawa-gakki-kaitori/",
       },

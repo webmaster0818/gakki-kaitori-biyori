@@ -4,9 +4,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/sonor-kaitori/' },
-  title: "【2026年11月最新】Sonor買取相場ガイド｜全モデル査定額・高く売るコツ",
+  title: "【2026年12月最新】Sonor買取相場ガイド｜全モデル査定額・高く売るコツ",
   description: "Sonorスネアの買取価格は島村楽器の掲示でSQ2が最大8.9万円、SQ1が5万〜5.8万円、D515が5.3万円、AQ2が0.9万〜1.2万円（11/13確認）。型番別の掲示表、ドラムセットの相場目安、高く売るコツを解説。",
-  openGraph: { images: ["/og-image.png"], title: "【2026年11月最新】Sonor買取相場ガイド｜全モデル査定額・高く売るコツ", description: "Sonor（ソナー）のプロフェッショナルドラムセット、スネア買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "【2026年12月最新】Sonor買取相場ガイド｜全モデル査定額・高く売るコツ", description: "Sonor（ソナー）のプロフェッショナルドラムセット、スネア買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
 };
 
 function Schema() {
@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">Sonor買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Sonor（ソナー）はドラムカテゴリで世界的に高い評価を持つメーカーです。プロフェッショナルドラムセット、スネアなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではSonor（ソナー）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月13日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <div className="article-body">
@@ -81,7 +81,7 @@ export default function Page() {
             <tbody><tr><td>SQ2 / SQ1（フラッグシップ）</td><td>300,000〜800,000円</td></tr><tr><td>AQ2 / AQ1</td><td>100,000〜300,000円</td></tr><tr><td>Force シリーズ</td><td>60,000〜180,000円</td></tr><tr><td>Vintage（HLD590等）</td><td>150,000〜500,000円</td></tr></tbody>
           </table>
         </div>
-        <p>※相場は2026年11月時点の参考値。状態・付属品・買取業者により上下します。</p>
+        <p>※相場は2026年12月時点の参考値。状態・付属品・買取業者により上下します。</p>
 
         <h2>3. 状態別の査定額目安</h2>
         <div className="table-wrapper">

@@ -4,9 +4,9 @@ import ServiceCapture from "@/components/ServiceCapture";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/tama-tokyo-gakki-kaitori/' },
-  title: "多摩市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年11月】",
+  title: "多摩市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年12月】",
   description: "多摩市で楽器を持ち込むなら？聖蹟桜ヶ丘駅直結の島村楽器とハードオフ多摩和田店、南大沢の島村楽器の行き方・受付時間・支払い方法を公式で確認した早見表と、出張・宅配の選び方を解説します。",
-  openGraph: { images: ["/og-image.png"], title: "多摩市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年11月】", description: "多摩市で楽器を持ち込むなら？聖蹟桜ヶ丘駅直結の島村楽器とハードオフ多摩和田店、南大沢の島村楽器の行き方・受付時間・支払い方法を公式で確認した早見表と、出張・宅配の選び方を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "多摩市の楽器買取｜持ち込みできる店の早見表と出張・宅配の選び方【2026年12月】", description: "多摩市で楽器を持ち込むなら？聖蹟桜ヶ丘駅直結の島村楽器とハードオフ多摩和田店、南大沢の島村楽器の行き方・受付時間・支払い方法を公式で確認した早見表と、出張・宅配の選び方を解説します。" },
 };
 
 function Schema() {
@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">多摩市の楽器買取おすすめ3社｜地域密着 vs 全国対応</h1>
           <p className="text-warm-gray text-sm leading-relaxed">多摩市（東京都多摩市）で楽器の買取を検討している方へ。本記事では、多摩市エリアで利用できる買取方法・おすすめ業者3社・買取相場の地域差・近隣エリア（八王子・町田・稲城・日野）の状況まで解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年11月6日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
         </header>
 
         <section id="hayami" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

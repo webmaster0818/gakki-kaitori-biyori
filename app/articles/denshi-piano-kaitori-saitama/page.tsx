@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-saitama/" },
-  title: "埼玉で電子ピアノを売るには？出張買取3社の比較と、さいたま市の粗大ごみ（大人2人で運べるものに限る）【2026年11月】",
+  title: "埼玉で電子ピアノを売るには？出張買取3社の比較と、さいたま市の粗大ごみ（大人2人で運べるものに限る）【2026年12月】",
   description:
     "埼玉県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムを公式情報で比較。年式の基準・出張費・支払い方法の違いと、さいたま市で電子ピアノを粗大ごみに出せる条件（鍵盤2段まで・大人2人で運べるもの）・手数料を掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "埼玉で電子ピアノを売るには？出張買取3社の比較【2026年11月】",
+    title: "埼玉で電子ピアノを売るには？出張買取3社の比較【2026年12月】",
     description: "埼玉県に出張する3社の条件と、さいたま市の粗大ごみの条件。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "埼玉で電子ピアノを売るには？出張買取3社の比較とさいたま市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-saitama/",
       },

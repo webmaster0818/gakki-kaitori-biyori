@@ -85,12 +85,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-osaka/" },
-  title: "大阪で電子ピアノを売るには？出張買取3社の対象地域・年式の基準・搬出費と大阪市の粗大ごみ手数料【2026年11月】",
+  title: "大阪で電子ピアノを売るには？出張買取3社の対象地域・年式の基準・搬出費と大阪市の粗大ごみ手数料【2026年12月】",
   description:
     "大阪府で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準（8年・5年目安）、搬出費、支払い方法を公式情報で比較。大阪府での買取実績と、大阪市の粗大ごみ手数料（1,000円）・小型家電回収の案内も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "大阪で電子ピアノを売るには？出張買取3社の比較【2026年11月】",
+    title: "大阪で電子ピアノを売るには？出張買取3社の比較【2026年12月】",
     description: "大阪府に出張する3社の対象地域・年式の基準・搬出費。大阪市の粗大ごみ手数料も。",
   },
 };
@@ -103,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大阪で電子ピアノを売るには？出張買取3社の対象地域・年式の基準・搬出費",
         datePublished: "2026-11-28",
-        dateModified: "2026-11-28",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-osaka/",
       },

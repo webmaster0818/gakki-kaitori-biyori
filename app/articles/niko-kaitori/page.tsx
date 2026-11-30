@@ -121,12 +121,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/niko-kaitori/" },
-  title: "二胡の買取相場と売り先｜落札76件を材（紅木・紫檀）別に集計、取り扱う業者・記載のない楽器店【2026年11月】",
+  title: "二胡の買取相場と売り先｜落札76件を材（紅木・紫檀）別に集計、取り扱う業者・記載のない楽器店【2026年12月】",
   description:
     "二胡の中古相場を、ヤフオクの落札76件から材（老紅木・紫檀・紅木）別に集計しました。二胡の取引を公式サイトに載せている買取業者と、記載のない楽器店・対象外とする店を各社の公式情報で整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "二胡の買取相場と売り先｜落札76件を材別に集計【2026年11月】",
+    title: "二胡の買取相場と売り先｜落札76件を材別に集計【2026年12月】",
     description: "ヤフオク落札76件の中央値と材別の価格帯、二胡を取り扱う業者・記載のない楽器店。",
   },
 };
@@ -139,7 +139,7 @@ export default function Page() {
         "@type": "Article",
         headline: "二胡の買取相場と売り先｜落札76件を材（紅木・紫檀）別に集計、取り扱う業者・記載のない楽器店",
         datePublished: "2026-11-19",
-        dateModified: "2026-11-19",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/niko-kaitori/",
       },

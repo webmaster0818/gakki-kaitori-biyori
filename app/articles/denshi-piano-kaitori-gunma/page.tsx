@@ -76,12 +76,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-gunma/" },
-  title: "群馬で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と前橋市の粗大ごみ【2026年11月】",
+  title: "群馬で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と前橋市の粗大ごみ【2026年12月】",
   description:
     "群馬県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は群馬県が対象地域に入っていません。前橋市のごみ分別ガイドブックでの扱い（粗大ごみの戸別収集は1回3点まで無料）も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "群馬で電子ピアノを売るには？出張買取2社の対応【2026年11月】",
+    title: "群馬で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
     description: "群馬県に出張する2社の条件と、前橋市の粗大ごみの扱い。",
   },
 };
@@ -94,7 +94,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬で電子ピアノを売るには？出張買取2社の対応と前橋市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-gunma/",
       },

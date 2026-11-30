@@ -125,12 +125,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/organ-kaitori/" },
-  title: "オルガンの買取はどこができる？楽器店5社の対応・公開されている買取事例・処分費用【2026年11月】",
+  title: "オルガンの買取はどこができる？楽器店5社の対応・公開されている買取事例・処分費用【2026年12月】",
   description:
     "オルガンを買い取る業者と、買い取らない楽器店を公式情報で比較しました。島村楽器・イシバシ楽器は対象外と明記しています。公開されている買取事例8件（2.7万〜27万円）と、売れない場合の粗大ごみ手数料も掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "オルガンの買取はどこができる？5社の対応と買取事例【2026年11月】",
+    title: "オルガンの買取はどこができる？5社の対応と買取事例【2026年12月】",
     description: "オルガンの買取対応（公式記載）、公開されている買取事例、粗大ごみ手数料。",
   },
 };
@@ -143,7 +143,7 @@ export default function Page() {
         "@type": "Article",
         headline: "オルガンの買取はどこができる？楽器店5社の対応・公開されている買取事例・処分費用",
         datePublished: "2026-11-15",
-        dateModified: "2026-11-15",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/organ-kaitori/",
       },

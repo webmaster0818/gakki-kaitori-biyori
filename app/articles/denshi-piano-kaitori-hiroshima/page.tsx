@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-hiroshima/" },
-  title: "広島で電子ピアノを売るには？出張買取3社の対象地域（庄原市・神石高原町の扱い）と広島市の大型ごみ【2026年11月】",
+  title: "広島で電子ピアノを売るには？出張買取3社の対象地域（庄原市・神石高原町の扱い）と広島市の大型ごみ【2026年12月】",
   description:
     "広島県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域を公式情報で比較。島村楽器は庄原市・神石郡を対象外としています。広島市での買取事例（23,000円）と、広島市の大型ごみ手数料表での電子ピアノの扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "広島で電子ピアノを売るには？出張買取3社の対象地域【2026年11月】",
+    title: "広島で電子ピアノを売るには？出張買取3社の対象地域【2026年12月】",
     description: "広島県に出張する3社の対象地域と、広島市の大型ごみの扱い。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "広島で電子ピアノを売るには？出張買取3社の対象地域と広島市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-hiroshima/",
       },

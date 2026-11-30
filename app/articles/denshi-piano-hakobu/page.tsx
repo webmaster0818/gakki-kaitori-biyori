@@ -71,12 +71,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-hakobu/" },
-  title: "電子ピアノは自分で運べる？7機種の重さ（11〜90kg）とメーカーの運び方・売るときの搬出費【2026年11月】",
+  title: "電子ピアノは自分で運べる？7機種の重さ（11〜90kg）とメーカーの運び方・売るときの搬出費【2026年12月】",
   description:
     "電子ピアノの重さをヤマハ・カワイ・ローランドの公式仕様で7機種確認（ポータブル11.1kg、据え置き57〜90kg）。ヤマハの取扱説明書にある運び方（2人以上・水平・底面を持つ・アジャスター）と、粗大ごみの重量条件、出張買取での搬出費の扱いを整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "電子ピアノは自分で運べる？重さとメーカーの運び方【2026年11月】",
+    title: "電子ピアノは自分で運べる？重さとメーカーの運び方【2026年12月】",
     description: "公式仕様で7機種の重さを確認。ヤマハの取扱説明書の運び方と、売るときの搬出費。",
   },
 };
@@ -89,7 +89,7 @@ export default function Page() {
         "@type": "Article",
         headline: "電子ピアノは自分で運べる？7機種の重さとメーカーの運び方・売るときの搬出費",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-hakobu/",
       },

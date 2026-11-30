@@ -76,12 +76,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-okayama/" },
-  title: "岡山で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と岡山市の粗大ごみ【2026年11月】",
+  title: "岡山で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と岡山市の粗大ごみ【2026年12月】",
   description:
     "岡山県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は岡山県が対象地域に入っていません。岡山市の粗大ごみ（戸別収集は有料・持込みは無料）の扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "岡山で電子ピアノを売るには？出張買取2社の対応【2026年11月】",
+    title: "岡山で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
     description: "岡山県に出張する2社の条件と、岡山市の粗大ごみの扱い。",
   },
 };
@@ -94,7 +94,7 @@ export default function Page() {
         "@type": "Article",
         headline: "岡山で電子ピアノを売るには？出張買取2社の対応と岡山市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-okayama/",
       },

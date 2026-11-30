@@ -86,12 +86,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamanashi-gakki-kaitori/" },
-  title: "山梨県の楽器買取はどこがいい？ハードオフ6店・島村楽器・中古楽器堂の店舗と出張対応の業者を比較【2026年11月】",
+  title: "山梨県の楽器買取はどこがいい？ハードオフ6店・島村楽器・中古楽器堂の店舗と出張対応の業者を比較【2026年12月】",
   description:
     "山梨県で楽器を売れる店と出張買取を、各社の公式情報で整理しました。ハードオフ6店（出張受付4店）、島村楽器イオンモール甲府昭和店、中古楽器堂 山梨甲府店と、出張に対応する業者、山梨県の買取事例12件を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "山梨県の楽器買取｜持ち込める店と出張の対象地域【2026年11月】",
+    title: "山梨県の楽器買取｜持ち込める店と出張の対象地域【2026年12月】",
     description: "山梨県の楽器買取店と出張の対象地域、支払い方法を公式情報で比較。",
   },
 };
@@ -104,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "山梨県の楽器買取はどこがいい？ハードオフ6店・島村楽器・中古楽器堂の店舗と出張対応の業者を比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-11-18",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamanashi-gakki-kaitori/",
       },

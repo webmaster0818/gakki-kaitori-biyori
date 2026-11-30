@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/gunma-gakki-kaitori/" },
-  title: "群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較【2026年11月】",
+  title: "群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較【2026年12月】",
   description:
     "群馬県で楽器を売れる店と出張買取を、各社の公式情報で整理。ハードオフ9店（出張受付7店）の所在地、島村楽器3店、楽器の買取屋さん群馬桐生店と県全域の出張、群馬県の買取事例12件を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "群馬県の楽器買取｜ハードオフ9店・島村楽器3店と出張対応【2026年11月】",
+    title: "群馬県の楽器買取｜ハードオフ9店・島村楽器3店と出張対応【2026年12月】",
     description: "群馬県の楽器買取店と出張の対象地域、支払い方法を公式情報で比較。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較",
         datePublished: "2026-11-16",
-        dateModified: "2026-11-30",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/gunma-gakki-kaitori/",
       },

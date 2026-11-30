@@ -85,12 +85,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shizuoka/" },
-  title: "静岡で電子ピアノを売るには？出張買取3社の対象地域（下田市・伊豆南部の扱い）と静岡市の粗大ごみ【2026年11月】",
+  title: "静岡で電子ピアノを売るには？出張買取3社の対象地域（下田市・伊豆南部の扱い）と静岡市の粗大ごみ【2026年12月】",
   description:
     "静岡県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器は下田市・賀茂郡5町・吉田町などを対象外としています。静岡県での買取実績と、静岡市での電子ピアノの分別区分も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "静岡で電子ピアノを売るには？出張買取3社の対応【2026年11月】",
+    title: "静岡で電子ピアノを売るには？出張買取3社の対応【2026年12月】",
     description: "静岡県に出張する3社の対象地域と、静岡市の電子ピアノの出し方。",
   },
 };
@@ -103,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "静岡で電子ピアノを売るには？出張買取3社の対象地域と静岡市の粗大ごみ",
         datePublished: "2026-11-30",
-        dateModified: "2026-11-30",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shizuoka/",
       },

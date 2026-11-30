@@ -86,12 +86,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamaha-clavinova-kaitori/" },
-  title: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件【2026年11月】",
+  title: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件【2026年12月】",
   description:
     "ヤマハ クラビノーバの中古相場を、ヤフオクの落札126件から型番の世代別に集計しました（2026年11月15日）。CLP-700番台は中央値約9.8万円、100〜300番台は約1.8万円。島村楽器の出張買取は製造8年以上を対象外としています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "クラビノーバの買取相場は型番の世代で決まる【2026年11月】",
+    title: "クラビノーバの買取相場は型番の世代で決まる【2026年12月】",
     description: "ヤフオク落札126件の世代別中央値と、島村楽器の電子ピアノ出張買取の条件。",
   },
 };
@@ -104,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件",
         datePublished: "2026-11-15",
-        dateModified: "2026-11-15",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-clavinova-kaitori/",
       },

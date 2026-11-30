@@ -6,7 +6,7 @@ const PUBLISHED = "2026-10-08";
 const UPDATED = "2026-11-27";
 const UPDATED_JA = "2026年11月27日";
 const URL = "https://gakkikaitori-biyori.com/articles/hikakaku-gakki-kaitori-kuchikomi/";
-const TITLE = "ヒカカクの楽器買取 口コミ・評判は？一括査定の仕組み・流れ・注意点【2026年11月最新】";
+const TITLE = "ヒカカクの楽器買取 口コミ・評判は？一括査定の仕組み・流れ・注意点【2026年12月最新】";
 const DESC =
   "ヒカカク！で楽器を売る前に知りたい口コミ・評判を、公式クチコミの評価分布（総合3.4・1,083件）と傾向から出典付きで整理。無料・最大20社の一括査定の仕組み、楽器を出した人の投稿17件の集計、楽器カテゴリ（1,128社掲載）の使い方、送料・個人情報・電話連絡の注意点、向いている人まで解説します。";
 
@@ -132,7 +132,7 @@ export default function HikakakuGakkiKuchikomiPage() {
         <header className="mb-8" style={{ ["--subhero" as string]: "url(/images/subhero/howto-hikakaku-gakki-kaitori-kuchikomi.webp)", ["--subhero-m" as string]: "url(/images/subhero/howto-hikakaku-gakki-kaitori-kuchikomi-m.webp)" }}>
           <div className="flex flex-wrap gap-2 mb-3">
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">サービス評判</span>
-            <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年11月最新</span>
+            <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年12月最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ヒカカクの楽器買取 口コミ・評判は？一括査定の仕組み・流れ・注意点</h1>
           <p className="text-warm-gray text-sm leading-relaxed">
@@ -297,7 +297,7 @@ export default function HikakakuGakkiKuchikomiPage() {
             </table>
           </div>
           <p>
-            <strong>投稿の8割以上（943件）は2020〜2023年のもの</strong>で、2025年以降は36件しかありません。公式ページの見出しは「2026年11月最新」ですが、最新の投稿は2026年3月19日で、11月27日時点でもそれ以降の投稿はありません。
+            <strong>投稿の8割以上（943件）は2020〜2023年のもの</strong>で、2025年以降は36件しかありません。公式ページの見出しは「2026年12月最新」ですが、最新の投稿は2026年3月19日で、11月27日時点でもそれ以降の投稿はありません。
           </p>
 
           <h3>運営がじげんに移った2024年10月の前後で比べると</h3>

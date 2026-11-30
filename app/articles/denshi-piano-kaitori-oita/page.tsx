@@ -76,12 +76,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-oita/" },
-  title: "大分で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と大分市の有料収集【2026年11月】",
+  title: "大分で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と大分市の有料収集【2026年12月】",
   description:
     "大分県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は大分県が対象地域に入っていません。大分市の分別事典での区分と、有料収集（最低1,890円から・屋内からの搬出なし）も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "大分で電子ピアノを売るには？出張買取2社の対応【2026年11月】",
+    title: "大分で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
     description: "大分県に出張する2社の条件と、大分市の電子ピアノの出し方。",
   },
 };
@@ -94,7 +94,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大分で電子ピアノを売るには？出張買取2社の対応と大分市の有料収集",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-oita/",
       },

@@ -84,12 +84,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-nara/" },
-  title: "奈良で電子ピアノを売るには？出張買取3社の対象地域（吉野郡・宇陀市・五條市の扱い）と奈良市の大型ごみ【2026年11月】",
+  title: "奈良で電子ピアノを売るには？出張買取3社の対象地域（吉野郡・宇陀市・五條市の扱い）と奈良市の大型ごみ【2026年12月】",
   description:
     "奈良県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器は吉野郡・宇陀郡・宇陀市・五條市を対象外としています。奈良市のごみ分別事典での電子ピアノの扱い（大型ごみ・工場持込）も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "奈良で電子ピアノを売るには？出張買取3社の対応【2026年11月】",
+    title: "奈良で電子ピアノを売るには？出張買取3社の対応【2026年12月】",
     description: "奈良県に出張する3社の対象地域と、奈良市の電子ピアノの出し方。",
   },
 };
@@ -102,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "奈良で電子ピアノを売るには？出張買取3社の対象地域と奈良市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-11-29",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-nara/",
       },

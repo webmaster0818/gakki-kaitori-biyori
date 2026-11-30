@@ -137,12 +137,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-sodaigomi/" },
-  title: "電子ピアノは粗大ごみに出せる？5市区の手数料（1,000〜2,000円）と買取・引取との比べ方【2026年11月】",
+  title: "電子ピアノは粗大ごみに出せる？5市区の手数料（1,000〜2,000円）と買取・引取との比べ方【2026年12月】",
   description:
     "電子ピアノの粗大ごみ手数料を大阪市・福岡市・秋田市・東京都中央区・名古屋市の公式ページで比較（1,000〜2,000円）。重量条件やピアノとの扱いの違い、運び出しのサービス、出張買取・有料引取との費用と手間の違いを整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "電子ピアノは粗大ごみに出せる？5市区の手数料と買取との比べ方【2026年11月】",
+    title: "電子ピアノは粗大ごみに出せる？5市区の手数料と買取との比べ方【2026年12月】",
     description: "電子ピアノの粗大ごみ手数料を5市区の公式ページで比較。出張買取・有料引取との違い。",
   },
 };
@@ -155,7 +155,7 @@ export default function Page() {
         "@type": "Article",
         headline: "電子ピアノは粗大ごみに出せる？5市区の手数料と買取・引取との比べ方",
         datePublished: "2026-11-28",
-        dateModified: "2026-11-28",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-sodaigomi/",
       },

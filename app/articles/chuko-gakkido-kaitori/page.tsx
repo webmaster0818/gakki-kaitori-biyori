@@ -140,12 +140,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/chuko-gakkido-kaitori/" },
-  title: "中古楽器堂の買取とは？出張・店舗・宅配の流れと41店舗の店頭買取時間を公式情報で整理【2026年11月】",
+  title: "中古楽器堂の買取とは？出張・店舗・宅配の流れと41店舗の店頭買取時間を公式情報で整理【2026年12月】",
   description:
     "中古楽器堂（運営：株式会社リサイクルマイスター）の楽器買取について、出張・店舗・宅配の流れと支払い方法、41店舗それぞれの店頭買取時間（要予約の店舗を含む）を、公式サイトと各店舗ページで確認して整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "中古楽器堂の買取とは？3つの売却方法と41店舗の店頭買取時間【2026年11月】",
+    title: "中古楽器堂の買取とは？3つの売却方法と41店舗の店頭買取時間【2026年12月】",
     description: "公式サイトと各店舗ページを確認。出張・店舗・宅配の流れ、支払い、要予約の店舗、運営会社。",
   },
 };
@@ -158,7 +158,7 @@ export default function Page() {
         "@type": "Article",
         headline: "中古楽器堂の買取とは？出張・店舗・宅配の流れと41店舗の店頭買取時間を公式情報で整理",
         datePublished: "2026-11-17",
-        dateModified: "2026-11-17",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/chuko-gakkido-kaitori/",
       },

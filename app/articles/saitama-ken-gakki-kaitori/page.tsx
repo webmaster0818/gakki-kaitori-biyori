@@ -153,12 +153,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/saitama-ken-gakki-kaitori/" },
-  title: "埼玉県の楽器買取はどこがいい？ハードオフ48店・島村楽器12店の市町村別一覧と出張対応を比較【2026年11月】",
+  title: "埼玉県の楽器買取はどこがいい？ハードオフ48店・島村楽器12店の市町村別一覧と出張対応を比較【2026年12月】",
   description:
     "埼玉県で楽器を売れる店と出張買取を、各社の公式情報で整理。ハードオフ48店（出張受付19店）の市町村別一覧、島村楽器の買取受付12店、楽器の買取屋さん大宮店と県全域の出張、埼玉県の買取事例12件を掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "埼玉県の楽器買取｜ハードオフ48店・島村楽器12店と出張対応【2026年11月】",
+    title: "埼玉県の楽器買取｜ハードオフ48店・島村楽器12店と出張対応【2026年12月】",
     description: "埼玉県の楽器買取店を市町村別に整理。出張の対象地域と支払い方法も比較。",
   },
 };
@@ -171,7 +171,7 @@ export default function Page() {
         "@type": "Article",
         headline: "埼玉県の楽器買取はどこがいい？ハードオフ48店・島村楽器12店の市町村別一覧と出張対応を比較",
         datePublished: "2026-11-16",
-        dateModified: "2026-11-16",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/saitama-ken-gakki-kaitori/",
       },

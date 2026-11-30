@@ -83,12 +83,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yanagisawa-wo2-kaitori/" },
-  title: "ヤナギサワ WO2の買取相場｜A-WO2・T-WO2 の掲示買取価格と落札価格【2026年11月】",
+  title: "ヤナギサワ WO2の買取相場｜A-WO2・T-WO2 の掲示買取価格と落札価格【2026年12月】",
   description:
     "ヤナギサワ WO2（A-WO2・S-WO2・T-WO2）の買取相場を、メーカーの標準価格、島村楽器の掲示買取価格（A・B・Cランク）、ヤフオクの中古の落札価格で整理しました。銀メッキの A-WO2SP がラッカーより低い掲示であることや、WO20 との差も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ヤナギサワ WO2の買取相場｜A-WO2・T-WO2 の掲示買取価格と落札価格【2026年11月】",
+    title: "ヤナギサワ WO2の買取相場｜A-WO2・T-WO2 の掲示買取価格と落札価格【2026年12月】",
     description: "A-WO2・S-WO2・T-WO2 の標準価格・掲示買取価格・落札価格と、銀メッキ・WO20 との差。",
   },
 };
@@ -101,7 +101,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤナギサワ WO2の買取相場｜A-WO2・T-WO2 の掲示買取価格と落札価格",
         datePublished: "2026-11-23",
-        dateModified: "2026-11-23",
+        dateModified: "2026-12-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yanagisawa-wo2-kaitori/",
       },
