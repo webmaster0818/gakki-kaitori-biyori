@@ -3,14 +3,14 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-16）「楽器買取 群馬」。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-16 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-16 取得・2026-11-30 再照合・HTMLコメントと script は除外）から。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=10（9件）
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shop/（関東エリアのうち群馬県の3店・「買取受付」「中古取扱」表示）・出張 /used/flow/visit/
 //   楽器の買取屋さん: https://gakkikaitori.co.jp/area/gunma/（出張対象・群馬県の買取事例）・/kaitori/shop/（群馬桐生店）
-//   イケベ楽器・ティファナの出張エリアに群馬県が含まれないこと: 各社公式（ikebe 11/14・tifana /visit/ 11/16）
+//   イケベ楽器・ティファナの出張エリアに群馬県が含まれないこと: 各社公式（ikebe 11/14・tifana /visit/ 11/16。いずれも 11/30 に再確認）
 //   店舗数・出張受付の件数は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月16日";
+const ASOF = "2026年11月30日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=10";
 const SHIMA = "https://www.shimamura.co.jp/shop/";
 const SHIMA_VISIT = "https://www.shimamura.co.jp/used/flow/visit/";
@@ -35,8 +35,9 @@ const SHIMA_SHOPS: { name: string; used: boolean }[] = [
   { name: "イオンモール太田店", used: false },
 ];
 
-// 楽器の買取屋さん「群馬県の買取事例」（公式に掲載の12件・2026-11-16 確認）
+// 楽器の買取屋さん「群馬県の買取事例」（公式に掲載の新しい順12件・2026-11-30 確認。11/23 前橋市が加わり 2026/02/19 渋川市 Selmer が掲載外に）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
+  { date: "2026/11/23", item: "YAMAHA 管楽器（その他の管楽器・シルバー）", price: 46000, city: "前橋市" },
   { date: "2026/11/05", item: "S.YAIRI アコースティックギター", price: 40250, city: "安中市" },
   { date: "2026/10/21", item: "YAMAHA トロンボーン（ゴールド）", price: 32200, city: "藤岡市" },
   { date: "2026/08/13", item: "KEMPER マルチエフェクター", price: 100000, city: "前橋市" },
@@ -48,7 +49,6 @@ const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/03/30", item: "Fender ストラトキャスター（White）", price: 40250, city: "沼田市" },
   { date: "2026/03/24", item: "Fender ギターアンプ", price: 45000, city: "渋川市" },
   { date: "2026/02/23", item: "Roland アコーディオン", price: 102000, city: "館林市" },
-  { date: "2026/02/19", item: "Selmer テナーサックス", price: 280000, city: "渋川市" },
 ];
 
 const CITY_PAGES: { slug: string; name: string }[] = [
@@ -73,7 +73,7 @@ const FAQ = [
   },
   {
     q: "群馬県ではどんな楽器が買い取られていますか？",
-    a: "楽器の買取屋さんの公式サイトに掲載された群馬県の買取事例12件（2026年2〜11月）は、サックス・ギター・トロンボーン・アコーディオン・エフェクター・アンプで、金額は17,250円〜280,000円でした。",
+    a: "楽器の買取屋さんの公式サイトに掲載された群馬県の買取事例12件（2026年2〜11月）は、サックス・ギター・トロンボーン・その他の管楽器・アコーディオン・エフェクター・アンプで、金額は17,250円〜265,000円でした。",
   },
 ];
 
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較",
         datePublished: "2026-11-16",
-        dateModified: "2026-11-16",
+        dateModified: "2026-11-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/gunma-gakki-kaitori/",
       },
@@ -194,7 +194,7 @@ export default function Page() {
         </div>
         <p className="text-sm leading-relaxed mb-4">
           店頭買取は予約不要で、査定後その場で現金が支払われます。出張買取は「○」の店舗に電話で申し込みます。
-          群馬県の出張受付の割合（9店中7店）は、全国のハードオフ（440件中229件・当サイト集計）より高い水準です。
+          群馬県の出張受付の割合（9店中7店）は、全国のハードオフ（441件中228件・当サイト集計）より高い水準です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
@@ -263,7 +263,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          12件のうち9件（安中市3件・沼田市2件・渋川市2件・藤岡市1件・館林市1件）は、このページで挙げた3社の店舗がない市の事例です。
+          12件のうち8件（安中市3件・沼田市2件・渋川市1件・藤岡市1件・館林市1件）は、このページで挙げた3社の店舗がない市の事例です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
