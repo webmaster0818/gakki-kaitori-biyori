@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gakkikaitori-biyori.com/widget/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/articles/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/souba-ranking/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/souba-index/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/author/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -33,7 +33,7 @@
   <url><loc>https://gakkikaitori-biyori.com/articles/boss-bd2-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/boss-ds1-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/boss-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/articles/bouonshitsu-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/bouonshitsu-kaitori/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/buffet-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/buffet-r13-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/bunkyo-gakki-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -134,7 +134,8 @@
   <url><loc>https://gakkikaitori-biyori.com/articles/gibson-lespaul-standard-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/gibson-sg-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/gifu-gakki-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/articles/grand-piano-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/grand-gallery-kaitori/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/grand-piano-kaitori/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/gretsch-6120-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/gretsch-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/guitar-amp-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -371,9 +372,10 @@
   <url><loc>https://gakkikaitori-biyori.com/articles/oyama-gakki-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/pearl-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/pearl-masters-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/articles/piano-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/piano-kaitori/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/piano-kaitori-osaka/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/articles/piano-no-kaitoriyasan/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/piano-no-kaitoriyasan/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/piano-plaza-kaitori/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/piano-shobun/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/piano-uru-chuui/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/piccolo-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -457,7 +459,7 @@
   <url><loc>https://gakkikaitori-biyori.com/articles/takamine-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/takarazuka-gakki-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/takasaki-gakki-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://gakkikaitori-biyori.com/articles/takemoto-piano/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gakkikaitori-biyori.com/articles/takemoto-piano/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/tama-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/tama-starclassic-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gakkikaitori-biyori.com/articles/tama-tokyo-gakki-kaitori/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
