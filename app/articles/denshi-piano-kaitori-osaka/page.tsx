@@ -276,7 +276,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="denshi-piano-kaitori-osaka"
-          relatedSlugs={["osaka-gakki-kaitori", "umeda-gakki-kaitori", "namba-gakki-kaitori", "denshi-piano-kaitori", "furui-denshi-piano-kaitori", "denshi-piano-sodaigomi", "miki-gakki-kaitori", "shimamura-gakki-kaitori", "gakki-no-kaitoriyasan", "denshi-piano-kaitori-kyoto", "denshi-piano-kaitori-nara"]}
+          relatedSlugs={["osaka-gakki-kaitori", "umeda-gakki-kaitori", "namba-gakki-kaitori", "denshi-piano-kaitori", "furui-denshi-piano-kaitori", "denshi-piano-sodaigomi", "miki-gakki-kaitori", "shimamura-gakki-kaitori", "gakki-no-kaitoriyasan", "denshi-piano-kaitori-kyoto", "denshi-piano-kaitori-nara", "piano-kaitori-osaka"]}
         />
       </article>
     </>

@@ -419,7 +419,7 @@ export default function PianoKaitoriPage() {
 
         <RelatedArticles
           currentSlug="piano-kaitori"
-          relatedSlugs={["piano-no-kaitoriyasan", "yamaha-piano-seizou-bangou", "roland-denshi-piano-kaitori", "kawai-piano-kaitori", "grand-piano-kaitori", "denshi-piano-kaitori", "keyboard-kaitori", "yamaha-kaitori", "kawai-kaitori", "steinway-kaitori", "bosendorfer-kaitori", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "osaka-gakki-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "bouonshitsu-kaitori"]}
+          relatedSlugs={["piano-no-kaitoriyasan", "yamaha-piano-seizou-bangou", "roland-denshi-piano-kaitori", "kawai-piano-kaitori", "grand-piano-kaitori", "denshi-piano-kaitori", "keyboard-kaitori", "yamaha-kaitori", "kawai-kaitori", "steinway-kaitori", "bosendorfer-kaitori", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "osaka-gakki-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "bouonshitsu-kaitori", "piano-uru-chuui", "piano-shobun", "takemoto-piano", "piano-kaitori-osaka"]}
         />
       </article>
     </>

@@ -114,7 +114,7 @@ export default function Page() {
 
           <RelatedArticles
             currentSlug="kodomo-piano-yameta"
-            relatedSlugs={["piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "denshi-piano-kaitori", "shumi-yameta-gakki", "oya-gakki-seiri", "renshu-shinai-gakki", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "takaku-uru-kotsu"]}
+            relatedSlugs={["piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "denshi-piano-kaitori", "shumi-yameta-gakki", "oya-gakki-seiri", "renshu-shinai-gakki", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "takaku-uru-kotsu", "piano-shobun"]}
           />
         </div>
       </article>

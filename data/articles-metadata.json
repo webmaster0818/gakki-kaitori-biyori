@@ -312,6 +312,14 @@
     "category": "region"
   },
   {
+    "slug": "piano-kaitori-osaka",
+    "title": "大阪でピアノを売るには？",
+    "shortTitle": "大阪のピアノ買取",
+    "badge": "大阪府",
+    "description": "大阪府に拠点があるピアノ買取2社と出張3社の搬出費用、府内で買い取られた機種と標準買取価格。",
+    "category": "region"
+  },
+  {
     "slug": "dj-kizai-kaitori",
     "title": "DJ機材買取相場ガイド",
     "shortTitle": "DJ機材買取相場ガイド",
@@ -4773,6 +4781,30 @@
     "shortTitle": "三木楽器の買取",
     "badge": "業者を知る",
     "description": "楽器・ピアノ・防音室の窓口の違い、受付店舗10店、ピアノの対象地域と標準買取価格を公式情報で整理。",
+    "category": "howto"
+  },
+  {
+    "slug": "piano-shobun",
+    "title": "ピアノの処分方法と費用",
+    "shortTitle": "ピアノの処分",
+    "badge": "処分ガイド",
+    "description": "ピアノを粗大ごみとして収集しない4市区の公式案内と、買取業者3社の搬出費用の条件、「〜無料」とされる機種。",
+    "category": "howto"
+  },
+  {
+    "slug": "piano-uru-chuui",
+    "title": "ピアノを売るときの注意点",
+    "shortTitle": "ピアノを売るときの注意点",
+    "badge": "売る前に",
+    "description": "買取3社の見積り条件・当日減額の例・追加費用の条件と、訪問購入のクーリング・オフ。",
+    "category": "howto"
+  },
+  {
+    "slug": "takemoto-piano",
+    "title": "タケモトピアノの運営会社・費用・対応エリア",
+    "shortTitle": "タケモトピアノ",
+    "badge": "業者を知る",
+    "description": "運営会社・古物商許可・沿革・費用と特殊作業の扱い・対応エリアを公式情報で整理。",
     "category": "howto"
   },
   {

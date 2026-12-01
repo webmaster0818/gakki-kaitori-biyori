@@ -346,7 +346,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="miki-gakki-kaitori"
-          relatedSlugs={["shimamura-gakki-kaitori", "yamaha-piano-seizou-bangou", "kurosawa-gakki-kaitori", "ikebe-gakki-kaitori", "osaka-gakki-kaitori", "gakki-kaitori-osusume"]}
+          relatedSlugs={["shimamura-gakki-kaitori", "yamaha-piano-seizou-bangou", "kurosawa-gakki-kaitori", "ikebe-gakki-kaitori", "osaka-gakki-kaitori", "gakki-kaitori-osusume", "piano-kaitori-osaka", "takemoto-piano"]}
         />
       </article>
     </>
