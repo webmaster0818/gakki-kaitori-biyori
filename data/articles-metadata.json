@@ -320,6 +320,38 @@
     "category": "region"
   },
   {
+    "slug": "piano-kaitori-tokyo",
+    "title": "東京でピアノを売るには？",
+    "shortTitle": "東京のピアノ買取",
+    "badge": "東京都",
+    "description": "都内に拠点があるピアノ買取3社の対象地域・搬出費用・当日減額の扱いと、都内の買取実績27件のメーカー別・搬出方法別の集計。",
+    "category": "region"
+  },
+  {
+    "slug": "piano-kaitori-kanagawa",
+    "title": "神奈川でピアノを売るには？",
+    "shortTitle": "神奈川のピアノ買取",
+    "badge": "神奈川県",
+    "description": "県内に拠点があるピアノ買取2社の対象地域・搬出費用・支払い方法と、県内の買取実績26件のメーカー別・搬出方法別の集計。",
+    "category": "region"
+  },
+  {
+    "slug": "piano-kaitori-aichi",
+    "title": "愛知でピアノを売るには？",
+    "shortTitle": "愛知のピアノ買取",
+    "badge": "愛知県",
+    "description": "県内に拠点があるピアノ買取3社の対象地域・費用・支払い方法と、県内の買取実績27件のグランド/アップライト別の集計。",
+    "category": "region"
+  },
+  {
+    "slug": "piano-kaitori-kyoto",
+    "title": "京都でピアノを売るには？",
+    "shortTitle": "京都のピアノ買取",
+    "badge": "京都府",
+    "description": "府内に拠点があるピアノ買取2社の査定方法・対象ブランド・運送費の扱いと、京都市の大型ごみでのピアノの扱い。",
+    "category": "region"
+  },
+  {
     "slug": "dj-kizai-kaitori",
     "title": "DJ機材買取相場ガイド",
     "shortTitle": "DJ機材買取相場ガイド",
