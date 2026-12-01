@@ -1020,8 +1020,8 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - ティファナ宅配停止：/shipping/ の「システムリニューアルのため一時停止」継続・online.tifana.net 503 → `update-tifana-pause-date.py . 2026年11月30日 --apply`（388ファイル・1154か所）＋生成器 CHECKED 11/30
 - /author/ C3 は運営方針の説明への誤検知（変更なし）。計測リンク t.felmat 6914/634ページ 前後一致。precheck 全項目OK（642ページ）
 
-### 2026-12-01 朝ルーチン（P1 点検「データが10日より古い」yamaha-clavinova・ティファナ注記）⚠️ビルド待ちで未デプロイ（src 186494be・224e14f6）
+### 2026-12-01 朝ルーチン（P1 点検「データが10日より古い」yamaha-clavinova・ティファナ注記）✅本番（src 186494be・224e14f6 / deploy 7b781c461b）
 - `/articles/yamaha-clavinova-kaitori/`（公式確認日 11/15）：島村楽器 /used/gakki/digital-piano/ と ヤマハ公式（クラビノーバ一覧＝/musical-instruments/pianos/products/clavinova/・CLP-800シリーズ頁）を12/1に curl で再照合。島村＝買取不可4項目・ラベル位置・年単位区分・有料引取・本人住所のみ・指定業者が訪問・基本料無料（階段等有料・買取額から差引）・5%/10%UP・1週間後目安の振込・対象地域（北海道※一部市町・宮城・福島・関東4・新潟・石川・富山・東海4・近畿4・広島・福岡・熊本・佐賀・離島対象外）、ヤマハ＝CLP-800シリーズ（825/826/835/836/845/875/885）・CVP-905/909・CSP-255/275 → **食い違い0**。公式の確認日を新定数 CHECKED=12/1 に分け、ヤフオク集計の取得日 ASOF=11/15 は据え置き（集計し直していないため）。ヤマハ一覧の旧URL（/products/musical_instruments/…/index.html は転送）を転送先に。
 - ティファナ宅配停止：/shipping/「システムリニューアルのため一時停止」継続・online.tifana.net 503・トップに停止/再開の文言なし → `update-tifana-pause-date.py . 2026年12月1日 --apply`（388ファイル・1154か所）＋生成器 CHECKED 12/1。sitemap 再生成（526・lastmod 12-01 が501）。
-- 共有ビルドロックを peatbid が 09:21 から保持（next build 約90分）→ 60分待って 10:22 にビルドせず打ち切り。**次の担当がビルド→precheck→deploy（rsync --exclude=*.txt）→本番確認**。
+- 共有ビルドロックを peatbid が 09:21 から保持（next build は2時間半以上）→ 10:22 にいったん打ち切り、coordinator 指示で待ち直し。12:16 にロック取得→build EXIT0（12:18）→ロック返却。precheck（out／deploy）全項目OK（642ページ）・t.felmat deploy HTML 6914→6914。rsync は set -e スクリプトで dry（deleting は旧 _next のみ5件）→ --exclude=*.txt。本番（push 12:27→反映 12:36）: clavinova「2026年12月1日確認」4・旧「11月15日確認」0・注記「12月1日時点で一時停止」2／osusume・guitar-kaitori-chiba・TOP も 11/30 の注記0、robots 200、sitemap 526。Indexing は 429（枠切れ）→ sitemap 再送 204。
 - /author/ C3 は運営方針の説明（個人の執筆者や経歴を掲載していない旨）への誤検知。変更なし。
