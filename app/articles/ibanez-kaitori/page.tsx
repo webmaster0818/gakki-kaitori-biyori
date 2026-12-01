@@ -6,7 +6,7 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/ibanez-kaitori/' },
   title: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
-  description: "アイバニーズ（Ibanez）の買取価格を型番別に掲載。島村楽器の掲示ではRG421が1万〜1.7万円、AZ2204が5.9万〜10.5万円、JEM7Vが5.9万〜10.4万円、J.Customは52万円の型番も。11月30日までの島村の買取10%アップ、他店の買取実績、おすすめ3社も比較します。",
+  description: "アイバニーズ（Ibanez）の買取価格を型番別に掲載。島村楽器の掲示ではRG421が1万〜1.7万円、AZ2204が5.9万〜10.5万円、JEM7Vが5.9万〜10.4万円、J.Customは52万円の型番も。島村の10%UP（11/30終了・12月はIbanez対象外）、他店の買取実績、おすすめ3社も比較します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
     description: "アイバニーズの型番別の掲示買取価格（島村楽器）とシリーズ別の相場、おすすめ3社を比較します。",
@@ -91,18 +91,9 @@ export default function Page() {
             </table>
           </div>
           <p className="text-xs text-warm-gray leading-relaxed">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=4&amp;inst=&amp;brand=&amp;model=JCRG&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器「買取価格検索」</a>（型番で検索・2026年11月21日確認）。島村楽器の定義は、Aランク＝新品同様で傷や汚れがない、Bランク＝多少の傷や汚れがあるが機能に問題がない、Cランク＝使用感があり傷や汚れが目立つが機能に問題がない。付属品の欠品は別途減額、修理・調整が必要な場合はその費用が差し引かれます。掲示額は目安で、買取を保証するものではありません。同じ型番でもカラーや仕様の違う行は金額が異なります（例：RG8570M は A ¥88,000）。GIOシリーズ（GRG など）の掲示は見つかりませんでした。</p>
-          <h3 className="font-bold text-base mt-4 mb-2">島村楽器は11月30日まで Ibanez の買取10%アップ</h3>
-          <p className="text-sm text-warm-gray leading-relaxed mb-2">島村楽器は「一本からのギター整理応援！買取10%UPキャンペーン」として、2026年11月1日〜11月30日に Ibanez・ESP・MUSICMAN のエレキギターの買取価格を通常より10%上げています。申込みの際にキャンペーンコード（CP-043A）をスタッフに伝える（ネット買取センターは申込フォームに入力する）必要があり、契約後の適用はできません。店舗買取特典（5%）・下取特典（10%）・当社購入品特典（5%）と併用すると最大30%アップです。上の表の掲示額はキャンペーンを含まない通常の買取価格です。</p>
-          <div className="table-wrapper mb-2">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">キャンペーン適用時の例</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Aランク</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Bランク</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Cランク</th></tr></thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-3 py-2 font-medium">AZ224F</td><td className="px-3 py-2"><strong>¥80,300</strong>（＋¥7,300）</td><td className="px-3 py-2">¥64,900（＋¥5,900）</td><td className="px-3 py-2">¥45,100（＋¥4,100）</td></tr>
-                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">RG2570MZ</td><td className="px-3 py-2"><strong>¥72,600</strong>（＋¥6,600）</td><td className="px-3 py-2">¥58,300（＋¥5,300）</td><td className="px-3 py-2">¥40,700（＋¥3,700）</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-3">出典：<a href="https://www.shimamura.co.jp/p/campaign/used/eg-ibanez_esp_musicman-sell.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器「一本からのギター整理応援！買取10%UPキャンペーン」</a>（11月1日時点の買取価格・税込。カッコ内は特典なしの価格との差額。2026年11月21日確認）。予告なく変更・終了する場合があります。</p>
+          <h3 className="font-bold text-base mt-4 mb-2">島村楽器の Ibanez 買取10%アップは11月30日で終了</h3>
+          <p className="text-sm text-warm-gray leading-relaxed mb-2">島村楽器が2026年11月1日〜11月30日に行っていた「一本からのギター整理応援！買取10%UPキャンペーン」（Ibanez・ESP・MUSICMAN のエレキギター）は終了し、公式のキャンペーンページも表示されなくなりました。12月1日〜12月31日に実施中の「年末のギターコレクション整理応援！エレキギター買取10%UPキャンペーン」の対象は Fender JAPAN・Rickenbacker・Suhr で、<strong>Ibanez は対象外</strong>です。店舗買取特典（通常の買取価格から5%アップ）は引き続き案内されています。上の表の掲示額はキャンペーンを含まない通常の買取価格です。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-3">出典：<a href="https://www.shimamura.co.jp/used/campaign/" target="_blank" rel="nofollow noopener" className="underline">島村楽器「キャンペーン情報」</a>・<a href="https://www.shimamura.co.jp/p/campaign/used/eg-fenderjapan_rickenbacker_suhr-sell.html" target="_blank" rel="nofollow noopener" className="underline">「年末のギターコレクション整理応援！エレキギター買取10%UPキャンペーン」</a>（2026年12月1日確認）。</p>
           <h3 className="font-bold text-base mt-4 mb-2">ほかの買取店の公表実績（高く売れるドットコム）</h3>
           <p className="text-sm text-warm-gray leading-relaxed mb-2">高く売れるドットコムは Ibanez のページで、直近の買取実績（買取日・都道府県・状態つき）と「Ibanez製品の買取相場は5,000円〜50,000円前後」という目安を公表しています。掲載されている実績の一部です。</p>
           <div className="table-wrapper mb-2">
