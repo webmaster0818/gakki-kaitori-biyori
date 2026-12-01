@@ -1025,3 +1025,13 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - ティファナ宅配停止：/shipping/「システムリニューアルのため一時停止」継続・online.tifana.net 503・トップに停止/再開の文言なし → `update-tifana-pause-date.py . 2026年12月1日 --apply`（388ファイル・1154か所）＋生成器 CHECKED 12/1。sitemap 再生成（526・lastmod 12-01 が501）。
 - 共有ビルドロックを peatbid が 09:21 から保持（next build は2時間半以上）→ 10:22 にいったん打ち切り、coordinator 指示で待ち直し。12:16 にロック取得→build EXIT0（12:18）→ロック返却。precheck（out／deploy）全項目OK（642ページ）・t.felmat deploy HTML 6914→6914。rsync は set -e スクリプトで dry（deleting は旧 _next のみ5件）→ --exclude=*.txt。本番（push 12:27→反映 12:36）: clavinova「2026年12月1日確認」4・旧「11月15日確認」0・注記「12月1日時点で一時停止」2／osusume・guitar-kaitori-chiba・TOP も 11/30 の注記0、robots 200、sitemap 526。Indexing は 429（枠切れ）→ sitemap 再送 204。
 - /author/ C3 は運営方針の説明（個人の執筆者や経歴を掲載していない旨）への誤検知。変更なし。
+
+### 2026-12-01 20:00 kwexp（競合 pianocenter.jp の初回・20時の回）：新規4本（src 464df97e / deploy 093f2f6eda）
+- queue（12/1 02時 pianocenter 棚卸し・作れる54）の status 空欄を上から7語。decisions-20261201.json の check どおり（アコースティックピアノに絞る・電子ピアノ/楽器全般の既存ページは書き直さず相互リンク）。重複は own-pages・GSC 90日・app/ で確認（ピアノ処分は kodomo-piano-yameta が「子どもが辞めた時」・GSC「ピアノ 処分 後悔」2imp のみ＝意図別）
+- skip 3: ユーロピアノ（ブランドか輸入販売会社か曖昧・買取での扱いを公式で示せない）／ピアノ 寿命（ヤマハ公式に年数の記載なし）／ピアノ 買取 福岡（県内拠点の業者を公式で2社確認できず・九州ピアノセンターは公式未特定。三木・ピアノの買取屋さんは対象地域のみ＝大阪と同じ業者の並べ替え）＝いずれも要確認
+- `/articles/piano-shobun/`（1920・howto）: 板橋区 FAQ（適正処理困難物・申込不可）・名古屋市 粗大手数料ページ（排出禁止物）・広島市（ピアノ〈電子ピアノを除く〉・販売店か専門処理業者）・静岡市 03192（収集不可）の4市区表＋買取3社の費用条件＋**三木 標準買取価格一覧の「〜無料」13行**（U1H×3・U2M・MC 8型番・カワイ XO-2）・付属品の扱い（三木 FAQ）
+- `/articles/piano-uru-chuui/`（800・howto）: タケモト・三木・ピアノの買取屋さんの見積り情報／当日／追加費用／キャンセルを同じ項目で比較、三木の当日減額6例（100台に1〜2台）・消音装置、消費者庁 訪問購入（8日以内）＋**施行令34条の具体例6種にピアノ・楽器なし**（PDF 20230421la02_10 を確認）
+- `/articles/takemoto-piano/`（312・howto・piano-no-kaitoriyasan と同じ型）: 会社概要（堺市堺区・古物商 大阪府公安委員会 第622071006538号・関連会社ピアノバンク 第622071606171号・1979 高知創業・日本中古ピアノ協会）・買取条件（全国47・電子ピアノも可・通常運送無料/大型重機は別途・当日現金）・お知らせ（10/21 フォーム停止→10/22 再開・3/16 迷惑メール）。⚠️ 初回 title「評判を調べる前に」で trust-audit C5（口コミなし）→「タケモトピアノとは？」に変えて再ビルド。「買取台数1位」は出典記載なしと明記
+- `/articles/piano-kaitori-osaka/`（312・region→大阪）: 府内拠点2社＝タケモト（本社 堺）・三木（本町 開成館）＋ピアノの買取屋さん（エリアに大阪）。**三木「お客様の声」20件中10件が大阪府内**を数え、ヤマハ5機種を標準買取価格と対応表。大阪市 粗大手数料一覧に電子ピアノ 1,000円はあるがピアノは品目なし
+- 導線: relatedSlugs 末尾に追加（piano-kaitori→4本、piano-no-kaitoriyasan→takemoto/uru-chuui、miki→osaka/takemoto、osaka-gakki・denshi-piano-kaitori-osaka→osaka、kodomo-piano-yameta・gakki-shobun-houhou→shobun）。gen-related-groups.py は新規4本の追加のみ・add-og-image 付与0（新規は images 記載済み）
+- sitemap 526→530。precheck 全項目OK（646ページ）・trust-audit check_page 4本 指摘0・heading-lint 新規分0。deploy は set -e スクリプトで dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。⚠️ CF Pages のビルドが push 20:29 → 完了 21:03（34分・他サイトと混雑）。本番 4本 200・h1 一致・本番 sitemap 530・piano-kaitori から4本へ導線あり。Indexing は親がまとめて送る
