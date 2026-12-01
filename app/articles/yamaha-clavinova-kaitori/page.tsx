@@ -8,13 +8,15 @@ import RelatedArticles from "@/components/RelatedArticles";
 //     出品タイトルから型番（CLP/CVP/SCLP）を読み取り、フロッピー・楽譜・椅子のみ・部品・ジャンク・新品を除外した126件を
 //     型番の世代ごとにまとめた。中央値は fetch-yahoo-medians-gakki.py の iqr_filter（四分位範囲で外れ値を除外）を通した値。
 //     データファイルには書いていない（このページだけの集計）。
-//   - 島村楽器「電子ピアノ 出張買取」https://www.shimamura.co.jp/used/gakki/digital-piano/ （2026-11-15）
-//   - ヤマハ公式 クラビノーバ製品ページ（2026-11-15）
+//   - 島村楽器「電子ピアノ 出張買取」https://www.shimamura.co.jp/used/gakki/digital-piano/ （2026-11-15 作成・2026-12-01 再照合＝食い違いなし）
+//   - ヤマハ公式 クラビノーバ製品ページ（2026-11-15 作成・2026-12-01 再照合＝CLP-800シリーズ・CVP-905/909・CSP-255/275 で変化なし）
+//   ASOF＝ヤフオク集計の取得日（据え置き）、CHECKED＝島村楽器・ヤマハ公式の確認日。
 //   口コミ・評価・順位は載せない。落札価格は買取価格ではない。
 
 const ASOF = "2026年11月15日";
+const CHECKED = "2026年12月1日";
 const SHIM = "https://www.shimamura.co.jp/used/gakki/digital-piano/";
-const YAMAHA = "https://jp.yamaha.com/products/musical_instruments/pianos/clavinova/index.html";
+const YAMAHA = "https://jp.yamaha.com/musical-instruments/pianos/products/clavinova/";
 const YAMAHA_CLP = "https://jp.yamaha.com/musical-instruments/pianos/products/clavinova/clp-800-series/";
 const YAHOO = "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%AF%E3%83%A9%E3%83%93%E3%83%8E%E3%83%BC%E3%83%90";
 
@@ -54,7 +56,7 @@ const FAQ = [
   },
   {
     q: "現行のクラビノーバはどの型番ですか？",
-    a: `ヤマハ公式サイトの製品ページ（${ASOF}確認）では、CLPシリーズはCLP-800シリーズ（CLP-825・835・845・875・885など）、CVPシリーズはCVP-905・909、CSPシリーズはCSP-255・275が掲載されています。CLP-700番台以前は現行の製品一覧に掲載されていません。`,
+    a: `ヤマハ公式サイトの製品ページ（${CHECKED}確認）では、CLPシリーズはCLP-800シリーズ（CLP-825・835・845・875・885など）、CVPシリーズはCVP-905・909、CSPシリーズはCSP-255・275が掲載されています。CLP-700番台以前は現行の製品一覧に掲載されていません。`,
   },
 ];
 
@@ -137,7 +139,7 @@ export default function Page() {
           クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に当サイトがヤフオクの落札データを集計し、島村楽器・ヤマハの公式ページを確認して記載しています。当サイトは口コミ・評価の掲載を行っていません。
+          {ASOF}に当サイトがヤフオクの落札データを集計し、{CHECKED}に島村楽器・ヤマハの公式ページを確認して記載しています。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -200,7 +202,7 @@ export default function Page() {
 
         <h2 id="condition" className="text-xl font-bold mt-12 mb-4">業者の買取条件：島村楽器の電子ピアノ出張買取</h2>
         <p className="text-sm leading-relaxed mb-4">
-          クラビノーバを販売している島村楽器は、電子ピアノの出張買取の条件を公開しています（{ASOF}確認）。次のいずれかに当たる電子ピアノは買取できないと記載されています。
+          クラビノーバを販売している島村楽器は、電子ピアノの出張買取の条件を公開しています（{CHECKED}確認）。次のいずれかに当たる電子ピアノは買取できないと記載されています。
         </p>
         <ul className="list-disc pl-6 text-sm leading-relaxed space-y-1 mb-4">
           {SHIM_NG.map((n) => (
@@ -246,7 +248,7 @@ export default function Page() {
           <a href={SHIM} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">
             島村楽器「電子ピアノ 出張買取」
           </a>
-          （{ASOF}取得）。対象地域の細かな除外市町村は公式ページでご確認ください。
+          （{CHECKED}取得）。対象地域の細かな除外市町村は公式ページでご確認ください。
         </p>
 
         <h2 id="model" className="text-xl font-bold mt-12 mb-4">型番と製造年の確かめ方</h2>
@@ -255,7 +257,7 @@ export default function Page() {
           型番の末尾の英字（R・WA・PE・B・DW など）は仕上げ（色）の違いで、上の集計では同じ型番として扱っています。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          ヤマハ公式サイトの製品ページ（{ASOF}確認）に掲載されている現行品は、CLPシリーズが
+          ヤマハ公式サイトの製品ページ（{CHECKED}確認）に掲載されている現行品は、CLPシリーズが
           <a href={YAMAHA_CLP} target="_blank" rel="noopener noreferrer" className="text-accent underline">CLP-800シリーズ</a>
           （CLP-825・835・845・875・885 など）、CVPシリーズがCVP-905・909、CSPシリーズがCSP-255・275です（
           <a href={YAMAHA} target="_blank" rel="noopener noreferrer" className="text-accent underline">クラビノーバ製品一覧</a>
