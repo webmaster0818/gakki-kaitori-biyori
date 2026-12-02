@@ -1071,3 +1071,10 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - build EXIT0（10:00〜10:03）・precheck（out／deploy）全項目OK・dry の deleting は旧 buildId のみ。out 全頁の10日超は 36→33本（最古は 11/15 organ-kaitori・piano-no-kaitoriyasan・qsic-kaitori・wagakki-kaitori）
 - 京都市 R7 告示（0401_33.pdf）を出典にしている他ページは app/ に0件（grep 確認）
 - 本番（push 10:03→反映 10:09）: electone-shobun「2026年12月2日」12・旧11/14 0・R8告示リンクあり／yamano「12月2日」16・旧11/14 0・難波の住所更新／hammond も12/2のまま・robots 200
+
+### 2026-12-02 20:00 kwexp（競合 pianocenter.jp・20時の回）：新規1本（src fdffe359 / deploy 2512048f44）
+- queue の status 空欄（県語中心）を上から。decisions-20261201.json の check どおり（県内に拠点がある業者を公式で2社以上・アコースティックピアノに絞る・電子ピアノ/楽器全般の既存ページは書き直さず相互リンク）。重複は own-pages・GSC 90日・app/ で確認（群馬はピアノ専用ページなし・表示なし）
+- `/articles/piano-kaitori-gunma/`（112・region→群馬）: **日本ピアノホールディング株式会社＝ピアノプラザ群馬**（高崎市問屋町西・いせさき店・自社再生工房・1974前橋創業/1975設立。/purchase_rental/purchase.html＝国内外メーカー問わず・電話/メール査定・訪問は出張料の場合あり・引取時に原則その場で支払い/高額は振込・事前メモ5点〔メーカー・機種・製造番号・ペダル数・色〕。⚠️同ページの「ピアノ買取事例」価格表は HTML コメントアウト＝使っていない。古物商番号は公式に記載なし）＋**ピアノの買取屋さん 群馬桐生店**（LP 店舗一覧・出張のみ・基本無料/クレーン等は有料・その場で現金）。前橋市ガイドブック＝ピアノは「前橋市では取り扱えないごみ」。⚠️千葉の株式会社ピアノプラザ（piano-plaza-kaitori）とは別会社と明記
+- skip（queue に理由）：広島・鹿児島・新潟・静岡（ピアノの買取屋さんの店舗1社のみ）／北海道（ピアノプラザ札幌1社のみ）／岡山・沖縄（県内拠点の業者なし）／岐阜（未来ピアノガーデンの岐阜倉庫のみ）／チッペンデール・コンソール・イトーシン・猫脚（買取の一次情報なし＝本文が足りない）。WebSearch は島村楽器の店舗ページばかり返る＝他県も2社目の公式が見つけにくい
+- 導線: relatedSlugs 末尾に追加（piano-kaitori・denshi-piano-kaitori-gunma・gunma-gakki-kaitori・piano-no-kaitoriyasan・piano-plaza-kaitori→群馬）。gen-related-groups.py は新規1本の追加のみ
+- sitemap 536→537。precheck 全項目OK（out 653ページ／deploy も OK）・trust-audit check_page 指摘0・heading-lint 新規分0。ビルドはロック取得後 約1分（20:11〜20:12）。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。本番 200・h1 一致・本番 sitemap 537・piano-kaitori から導線あり。Indexing は親がまとめて送る
