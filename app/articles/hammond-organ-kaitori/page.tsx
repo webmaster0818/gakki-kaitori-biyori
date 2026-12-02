@@ -3,18 +3,18 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-19）「ハモンドオルガン 買取」。
-// 一次データ: ヤフオクの落札済み検索「ハモンドオルガン」「HAMMOND」「ハモンド オルガン」（2026-11-19 取得・重複除去253件）。
+// 一次データ: ヤフオクの落札済み検索「ハモンドオルガン」「HAMMOND」「ハモンド オルガン」（各3ページ・2026-12-02 取り直し・重複除去222件。初回 11-19 は253件）。
 //   取得は scripts/fetch-yahoo-medians-gakki.py の fetch / extract_listings を流用（データファイルには書いていない）。
 //   タイトルを1件ずつ読み、オルガン本体・レスリースピーカーだけを機種の系統別に分類（レコード・CD・書籍・フィギュア・衣料・ハーモニカ・
 //   真空管/トランスなどの部品・リズムボックス・ペダル類は除外）。
-// 業者の対応は各社公式（2026-11-19 取得・HTMLコメントと script 除外）:
+// 業者の対応は各社公式（2026-11-19 取得、2026-12-02 再取得で記載一致・HTMLコメントと script 除外）:
 //   島村楽器 https://www.shimamura.co.jp/used/（買取取り扱いのない楽器に「オルガン」）・買取価格検索（型番 SK PRO・SK1・XK-5・M-solo・SKX で検索）
 //   イシバシ楽器 https://www.ishibashi.co.jp/kaitori/tentou/（店頭買取のお取り扱いできない物に「オルガン」）
 //   楽器の買取屋さん https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&small-cat=organ（ハモンドの事例5件）
 //   鈴木楽器製作所 https://www.suzuki-music.co.jp/product_category/hammond/（ホームオルガン・B-3 は生産完了、XK-7/7D 2026年3月7日発売）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月19日";
+const ASOF = "2026年12月2日";
 const SHIMA_USED = "https://www.shimamura.co.jp/used/";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=&inst=&brand=&model=SK+PRO&num=100&pg=1";
 const ISHIBASHI = "https://www.ishibashi.co.jp/kaitori/tentou/";
@@ -25,39 +25,39 @@ const SUZUKI = "https://www.suzuki-music.co.jp/product_category/hammond/";
 const Y_GROUPS: { group: string; models: string; n: number; prices: string }[] = [
   {
     group: "B-3（トーンホイール）",
-    models: "B-3＋レスリー 122/147",
-    n: 3,
-    prices: "17,900円（観賞用）・522,000円・541,200円（ジャンク・店舗受取限定）",
+    models: "B-3＋レスリー 122/147RV",
+    n: 2,
+    prices: "522,000円・541,200円（ジャンク・店舗受取限定）",
   },
   {
     group: "現行系ステージキーボード",
-    models: "SK1（61/73鍵）・SK PRO（61/73鍵）",
-    n: 5,
-    prices: "132,000〜220,000円（中央値152,000円）",
+    models: "SK1（61/73鍵）・SK PRO（61/73鍵）・SKX PRO",
+    n: 7,
+    prices: "79,200〜220,000円（中央値152,000円）",
   },
   {
     group: "XK シリーズ",
-    models: "XK-2・XK-5（2段鍵盤・足鍵盤つきセット）",
-    n: 3,
-    prices: "XK-2 32,900円・35,000円／XK-5 セット 396,000円",
+    models: "XK-2・XK-3・XK-5（2段鍵盤・足鍵盤つきセット）",
+    n: 4,
+    prices: "XK-2 32,900円・35,000円／XK-3（ケース・スタンド付き）85,800円／XK-5 セット 396,000円",
   },
   {
     group: "1990年代のポータブル・音源",
-    models: "XB-1・XB-2・XE-1・XM-1・XM-2",
-    n: 9,
-    prices: "3,300〜41,600円（中央値25,000円）",
+    models: "XB-1・XB-2・XE-1・XM-1（XMc-1 とのセット）",
+    n: 12,
+    prices: "3,300〜41,600円（中央値約2.1万円）",
   },
   {
     group: "家庭用の旧型（日本ハモンドほか）",
-    models: "17050K・XT-100・Super SX-1・R-182・18150KT",
+    models: "17050K・18150KT・R-182・Super SX-1・XT-100",
     n: 7,
     prices: "1,600〜52,000円（中央値11,792円）",
   },
   {
     group: "レスリースピーカー",
-    models: "3300P・147・312・820",
+    models: "820・147・312・Vibratone 31H",
     n: 4,
-    prices: "35,000〜198,000円",
+    prices: "4,213〜71,500円",
   },
 ];
 
@@ -78,7 +78,7 @@ const FAQ = [
   },
   {
     q: "B-3 のような大型のハモンドはどこに売ればよいですか？",
-    a: "楽器の買取屋さんはハモンドのオルガンの買取事例を5件（27,000〜135,000円）公開しており、出張費・査定料・搬出費用は無料と案内しています。ヤフオクでは B-3 とレスリーのセットが50万円台で落札された例があり、いずれも店舗受取や直接引取の条件がついていました。",
+    a: "楽器の買取屋さんはハモンドのオルガンの買取事例を5件（27,000〜135,000円）公開しており、出張費・査定料・搬出費用は無料と案内しています。ヤフオクでは B-3 とレスリーのセットが50万円台で2件落札されており、うち1件は店舗受取限定の条件がついていました。",
   },
   {
     q: "古い家庭用のハモンドにも値段はつきますか？",
@@ -86,7 +86,7 @@ const FAQ = [
   },
   {
     q: "レスリースピーカーだけでも売れますか？",
-    a: "ヤフオクではレスリースピーカー単体が35,000円〜198,000円で落札されていました（3300P・147・312・820 の4件）。オルガン本体と別に査定を依頼できます。",
+    a: "ヤフオクではレスリースピーカー単体が4,213円〜71,500円で落札されていました（820・147・312・Vibratone 31H の4件。4,213円は東京都での引取限定の出品）。オルガン本体と別に査定を依頼できます。",
   },
 ];
 
@@ -120,7 +120,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/hammond-organ-kaitori/" },
   title: "ハモンドオルガンの買取相場｜機種の系統別の落札価格と島村楽器の掲示7型番【2026年12月】",
   description:
-    "ハモンドオルガンの買取相場を、ヤフオクの落札31件を B-3・SK・XK・XB・家庭用・レスリーの系統別に集計して整理しました。島村楽器が掲示している7型番の買取価格と、オルガンを扱わない楽器店の条件も公式情報で確認しています。",
+    "ハモンドオルガンの買取相場を、ヤフオクの落札36件を B-3・SK・XK・XB・家庭用・レスリーの系統別に集計して整理しました。島村楽器が掲示している7型番の買取価格と、オルガンを扱わない楽器店の条件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
     title: "ハモンドオルガンの買取相場｜系統別の落札価格と島村楽器の掲示7型番【2026年12月】",
@@ -136,7 +136,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ハモンドオルガンの買取相場｜機種の系統別の落札価格と島村楽器の掲示7型番",
         datePublished: "2026-11-19",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-02",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/hammond-organ-kaitori/",
       },
@@ -175,7 +175,7 @@ export default function Page() {
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
-            ハモンドは機種の系統で相場が大きく分かれます。ヤフオクでは<strong>現行系の SK1・SK PRO が13万〜22万円</strong>、
+            ハモンドは機種の系統で相場が大きく分かれます。ヤフオクでは<strong>現行系の SK1・SK PRO・SKX PRO が約8万〜22万円（中央値152,000円）</strong>、
             1990年代の XB・XE・XM は数千円〜4万円台、日本ハモンドの家庭用モデルは1万円前後が中心でした。B-3 とレスリーのセットは50万円台の落札があります。
           </p>
           <p className="text-sm leading-relaxed mb-0">
@@ -208,12 +208,12 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          このほか、M-solo（49鍵）が108,500円、44 HYPER・PRO-44Hv2 が17,000円前後で落札されていました。
+          このほか、鈴木楽器のアンサンブルキーボード HEK-3（ハモンドJr.2）が5,600〜15,200円（3件）、型番の記載がない本体とレスリー147のセットが28,662円で落札されていました。
           XB-2 は「動作良好」「鍵盤音出しOK」とある出品が約4万円、「ジャンク品」は3,300円で、動作の確認の有無で10倍以上の差がありました。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          集計方法：ヤフオクの落札済み検索「ハモンドオルガン」「HAMMOND」「ハモンド オルガン」の結果（{ASOF}取得・重複を除いて253件）からタイトルを1件ずつ確認し、
-          オルガン本体とレスリースピーカーだけを残しました。レコード・CD・書籍・フィギュア・衣料・ハーモニカ・真空管やトランスなどの部品・リズムボックス・ペダル類は除外しています。
+          集計方法：ヤフオクの落札済み検索「ハモンドオルガン」「HAMMOND」「ハモンド オルガン」の結果（各3ページ・{ASOF}取得・重複を除いて222件）からタイトルを1件ずつ確認し、
+          オルガン本体とレスリースピーカーだけを残しました。レコード・CD・書籍・フィギュア・衣料・ハーモニカ・真空管やトランスなどの部品・レスリーのプリアンプや補修部品・リズムボックス・ペダル類・鍵盤ハーモニカは除外しています。
           落札価格は個人間・業者の販売価格であり、買取価格ではありません。
         </p>
 
