@@ -308,7 +308,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="gunma-gakki-kaitori"
-          relatedSlugs={["takasaki-gakki-kaitori", "isesaki-gakki-kaitori", "ota-gunma-gakki-kaitori", "kiryu-gakki-kaitori", "saitama-ken-gakki-kaitori", "hardoff-gakki-kaitori", "shimamura-gakki-kaitori", "denshi-piano-kaitori-gunma"]}
+          relatedSlugs={["takasaki-gakki-kaitori", "isesaki-gakki-kaitori", "ota-gunma-gakki-kaitori", "kiryu-gakki-kaitori", "saitama-ken-gakki-kaitori", "hardoff-gakki-kaitori", "shimamura-gakki-kaitori", "denshi-piano-kaitori-gunma", "piano-kaitori-gunma"]}
         />
       </article>
     </>
