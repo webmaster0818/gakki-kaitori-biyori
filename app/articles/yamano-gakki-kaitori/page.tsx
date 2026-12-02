@@ -3,12 +3,12 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-14）「山野楽器 買取」。
-// ⚠️ 本文の事実はすべて山野楽器の公式サイト（2026-11-14 取得）から。
+// ⚠️ 本文の事実はすべて山野楽器の公式サイト（2026-11-14 取得、2026-12-02 再取得で照合）から。
 //    https://www.yamano-music.co.jp/service/used-purchasing/ （中古買い取り）
 //    https://www.yamano-music.co.jp/about-regulation/ （古物営業法に基づく表記）
 //    口コミ・評価は載せない。買取価格の公表は無いので、金額も書かない。
 
-const ASOF = "2026年11月14日";
+const ASOF = "2026年12月2日";
 const SRC = "https://www.yamano-music.co.jp/service/used-purchasing/";
 const REG = "https://www.yamano-music.co.jp/about-regulation/";
 
@@ -20,7 +20,7 @@ const SHOPS: { name: string; addr: string }[] = [
   { name: "サウンドクルー熊谷", addr: "埼玉県熊谷市銀座2-245 ニットーモール3F" },
   { name: "イオンモール北戸田店", addr: "埼玉県戸田市美女木東1-3-1 イオンモール北戸田 3F" },
   { name: "柏店", addr: "千葉県柏市柏1-2-31 柏共同ビル 2F" },
-  { name: "ロックイン難波", addr: "大阪府大阪市中央区難波5-1-60 なんばシティ南館 2F" },
+  { name: "ロックイン難波", addr: "大阪府大阪市中央区難波5-1-60 南海なんば駅なんばシティ南館 2F" },
   { name: "イオンモール鶴見緑地店", addr: "大阪府大阪市鶴見区鶴見4-17-1-420 イオンモール鶴見緑地 4F" },
   { name: "西宮ガーデンズ店", addr: "兵庫県西宮市高松町14-2 阪急西宮ガーデンズ3F" },
 ];
@@ -116,7 +116,7 @@ export default function Page() {
         "@type": "Article",
         headline: "山野楽器の買取は何が売れる？対象の楽器・実施9店舗・支払い方法を公式情報で整理",
         datePublished: "2026-11-14",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-02",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamano-gakki-kaitori/",
       },

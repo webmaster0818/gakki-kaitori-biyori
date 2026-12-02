@@ -3,12 +3,12 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-14）「エレクトーン 処分」。売る側は /articles/electone-kaitori/ が受け皿。こちらは処分方法と費用。
-// ⚠️ 事実の出典（2026-11-14 取得）:
+// ⚠️ 事実の出典（2026-11-14 取得、2026-12-02 再取得。京都市は令和8年4月1日適用の告示第19号に差し替え）:
 //   粗大ごみ手数料＝各市の公式ページ（名古屋市・京都市・相模原市・広島市）。各ページの更新日・告示日を併記
 //   買取の対象外＝山野楽器 中古買い取り（鍵盤楽器は対象外）／イケベリユース（古い電子楽器・電子ピアノ等は買取できない場合あり、PSE）
 // エレクトーンの買取相場（金額）はこのページでは書かない（根拠となる一次データがない）。
 
-const ASOF = "2026年11月14日";
+const ASOF = "2026年12月2日";
 
 const FEES: { city: string; item: string; fee: string; note: string; date: string; src: string }[] = [
   {
@@ -29,11 +29,11 @@ const FEES: { city: string; item: string; fee: string; note: string; date: strin
   },
   {
     city: "京都市",
-    item: "電子オルガン",
+    item: "電子ピアノ、電子オルガン、エレクトーン（脚付のもの）",
     fee: "2,000円",
-    note: "オルガン（電子オルガンを除く）は1,600円",
-    date: "京都市告示第24号（令和7年4月1日から適用）",
-    src: "https://www2.city.kyoto.lg.jp/somu/bunsyo/kouhou/r0704/0401/0401_33.pdf",
+    note: "品目名に「エレクトーン」を明記。オルガンは1,600円",
+    date: "京都市告示第19号（令和8年4月1日から）",
+    src: "https://www2.city.kyoto.lg.jp/somu/bunsyo/kouhou/r0804/0401/0401_20.pdf",
   },
   {
     city: "広島市",
@@ -128,7 +128,7 @@ export default function Page() {
         "@type": "Article",
         headline: "エレクトーンの処分方法と費用｜粗大ごみ手数料を4市で比較・売れない場合の選択肢",
         datePublished: "2026-11-14",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-02",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/electone-shobun/",
       },
