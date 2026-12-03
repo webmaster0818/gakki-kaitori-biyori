@@ -1098,3 +1098,8 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - ティファナ：/shipping/「宅配買取のサービス・ECサイトをシステムリニューアルのため一時停止しております。」継続・online.tifana.net 503 → `update-tifana-pause-date.py . 2026年12月3日 --apply`（388ファイル・1154か所）＋生成器 CHECKED 12/3。sitemap 再生成（537）
 - build EXIT0（ロック 09:21〜09:22）・precheck（out 653ページ／deploy）全項目OK・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。10日超の残りは 33→31本（次は 11/15 の piano-no-kaitoriyasan・qsic-kaitori・wagakki-kaitori）
 - 本番（push 09:23→反映 09:36・13分）: marimba「2026年12月3日」12・旧11/17 0・「落札58件」16・109,450 あり／organ「12月3日」16・旧11/15 0・「沖縄県の記載なし」2・「46都道府県」0／osusume ティファナ注記「12月3日時点で一時停止」・旧12/2 0・robots 200・sitemap 537。Indexing は親がまとめて送る（src fe01e5cc）
+
+### 2026-12-03 kwexp 20時の回（作成0本・記録のみ）
+- 対象は queue 空欄の「ピアノ 買取 宮崎」（月56）1行のみ → skip:県内2社未確認（島村除く）。ビルド・deploy なし
+- 宮崎県内の拠点：島村楽器 イオンモール宮崎店（/shop/miyazaki/used・数えない判断待ち）のみ公式で確認。「宮崎ピアノ」＝有限会社宮崎ピアノ運送（宮崎市糸原・引越し侍ピアノ買取の掲載ページ d-mpu_pianok のみ）＝公式サイトが見つからず数えない。ピアノの買取屋さんは出張エリアに宮崎なし。ハードオフは宮崎の出張○0
+- 残り空欄0＝pianocenter の作れる語0（queue.csv.bak-20261203）
