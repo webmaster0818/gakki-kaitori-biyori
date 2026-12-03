@@ -1097,3 +1097,4 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - ⚠️ **楽器の買取屋さん「無料出張見積対応エリア」（フッター）は今日 45都道府県＝北海道も沖縄も載っていない**（/area/hokkaido/ には「北海道全域が出張買取の対象です」）。11/20 の記録は「46都道府県＝沖縄なし」。食い違うため organ-kaitori の「沖縄を除く46都道府県」を「無料出張見積対応エリアに沖縄県の記載なし」に（数を書かない）。**同じ「46都道府県」が gakki-no-kaitoriyasan・wagakki-kaitori に残っている（未修正・報告のみ）**
 - ティファナ：/shipping/「宅配買取のサービス・ECサイトをシステムリニューアルのため一時停止しております。」継続・online.tifana.net 503 → `update-tifana-pause-date.py . 2026年12月3日 --apply`（388ファイル・1154か所）＋生成器 CHECKED 12/3。sitemap 再生成（537）
 - build EXIT0（ロック 09:21〜09:22）・precheck（out 653ページ／deploy）全項目OK・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。10日超の残りは 33→31本（次は 11/15 の piano-no-kaitoriyasan・qsic-kaitori・wagakki-kaitori）
+- 本番（push 09:23→反映 09:36・13分）: marimba「2026年12月3日」12・旧11/17 0・「落札58件」16・109,450 あり／organ「12月3日」16・旧11/15 0・「沖縄県の記載なし」2・「46都道府県」0／osusume ティファナ注記「12月3日時点で一時停止」・旧12/2 0・robots 200・sitemap 537。Indexing は親がまとめて送る（src fe01e5cc）
