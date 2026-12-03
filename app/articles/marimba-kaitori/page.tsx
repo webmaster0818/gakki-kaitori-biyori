@@ -3,19 +3,19 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-17）「マリンバ 買取」。
-// 一次データ: ヤフオクの落札済み検索「マリンバ」（2026-11-17 取得・検索結果の上位200件）。
+// 一次データ: ヤフオクの落札済み検索「マリンバ」（2026-12-03 再取得・検索結果の上位200件。初回 2026-11-17 は61件）。
 //   取得は scripts/fetch-yahoo-medians-gakki.py の fetch / extract_listings を流用（データファイルには書いていない）。
 //   タイトルにメーカー名（KOROGI/こおろぎ・YAMAHA・SAITO・ADAMS・Musser・KOSTH・MIZUNO・DEAGAN・KMK）を含む出品だけを残し、
-//   マレット・CD・楽譜・ブランデーの「マリンバ型ボトル」・カリンバ・電子マリンバ（MIDI）・シロフォン単体を除外＝61件。
+//   マレット・CD・楽譜・ブランデーの「マリンバ型ボトル」・カリンバ・電子マリンバ（MIDI）・シロフォン単体を除外＝58件。メーカー名のない木琴（ENNBOM 等）も除外。
 //   「引取限定」の件数は、タイトルに「（直接）引取限定」「店頭／店舗受取限定」「配送不可」「直接渡しのみ」等の記載がある出品を数えた。
-// 業者の対応は各社公式（2026-11-17 取得・HTMLコメントと script 除外）:
+// 業者の対応は各社公式（2026-12-03 再取得・HTMLコメントと script 除外・11/17 と食い違いなし）:
 //   楽器の買取屋さん https://gakkikaitori.co.jp/kaitori/marimba/（マリンバの買取事例の件数・価格）
 //   島村楽器 https://www.shimamura.co.jp/used/（買取取り扱いのない楽器に鍵盤打楽器）
 //   こおろぎ社 https://www.korogi.co.jp/faq/ ・ https://www.korogi.co.jp/support/（中古の売却・下取りの相談）
 //   三木楽器 https://www.mikigakki.com/shop/appraisal/contact.aspx（ドラム・コンサートパーカッション専門フロアが受付店舗）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月17日";
+const ASOF = "2026年12月3日";
 const KAITORIYA = "https://gakkikaitori.co.jp/kaitori/marimba/";
 const SHIMAMURA = "https://www.shimamura.co.jp/used/";
 const KOROGI_FAQ = "https://www.korogi.co.jp/faq/";
@@ -23,16 +23,16 @@ const KOROGI_SUP = "https://www.korogi.co.jp/support/";
 const MIKI = "https://www.mikigakki.com/shop/appraisal/contact.aspx";
 
 // ヤフオク落札（当サイト集計）
-const Y_TOTAL = 61;
-const Y_MEDIAN = 106480;
+const Y_TOTAL = 58;
+const Y_MEDIAN = 109450;
 const Y_GE100K = 34;
-const Y_LT50K = 13;
-const Y_PICKUP = 41;
-const Y_JUNK = 6;
+const Y_LT50K = 10;
+const Y_PICKUP = 39;
+const Y_JUNK = 4;
 const BY_MAKER: { maker: string; n: number; median: string; range: string }[] = [
-  { maker: "KOROGI（こおろぎ社）", n: 33, median: "約13.6万円", range: "17,732〜1,090,100円" },
-  { maker: "YAMAHA（ヤマハ）", n: 14, median: "約7.5万円", range: "10,725〜550,000円" },
-  { maker: "SAITO（斎藤楽器製作所）", n: 5, median: "約3.9万円", range: "1,650〜89,000円" },
+  { maker: "KOROGI（こおろぎ社）", n: 34, median: "約13.4万円", range: "17,732〜1,090,100円" },
+  { maker: "YAMAHA（ヤマハ）", n: 11, median: "約7.9万円", range: "13,000〜550,000円" },
+  { maker: "SAITO（斎藤楽器製作所）", n: 4, median: "約4.0万円", range: "1,650〜89,000円" },
   { maker: "ADAMS（アダムス）", n: 3, median: "約34.3万円", range: "100,000〜1,012,605円" },
   { maker: "KOSTH（コッス）", n: 2, median: "—", range: "1,760円・21,120円" },
   { maker: "その他（MIZUNO・Musser・DEAGAN・KMK）", n: 4, median: "—", range: "40,500〜679,521円" },
@@ -114,13 +114,13 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/marimba-kaitori/" },
-  title: "マリンバの買取相場と売り先｜落札61件のメーカー別集計と、買い取る業者・買い取らない楽器店【2026年12月】",
+  title: "マリンバの買取相場と売り先｜落札58件のメーカー別集計と、買い取る業者・買い取らない楽器店【2026年12月】",
   description:
-    "マリンバの中古相場を、ヤフオクの落札61件からメーカー別（コオロギ・ヤマハ・斎藤楽器など）に集計しました。7割近くが引取限定で取引されている実態と、買取事例を公開している業者・メーカーの相談窓口・買取対象外の楽器店を公式情報で整理しています。",
+    "マリンバの中古相場を、ヤフオクの落札58件からメーカー別（コオロギ・ヤマハ・斎藤楽器など）に集計しました。7割近くが引取限定で取引されている実態と、買取事例を公開している業者・メーカーの相談窓口・買取対象外の楽器店を公式情報で整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "マリンバの買取相場と売り先｜落札61件をメーカー別に集計【2026年12月】",
-    description: "ヤフオク落札61件の中央値とメーカー別の価格帯、マリンバを買い取る業者・買い取らない楽器店。",
+    title: "マリンバの買取相場と売り先｜落札58件をメーカー別に集計【2026年12月】",
+    description: "ヤフオク落札58件の中央値とメーカー別の価格帯、マリンバを買い取る業者・買い取らない楽器店。",
   },
 };
 
@@ -130,9 +130,9 @@ export default function Page() {
     "@graph": [
       {
         "@type": "Article",
-        headline: "マリンバの買取相場と売り先｜落札61件のメーカー別集計と、買い取る業者・買い取らない楽器店",
+        headline: "マリンバの買取相場と売り先｜落札58件のメーカー別集計と、買い取る業者・買い取らない楽器店",
         datePublished: "2026-11-17",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-03",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/marimba-kaitori/",
       },
@@ -162,7 +162,7 @@ export default function Page() {
 
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
-          マリンバの買取相場と売り先｜落札61件のメーカー別集計と、買い取る業者・買い取らない楽器店
+          マリンバの買取相場と売り先｜落札58件のメーカー別集計と、買い取る業者・買い取らない楽器店
         </h1>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}に取得したヤフオクの落札データを当サイトで集計し、業者の対応は各社の公式サイトで確認しています。当サイトは口コミ・評価の掲載を行っていません。

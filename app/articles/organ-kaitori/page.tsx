@@ -3,7 +3,7 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-15）「オルガン 買取」。
-// ⚠️ 本文の事実はすべて各社・各自治体の公式ページ（2026-11-15 取得・HTMLコメント内の文言は除外）から。
+// ⚠️ 本文の事実はすべて各社・各自治体の公式ページ（2026-12-03 再取得・HTMLコメント内の文言は除外）から。11/15 初回と食い違いなし（出張見積エリアの書き方だけ変更）。
 //   楽器の買取屋さん https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&small-cat=organ
 //   島村楽器 https://www.shimamura.co.jp/used/ ・ /used/gakki/electric-organ/
 //   イシバシ楽器 https://www.ishibashi.co.jp/kaitori/tentou/
@@ -11,13 +11,13 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   名古屋市・相模原市・文京区の粗大ごみ手数料
 //   口コミ・評価・順位は載せない。
 
-const ASOF = "2026年11月15日";
+const ASOF = "2026年12月3日";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&small-cat=organ";
 
 const ROWS: { name: string; v: string; src: string }[] = [
   {
     name: "楽器の買取屋さん",
-    v: "買取事例を公開（カテゴリ「オルガン」）。査定フォームの区分は「エレクトーン・オルガン・チェンバロ」。出張費・査定料・搬出費用は無料、無料出張見積は沖縄を除く46都道府県",
+    v: "買取事例を公開（カテゴリ「オルガン」）。査定フォームの区分は「エレクトーン・オルガン・チェンバロ」。出張費・査定料・搬出費用は無料。無料出張見積対応エリアに沖縄県の記載なし",
     src: KAITORIYA,
   },
   {
@@ -42,7 +42,7 @@ const ROWS: { name: string; v: string; src: string }[] = [
   },
 ];
 
-// 楽器の買取屋さん「オルガンの買取事例」（金額の掲載がある8件・2026-11-15確認）
+// 楽器の買取屋さん「オルガンの買取事例」（金額の掲載がある8件・2026-11-15確認、2026-12-03 再確認で一致）
 const CASES: { date: string; item: string; price: number; pref: string }[] = [
   { date: "2019/6/22", item: "カワイ楽器 オルガン", price: 270000, pref: "神奈川県藤沢市" },
   { date: "2018/12/5", item: "ハモンド オルガン", price: 135000, pref: "東京都" },
@@ -93,7 +93,7 @@ const FAQ = [
   },
   {
     q: "売れなかったオルガンはどう処分しますか？",
-    a: "多くの自治体で粗大ごみとして出せます。例えば名古屋市はオルガン1,500円・電子オルガン2,500円、相模原市は電子オルガン以外1,600円・電子オルガン2,400円（重量制限あり）、文京区はオルガン2,300円です（各自治体の公式ページ・2026年11月15日確認）。手数料と出し方はお住まいの自治体でご確認ください。",
+    a: "多くの自治体で粗大ごみとして出せます。例えば名古屋市はオルガン1,500円・電子オルガン2,500円、相模原市は電子オルガン以外1,600円・電子オルガン2,400円（重量制限あり）、文京区はオルガン2,300円です（各自治体の公式ページ・2026年12月3日確認）。手数料と出し方はお住まいの自治体でご確認ください。",
   },
 ];
 
@@ -143,7 +143,7 @@ export default function Page() {
         "@type": "Article",
         headline: "オルガンの買取はどこができる？楽器店5社の対応・公開されている買取事例・処分費用",
         datePublished: "2026-11-15",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-03",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/organ-kaitori/",
       },
