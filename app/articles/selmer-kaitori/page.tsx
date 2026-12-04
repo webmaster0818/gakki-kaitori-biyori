@@ -5,10 +5,10 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/selmer-kaitori/' },
-  title: "【2026年12月 週次相場更新】Selmer買取おすすめ3社比較｜サックスの最高峰の相場",
-  description: "Selmer（セルマー）のサックスを売るならどこがいい？Series III・Reference・Super Action 80 IIなどモデル別の買取相場とおすすめ3社を比較します。高く売るコツまで解説します。",
+  title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
+  description: "Selmer（セルマー）サックスの買取価格は島村楽器の掲示でSeries IIIアルトが最大18.8万円、Reference 54アルト17.5万円、Super Action 80 IIアルト16.4万円、テナーSeries III 22.1万円（12/4確認）。型番別の掲示表とおすすめ3社、高く売るコツを解説。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月 週次相場更新】Selmer買取おすすめ3社比較｜サックスの最高峰の相場",
+    title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
     description: "Selmerサックスの買取相場とおすすめ3社を比較します。高く売るコツまで解説します。",
   },
 };
@@ -36,15 +36,15 @@ function CtaBox() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "Selmerサックスの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "モデルによって大きく異なります。現行のSeries IIIアルトで15万〜30万円、ヴィンテージのMark VIアルトで30万〜80万円が目安です。テナーはアルトより高めです。" } },
+      { "@type": "Question", name: "Selmerサックスの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "島村楽器の買取価格検索の掲示（2026年12月4日確認）では、Series III アルト（GL 彫刻入り）が13.0万〜18.8万円、Reference 54 アルトが12.1万〜17.5万円、Super Action 80 II アルト（GL 彫刻入り）が11.3万〜16.4万円です（C〜Aランク）。テナーは同じ仕様でアルトより高く、Mark VI などヴィンテージは掲示がなく個体ごとの査定です。" } },
       { "@type": "Question", name: "Mark VIの買取相場が高い理由は？", acceptedAnswer: { "@type": "Answer", text: "Mark VI（1954-1974年製造）は「サックスの最高傑作」と評されるモデルで、特にジャズ奏者の間で絶大な人気があります。製造終了から50年以上経つ希少性と、独特の音色から高額で取引されています。" } },
       { "@type": "Question", name: "Selmerサックスを高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "複数業者に査定を依頼する、純正マウスピース・ケースを揃える、シリアルナンバーで年式を伝える、管楽器専門の業者に依頼する、の4つが重要です。" } },
       { "@type": "Question", name: "タンポが劣化していても買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、タンポの劣化は査定で減額対象になりますが、Selmerクラスのサックスはタンポ交換前提で査定されるため、十分な買取価格がつきます。" } },
-      { "@type": "Question", name: "Selmerのクラリネットも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、Selmerのクラリネット（Recital、Privilege、Signatureなど）も買取可能です。買取相場は3万〜15万円程度です。" } }
+      { "@type": "Question", name: "Selmerのクラリネットも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、島村楽器の買取価格検索にSelmerのクラリネット（Recital、Privilege、Signature）の掲示があります。B♭クラリネットは3機種とも Cランク21.6万〜Aランク34.0万円です（2026年12月4日確認）。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-04", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Selmer買取おすすめ3社比較｜サックスの最高峰の相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}]}" }} /></>);
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}]}" }} /></>);
 }
 
 export default function Page() {
@@ -58,12 +58,47 @@ export default function Page() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">Selmer買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Selmer買取おすすめ3社比較｜サックスの最高峰の相場</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Selmer（セルマー/セルマーパリ）のサックスを売りたい方へ。本記事では、Selmer製サックスの買取に強い3社を比較し、Series III・Reference・Super Action 80 IIなどモデル別の買取相場、ヴィンテージSelmerの価値、高く売るコツまで詳しく解説します。Selmerは1885年創業のフランスの管楽器メーカーで、サックスの世界で「最高峰」の地位を確立しています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月4日</p>
         </header>
 
         <div className="article-body">
+
+          <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+            <h2 className="font-bold text-lg mb-2">Selmer（セルマー）サックスの買取価格（公式掲示・島村楽器・2026年12月4日確認）</h2>
+            <p className="text-sm text-warm-gray leading-relaxed mb-3">島村楽器の「買取価格検索」に掲示されている Selmer（セルマー）サックスの上限の目安（Aランク）は、Series III アルト（GL 彫刻入り）が ¥188,000、Reference 54 アルトが ¥175,000、Super Action 80 II アルト（GL 彫刻入り）が ¥164,000、Supreme アルト（ゴールドラッカー）が ¥557,000、Series III テナー（GL 彫刻入り）が ¥221,000 です。Mark VI・Mark VII・Balanced Action などヴィンテージは同じ検索で掲示が見つかりませんでした（表に載せていません）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">種類</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番（島村楽器の表記）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Aランク</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Bランク</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Cランク</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SERIEⅢ GL W/E AS（彫刻入り）</td><td className="px-3 py-2">¥188,000</td><td className="px-3 py-2">¥159,000</td><td className="px-3 py-2">¥130,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SERIEⅢ V/O AS（彫刻無し）</td><td className="px-3 py-2">¥163,000</td><td className="px-3 py-2">¥137,000</td><td className="px-3 py-2">¥112,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SERIEⅢ Jubilee AS GL</td><td className="px-3 py-2">¥241,000</td><td className="px-3 py-2">¥203,000</td><td className="px-3 py-2">¥166,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">REFERENCE 54 AS</td><td className="px-3 py-2">¥175,000</td><td className="px-3 py-2">¥148,000</td><td className="px-3 py-2">¥121,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">REFERENCE W/E（彫刻入り）</td><td className="px-3 py-2">¥250,000</td><td className="px-3 py-2">¥212,000</td><td className="px-3 py-2">¥173,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SA80Ⅱ GL W/E AS（彫刻入り）</td><td className="px-3 py-2">¥164,000</td><td className="px-3 py-2">¥139,000</td><td className="px-3 py-2">¥113,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SA80Ⅱ V/O AS（彫刻無し）</td><td className="px-3 py-2">¥130,000</td><td className="px-3 py-2">¥110,000</td><td className="px-3 py-2">¥90,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SA80Ⅱ Jubilee AS GL</td><td className="px-3 py-2">¥343,000</td><td className="px-3 py-2">¥290,000</td><td className="px-3 py-2">¥237,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">SIGNATURE AS GL</td><td className="px-3 py-2">¥388,000</td><td className="px-3 py-2">¥328,000</td><td className="px-3 py-2">¥268,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">Supreme AS Gold Lacquer</td><td className="px-3 py-2">¥557,000</td><td className="px-3 py-2">¥472,000</td><td className="px-3 py-2">¥386,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">アルト</td><td className="px-3 py-2 font-medium">Axos AS GL</td><td className="px-3 py-2">¥142,000</td><td className="px-3 py-2">¥120,000</td><td className="px-3 py-2">¥98,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">SERIEⅢ GL W/E TS（彫刻入り）</td><td className="px-3 py-2">¥221,000</td><td className="px-3 py-2">¥187,000</td><td className="px-3 py-2">¥153,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">SERIEⅢ Jubilee TS GL</td><td className="px-3 py-2">¥408,000</td><td className="px-3 py-2">¥345,000</td><td className="px-3 py-2">¥282,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">REFERENCE 54 TS</td><td className="px-3 py-2">¥214,000</td><td className="px-3 py-2">¥181,000</td><td className="px-3 py-2">¥148,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">REFERENCE 36（テナーサックス）</td><td className="px-3 py-2">¥467,000</td><td className="px-3 py-2">¥395,000</td><td className="px-3 py-2">¥323,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">SA80Ⅱ GL W/E TS（彫刻入り）</td><td className="px-3 py-2">¥193,000</td><td className="px-3 py-2">¥163,000</td><td className="px-3 py-2">¥134,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">SIGNATURE TS GL</td><td className="px-3 py-2">¥484,000</td><td className="px-3 py-2">¥410,000</td><td className="px-3 py-2">¥335,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">テナー</td><td className="px-3 py-2 font-medium">Supreme TS GL</td><td className="px-3 py-2">¥707,000</td><td className="px-3 py-2">¥599,000</td><td className="px-3 py-2">¥490,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">ソプラノ</td><td className="px-3 py-2 font-medium">SERIEⅢ GL W/E SS（彫刻入り）</td><td className="px-3 py-2">¥202,000</td><td className="px-3 py-2">¥171,000</td><td className="px-3 py-2">¥140,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">ソプラノ</td><td className="px-3 py-2 font-medium">SA80Ⅱ GL W/E SS（彫刻入り）</td><td className="px-3 py-2">¥169,000</td><td className="px-3 py-2">¥143,000</td><td className="px-3 py-2">¥116,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 whitespace-nowrap">バリトン</td><td className="px-3 py-2 font-medium">SERIEⅢ Jubilee BS GL</td><td className="px-3 py-2">¥978,000</td><td className="px-3 py-2">¥827,000</td><td className="px-3 py-2">¥677,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 whitespace-nowrap">バリトン</td><td className="px-3 py-2 font-medium">SA80Ⅱ GL W/E BS（彫刻入り）</td><td className="px-3 py-2">¥365,000</td><td className="px-3 py-2">¥308,000</td><td className="px-3 py-2">¥253,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+            <p className="text-xs text-warm-gray leading-relaxed">出典：島村楽器「買取価格検索」（型番で検索：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=SERIE%E2%85%A2&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">SERIEⅢ</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=REFERENCE&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">REFERENCE</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=SA80&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">SA80</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=SUPREME&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">SUPREME</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=AXOS&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">AXOS</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Signature&amp;num=100&amp;pg=2" target="_blank" rel="nofollow noopener" className="underline">Signature</a>（2ページ目）。2026年12月4日確認）。同じ検索で Series III は64件・SA80 II は58件・Reference は14件・Supreme は19件・Axos は6件・Signature は12件（クラリネット2件を含む）の掲示があり、表は通常仕上げを中心に抜き出したものです（GP・PT・スターリングシルバー・限定モデルはさらに高い掲示があります）。Aランク＝新品同様で傷や汚れがなく機能などにも問題がない、Bランク＝多少の傷や汚れがあるが機能などに問題がない、Cランク＝使用感があり傷や汚れが目立つが機能などに問題がない（島村楽器の定義）。掲示は目安で買取価格を保証するものではなく、付属品欠品は別途減額、再販時に修理・調整が必要な場合はその費用が差し引かれます（同ページの注記）。</p>
+          </section>
 
           {/* 2026-08-26 型番クエリの受け皿。ハブに着地していた型番検索を、型番ページへ振り分ける */}
           <div className="bg-warm-bg border border-warm-border rounded-xl p-5 my-6">
@@ -85,24 +120,26 @@ export default function Page() {
           <h2 id="market-price">Selmerサックスの買取相場</h2>
           <h3>アルトサックスの買取相場</h3>
           <div className="table-wrapper mb-6"><table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden"><thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">モデル</th><th className="px-4 py-3 text-left font-medium">買取相場</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody className="divide-y divide-warm-border">
-            <tr className="bg-white"><td className="px-4 py-3">Series III</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜30万円</td><td className="px-4 py-3 text-warm-gray">現行フラッグシップ</td></tr>
-            <tr className="bg-cream/50"><td className="px-4 py-3">Reference 54</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜35万円</td><td className="px-4 py-3 text-warm-gray">ヴィンテージ復刻モデル</td></tr>
-            <tr className="bg-white"><td className="px-4 py-3">Super Action 80 Series II</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">名機。中古でも人気</td></tr>
-            <tr className="bg-cream/50"><td className="px-4 py-3">Mark VI（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜80万円</td><td className="px-4 py-3 text-warm-gray">1954-1974年。伝説的名機</td></tr>
-            <tr className="bg-white"><td className="px-4 py-3">Mark VII（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜35万円</td><td className="px-4 py-3 text-warm-gray">1975-1981年。再評価中</td></tr>
-            <tr className="bg-cream/50"><td className="px-4 py-3">Balanced Action（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">40万〜100万円超</td><td className="px-4 py-3 text-warm-gray">1936-1953年。超希少</td></tr>
+            <tr className="bg-white"><td className="px-4 py-3">Series III</td><td className="px-4 py-3 text-gold-dark font-bold">11.2万〜30.3万円</td><td className="px-4 py-3 text-warm-gray">島村楽器の掲示（V/O・GL W/E・Jubilee GL/SP の C〜Aランク）</td></tr>
+            <tr className="bg-cream/50"><td className="px-4 py-3">Reference 54</td><td className="px-4 py-3 text-gold-dark font-bold">12.1万〜25.0万円</td><td className="px-4 py-3 text-warm-gray">島村楽器の掲示（REFERENCE 54 AS・REFERENCE W/E の C〜Aランク）</td></tr>
+            <tr className="bg-white"><td className="px-4 py-3">Super Action 80 Series II</td><td className="px-4 py-3 text-gold-dark font-bold">9.0万〜34.3万円</td><td className="px-4 py-3 text-warm-gray">島村楽器の掲示（V/O・GL W/E・SP W/E・Jubilee GL の C〜Aランク）</td></tr>
+            <tr className="bg-cream/50"><td className="px-4 py-3">Mark VI（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし</td><td className="px-4 py-3 text-warm-gray">1954-1974年。個体ごとの査定（<a href="/articles/selmer-markvi-kaitori/" className="underline">マークVIのページ</a>に落札データ）</td></tr>
+            <tr className="bg-white"><td className="px-4 py-3">Mark VII（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし</td><td className="px-4 py-3 text-warm-gray">1975-1981年。個体ごとの査定</td></tr>
+            <tr className="bg-cream/50"><td className="px-4 py-3">Balanced Action（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし</td><td className="px-4 py-3 text-warm-gray">1936-1953年。個体ごとの査定</td></tr>
           </tbody></table></div>
+          <p className="text-xs text-warm-gray">金額は島村楽器「買取価格検索」の掲示（2026年12月4日確認）の C〜Aランクの範囲です。ヴィンテージは同じ検索で掲示が見つからなかったため金額を書いていません。</p>
 
           <h3>テナーサックスの買取相場</h3>
-          <p>テナーサックスはアルトサックスより買取相場がやや高い傾向にあります。Series IIIで18万〜35万円、Reference 54で25万〜40万円、Mark VIで40万〜100万円超が目安です。特にMark VIのテナーはジャズ奏者の間で絶大な人気があり、<strong>状態の良いものは100万円を超える</strong>こともあります。</p>
+          <p>テナーサックスはアルトサックスより掲示額が高めです。島村楽器の掲示（2026年12月4日確認・C〜Aランク）では、Series III テナーが GL 彫刻入りで15.3万〜22.1万円・Jubilee GL で28.2万〜40.8万円、Reference 54 TS が14.8万〜21.4万円、Reference 36 が32.3万〜46.7万円、Supreme TS GL が49.0万〜70.7万円です。Mark VI テナーは同じ検索で掲示が見つかりませんでした。</p>
 
           <h3>ソプラノ・バリトンサックスの買取相場</h3>
           <ul>
-            <li><strong>ソプラノサックス Series III</strong>: 12万〜25万円</li>
-            <li><strong>ソプラノサックス Mark VI</strong>: 25万〜60万円</li>
-            <li><strong>バリトンサックス Series III</strong>: 25万〜50万円</li>
-            <li><strong>バリトンサックス Mark VI</strong>: 50万〜120万円</li>
+            <li><strong>ソプラノサックス Series III</strong>: 12.5万〜23.9万円（Valeur・GL W/E・SP W/E・Satin W/E・V/G。Jubilee は GP を除き33.8万〜55.7万円）</li>
+            <li><strong>ソプラノサックス Super Action 80 II</strong>: 9.1万〜16.9万円（V/O・GL W/E）</li>
+            <li><strong>バリトンサックス Series III Jubilee GL</strong>: 67.7万〜97.8万円</li>
+            <li><strong>バリトンサックス Super Action 80 II GL W/E</strong>: 25.3万〜36.5万円</li>
           </ul>
+          <p className="text-xs text-warm-gray">いずれも島村楽器「買取価格検索」の掲示（2026年12月4日確認）の C〜Aランク。Mark VI のソプラノ・バリトンは掲示が見つからなかったため載せていません。</p>
 
           <CtaBox />
 
@@ -120,11 +157,11 @@ export default function Page() {
 
           <h2 id="faq">Selmer買取に関するよくある質問</h2>
           <div className="space-y-4 mt-6">
-            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerサックスの買取相場はいくらですか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">モデルによって大きく異なります。現行のSeries IIIアルトで15万〜30万円、ヴィンテージのMark VIアルトで30万〜80万円が目安です。テナーはアルトより高めです。</div></details>
+            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerサックスの買取相場はいくらですか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器の買取価格検索の掲示（2026年12月4日確認）では、Series III アルト（GL 彫刻入り）が13.0万〜18.8万円、Reference 54 アルトが12.1万〜17.5万円、Super Action 80 II アルト（GL 彫刻入り）が11.3万〜16.4万円です（C〜Aランク）。テナーは同じ仕様でアルトより高く、Mark VI などヴィンテージは掲示がなく個体ごとの査定です。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Mark VIの買取相場が高い理由は？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">Mark VI（1954-1974年製造）は「サックスの最高傑作」と評されるモデルで、特にジャズ奏者の間で絶大な人気があります。製造終了から50年以上経つ希少性と、独特の音色から高額で取引されています。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerサックスを高く売るコツは？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">複数業者に査定を依頼する、純正マウスピース・ケースを揃える、シリアルナンバーで年式を伝える、管楽器専門の業者に依頼する、の4つが重要です。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">タンポが劣化していても買い取ってもらえますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、タンポの劣化は査定で減額対象になりますが、Selmerクラスのサックスはタンポ交換前提で査定されるため、十分な買取価格がつきます。</div></details>
-            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerのクラリネットも買取できますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、Selmerのクラリネット（Recital、Privilege、Signatureなど）も買取可能です。買取相場は3万〜15万円程度です。</div></details>
+            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerのクラリネットも買取できますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、島村楽器の買取価格検索にSelmerのクラリネット（Recital、Privilege、Signature）の掲示があります。B♭クラリネットは3機種とも Cランク21.6万〜Aランク34.0万円です（2026年12月4日確認）。</div></details>
           </div>
 
           <h2>まとめ：Selmer製品は複数業者の比較で高額買取を実現</h2>
