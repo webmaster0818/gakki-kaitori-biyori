@@ -6,7 +6,7 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/selmer-kaitori/' },
   title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
-  description: "Selmer（セルマー）サックスの買取価格は島村楽器の掲示でSeries IIIアルトが最大18.8万円、Reference 54アルト17.5万円、Super Action 80 IIアルト16.4万円、テナーSeries III 22.1万円（12/4確認）。型番別の掲示表とおすすめ3社、高く売るコツを解説。",
+  description: "Selmer（セルマー）サックスの買取価格は島村楽器の掲示（Aランク）でSeries IIIアルトGL彫刻入り18.8万円、Reference 54アルト17.5万円、SA80 IIアルトGL彫刻入り16.4万円、Series IIIテナーGL彫刻入り22.1万円（12/4確認）。型番別の掲示表とおすすめ3社を解説。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
     description: "Selmerサックスの買取相場とおすすめ3社を比較します。高く売るコツまで解説します。",
