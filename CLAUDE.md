@@ -1103,3 +1103,13 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 対象は queue 空欄の「ピアノ 買取 宮崎」（月56）1行のみ → skip:県内2社未確認（島村除く）。ビルド・deploy なし
 - 宮崎県内の拠点：島村楽器 イオンモール宮崎店（/shop/miyazaki/used・数えない判断待ち）のみ公式で確認。「宮崎ピアノ」＝有限会社宮崎ピアノ運送（宮崎市糸原・引越し侍ピアノ買取の掲載ページ d-mpu_pianok のみ）＝公式サイトが見つからず数えない。ピアノの買取屋さんは出張エリアに宮崎なし。ハードオフは宮崎の出張○0
 - 残り空欄0＝pianocenter の作れる語0（queue.csv.bak-20261203）
+
+### 2026-12-04 12:00 成長ルーチン：selmer-kaitori の冒頭に島村楽器の掲示買取価格表・相場/FAQ を掲示に合わせ訂正（src 00c76db6・dd9bc5e5 / deploy 98b5b1b680・4d43dfc112）
+- GSC（11/21〜12/1）129表示・9.0位・クリック2（「セルマー 買取」48@7.9・「selmer 買取」40@12.2）。手本は sonor-kaitori（11/13）
+- 冒頭 #kakaku（h1 直下）：島村楽器「買取価格検索」12/4 の掲示から22型番（Series III・Reference 54/36・SA80 II・Signature・Supreme・Axos の通常仕上げ中心、A/B/C）。検索結果は SERIEⅢ 64・SA80 58・REFERENCE 14・SUPREME 19・AXOS 6・Signature 12（⚠️ Signature は 210件中 pg=2 にだけ出る＝**100件超の検索はページ送りして確認**）。⚠️ Series III は model=SERIEⅢ（全角ローマ数字）で検索。「SERIES」「SIII」では出ない。**Mark VI・Mark VII・Balanced Action は掲示なし**（MARK 124件 2ページ・MARKⅥ・MARK6 で Selmer 0）。Reference 54 テナーは「REFERENCE 54 TS」¥214,000 と「REFERENCE 54(テナーサックス)」¥467,000 の2表記がある（表は前者と REFERENCE 36 を採用）
+- 訂正（公式掲示に合わせた）：アルト表 Series III 15万〜30万→11.2万〜30.3万・Reference 54 20万〜35万→12.1万〜25.0万・SA80 II 10万〜25万→9.0万〜34.3万、ヴィンテージ3行は金額を外し「掲示なし（個体ごとの査定）」。テナー段落・ソプラノ/バリトン（Series III バリトン 25万〜50万→Jubilee GL 67.7万〜97.8万 等）・FAQ「相場はいくら」（表示＋JSON-LD）・FAQ クラリネット「3万〜15万」→ Recital/Privilege/Signature B♭ 21.6万〜34.0万
+- description（159字）を掲示額に。title/h1/headline/breadcrumb は「Selmer買取」→「Selmer（セルマー）買取」だけ（月次 refresh-freshness-gakki.py の `20YY年M月(?= 週次)` 置換は壊さない）。dateModified/更新日 12-04。sitemap は selmer のみ 12-04（生成器の仕様でトップ・/articles/ も 12-04）
+- felmat t.felmat 7002・fmcl 3242・fmimp 3672・fmimg 88（deploy 前＝out 後・ページ別も一致）・ソース 1140。可視テキストが変わったのは selmer-kaitori のみ。precheck（out／deploy）全項目OK。ビルドはロック取得 12:20〜12:21・12:23〜12:24。dry の deleting は旧 buildId のみ
+- 本番 12:23 反映（12/4確認 18・旧「15万〜30万」「30万〜80万」「3万〜15万」0）、description 修正版 12:24 反映・robots 200・sitemap lastmod 12-04
+- 点検 C3 /author/（trust-audit 12/4）：本番原文は「個人の執筆者や経歴ではなく…」「掲載していないもの 執筆者・監修者の個人名…」の否定文・Person 0＝誤検知（未変更）
+- 🔍 未変更：セルマー マークVI 頁（selmer-markvi-kaitori）の「数十万〜100万円超」等は出典なし・島村に掲示なし。SA80 II の旧称「Super Action 80（初代）」は Super Action80/SS ¥193,000 の掲示1件のみ（未掲載）。島村の支払い方法（振込のみ等）は今日は未確認＝書いていない
