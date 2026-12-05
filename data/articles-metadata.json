@@ -5166,5 +5166,45 @@
     "badge": "ピアノ",
     "description": "島村楽器の下取と買取の違い（査定5%UP・グランドは対象外・納品時の引き上げ）と、カワイ直営店の査定基準価格を公式情報で整理。",
     "category": "howto"
+  },
+  {
+    "slug": "piano911-kaitori",
+    "title": "ピアノ買取911の買取条件",
+    "shortTitle": "ピアノ買取911",
+    "badge": "業者を知る",
+    "description": "ヤマハ・カワイ専門のピアノ買取911の運営会社・対象地域・引取時の現金払いを公式情報で確認。他社との条件の違いも。",
+    "category": "howto"
+  },
+  {
+    "slug": "piano1-kaitori",
+    "title": "ピアノワンの買取",
+    "shortTitle": "ピアノワン",
+    "badge": "業者を知る",
+    "description": "株式会社ピアノ買取ピアノワンの会社概要とキャンセル条件。古いピアノの公開実績63件を集計（中央値55,000円）。",
+    "category": "howto"
+  },
+  {
+    "slug": "epco-piano-kaitori",
+    "title": "エプコ（EPCO）のピアノ買取",
+    "shortTitle": "エプコ",
+    "badge": "業者を知る",
+    "description": "埼玉県八潮市のEPCO株式会社の会社概要・対象エリア・査定後の減額なしと、公開実績16件（22,000〜165,000円）。",
+    "category": "howto"
+  },
+  {
+    "slug": "yamaha-piano-service-kaitori",
+    "title": "ヤマハピアノサービスの買取",
+    "shortTitle": "ヤマハピアノサービス",
+    "badge": "業者を知る",
+    "description": "ヤマハ製のみ・査定額100%保証（有効期限1か月）・引取後1週間〜10日で振込。ヤマハ公式の買取条件を整理。",
+    "category": "howto"
+  },
+  {
+    "slug": "piano-isu-kaitori",
+    "title": "ピアノの椅子は買取できる？",
+    "shortTitle": "ピアノ椅子の買取・処分",
+    "badge": "ピアノ",
+    "description": "買取業者2社の椅子の扱い（本体と一緒なら無料引取り）と、椅子だけを粗大ごみに出す手数料（3市 250〜400円）。",
+    "category": "howto"
   }
 ]

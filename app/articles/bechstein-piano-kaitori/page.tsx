@@ -263,7 +263,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="bechstein-piano-kaitori"
-          relatedSlugs={["grand-piano-kaitori", "piano-kaitori", "grand-gallery-kaitori", "piano-kaitori-tokyo", "diapason-piano-kaitori", "piano-uru-chuui", "piano-omosa"]}
+          relatedSlugs={["grand-piano-kaitori", "piano-kaitori", "grand-gallery-kaitori", "piano-kaitori-tokyo", "diapason-piano-kaitori", "piano-uru-chuui", "piano-omosa", "piano1-kaitori"]}
         />
       </article>
     </>
