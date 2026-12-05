@@ -4,14 +4,15 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-23 深夜02時の回）「ヤナギサワ WO2」。
 // 一次データ:
-//   島村楽器 買取価格検索 型番「WO2」（2026-11-23 取得・19行＝WO2 4行・WO20 15行）
-//   ヤフオクの落札済み検索「ヤナギサワ WO2」「YANAGISAWA WO2」「A-WO2」「T-WO2」（2026-11-23 取得・重複除去25件）
-//     → 新品1件・A-902 1件を除いた WO2 の中古本体（アルト17件・テナー5件・ソプラノ1件）
-//   楽器の買取屋さん ヤナギサワ サックスの買取事例（2026-11-23 に一覧から取得できた86件・型番の記載なし）
-// メーカーの公式（2026-11-23 取得）: ヤナギサワ 製品情報 A-WO2・S-WO2・T-WO2・A-WO20・A-WO1・A-WO10（標準価格・管体の材質・付属品）
+//   島村楽器 買取価格検索 型番「WO2」（2026-11-23 取得・19行＝WO2 4行・WO20 15行。2026-12-05 再取得＝19行・全額一致）
+//   ヤフオクの落札済み検索「ヤナギサワ WO2」「YANAGISAWA WO2」「A-WO2」「T-WO2」（2026-12-05 再取得・auctionId で重複除去25件）
+//     → A-902 1件を除いた WO2 の本体（アルト18件・テナー5件・ソプラノ1件。新品と明記した出品なし）
+//     （初回 2026-11-23：25件→新品1件・A-902 1件を除きアルト17件 中央値277,200・テナー5件・ソプラノ1件）
+//   楽器の買取屋さん ヤナギサワ サックスの買取事例（2026-11-23・2026-12-05 とも一覧から取得できた86件・型番の記載なし・集計値は同じ）
+// メーカーの公式（2026-11-23 取得・2026-12-05 再確認＝一致）: ヤナギサワ 製品情報 A-WO2・S-WO2・T-WO2・A-WO20・A-WO1・A-WO10（標準価格・管体の材質・付属品）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月23日";
+const ASOF = "2026年12月5日";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=&inst=&brand=&model=WO2&num=100&pg=1";
 const SHIMA_USED = "https://www.shimamura.co.jp/used/";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=wind-instruments&small-cat=saxophone&maker=yanagisawa";
@@ -22,7 +23,7 @@ const YANA_A_WO20 = "https://www.yanagisawasax.co.jp/saxophones/view/830";
 
 // WO2 の型番別：標準価格（税込）・島村楽器の掲示（A/B/C）・ヤフオク落札（当サイト集計）
 const MODELS: { model: string; retail: string; shima: string; ratio: string; yahoo: string }[] = [
-  { model: "A-WO2（アルト・ラッカー）", retail: "506,000円", shima: "A 166,000円／B 140,000円／C 115,000円", ratio: "約33%", yahoo: "17件・中央値277,200円（213,862〜316,800円）" },
+  { model: "A-WO2（アルト・ラッカー）", retail: "506,000円", shima: "A 166,000円／B 140,000円／C 115,000円", ratio: "約33%", yahoo: "18件・中央値279,100円（260,700〜335,000円）" },
   { model: "A-WO2SP（アルト・銀メッキ）", retail: "770,000円", shima: "A 131,000円／B 111,000円／C 91,000円", ratio: "約17%", yahoo: "—" },
   { model: "S-WO2（ソプラノ・ラッカー）", retail: "583,000円", shima: "A 175,000円／B 145,000円／C 116,000円", ratio: "約30%", yahoo: "1件・381,260円" },
   { model: "T-WO2（テナー・ラッカー）", retail: "605,000円", shima: "A 185,000円／B 154,000円／C 123,000円", ratio: "約31%", yahoo: "5件・中央値385,001円（346,000〜399,000円）" },
@@ -39,7 +40,7 @@ const LINE: { model: string; body: string; retail: string; shima: string }[] = [
 const FAQ = [
   {
     q: "ヤナギサワ A-WO2 はいくらで売れますか？",
-    a: `島村楽器の買取価格検索では、A-WO2（ラッカー）の掲示が A ランク166,000円・B ランク140,000円・C ランク115,000円でした（${ASOF}確認）。現行の標準価格506,000円の約33%です。ヤフオクの中古の落札17件の中央値は277,200円でした。`,
+    a: `島村楽器の買取価格検索では、A-WO2（ラッカー）の掲示が A ランク166,000円・B ランク140,000円・C ランク115,000円でした（${ASOF}確認）。現行の標準価格506,000円の約33%です。ヤフオクの中古の落札18件の中央値は279,100円でした。`,
   },
   {
     q: "銀メッキの A-WO2SP の方が高く売れますか？",
@@ -101,7 +102,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤナギサワ WO2の買取相場｜A-WO2・T-WO2 の掲示買取価格と落札価格",
         datePublished: "2026-11-23",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-05",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yanagisawa-wo2-kaitori/",
       },
@@ -144,7 +145,7 @@ export default function Page() {
             テナー T-WO2 は185,000円、ソプラノ S-WO2 は175,000円です。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            ヤフオクの中古の落札は A-WO2 が17件で中央値277,200円、T-WO2 が5件で中央値385,001円でした。
+            ヤフオクの中古の落札は A-WO2 が18件で中央値279,100円、T-WO2 が5件で中央値385,001円でした。
             新品では高い<strong>銀メッキの A-WO2SP は、掲示がラッカーより35,000円低い</strong>点に注意が必要です。
           </p>
         </div>
@@ -184,7 +185,7 @@ export default function Page() {
           <a href={YANA_S_WO2} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">S-WO2</a>・
           <a href={YANA_T_WO2} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">T-WO2</a>・
           <a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（型番「WO2」）</a>
-          （{ASOF}確認）。ヤフオクは落札済み検索「ヤナギサワ WO2」「YANAGISAWA WO2」「A-WO2」「T-WO2」（{ASOF}取得・重複を除いて25件）のうち、新品1件と A-902 1件を除いた中古の本体です。
+          （{ASOF}確認）。ヤフオクは落札済み検索「ヤナギサワ WO2」「YANAGISAWA WO2」「A-WO2」「T-WO2」（{ASOF}取得・重複を除いて25件）のうち、A-902 1件を除いた本体です（新品と明記した出品はありませんでした）。
           島村楽器の掲示は目安で、最終的な買取価格は現物確認のうえで決まります。
         </p>
 
