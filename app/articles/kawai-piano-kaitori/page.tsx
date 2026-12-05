@@ -238,7 +238,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="kawai-piano-kaitori"
-          relatedSlugs={["kawai-rx2-kaitori", "kawai-k300-kaitori", "kawai-kaitori", "piano-kaitori", "grand-piano-kaitori", "denshi-piano-kaitori", "roland-denshi-piano-kaitori", "yamaha-kaitori", "takaku-uru-kotsu", "gakki-kaitori-osusume"]}
+          relatedSlugs={["kawai-rx2-kaitori", "kawai-k300-kaitori", "kawai-kaitori", "piano-kaitori", "grand-piano-kaitori", "denshi-piano-kaitori", "roland-denshi-piano-kaitori", "yamaha-kaitori", "takaku-uru-kotsu", "gakki-kaitori-osusume", "diapason-piano-kaitori", "piano-shitadori"]}
         />
       </article>
     </>

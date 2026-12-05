@@ -5126,5 +5126,45 @@
     "badge": "ギターパーツ",
     "description": "ピックアップ単体の落札254件をブランド別に集計。年代もののギブソンとセットの価格。",
     "category": "instrument"
+  },
+  {
+    "slug": "piano-omosa",
+    "title": "ピアノの重さは何kg？",
+    "shortTitle": "ピアノの重さ",
+    "badge": "ピアノ",
+    "description": "ヤマハ・カワイの公式仕様でアップライト6機種（194〜253kg）・グランド7機種（282〜415kg）の重さを一覧に。運び出しの費用の目安も。",
+    "category": "howto"
+  },
+  {
+    "slug": "diapason-piano-kaitori",
+    "title": "ディアパソンのピアノは売れる？",
+    "shortTitle": "ディアパソンのピアノ買取",
+    "badge": "DIAPASON×ピアノ",
+    "description": "買取4社の公式サイトでディアパソンの扱いを比較。125・132型など古いモデルで業者の扱いが分かれる点と、公開されている買取価格。",
+    "category": "brand"
+  },
+  {
+    "slug": "bechstein-piano-kaitori",
+    "title": "ベヒシュタインのピアノ買取価格",
+    "shortTitle": "ベヒシュタインのピアノ買取",
+    "badge": "BECHSTEIN×ピアノ",
+    "description": "買取業者が公開する10件（グランド70万〜250万円・アップライト65万〜120万円）を機種・年式別に整理。輸入ピアノの訪問査定も。",
+    "category": "brand"
+  },
+  {
+    "slug": "guitar-sutekata",
+    "title": "ギターの捨て方",
+    "shortTitle": "ギターの捨て方",
+    "badge": "ギター",
+    "description": "5自治体の公式品目一覧でギターの粗大ごみ手数料（1本250〜400円）を比較。ケースの扱いと、捨てる前に売れるかを確かめる方法。",
+    "category": "howto"
+  },
+  {
+    "slug": "piano-shitadori",
+    "title": "ピアノの下取りとは？",
+    "shortTitle": "ピアノの下取り",
+    "badge": "ピアノ",
+    "description": "島村楽器の下取と買取の違い（査定5%UP・グランドは対象外・納品時の引き上げ）と、カワイ直営店の査定基準価格を公式情報で整理。",
+    "category": "howto"
   }
 ]
