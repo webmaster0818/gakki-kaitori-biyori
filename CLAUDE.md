@@ -1141,3 +1141,4 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - skip（queue に理由・朝に確認）：ピアノ 移動（TANAOROSHI 朝に確認4）・アトラス ピアノ（公式なし・業者公式は実績1行のみ）・楽譜 買取（買取店公式で条件を確認できず）
 - 導線: relatedSlugs 末尾に追加（piano-kaitori→4本、denshi-piano-hakobu・piano-shobun→重さ、kawai-piano-kaitori→ディアパソン・下取り、grand-piano-kaitori→ベヒシュタイン・ディアパソン、guitar-kaitori・gakki-shobun-houhou→捨て方、piano-uru-chuui→下取り）。gen-related-groups.py は新規5本の追加のみ
 - sitemap 537→542。precheck 全項目OK（out 658ページ／deploy も OK）・trust-audit check_page 5本 指摘0・heading-lint 新規分0。ビルドはロック取得後 約35秒（02:12）。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。Indexing は親がまとめて送る
+- 本番 03:01（push 02:13→反映 約48分・CF 混雑）5本 200・h1 一致・本番 sitemap 542・piano-kaitori から4本・guitar-kaitori から捨て方へ導線あり。queue 空欄 28→20（ザウター・シュベスター・グロトリアン〔島村の取扱ブランドに SAUTER・GROTRIAN〕・業者語・処分語が残り＝作れる語あり）
