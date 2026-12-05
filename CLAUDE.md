@@ -1130,3 +1130,14 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - ASOF 11/23→12/5・dateModified 12-05・sitemap は本頁のみ 12-05。build EXIT0（ロック 09:29）・precheck（out）全項目OK・felmat 出現 md5 作業前 deploy と一致・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt
 - 本番: push 09:33 → Cloudflare Pages が約40分 in_progress → 10:14 反映。「2026年12月5日」16・旧「11月23日」0・279,100 8・277,200 0・sitemap lastmod 12-05
 - 点検 trust-audit 12/5 C3 /author/: 本番原文は「個人の執筆者や経歴ではなく、当サイトが実際に行っている運営方針…」「掲載していないもの 執筆者・監修者の個人名…」＝体験主張ではない（判断待ちの /author/ C3・未変更）
+
+### 2026-12-06 深夜02時の回 kwexp（競合 sellpiano-highprc.net・22soundbox.kanngakki.jp の初回）：新規5本（src 22f77367 / deploy d466836b68）
+- queue（12/5 棚卸し・空欄28）を上から。TANAOROSHI-STATUS 12/5 節の注意どおり（ブランド語は公式に買取の記載があるものだけ・処分語は自治体公式・下取りは新品購入時の条件に絞る）。重複は own-pages・GSC 90日・app/ で確認（電子ピアノの重さは denshi-piano-hakobu＝本ページはアコースティックだけ）
+- `/articles/piano-omosa/`（800・howto）: ヤマハ b113 194・b121 237・YUS1/3/5 229/247/253・CXシリーズ C1X 290〜C7X 415kg、カワイ K-300 227・GL-10 282kg（各公式仕様表）＝13機種を重さ順に。ピアノプラザ配送料金表（階段2階・クレーン）と島村の「特殊作業代は買取額から差し引き」
+- `/articles/diapason-piano-kaitori/`（576・brand）: ピアノワン /brand/diapason/（2025/10/1 183E 15,000・D164F 300,000・125/126/132 有料引取 40,000〜）⇔ぴあの屋「特にこんなピアノを探しています」に 125型・132型・中型（製造番号1万台以降）＝**古いモデルで業者の扱いが逆**。島村・グランドギャラリーの取扱ブランドにも DIAPASON。カワイ ニュース 2019/3/1（ラインナップ一新）
+- `/articles/bechstein-piano-kaitori/`（384・brand）: ピアノワン 買取実績3＋参考表（2026年10月更新）7＝グランド5件 70万〜250万・アップライト5件 65万〜120万（件数少で中央値は出さない）。島村 取扱ブランドに BECHSTEIN と Hoffmann 別記・輸入ピアノは事前訪問査定（有料/無料）。ベヒシュタイン・ジャパン 1853 ベルリン・製品ライン。ピアノワンの Google 口コミ欄は転載しない
+- `/articles/guitar-sutekata/`（256・howto）: ギターの粗大ごみ手数料＝新宿区 400（ケース含む）・船橋市 370・京都市 400（告示19号 R8.4.1・楽器類）・相模原市 400・広島市 250。ドラムは京都 800・相模原 1,600
+- `/articles/piano-shitadori/`（208・howto）: 島村の下取/買取の定義・買い替え下取 査定5%UP（グランド対象外）・納品時に引き上げ・購入額を上回れば後日振込／カワイ FAQ「製造後の年数に応じた査定基準価格」（直営店）。店舗ブログの「10%UP」は期間限定の告知のため不使用
+- skip（queue に理由・朝に確認）：ピアノ 移動（TANAOROSHI 朝に確認4）・アトラス ピアノ（公式なし・業者公式は実績1行のみ）・楽譜 買取（買取店公式で条件を確認できず）
+- 導線: relatedSlugs 末尾に追加（piano-kaitori→4本、denshi-piano-hakobu・piano-shobun→重さ、kawai-piano-kaitori→ディアパソン・下取り、grand-piano-kaitori→ベヒシュタイン・ディアパソン、guitar-kaitori・gakki-shobun-houhou→捨て方、piano-uru-chuui→下取り）。gen-related-groups.py は新規5本の追加のみ
+- sitemap 537→542。precheck 全項目OK（out 658ページ／deploy も OK）・trust-audit check_page 5本 指摘0・heading-lint 新規分0。ビルドはロック取得後 約35秒（02:12）。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。Indexing は親がまとめて送る
