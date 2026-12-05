@@ -1142,3 +1142,14 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 導線: relatedSlugs 末尾に追加（piano-kaitori→4本、denshi-piano-hakobu・piano-shobun→重さ、kawai-piano-kaitori→ディアパソン・下取り、grand-piano-kaitori→ベヒシュタイン・ディアパソン、guitar-kaitori・gakki-shobun-houhou→捨て方、piano-uru-chuui→下取り）。gen-related-groups.py は新規5本の追加のみ
 - sitemap 537→542。precheck 全項目OK（out 658ページ／deploy も OK）・trust-audit check_page 5本 指摘0・heading-lint 新規分0。ビルドはロック取得後 約35秒（02:12）。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。Indexing は親がまとめて送る
 - 本番 03:01（push 02:13→反映 約48分・CF 混雑）5本 200・h1 一致・本番 sitemap 542・piano-kaitori から4本・guitar-kaitori から捨て方へ導線あり。queue 空欄 28→20（ザウター・シュベスター・グロトリアン〔島村の取扱ブランドに SAUTER・GROTRIAN〕・業者語・処分語が残り＝作れる語あり）
+
+### 2026-12-06 深夜04時の回 kwexp（競合 sellpiano-highprc.net・2回目）：新規5本（src cace3870 / deploy 6bcaab4544）
+- queue 空欄20を上から。ブランド語（ザウター・シュベスター・シュバイツァスタイン・グロトリアン・エテルナ）は、島村（取扱ブランドに SAUTER・GROTRIAN）・グランドギャラリー（ブランド一覧に名前）とも**中古買取価格の掲載なし**＝相場の差を書けず skip（ブリュートナーと同じ）。piano1.jp /brand/ に5ブランドとも無し（404）。伸和ピアノ＝公式サイト見つからず skip（朝に確認）。楽器買取アローズ＝kaitori-arrows.jp はゲーム・カメラ等で楽器なし skip（朝に確認）
+- `/articles/piano911-kaitori/`（72・業者語）: 会社案内（センチュリー・オー・カンパニー・千葉県公安委員会 第441210001041号）・ヤマハ/カワイのアコースティックのみ・北海道/沖縄/離島除く・引取時現金・3〜4日。実績一覧1頁目12件は横浜/栃木/群馬/埼玉 各3（金額なし＝目安は出さない）
+- `/articles/piano1-kaitori/`（56・業者語）: 会社概要（法人番号 2120001245423・2022年4月創業・大阪府公安委員会 第62227R046045号・営業所7・持ち込み不可）・流れ（減額時無料キャンセル・搬出費 5,000〜30,000円）・キャンセル（2日前16時まで無料）。**/item/old/ の実績63件を集計＝中央値55,000円／1979年以前31件 30,000円／1980年以降32件 77,500円**（UX3 5件 13〜20.5万・U1H 5件 2,000〜10,000円）
+- `/articles/epco-piano-kaitori/`（40・業者語）: 会社概要（2018/3/6 設立・古物商 第431310037151号・産廃収集運搬 埼玉/東京/千葉・拠点）・減額なし・その場で現金・実績16件 22,000〜165,000円（15件は2023年）。⚠️ 対象エリアは本文「北海道・四国4県・沖縄を除く」⇔地図に四国＝本文に合わせ、申込み時に確認と注記。「他社買取相場」はエプコの記載のため不掲載
+- `/articles/piano-isu-kaitori/`（32・howto）: ピアノワン（椅子は買取価格が付かないことが多い・本体と一緒なら無料）／三木楽器（無償引取り・上乗せなし）＋粗大ごみ 新宿区 400・船橋市 370（1人用2脚まで）・広島市 250
+- `/articles/yamaha-piano-service-kaitori/`（24・業者語）: ヤマハ製のみ・電子ピアノ不可・査定額100%保証（有効期限1か月）・運搬費込み総額・買受契約書・引取後1週間〜10日で振込・北海道/沖縄/離島は運送費割高・下見有料。買取可能一覧 U シリーズは U1（製番6万〜）から＝ピアノワンの U1H 実績（2,000〜10,000円）と並べた
+- 導線: piano-kaitori→5本、piano-shobun→椅子・エプコ、yamaha-piano-seizou-bangou→YPS・911、piano-plaza-kaitori→ピアノワン・911、bechstein→ピアノワン。gen-related-groups.py は新規5本の追加のみ。sitemap 542→547
+- build EXIT0（ロック 04:09・約35秒）・precheck（out 663ページ）全項目OK・trust-audit check_page 5本 指摘0・heading-lint 新規分0。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。push 04:10。Indexing は親がまとめて送る
+- queue 空欄 20→8（ピアノ 椅子 は作成済み。残り＝富士蔵・ピアノ 2階 搬出〔piano-omosa と意図が近い〕・ギターアンプ 処分・PA機材 買取・ドラムセット 処分・楽器 無料回収・シールド 捨て方・楽器 LINE査定）
