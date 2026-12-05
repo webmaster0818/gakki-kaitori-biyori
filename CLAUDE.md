@@ -1153,3 +1153,4 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 導線: piano-kaitori→5本、piano-shobun→椅子・エプコ、yamaha-piano-seizou-bangou→YPS・911、piano-plaza-kaitori→ピアノワン・911、bechstein→ピアノワン。gen-related-groups.py は新規5本の追加のみ。sitemap 542→547
 - build EXIT0（ロック 04:09・約35秒）・precheck（out 663ページ）全項目OK・trust-audit check_page 5本 指摘0・heading-lint 新規分0。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。push 04:10。Indexing は親がまとめて送る
 - queue 空欄 20→8（ピアノ 椅子 は作成済み。残り＝富士蔵・ピアノ 2階 搬出〔piano-omosa と意図が近い〕・ギターアンプ 処分・PA機材 買取・ドラムセット 処分・楽器 無料回収・シールド 捨て方・楽器 LINE査定）
+- 本番 04:11（push 04:10→反映 約1分）5本 200・h1 一致・本番 sitemap 547・piano-kaitori から5本へ導線あり。queue done 5・log 5行（深夜04時の回）
