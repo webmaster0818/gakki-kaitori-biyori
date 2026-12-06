@@ -248,7 +248,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="guitar-sutekata"
-          relatedSlugs={["guitar-kaitori", "acoustic-guitar-kaitori", "gakki-shobun-houhou", "guitar-amp-kaitori", "classic-guitar-kaitori", "hikkoshi-gakki-shobun"]}
+          relatedSlugs={["guitar-kaitori", "acoustic-guitar-kaitori", "gakki-shobun-houhou", "guitar-amp-kaitori", "classic-guitar-kaitori", "hikkoshi-gakki-shobun", "guitar-amp-shobun", "shield-cable-sutekata"]}
         />
       </article>
     </>

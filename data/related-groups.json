@@ -97,6 +97,7 @@
     "chuko-gakkido-kaitori",
     "gakki-case-kaitori",
     "gakki-kaitori-jiki",
+    "gakki-line-satei",
     "gakki-no-kaitoriyasan",
     "gakki-shucchou-kaitori",
     "gakki-sokujitsu-kaitori",
@@ -224,7 +225,8 @@
     "dw-collectors-kaitori",
     "ludwig-supraphonic-kaitori",
     "pearl-masters-kaitori",
-    "tama-starclassic-kaitori"
+    "tama-starclassic-kaitori",
+    "drum-set-shobun"
    ]
   },
   "inst:effector-kaitori": {
@@ -237,7 +239,8 @@
     "ehx-bigmuff-kaitori",
     "ibanez-ts808-kaitori",
     "ibanez-ts9-kaitori",
-    "klon-centaur-kaitori"
+    "klon-centaur-kaitori",
+    "shield-cable-sutekata"
    ]
   },
   "inst:flute-kaitori": {
@@ -274,7 +277,8 @@
     "marshall-jcm800-kaitori",
     "mesaboogie-markv-kaitori",
     "roland-jc120-kaitori",
-    "vox-ac30-kaitori"
+    "vox-ac30-kaitori",
+    "guitar-amp-shobun"
    ]
   },
   "inst:guitar-kaitori": {
@@ -844,6 +848,7 @@
   "chuko-gakkido-kaitori": "中古楽器堂の買取",
   "gakki-case-kaitori": "楽器ケースの買取",
   "gakki-kaitori-jiki": "売る時期の見極めガイド",
+  "gakki-line-satei": "楽器のLINE査定",
   "gakki-no-kaitoriyasan": "楽器の買取屋さんとは",
   "gakki-shucchou-kaitori": "出張買取ガイド",
   "gakki-sokujitsu-kaitori": "即日買取ガイド",
@@ -922,6 +927,7 @@
   "ludwig-supraphonic-kaitori": "ラディック スープラフォニック買取相場",
   "pearl-masters-kaitori": "パール マスターズ買取",
   "tama-starclassic-kaitori": "TAMA スタークラシック買取ガイド",
+  "drum-set-shobun": "ドラムセットの処分",
   "effector-kaitori": "エフェクター買取相場ガイド",
   "boss-kaitori": "BOSS買取相場ガイド",
   "boss-bd2-kaitori": "BOSS BD-2 Blues Driver買取相場",
@@ -930,6 +936,7 @@
   "ibanez-ts808-kaitori": "アイバニーズ TS808買取ガイド",
   "ibanez-ts9-kaitori": "Ibanez TS9買取",
   "klon-centaur-kaitori": "クロン ケンタウルス買取ガイド",
+  "shield-cable-sutekata": "シールドの捨て方",
   "flute-kaitori": "フルート買取相場ガイド",
   "piccolo-kaitori": "ピッコロの買取",
   "recorder-kaitori": "リコーダー買取ガイド",
@@ -952,6 +959,7 @@
   "mesaboogie-markv-kaitori": "メサブギー マークV買取相場",
   "roland-jc120-kaitori": "ローランド JC-120買取ガイド",
   "vox-ac30-kaitori": "VOX AC30買取ガイド",
+  "guitar-amp-shobun": "ギターアンプの処分",
   "guitar-kaitori": "ギター買取おすすめ3社比較",
   "banjo-kaitori": "バンジョー買取ガイド",
   "classic-guitar-kaitori": "クラシックギター買取ガイド",

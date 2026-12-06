@@ -5206,5 +5206,37 @@
     "badge": "ピアノ",
     "description": "買取業者2社の椅子の扱い（本体と一緒なら無料引取り）と、椅子だけを粗大ごみに出す手数料（3市 250〜400円）。",
     "category": "howto"
+  },
+  {
+    "slug": "guitar-amp-shobun",
+    "title": "ギターアンプの処分方法",
+    "shortTitle": "ギターアンプの処分",
+    "badge": "処分ガイド",
+    "description": "6自治体の公式品目一覧でアンプ・スピーカーの粗大ごみ手数料（250〜400円）を比較。スピーカー内蔵のコンボアンプの扱いと、売れるかの確かめ方。",
+    "category": "howto"
+  },
+  {
+    "slug": "drum-set-shobun",
+    "title": "ドラムセットの処分方法",
+    "shortTitle": "ドラムセットの処分",
+    "badge": "処分ガイド",
+    "description": "3自治体の公式一覧でドラムセットの粗大ごみ手数料（一式800〜1,600円）を比較。単体で出す場合の区分と、買取業者ごとの受付方法の違い。",
+    "category": "howto"
+  },
+  {
+    "slug": "shield-cable-sutekata",
+    "title": "シールド（ギターケーブル）の捨て方",
+    "shortTitle": "シールドの捨て方",
+    "badge": "処分ガイド",
+    "description": "4自治体の分別表で、同じコードが燃やすごみ・不燃ごみ・小型家電回収に分かれることを比較。楽器店でケーブルが買取対象外になる点も。",
+    "category": "howto"
+  },
+  {
+    "slug": "gakki-line-satei",
+    "title": "楽器のLINE査定を3社で比較",
+    "shortTitle": "楽器のLINE査定",
+    "badge": "買取の流れ",
+    "description": "島村楽器・イシバシ楽器・楽器の買取屋さんのLINE査定を公式ページで比較。返答の目安、出る金額の意味、査定後の申し込み方法と送る写真。",
+    "category": "howto"
   }
 ]

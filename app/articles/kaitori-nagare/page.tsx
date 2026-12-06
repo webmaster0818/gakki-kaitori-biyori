@@ -115,7 +115,7 @@ export default function Page() {
 
           <RelatedArticles
             currentSlug="kaitori-nagare"
-            relatedSlugs={["piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "denshi-piano-kaitori", "kaitori-houhou-hikaku", "hitsuyou-shorui", "mibunsho-hitsuyou", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "takaku-uru-kotsu"]}
+            relatedSlugs={["piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "denshi-piano-kaitori", "kaitori-houhou-hikaku", "hitsuyou-shorui", "mibunsho-hitsuyou", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "takaku-uru-kotsu", "gakki-line-satei"]}
           />
         </div>
       </article>

@@ -148,7 +148,7 @@ export default function GakkiTakuhaiKaitoriPage() {
           </div>
         </div>
 
-        <RelatedArticles currentSlug="gakki-takuhai-kaitori" relatedSlugs={["kaitori-houhou-hikaku", "gakki-sokujitsu-kaitori", "gakki-shucchou-kaitori", "kaitori-nagare", "souba-ichiran"]} />
+        <RelatedArticles currentSlug="gakki-takuhai-kaitori" relatedSlugs={["kaitori-houhou-hikaku", "gakki-sokujitsu-kaitori", "gakki-shucchou-kaitori", "kaitori-nagare", "souba-ichiran", "gakki-line-satei"]} />
       </article>
     </>
   );
