@@ -273,7 +273,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="piano-uru-chuui"
-          relatedSlugs={["piano-kaitori", "piano-shobun", "yamaha-piano-seizou-bangou", "gakki-kaitori-sagi", "piano-no-kaitoriyasan", "grand-piano-kaitori", "piano-shitadori"]}
+          relatedSlugs={["piano-kaitori", "piano-shobun", "yamaha-piano-seizou-bangou", "gakki-kaitori-sagi", "piano-no-kaitoriyasan", "grand-piano-kaitori", "piano-shitadori", "kaitori-zamurai-piano"]}
         />
       </article>
     </>

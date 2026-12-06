@@ -346,7 +346,7 @@ export default function GuitarKaitoriPage() {
 
           <p>ピックアップやペグ、ブリッジなどを交換している場合、<strong>可能であれば純正パーツに戻してから査定に出す</strong>のがベストです。改造ギターは「個人の好み」が反映されているため、中古市場では敬遠されがちです。</p>
 
-          <p>ただし、純正パーツを処分してしまった場合は、改造パーツのままでも問題ありません。その場合は、使用している改造パーツのブランド名や型番を伝えると、査定額に反映してもらえることがあります（高品質なパーツの場合）。</p>
+          <p>ただし、純正パーツを処分してしまった場合は、改造パーツのままでも問題ありません。その場合は、使用している改造パーツのブランド名や型番を伝えると、査定額に反映してもらえることがあります（高品質なパーツの場合）。店ごとの改造品の扱いの違いは<Link href="/articles/kaizou-guitar-kaitori/">改造ギターの買取</Link>にまとめています。</p>
 
           <CtaBox />
 
@@ -514,7 +514,7 @@ export default function GuitarKaitoriPage() {
         {/* Related Articles */}
         <RelatedArticles
           currentSlug="guitar-kaitori"
-          relatedSlugs={["ikebe-gakki-kaitori", "yamano-gakki-kaitori", "bass-kaitori", "guitar-amp-kaitori", "effector-kaitori", "yamaha-kaitori", "fender-kaitori", "gibson-kaitori", "martin-kaitori", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "osaka-gakki-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "guitar-sutekata"]}
+          relatedSlugs={["ikebe-gakki-kaitori", "yamano-gakki-kaitori", "bass-kaitori", "guitar-amp-kaitori", "effector-kaitori", "yamaha-kaitori", "fender-kaitori", "gibson-kaitori", "martin-kaitori", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "osaka-gakki-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "guitar-sutekata", "kaizou-guitar-kaitori"]}
         />
       </article>
     </>

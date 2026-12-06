@@ -443,7 +443,7 @@ export default function HikakakuGakkiKuchikomiPage() {
           <p className="text-xs text-warm-gray">※ いずれも2026年10月8日に公式サイトの生ページを確認して記載しています（クチコミ一覧の全件・申込フォーム・運営者情報・適時開示は2026年11月27日に再確認。クチコミの総合評価と件数の内訳・カテゴリの掲載数と買取実績・よくあるご質問・利用規約・プライバシーポリシー・業者ごとのクチコミページ・法令・消費者庁の解説・加盟業者の案内は{UPDATED_JA}に確認）。サービス内容・件数は変更されることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。</p>
         </section>
 
-        <RelatedArticles currentSlug="hikakaku-gakki-kaitori-kuchikomi" relatedSlugs={["gakki-kaitori-osusume", "uriel-gakki-kaitori-kuchikomi", "kaitori-houhou-hikaku", "takaku-uru-kotsu", "mercari-vs-gyosha", "gakki-kaitori-sagi", "ihin-gakki-kaitori"]} />
+        <RelatedArticles currentSlug="hikakaku-gakki-kaitori-kuchikomi" relatedSlugs={["gakki-kaitori-osusume", "uriel-gakki-kaitori-kuchikomi", "kaitori-houhou-hikaku", "takaku-uru-kotsu", "mercari-vs-gyosha", "gakki-kaitori-sagi", "ihin-gakki-kaitori", "zubat-piano-kaitori", "hikkoshi-zamurai-piano-kaitori"]} />
       </article>
     </>
   );

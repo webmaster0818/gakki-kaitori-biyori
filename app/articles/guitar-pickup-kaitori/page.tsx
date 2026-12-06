@@ -249,7 +249,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="guitar-pickup-kaitori"
-          relatedSlugs={["guitar-kaitori", "gakki-fuzokuhin-kaitori", "effector-kaitori", "gibson-kaitori", "fender-kaitori", "bass-kaitori", "takaku-uru-kotsu"]}
+          relatedSlugs={["guitar-kaitori", "gakki-fuzokuhin-kaitori", "effector-kaitori", "gibson-kaitori", "fender-kaitori", "bass-kaitori", "takaku-uru-kotsu", "kaizou-guitar-kaitori"]}
         />
       </article>
     </>

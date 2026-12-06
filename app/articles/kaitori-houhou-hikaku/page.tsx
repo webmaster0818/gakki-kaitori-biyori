@@ -389,7 +389,7 @@ export default function KaitoriHouhouHikakuPage() {
 
         <RelatedArticles
           currentSlug="kaitori-houhou-hikaku"
-          relatedSlugs={["hikakaku-gakki-kaitori-kuchikomi", "piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "denshi-piano-kaitori", "kaitori-houshiki-tetteihikaku", "kaitori-nagare", "senmonten-vs-recycle", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "takaku-uru-kotsu"]}
+          relatedSlugs={["hikakaku-gakki-kaitori-kuchikomi", "piano-kaitori", "guitar-kaitori", "drum-kaitori", "saxophone-kaitori", "violin-kaitori", "denshi-piano-kaitori", "kaitori-houshiki-tetteihikaku", "kaitori-nagare", "senmonten-vs-recycle", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "takaku-uru-kotsu", "zubat-piano-kaitori", "hikkoshi-zamurai-piano-kaitori"]}
         />
       </article>
     </>

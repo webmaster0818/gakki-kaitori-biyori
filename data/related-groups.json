@@ -327,6 +327,7 @@
     "gakki-kaitori-osusume",
     "gakki-no-kaitoriyasan-hyoban",
     "guitar-sutekata",
+    "kaizou-guitar-kaitori",
     "yamano-gakki-kaitori"
    ]
   },
@@ -384,10 +385,12 @@
     "gakki-shobun-houhou",
     "grand-gallery-kaitori",
     "hikkoshi-gakki-shobun",
+    "hikkoshi-zamurai-piano-kaitori",
     "hitsuyou-shorui",
     "kaitori-houhou-hikaku",
     "kaitori-houshiki-tetteihikaku",
     "kaitori-nagare",
+    "kaitori-zamurai-piano",
     "kodomo-piano-yameta",
     "kougaku-satei-ranking",
     "matome-uri-kaitori",
@@ -413,7 +416,8 @@
     "takaku-uru-kotsu",
     "takemoto-piano",
     "yamaha-piano-seizou-bangou",
-    "yamaha-piano-service-kaitori"
+    "yamaha-piano-service-kaitori",
+    "zubat-piano-kaitori"
    ]
   },
   "inst:saxophone-kaitori": {
@@ -1003,6 +1007,7 @@
   "gakki-kaitori-osusume": "楽器買取おすすめ業者比較",
   "gakki-no-kaitoriyasan-hyoban": "楽器の買取屋さんの評判",
   "guitar-sutekata": "ギターの捨て方",
+  "kaizou-guitar-kaitori": "改造ギターの買取",
   "yamano-gakki-kaitori": "山野楽器の買取",
   "ihin-gakki-kaitori": "遺品の楽器買取ガイド",
   "hikakaku-gakki-kaitori-kuchikomi": "ヒカカク 口コミ・評判",
@@ -1040,10 +1045,12 @@
   "gakki-shobun-houhou": "楽器の処分方法まとめ",
   "grand-gallery-kaitori": "グランドギャラリー",
   "hikkoshi-gakki-shobun": "引っ越し時の楽器処分",
+  "hikkoshi-zamurai-piano-kaitori": "引越し侍 ピアノ買取",
   "hitsuyou-shorui": "買取に必要な書類まとめ",
   "kaitori-houhou-hikaku": "出張・宅配・店頭 買取方法比較",
   "kaitori-houshiki-tetteihikaku": "買取方式 比較ガイド",
   "kaitori-nagare": "楽器買取の流れガイド",
+  "kaitori-zamurai-piano": "買取侍",
   "kodomo-piano-yameta": "子供がピアノをやめた時",
   "kougaku-satei-ranking": "高額査定ランキング",
   "matome-uri-kaitori": "楽器まとめ売り買取ガイド",
@@ -1070,6 +1077,7 @@
   "takemoto-piano": "タケモトピアノ",
   "yamaha-piano-seizou-bangou": "ヤマハピアノの製造番号",
   "yamaha-piano-service-kaitori": "ヤマハピアノサービス",
+  "zubat-piano-kaitori": "ズバット ピアノ買取",
   "saxophone-kaitori": "サックス買取おすすめ3社比較",
   "harmonica-kaitori": "ハーモニカ買取ガイド",
   "conn-kaitori": "コーン買取ガイド",

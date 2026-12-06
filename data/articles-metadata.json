@@ -5238,5 +5238,37 @@
     "badge": "買取の流れ",
     "description": "島村楽器・イシバシ楽器・楽器の買取屋さんのLINE査定を公式ページで比較。返答の目安、出る金額の意味、査定後の申し込み方法と送る写真。",
     "category": "howto"
+  },
+  {
+    "slug": "kaitori-zamurai-piano",
+    "title": "買取侍のピアノ買取",
+    "shortTitle": "買取侍",
+    "badge": "業者を知る",
+    "description": "株式会社Precious（東京都渋谷区）の運営情報・古物商許可・買取可能地域9都府県を確認。一括査定サイトに載る口コミ16件の契約理由を集計。",
+    "category": "howto"
+  },
+  {
+    "slug": "hikkoshi-zamurai-piano-kaitori",
+    "title": "引越し侍のピアノ買取一括査定",
+    "shortTitle": "引越し侍 ピアノ買取",
+    "badge": "サービス評判",
+    "description": "一括査定の仕組みと運営を公式ページで確認。公式相場表のヤマハ21機種で最高値と最安値の差を計算（中央値1.8倍）。",
+    "category": "howto"
+  },
+  {
+    "slug": "zubat-piano-kaitori",
+    "title": "ズバット ピアノ買取比較の使い方",
+    "shortTitle": "ズバット ピアノ買取",
+    "badge": "サービス評判",
+    "description": "最大5社の一括査定の流れ、参加会社、電子ピアノの扱い、電話連絡の止め方を公式Q&Aで確認。引越し侍・ヒカカク！と比較。",
+    "category": "howto"
+  },
+  {
+    "slug": "kaizou-guitar-kaitori",
+    "title": "改造ギターの買取",
+    "shortTitle": "改造ギターの買取",
+    "badge": "ギターパーツ",
+    "description": "改造品の扱いを2店の公式FAQ・買取規約で比較。純正パーツを戻すか同梱するか、外したピックアップの落札相場、査定で伝える内容。",
+    "category": "howto"
   }
 ]
