@@ -1161,3 +1161,13 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 公式を取り直し（12/6 curl）＝食い違い0：イシバシ /kaitori/（ギター・ベース用ピックアップ）・楽器の買取屋さん ピックアップ頁（「ギター用のピックアップは買取できます」・メーカー別事例なし・小物とまとめて）・島村 型番「ピックアップ」＝ウクレレ1件のみ
 - ASOF 11/25→12/6・dateModified 12-06・title/h1/description/metadata「254件」→296件・sitemap 本頁のみ 12-06。build EXIT0（ロック 09:32）・precheck（out 663）全項目OK・felmat 7082=7082・表示テキストが変わったのは本頁＋metadata 説明が出る3頁（articles・effector・gakki-fuzokuhin）のみ
 - 点検 12/6 C3 /author/: 「当サイトが実際に行っている運営方針」「掲載していないもの 執筆者・監修者の個人名…」＝体験主張・人物の記載ではない（誤検知・未変更）
+
+### 2026-12-06 20時の回 kwexp（競合 sellpiano-highprc.net・22soundbox.kanngakki.jp・3回目＋自サイト GSC 由来の初回）：新規4本（src 4df712d8 / deploy e3e50345d8）
+- gsc-queue 6語はすべて skip（作成0）：ピアノ買取 詐欺・ピアノ買取 トラブル＝gakki-kaitori-sagi の「ピアノの買取で起きやすいトラブル」節で答えている／楽器 買取 東京都＝tokyo-gakki-kaitori／楽器 買取 神奈川県＝yokohama-gakki-kaitori（queue の「楽器買取 神奈川」も同ページと重複扱い済み）／カワイ楽器 買取＝kawai-kaitori（表記ゆれ）／60年前のピアノ 買取相場＝「40年前のピアノ」と同系統で要確認。いずれも成長ルーチンの title 即答へ
+- queue 空欄8：富士蔵（店名語・要確認）・ピアノ 2階 搬出（朝に確認中）・PA機材 買取（GSC「pa機器 買取」が studio-kizai-kaitori＝重複）・楽器 無料回収（gakki-shobun-houhou の無料回収/廃品回収車の注意と比較表で答えている＝重複）は skip
+- `/articles/guitar-amp-shobun/`（16・howto）: アンプの粗大ごみ品目と手数料を6市区の公式で比較＝新宿 オーディオ機器（10kg以下・スピーカー除く）400／中央区 400／船橋 映像・音響機器 370／相模原 400（スピーカー 60cm未満400・以上800）／京都 音響機器 400（告示19号）／広島 アンプ 250。コンボアンプ（スピーカー内蔵）をどの品目にするか明記した自治体なし＝受付で確認と書いた。堺市 小型家電早見表 アンプ△（投入口 縦8×横30）・コード類○
+- `/articles/drum-set-shobun/`（16・howto）: ドラムセット一式＝京都 800（練習用）・中央区 1,300・相模原 1,600。中央区は「ドラム（単体）」200円も別にある。売る側：島村はアコースティックドラムセットを一部店舗の店頭のみ（出張・宅配不可）／イシバシはスネア・シンバル・ペダル等を個別に買取対象／楽器の買取屋さんは出張・搬出費無料
+- `/articles/shield-cable-sutekata/`（16・howto）: 電気コードの区分が4市区で3通り＝横浜 燃やすごみ（★小型家電対応）・広島 不燃ごみ（小型家電対象）・中央区 拠点回収（持ち込めなければ燃やさない）・堺 小型家電回収○。島村は「ケーブル、スタンド類等の周辺アクセサリー類」を買取取り扱いなしと明記
+- `/articles/gakki-line-satei/`（16・howto）: 3社の LINE査定ページを比較＝島村（上限額・2営業日以内・高額/希少は現物確認・ピアノ/エレクトーン可・防音室不可）／イシバシ LINE鑑定（11〜17時は当日中・他は24時間以内・画像だけ可・鑑定NO.）／楽器の買取屋さん（大まかな見積もり・目安時間の記載なし）
+- 導線: guitar-amp-kaitori→アンプ処分、drum-kaitori→ドラム処分、gakki-shobun-houhou→3本、guitar-sutekata→アンプ・シールド、effector-kaitori→シールド、kaitori-nagare・satei-yomikata・gakki-takuhai-kaitori→LINE査定。gen-related-groups.py は新規4本の追加のみ。sitemap 547→551
+- build EXIT0（ロック 20:12・約35秒）・precheck（out 667ページ／deploy）全項目OK・trust-audit check_page 4本 指摘0・heading-lint 新規分0。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。本番 20:14（push 20:13→反映 約1分）4本 200・h1 一致・本番 sitemap 551・guitar-amp-kaitori から導線あり。queue 空欄 8→0・gsc-queue 空欄 6→0（作れる語0）。Indexing は親がまとめて送る
