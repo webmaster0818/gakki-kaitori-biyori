@@ -1171,3 +1171,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - `/articles/gakki-line-satei/`（16・howto）: 3社の LINE査定ページを比較＝島村（上限額・2営業日以内・高額/希少は現物確認・ピアノ/エレクトーン可・防音室不可）／イシバシ LINE鑑定（11〜17時は当日中・他は24時間以内・画像だけ可・鑑定NO.）／楽器の買取屋さん（大まかな見積もり・目安時間の記載なし）
 - 導線: guitar-amp-kaitori→アンプ処分、drum-kaitori→ドラム処分、gakki-shobun-houhou→3本、guitar-sutekata→アンプ・シールド、effector-kaitori→シールド、kaitori-nagare・satei-yomikata・gakki-takuhai-kaitori→LINE査定。gen-related-groups.py は新規4本の追加のみ。sitemap 547→551
 - build EXIT0（ロック 20:12・約35秒）・precheck（out 667ページ／deploy）全項目OK・trust-audit check_page 4本 指摘0・heading-lint 新規分0。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。本番 20:14（push 20:13→反映 約1分）4本 200・h1 一致・本番 sitemap 551・guitar-amp-kaitori から導線あり。queue 空欄 8→0・gsc-queue 空欄 6→0（作れる語0）。Indexing は親がまとめて送る
+
+### 2026-12-07 0:00 受け皿強化: hikakaku-gakki-kaitori-kuchikomi（10日ルール明け・差分 growth/ukezara-serp/2026-12-06/diffs-misc.md §3）（src c40d29ac / deploy 65b7b0f10b）
+- 追加（注意点 8〜10・FAQ 2問）: ①売るときの本人確認（古物営業法15条・e-Gov 12/7）と18歳未満の同意（民法4・5条）②出張買取＝訪問購入のクーリング・オフ8日・引き渡し拒絶・政令34条の対象外品目（消費者庁 特商法ガイド・具体例PDF 12/7）③業者ごとのクチコミページ（hikakaku.com/company/1763/ 楽器の買取屋さん 総合4.64・星5 2,673/星1 65・悪い比率2.5%＝サイト全体3.4と別物）④加盟業者の条件の例（楽器買取Qsic のヒカカク利用者向け案内 12/7：着払い指定・事前査定額で送料無料の梱包数・未成年は宅配不可）
+- 公式再確認 12/7: クチコミ 3.4・1,083件・内訳・最新 2026-03-19（変化なし）／楽器 39,643点・1,129社・直近1年最高 1,700,000→**1,100,000円**／ピアノ 864点・616社／FAQ・規約（改定 2024-10-01）・PP（2024-12-16）変化なし。食い違いなし（件数の更新のみ）
+- 書かなかった: 和楽器・真空管アンプの扱い（公式で確認不可）・note の体験談（方針）・フォーム備考欄（JS 描画）
+- UPDATED 12-07・sitemap は本頁のみ 12-07。build EXIT0（ロック 00:10・2回目 description 178字で precheck 不合格→157字に）・precheck（out 667）全項目OK・ASP計測リンク 7,114=7,114・可視テキストが変わったのは本頁のみ・rsync --exclude=*.txt。本番 ?cb= で 39,643・クーリング・オフ・業者ごとのクチコミページ・sitemap 12-07 を確認
