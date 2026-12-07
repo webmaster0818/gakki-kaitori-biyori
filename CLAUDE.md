@@ -1188,3 +1188,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 導線: piano-kaitori→3本、hikakaku・kaitori-houhou-hikaku→ズバット・引越し侍、piano-uru-chuui→買取侍、piano-plaza-kaitori→ズバット、guitar-kaitori（relatedSlugs＋コツ5本文）・guitar-pickup-kaitori→改造ギター。gen-related-groups.py は新規4本の追加のみ。sitemap 551→555
 - build EXIT0（ロック 02:18・約35秒）・precheck（out 671ページ）全項目OK・trust-audit check_page 4本 指摘0・heading-lint 新規分0。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。push 02:37。Indexing は親がまとめて送る
 - queue 空欄 6→0（作れる語0＝wienhall・treasure-market used 相当。次の競合採用の対象）
+
+### 2026-12-07 朝ルーチン: 楽器の買取屋さん「46都道府県」2頁・selmer-markvi の出典なしの幅（12/6 宣言の既定案A）（src c6fb0d2a・6b7bbb0c / deploy abc9c57836）
+- 公式トップ（gakkikaitori.co.jp・12/7 curl）のフッター「無料出張見積対応エリア」= /area/ リンク45件（青森〜鹿児島）・**北海道・沖縄県なし**。ただし /area/hokkaido/・/area/okinawa/ の出張買取頁は 200 で存在し、フッター上部に「日本全国出張買取中！」→ 件数を外し「フッターの一覧に北海道と沖縄県の記載なし・対象かは申込み時に確認」と書いた（gakki-no-kaitoriyasan の FACTS・FAQ・#area 本文、wagakki-kaitori の比較表 note・FAQ）。dateModified 12-07
+- selmer-markvi-kaitori: 相場表（アルト「数十万〜100万円超」・テナー「数十万〜数百万円」・「高額傾向」）と FAQ1・FAQ schema を、上部カードと同じ data/yahoo-medians-gakki.json の値に置換（import で描画＝週次更新で自動追従）。12/7 週次値＝中央値 569,250円・外れ値除外後 70件・390,500〜841,800円（宣言時の「約57万円・67件」から週次更新済み）。h2/目次/description を「中古相場（ヤフオク!落札データ）」に。状態ランク別の比率表（55〜75% 等・出典なし）は宣言範囲外のため未変更
+- build: 1回目 09:20 next/font（Google Fonts）の一時エラーで失敗→2分後に再試行 EXIT0。precheck（out 675）全項目OK・ASP計測リンク 7,146=7,146・可視テキストが変わったのは3頁のみ・rsync --exclude=*.txt（deleting は旧 buildId のみ）
+- 点検 12/7 C3 /author/: 「個人の執筆者や経歴ではなく、当サイトが実際に行っている運営方針…」「掲載していないもの 執筆者・監修者の個人名…」＝否定文・Person schema 0＝誤検知（未変更）
