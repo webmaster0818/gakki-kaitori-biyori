@@ -4,10 +4,24 @@ import ServiceCapture from "@/components/ServiceCapture";
 import RelatedArticles from "@/components/RelatedArticles";
 import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 import DealerComparisonTable from "@/components/DealerComparisonTable";
+import medians from "@/data/yahoo-medians-gakki.json";
+
+// 2026-12-07 相場表の「数十万〜100万円超」「数十万〜数百万円」（出典なし）を外し、
+//   頁上部カードと同じ data/yahoo-medians-gakki.json（ヤフオク!過去180日・週次取得）の値に寄せた（12/6 宣言の既定案A）。
+//   週次の再ビルドで表・FAQ・FAQ schema が自動で同じ値になる。
+type Med = { median?: number | null; filtered_n?: number; min?: number | null; max?: number | null; fetched_at?: string; query_used?: string; insufficient?: boolean };
+const MED = (medians as unknown as Record<string, Med>)["selmer-markvi-kaitori"] ?? {};
+const HAS_MED = !!MED.median && !MED.insufficient;
+const yen = (n?: number | null) => (n ? `${n.toLocaleString("ja-JP")}円` : "—");
+const FETCHED_JA = MED.fetched_at ? MED.fetched_at.replace(/^(\d{4})-0?(\d{1,2})-0?(\d{1,2})$/, "$1年$2月$3日") : "";
+const FAQ1 = HAS_MED
+  ? `セルマー マークVIの買取額は年式・状態・付属品により大きく異なります。当サイトが集計したヤフオク!の過去180日の落札価格は、中央値${yen(MED.median)}（外れ値を除いた${MED.filtered_n}件・${FETCHED_JA}取得、アルト・テナーの区別なし）でした。落札価格は買取業者の査定額とは異なります。正確な査定額は無料査定でご確認ください。`
+  : "セルマー マークVIの買取額は年式・状態・付属品により大きく異なります。正確な査定額は無料査定でご確認ください。";
+const FAQ_SCHEMA = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "セルマー マークVIの買取相場はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": FAQ1}}, {"@type": "Question", "name": "古いセルマー マークVIでも買い取ってもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、セルマー マークVIは中古市場で需要があるため、年式が古くても状態次第で買取の対象となる場合が多くあります。ヴィンテージ価値が評価される個体もあります。まずは無料査定に出してみることをおすすめします。"}}, {"@type": "Question", "name": "セルマー マークVIを高く売るにはどうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "(1)複数業者に一括査定して相見積もりを取る、(2)純正ケース・付属品・保証書を揃える、(3)軽い清掃で見た目を整える、(4)需要が高まる時期に売る、の4点が基本です。深い修理・改造は自分で行わず業者に任せてください。"}}, {"@type": "Question", "name": "セルマー マークVIの付属品がなくても査定してもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "本体のみでも査定・買取は可能ですが、純正ケースや付属品が揃っていると査定額が上がる傾向があります。可能な範囲で揃えてから査定に出すのがおすすめです。"}}, {"@type": "Question", "name": "セルマー マークVIの正確な査定額はどこで分かりますか？", "acceptedAnswer": {"@type": "Answer", "text": "相場はあくまで目安です。セルマー マークVIの状態は個体ごとに異なるため、正確な金額はサックス買取・Selmerに対応した買取業者の無料査定で確認するのが確実です。一括査定なら複数社の金額を比較できます。"}}]};
 
 export const metadata: Metadata = {
   title: "【2026年最新】セルマー マークVIの買取相場｜高く売るコツ・おすすめ業者",
-  description: "セルマー マークVIの買取相場を年式・状態別に解説します。セルマー マークVIの特徴と人気の理由、価格を左右するポイント、高く売るコツ、おすすめ買取業者3社まで。正確な査定額は無料査定で確認できます。",
+  description: "セルマー マークVIの中古相場をヤフオク!の落札データ（過去180日）で示します。セルマー マークVIの特徴と人気の理由、価格を左右するポイント、高く売るコツ、おすすめ買取業者3社まで。正確な査定額は無料査定で確認できます。",
   keywords: "セルマー マークVI,Mark VI 買取,Selmer サックス 買取,マーク6 相場",
   alternates: { canonical: "/articles/selmer-markvi-kaitori/" },
   openGraph: { images: ["/og-image.png"], 
@@ -21,8 +35,8 @@ export const metadata: Metadata = {
 function Schema() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u8cb7\u53d6\u76f8\u5834\u306f\u3044\u304f\u3089\u3067\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u8cb7\u53d6\u76f8\u5834\u306f\u5e74\u5f0f\u30fb\u72b6\u614b\u30fb\u4ed8\u5c5e\u54c1\u306b\u3088\u308a\u5927\u304d\u304f\u7570\u306a\u308a\u307e\u3059\u3002\u4e2d\u53e4\u5e02\u5834\u3067\u306f\u6570\u5341\u4e07\u301c100\u4e07\u5186\u8d85\uff08\u6700\u3082\u72b6\u614b\u306e\u826f\u3044\u4e16\u4ee3\uff09\u304c\u4e00\u3064\u306e\u76ee\u5b89\u3068\u3057\u3066\u53d6\u5f15\u3055\u308c\u308b\u50be\u5411\u304c\u3042\u308a\u307e\u3059\u304c\u3001\u65ad\u5b9a\u306f\u3067\u304d\u307e\u305b\u3093\u3002\u6b63\u78ba\u306a\u67fb\u5b9a\u984d\u306f\u7121\u6599\u67fb\u5b9a\u3067\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u53e4\u3044\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u3067\u3082\u8cb7\u3044\u53d6\u3063\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u9700\u8981\u304c\u3042\u308b\u305f\u3081\u3001\u5e74\u5f0f\u304c\u53e4\u304f\u3066\u3082\u72b6\u614b\u6b21\u7b2c\u3067\u8cb7\u53d6\u306e\u5bfe\u8c61\u3068\u306a\u308b\u5834\u5408\u304c\u591a\u304f\u3042\u308a\u307e\u3059\u3002\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u4fa1\u5024\u304c\u8a55\u4fa1\u3055\u308c\u308b\u500b\u4f53\u3082\u3042\u308a\u307e\u3059\u3002\u307e\u305a\u306f\u7121\u6599\u67fb\u5b9a\u306b\u51fa\u3057\u3066\u307f\u308b\u3053\u3068\u3092\u304a\u3059\u3059\u3081\u3057\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u3092\u9ad8\u304f\u58f2\u308b\u306b\u306f\u3069\u3046\u3059\u308c\u3070\u3088\u3044\u3067\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"(1)\u8907\u6570\u696d\u8005\u306b\u4e00\u62ec\u67fb\u5b9a\u3057\u3066\u76f8\u898b\u7a4d\u3082\u308a\u3092\u53d6\u308b\u3001(2)\u7d14\u6b63\u30b1\u30fc\u30b9\u30fb\u4ed8\u5c5e\u54c1\u30fb\u4fdd\u8a3c\u66f8\u3092\u63c3\u3048\u308b\u3001(3)\u8efd\u3044\u6e05\u6383\u3067\u898b\u305f\u76ee\u3092\u6574\u3048\u308b\u3001(4)\u9700\u8981\u304c\u9ad8\u307e\u308b\u6642\u671f\u306b\u58f2\u308b\u3001\u306e4\u70b9\u304c\u57fa\u672c\u3067\u3059\u3002\u6df1\u3044\u4fee\u7406\u30fb\u6539\u9020\u306f\u81ea\u5206\u3067\u884c\u308f\u305a\u696d\u8005\u306b\u4efb\u305b\u3066\u304f\u3060\u3055\u3044\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u304f\u3066\u3082\u67fb\u5b9a\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u67fb\u5b9a\u30fb\u8cb7\u53d6\u306f\u53ef\u80fd\u3067\u3059\u304c\u3001\u7d14\u6b63\u30b1\u30fc\u30b9\u3084\u4ed8\u5c5e\u54c1\u304c\u63c3\u3063\u3066\u3044\u308b\u3068\u67fb\u5b9a\u984d\u304c\u4e0a\u304c\u308b\u50be\u5411\u304c\u3042\u308a\u307e\u3059\u3002\u53ef\u80fd\u306a\u7bc4\u56f2\u3067\u63c3\u3048\u3066\u304b\u3089\u67fb\u5b9a\u306b\u51fa\u3059\u306e\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u6b63\u78ba\u306a\u67fb\u5b9a\u984d\u306f\u3069\u3053\u3067\u5206\u304b\u308a\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u76f8\u5834\u306f\u3042\u304f\u307e\u3067\u76ee\u5b89\u3067\u3059\u3002\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u72b6\u614b\u306f\u500b\u4f53\u3054\u3068\u306b\u7570\u306a\u308b\u305f\u3081\u3001\u6b63\u78ba\u306a\u91d1\u984d\u306f\u30b5\u30c3\u30af\u30b9\u8cb7\u53d6\u30fbSelmer\u306b\u5bfe\u5fdc\u3057\u305f\u8cb7\u53d6\u696d\u8005\u306e\u7121\u6599\u67fb\u5b9a\u3067\u78ba\u8a8d\u3059\u308b\u306e\u304c\u78ba\u5b9f\u3067\u3059\u3002\u4e00\u62ec\u67fb\u5b9a\u306a\u3089\u8907\u6570\u793e\u306e\u91d1\u984d\u3092\u6bd4\u8f03\u3067\u304d\u307e\u3059\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-28\", \"dateModified\": \"2026-05-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-28\", \"dateModified\": \"2026-12-07\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"\u30db\u30fc\u30e0\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"\u30b5\u30c3\u30af\u30b9\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/saxophone-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Selmer\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-markvi-kaitori/\"}]}" }} />
     </>
   );
@@ -54,7 +68,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">セルマー マークVIの買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">セルマー マークVI（Mark VI）は、1954年から製造されたヴィンテージサックスの最高峰として世界中のプレイヤーに憧れられる名器です。製造番号により評価が大きく変わり、中古買取でも非常に高額な査定が期待できます。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月7日</p>
         </header>
 
         <ModelSpotPriceCard slug="selmer-markvi-kaitori" modelName="Selmer Mark VI" />
@@ -63,7 +77,7 @@ export default function Page() {
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
           <ol className="space-y-1.5 text-sm text-accent list-decimal list-inside">
-            <li><a href="#souba" className="hover:underline">セルマー マークVIの買取相場（年式・状態別の目安）</a></li>
+            <li><a href="#souba" className="hover:underline">セルマー マークVIの中古相場（ヤフオク!落札データ）</a></li>
             <li><a href="#spec" className="hover:underline">セルマー マークVIの特徴と人気の理由</a></li>
             <li><a href="#factors" className="hover:underline">買取価格を左右するポイント</a></li>
             <li><a href="#tips" className="hover:underline">セルマー マークVIを高く売るコツ</a></li>
@@ -73,15 +87,15 @@ export default function Page() {
         </nav>
 
         <div className="article-body">
-          <h2 id="souba">セルマー マークVIの買取相場（年式・状態別の目安）</h2>
-          <p>セルマー マークVIの買取価格は、製造年・状態・付属品の有無によって大きく変わります。以下は中古市場で取引される傾向のある<strong>おおよその目安</strong>であり、実際の査定額を保証するものではありません。正確な金額は無料査定でご確認ください。</p>
+          <h2 id="souba">セルマー マークVIの中古相場（ヤフオク!落札データ）</h2>
+          <p>セルマー マークVIの買取価格は、製造年・状態・付属品の有無によって大きく変わります。以下は当サイトがヤフオク!の過去180日の落札価格（中古品の取引価格）を集計した値で、買取業者の査定額ではありません。アルト・テナーの区別や製造番号別の集計は行っていません。正確な金額は無料査定でご確認ください。</p>
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">年式・グレード</th><th className="px-4 py-3 text-left font-medium">買取相場の目安</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead>
-              <tbody className="divide-y divide-warm-border"><tr className="bg-white"><td className="px-4 py-3">アルト 人気シリアル帯・美品</td><td className="px-4 py-3 text-gold-dark font-bold">数十万〜100万円超</td><td className="px-4 py-3 text-warm-gray">シリアル・状態で大きく変動</td></tr><tr className="bg-cream/50"><td className="px-4 py-3">テナー 人気シリアル帯・美品</td><td className="px-4 py-3 text-gold-dark font-bold">数十万〜数百万円</td><td className="px-4 py-3 text-warm-gray">テナーは特に高評価</td></tr><tr className="bg-white"><td className="px-4 py-3">オリジナルラッカー残存・未改造個体</td><td className="px-4 py-3 text-gold-dark font-bold">高額傾向</td><td className="px-4 py-3 text-warm-gray">オリジナル度が重要</td></tr></tbody>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">項目</th><th className="px-4 py-3 text-left font-medium">ヤフオク!落札価格（過去180日）</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead>
+              <tbody className="divide-y divide-warm-border"><tr className="bg-white"><td className="px-4 py-3">中央値</td><td className="px-4 py-3 text-gold-dark font-bold">{HAS_MED ? yen(MED.median) : "データ不足"}</td><td className="px-4 py-3 text-warm-gray">アルト・テナーの区別なし</td></tr><tr className="bg-cream/50"><td className="px-4 py-3">最安〜最高</td><td className="px-4 py-3 text-gold-dark font-bold">{HAS_MED ? `${yen(MED.min)}〜${yen(MED.max)}` : "—"}</td><td className="px-4 py-3 text-warm-gray">外れ値を除いた範囲</td></tr><tr className="bg-white"><td className="px-4 py-3">集計件数</td><td className="px-4 py-3 text-gold-dark font-bold">{MED.filtered_n ?? 0}件</td><td className="px-4 py-3 text-warm-gray">{FETCHED_JA}取得</td></tr></tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">※相場は2026年12月時点の参考目安です。個体差・市況・買取業者により変動するため、断定的な金額ではありません。</p>
+          <p className="text-xs text-warm-gray">※検索語「{MED.query_used}」・{FETCHED_JA}取得（週次で更新）。外れ値（四分位範囲の1.5倍の外側）を除いて集計しています。個体差・市況・買取業者により変動するため、査定額を示すものではありません。</p>
 
         <div className="bg-cream border border-warm-border rounded-2xl p-6 my-8">
           <p className="font-bold text-base mb-4 text-center text-accent-dark">セルマー マークVIの買取価格を今すぐ無料でチェック</p>
@@ -192,7 +206,7 @@ export default function Page() {
           <div className="space-y-4 mt-6">
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">セルマー マークVIの買取相場はいくらですか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">セルマー マークVIの買取相場は年式・状態・付属品により大きく異なります。中古市場では数十万〜100万円超（最も状態の良い世代）が一つの目安として取引される傾向がありますが、断定はできません。正確な査定額は無料査定でご確認ください。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">{FAQ1}</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">古いセルマー マークVIでも買い取ってもらえますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
