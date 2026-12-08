@@ -7,9 +7,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   https://piano-kaitoriyasan.com/lp/ （サービス内容・FAQ・出張対応エリア）
 //   https://piano-kaitoriyasan.com/lp-contact/ （フッターの運営会社・古物商許可）
 //   運営会社・許可番号が楽器の買取屋さん（gakkikaitori.co.jp フッター）と同じであることは同日に両サイトで確認。
+//   2026-12-08 朝ルーチンで /lp/・/lp-contact/・gakkikaitori.co.jp を取り直し＝本文の事実（33都府県・費用・支払い・本人確認・許可番号）は全一致→ASOF を 12/8 に。
 //   口コミ・評価・評判の要約は載せない（第三者の投稿を転載しない方針）。期間限定キャンペーンも載せない。
 
-const ASOF = "2026年11月15日";
+const ASOF = "2026年12月8日";
 const LP = "https://piano-kaitoriyasan.com/lp/";
 const CONTACT = "https://piano-kaitoriyasan.com/lp-contact/";
 const CAA = "https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/";
@@ -97,7 +98,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの買取屋さんとは？運営会社・出張エリア・費用の条件を公式情報で確認",
         datePublished: "2026-11-15",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-08",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-no-kaitoriyasan/",
       },
