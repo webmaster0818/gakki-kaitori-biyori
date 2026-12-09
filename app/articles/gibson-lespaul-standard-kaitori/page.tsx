@@ -228,7 +228,7 @@ export default function Page() {
           <DealerComparisonTable heading="Gibson Les Paul Standard の買取で見積もりを取るべき主要7社" intro="Les Paul Standard はモデル年式や仕様で査定額が大きく変わります。複数社で査定を取りやすい主要業者を公式情報で比較しました。" />
 
 
-        <RelatedArticles currentSlug="gibson-lespaul-standard-kaitori" relatedSlugs={["guitar-kaitori", "gibson-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "satei-yomikata", "gakki-kaitori-sagi"]} />
+        <RelatedArticles currentSlug="gibson-lespaul-standard-kaitori" relatedSlugs={["guitar-kaitori", "gibson-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "satei-yomikata", "gakki-kaitori-sagi", "epiphone-lespaul-kaitori"]} />
       </article>
     </>
   );

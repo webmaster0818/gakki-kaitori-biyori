@@ -5270,5 +5270,37 @@
     "badge": "ギターパーツ",
     "description": "改造品の扱いを2店の公式FAQ・買取規約で比較。純正パーツを戻すか同梱するか、外したピックアップの落札相場、査定で伝える内容。",
     "category": "howto"
+  },
+  {
+    "slug": "shamisen-kawa-yabure-kaitori",
+    "title": "三味線の皮が破れていても売れる？",
+    "shortTitle": "皮が破れた三味線の買取",
+    "badge": "三味線",
+    "description": "皮が破れた三味線の扱いを買取6社の公式サイトで比較。査定で重視される棹・胴の見どころと、張り替える前に確認したいこと。",
+    "category": "howto"
+  },
+  {
+    "slug": "epiphone-lespaul-kaitori",
+    "title": "エピフォン レスポールの買取価格",
+    "shortTitle": "エピフォン レスポールの買取",
+    "badge": "Epiphone×レスポール",
+    "description": "島村楽器が掲示する197型番を集計（Aランク中央値34,000円）。現行モデルの価格、系統別の違い、傷によるB/Cランクの下がり幅。",
+    "category": "model"
+  },
+  {
+    "slug": "koto-shobun",
+    "title": "琴の処分方法",
+    "shortTitle": "琴の処分",
+    "badge": "処分ガイド",
+    "description": "3自治体の公式一覧で琴の粗大ごみ手数料（500〜800円）を比較。品目に琴がない自治体の扱いと、琴を買い取る業者・買取対象外の楽器店。",
+    "category": "howto"
+  },
+  {
+    "slug": "kemper-kaitori",
+    "title": "Kemper（ケンパー）の買取価格",
+    "shortTitle": "Kemperの買取",
+    "badge": "KEMPER",
+    "description": "島村楽器の掲示で Profiler 4型番の買取価格を確認。B・Cランクの下がり幅と、掲示のない Stage・Player・MK 2 の扱い。",
+    "category": "brand"
   }
 ]

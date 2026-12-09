@@ -148,7 +148,7 @@ export default function Page() {
 
         <RelatedArticles
           currentSlug="guitar-amp-kaitori"
-          relatedSlugs={["guitar-kaitori", "effector-kaitori", "bass-kaitori", "fender-kaitori", "marshall-kaitori", "vox-kaitori", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "osaka-gakki-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "guitar-amp-shobun"]}
+          relatedSlugs={["guitar-kaitori", "effector-kaitori", "bass-kaitori", "fender-kaitori", "marshall-kaitori", "vox-kaitori", "tokyo-gakki-kaitori", "ochanomizu-gakki-kaitori", "osaka-gakki-kaitori", "takaku-uru-kotsu", "souba-ichiran", "kaitori-houhou-hikaku", "guitar-amp-shobun", "kemper-kaitori"]}
         />
         </div>
       </article>

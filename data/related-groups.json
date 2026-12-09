@@ -278,7 +278,8 @@
     "mesaboogie-markv-kaitori",
     "roland-jc120-kaitori",
     "vox-ac30-kaitori",
-    "guitar-amp-shobun"
+    "guitar-amp-shobun",
+    "kemper-kaitori"
    ]
   },
   "inst:guitar-kaitori": {
@@ -328,7 +329,8 @@
     "gakki-no-kaitoriyasan-hyoban",
     "guitar-sutekata",
     "kaizou-guitar-kaitori",
-    "yamano-gakki-kaitori"
+    "yamano-gakki-kaitori",
+    "epiphone-lespaul-kaitori"
    ]
   },
   "inst:ihin-gakki-kaitori": {
@@ -486,7 +488,9 @@
     "sanshin-kaitori",
     "shakuhachi-kaitori",
     "taishogoto-kaitori",
-    "wadaiko-kaitori"
+    "wadaiko-kaitori",
+    "koto-shobun",
+    "shamisen-kawa-yabure-kaitori"
    ]
   },
   "pref:京都府": {
@@ -1334,6 +1338,10 @@
   "kagawa-gakki-kaitori": "香川県の楽器買取",
   "marugame-gakki-kaitori": "楽器買取 丸亀市おすすめ3選",
   "kannonji-gakki-kaitori": "楽器買取 観音寺市おすすめ3選",
-  "takamatsu-gakki-kaitori": "楽器買取 高松おすすめ3選"
+  "takamatsu-gakki-kaitori": "楽器買取 高松おすすめ3選",
+  "koto-shobun": "琴の処分",
+  "shamisen-kawa-yabure-kaitori": "皮が破れた三味線の買取",
+  "kemper-kaitori": "Kemperの買取",
+  "epiphone-lespaul-kaitori": "エピフォン レスポールの買取"
  }
 }

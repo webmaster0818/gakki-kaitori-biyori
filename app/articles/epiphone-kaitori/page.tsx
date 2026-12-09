@@ -152,7 +152,7 @@ export default function EpiphoneKaitoriPage() {
           </div>
         </div>
 
-        <RelatedArticles currentSlug="epiphone-kaitori" relatedSlugs={["guitar-kaitori", "gibson-kaitori", "fender-kaitori", "souba-ichiran", "takaku-uru-kotsu"]} />
+        <RelatedArticles currentSlug="epiphone-kaitori" relatedSlugs={["guitar-kaitori", "gibson-kaitori", "fender-kaitori", "souba-ichiran", "takaku-uru-kotsu", "epiphone-lespaul-kaitori"]} />
       </article>
     </>
   );
