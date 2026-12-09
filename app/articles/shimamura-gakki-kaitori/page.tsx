@@ -4,26 +4,26 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-16）「島村楽器 買取 評判」。
 // ⚠️ 口コミ・評価は載せない（第三者の投稿を転載しない方針）。title/h1 に「評判」を入れない（trust-audit C5）。
-//    本文の事実はすべて島村楽器の公式サイト（2026-11-16 取得・HTMLコメントと script は除外）から。
+//    本文の事実はすべて島村楽器の公式サイト（2026-11-16 取得・2026-12-09 再確認・HTMLコメントと script は除外）から。
 //   楽器買取のご案内: https://www.shimamura.co.jp/used/
 //   店舗買取 /used/flow/shop/ ・出張買取 /used/flow/visit/ ・宅配買取 /used/flow/delivery/ ・委託販売 /used/flow/consignment/
 //   古物営業法に基づく表記: https://www.shimamura.co.jp/used/permit.html
-//   店舗一覧: https://www.shimamura.co.jp/shop/（各店舗の「買取受付」表示を当サイトが数えた）
+//   店舗一覧: https://www.shimamura.co.jp/shops/（旧 /shop/ は 301。各店舗の「買取受付」表示を当サイトが数えた）
 
-const ASOF = "2026年11月16日";
+const ASOF = "2026年12月9日";
 const USED = "https://www.shimamura.co.jp/used/";
 const F_SHOP = "https://www.shimamura.co.jp/used/flow/shop/";
 const F_VISIT = "https://www.shimamura.co.jp/used/flow/visit/";
 const F_DELI = "https://www.shimamura.co.jp/used/flow/delivery/";
 const F_CONS = "https://www.shimamura.co.jp/used/flow/consignment/";
 const PERMIT = "https://www.shimamura.co.jp/used/permit.html";
-const SHOPS = "https://www.shimamura.co.jp/shop/";
+const SHOPS = "https://www.shimamura.co.jp/shops/";
 
 const METHODS: { name: string; cond: string; pay: string; note: string }[] = [
   {
     name: "店舗買取",
     cond: "ミュージックサロン（音楽教室）など一部を除く店舗で受付。クラシック専門店は扱う楽器に限る",
-    pay: "後日、銀行振込",
+    pay: "手続き完了後、銀行振込",
     note: "持ち込むと通常買取価格より5%アップ。通常使用に支障がある楽器（音が出ない・修理が必要など）は基本的に買取不可",
   },
   {
@@ -40,7 +40,7 @@ const METHODS: { name: string; cond: string; pay: string; note: string }[] = [
   },
   {
     name: "委託販売",
-    cond: "対象店舗26店のみ。ギター・ベース・ウクレレ・アンプで、販売価格10万円（税別）以上",
+    cond: "対象店舗27店のみ。ギター・ベース・ウクレレ・アンプで、販売価格10万円（税別）以上",
     pay: "販売後に精算",
     note: "手数料は税別販売価格50万円未満20%・50万円以上15%。預かり3か月。期間内のキャンセルは事務手数料3,000円（税別）",
   },
@@ -126,7 +126,7 @@ export default function Page() {
         "@type": "Article",
         headline: "島村楽器の買取とは？店舗・出張・宅配・委託の条件と買い取らない楽器を公式情報で整理",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-09",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shimamura-gakki-kaitori/",
       },
@@ -212,7 +212,7 @@ export default function Page() {
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">買取を受け付ける店舗の数（当サイト集計）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          公式の店舗一覧には、店舗ごとに「買取受付」「中古取扱」などのサービス表示があります。電話番号つきで掲載された184店を数えると、
+          公式の店舗一覧には、店舗ごとに「買取受付」「中古取扱」などのサービス表示があります。楽器店としてサービス表示のある184店（一覧の186店から補聴器専門店とテーマパークの2店を除いた数）を数えると、
           <strong>「買取受付」の表示がある店舗は166店</strong>、「中古取扱」の表示がある店舗は132店でした。
           地域別の「買取受付」の店舗数は、近畿24・東京22・東海20・九州沖縄20・千葉17・埼玉12・神奈川10などです。
         </p>
@@ -259,7 +259,7 @@ export default function Page() {
           <li>島村楽器で購入した楽器：5%アップ（保証書・レシートなどの提示が必要）</li>
         </ul>
         <p className="text-sm leading-relaxed mb-10">
-          このほか、期間・楽器・ブランドを限った買取キャンペーンが随時行われています（{ASOF}時点ではアコースティックギター・ギター・ベース機材・エフェクターの「買取10%UP」が掲載）。
+          このほか、期間・楽器・ブランドを限った買取キャンペーンが随時行われています（{ASOF}時点では年末のエレキギター・エレキベース・エフェクターボードの「買取10%UP」キャンペーンが掲載）。
           島村楽器は買取価格検索で型番ごとの買取価格を公開しており、当サイトでは
           <Link href="/articles/martin-kaitori/" className="text-accent underline">Martin</Link>・
           <Link href="/articles/sonor-kaitori/" className="text-accent underline">Sonor スネア</Link>・
