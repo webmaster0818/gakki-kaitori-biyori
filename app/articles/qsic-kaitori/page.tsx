@@ -3,13 +3,13 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-15）「Qsic 買取」。
-// ⚠️ 本文の事実はすべて Qsic の公式サイト（2026-11-15 取得・HTMLコメント内の文言は除外）から。
+// ⚠️ 本文の事実はすべて Qsic の公式サイト（2026-11-15 取得・2026-12-10 全項目を取り直し一致・HTMLコメント内の文言は除外）から。
 //   買取サイト https://www.gakkikaitori.com/ （/profile/ 会社概要・/way/ 買取方法・/way/visit.html 出張・/yuso/ 宅配）
 //   販売サイト https://www.qsic.jp/ （?mode=f6 下取りサービス）※qsic.jp は EUC-JP
 //   ⚠️ gakkikaitori.com（Qsic・株式会社LUXTIS）と gakkikaitori.co.jp（楽器の買取屋さん・UNISOUND株式会社）は別の会社。
 //   口コミ・評価・順位は載せない。電話番号は転載しない。
 
-const ASOF = "2026年11月15日";
+const ASOF = "2026年12月10日";
 const BUY = "https://www.gakkikaitori.com/";
 const PROFILE = "https://www.gakkikaitori.com/profile/";
 const WAY = "https://www.gakkikaitori.com/way/";
@@ -105,7 +105,7 @@ export default function Page() {
         "@type": "Article",
         headline: "Qsic（キュージック）の買取方法と条件｜宅配の送料・出張エリア・4店舗を公式情報で整理",
         datePublished: "2026-11-15",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-10",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/qsic-kaitori/",
       },

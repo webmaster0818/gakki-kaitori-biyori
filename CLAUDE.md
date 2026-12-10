@@ -1215,3 +1215,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - skip（queue に理由・朝に確認）：古いフルート（メーカーの製造番号表が公式で見つからず）・エレクトーン買取センター 評判（公式・運営会社を確認できず）・和太鼓 処分／三味線 処分（自治体の品目に記載なし）・ベース 処分（品目に記載なし・guitar-sutekata と重複）
 - 導線: shamisen-kaitori・wagakki-kaitori→三味線、wagakki・koto-kaitori・gakki-shobun-houhou→琴処分、epiphone-kaitori・gibson-lespaul-standard→エピフォン LP、guitar-amp-kaitori→Kemper。related-groups.json は gen-related-groups.py の出力が既存グループを組み替える（family:和楽器 新設・koto-kaitori 移動）ため、新規4本の追加だけを手で反映。sitemap 555→559
 - build EXIT0（ロック 02:17・約36秒）・precheck（out 675）全項目OK・trust-audit check_page 4本 指摘0・heading-lint 新規分0・felmat 7,178=7,178。deploy は set -e で dry（deleting は旧 buildId のみ）→ rsync --exclude=*.txt。push 02:18。Indexing は親がまとめて送る
+
+### 2026-12-10 朝ルーチン: 10日超 qsic-kaitori・wagakki-kaitori の取り直し（食い違い0）・ティファナ注記 12/10（deploy 6a44a74cd0）
+- qsic（12/10 curl・HTMLコメント/script 除外）: gakkikaitori.com /profile/（LUXTIS・4店の住所/営業時間/定休・創業2005/3・設立2007/3・古物 第631160700008号）・/way/（着払い・即日現金・高額は振込・身分証・未成年同意書・出張混雑時2週間）・/way/visit.html（対応エリア3行・関東4都県はその場払い・関西は近日現地払い予定・小型/少数は店頭/宅配を案内）・/yuso/（送料無料表 8行・北海道/沖縄の上限・30万円補償）・qsic.jp ?mode=f6（10%・7日・税抜50%上限・他サイト/カード等5%・小物対象外・併用不可）＝全一致。トップのキャンペーン表示は期間 2026/3/18〜4/30（終了済み・本文に記載なし）
+- wagakki: ウリエル /instrument/「和楽器（三味線、琴など）」・/visit/ 6エリア＋沖縄対象外・/shop/ 川崎店のみ営業／ティファナ /music/「三味線や琴、横笛、尺八、和太鼓」・出張4都県の一部・その場で現金／楽器の買取屋さん 和楽器事例7件（同じ7件）・フッター「無料出張見積対応エリア」45県（北海道・沖縄なし。トップの /area/hokkaido/ リンクは事例欄）／島村 /used/「買取取り扱いのない楽器」・買取価格検索 三味線/箏/琴/尺八 0件／イシバシ「和琴/大正琴」＝全一致 → ASOF・本文の確認日を 12/10 に
+- ティファナ /shipping/ 一時停止継続・online.tifana.net SSL 不可 → update-tifana-pause-date.py 12/10＋生成器 CHECKED 12/10。sitemap は2頁のみ 12-10
+- build EXIT0（ロック 09:26・約35秒）・precheck（out 675）全項目OK・felmat 7,178=7,178・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。点検 12/10 C3 /author/ は否定文＝誤検知（未変更）。10日超の次は 11/15 の organ-kaitori 以降

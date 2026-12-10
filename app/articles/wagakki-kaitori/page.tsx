@@ -11,7 +11,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   イシバシ楽器 https://www.ishibashi.co.jp/kaitori/
 //   口コミ・評価・順位は載せない。
 
-const ASOF = "2026年11月15日";
+const ASOF = "2026年12月10日";
 
 type Row = { name: string; buy: string; how: string; note: string; src: string; srcLabel: string };
 const ROWS: Row[] = [
@@ -35,7 +35,7 @@ const ROWS: Row[] = [
     name: "楽器の買取屋さん",
     buy: "買う（和楽器のカテゴリと買取事例を公開）",
     how: "宅配・店頭・出張。出張費・査定料・搬出費用は無料、出張はその場で現金",
-    note: "公式サイトの「無料出張見積対応エリア」に北海道と沖縄県の記載なし（2026年12月7日確認）",
+    note: "公式サイトの「無料出張見積対応エリア」に北海道と沖縄県の記載なし（2026年12月10日確認）",
     src: "https://gakkikaitori.co.jp/purchase/category/?big-cat=wagakki",
     srcLabel: "楽器の買取屋さん「和楽器」",
   },
@@ -57,7 +57,7 @@ const ROWS: Row[] = [
   },
 ];
 
-// 楽器の買取屋さん「和楽器の買取事例」（公式に掲載の7件・2026-11-15確認）
+// 楽器の買取屋さん「和楽器の買取事例」（公式に掲載の7件・2026-11-15確認・2026-12-10 再確認で同じ7件）
 const CASES: { date: string; item: string; price: number; pref: string }[] = [
   { date: "2019/6/9", item: "三味線", price: 72900, pref: "山形県" },
   { date: "2019/6/3", item: "尺八", price: 45000, pref: "佐賀県" },
@@ -83,7 +83,7 @@ const FAQ = [
   },
   {
     q: "地方に住んでいても和楽器を売れますか？",
-    a: "楽器の買取屋さんは宅配買取があり、出張は公式サイトの「無料出張見積対応エリア」に青森県から鹿児島県までの府県を掲載しています（北海道と沖縄県の記載なし・2026年12月7日確認）。ウリエルの出張は北海道・東北・北陸などを含みません。ティファナの出張は首都圏の一部地域で、宅配買取は一時停止中です（いずれも公式サイト・2026年11月15日確認）。",
+    a: "楽器の買取屋さんは宅配買取があり、出張は公式サイトの「無料出張見積対応エリア」に青森県から鹿児島県までの府県を掲載しています（北海道と沖縄県の記載なし・2026年12月10日確認）。ウリエルの出張は北海道・東北・北陸などを含みません。ティファナの出張は首都圏の一部地域で、宅配買取は一時停止中です（いずれも公式サイト・2026年12月10日確認）。",
   },
 ];
 
@@ -133,7 +133,7 @@ export default function Page() {
         "@type": "Article",
         headline: "和楽器の買取はどこができる？5社の対応と公開されている買取事例を比較",
         datePublished: "2026-11-15",
-        dateModified: "2026-12-07",
+        dateModified: "2026-12-10",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/wagakki-kaitori/",
       },
