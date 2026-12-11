@@ -1227,3 +1227,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - denshi-gakki-kaitori: 9頁（島村 /used/・イケベ 買取方法・ハードオフ宅配 not-covered・イシバシ /kaitori/・/kaitori/tentou/・クロサワ 規約・/kaikuro/・楽器の買取屋さん FAQ・ロッキン /buy/）を 12/11 curl（UA 指定なし・HTMLコメント/script 除外）＝7社の PSE・ソフト・その他・FAQ の記載すべて一致（食い違い0）→ ASOF 12/11・dateModified 12-11・sitemap 本頁 12-11
 - ティファナ /shipping/ 一時停止継続・online.tifana.net SSL 不可 → update-tifana-pause-date.py 12/11（388ファイル・1154か所・日付以外の差分0）＋生成器 CHECKED 12/11
 - build EXIT0（ロック 10:15・約35秒）・precheck（out 675）全項目OK・felmat 7,178=7,178・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。本番 ?cb= で比率表 0・denshi 12月11日 12・ティファナ 12/11。Indexing 2本（selmer・denshi）。点検 12/11 C3 /author/ は否定文・Person 0＝誤検知（未変更）
+
+### 2026-12-12 深夜02時の回 kwexp（競合 wooc.co の初回）：新規1本
+- queue 空欄1（プリフラ 評判 312）。TANAOROSHI-STATUS 12/11 20:00 adopt 節どおり、takemoto-piano・grand-gallery-kaitori と同じ「業者を知る」型・title に「評判」を入れず・ピアノ買取に関わる条件だけ
+- `/articles/prefla-piano-kaitori/`（312・howto）: 公式 kaitori-prince.com（12/12 curl・HTMLコメント/script 除外）/company/（株式会社TSO・新宿区・設立 2016/1/25・資本金1,000万・古物 東京都公安委員会 第305551604692号・事業所一覧＝新宿本社＋支店27・沿革「2023年5月 出張買取事業を『プリフラ』に改題」）・/piano/（対象・買取できる/できない例・参考価格表・本人確認書類・対応エリア38都道府県・FAQ）・/faq/（19歳以下/法人不可・持ち込み不可・遠隔査定不可・運搬費は買取金額に加味・1,000万円まで当日現金）。三木 標準買取価格（12/12 取得）と U1H/U1A/U3H/U3A/U30A を並べた表（プリフラは製造年区分なし）。「満足度No.1」は JMRO Webアンケートの注記つきで記載。「他社比較」表は A社/B社 表記で社名・条件なしと記載。お客様の声・査定員の個人名は転載せず。「プリンスフラワー」は公式に表記なし＝旧名称は書いていない
+- 導線: takemoto-piano・piano-kaitori の relatedSlugs 末尾に追加。related-groups.json は inst:piano-kaitori に1本と label を手で追加。sitemap 559→560
+- build EXIT0（ロック 02:06・約35秒）・precheck（out 676）全項目OK・trust-audit check_page 指摘0・felmat 7,178→7,186（新規1本×8）。deploy は dry（deleting は旧 buildId のみ）→ rsync --delete --exclude=.git --exclude="*.txt"。Indexing は親がまとめて送る

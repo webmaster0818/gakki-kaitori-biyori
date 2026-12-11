@@ -5302,5 +5302,13 @@
     "badge": "KEMPER",
     "description": "島村楽器の掲示で Profiler 4型番の買取価格を確認。B・Cランクの下がり幅と、掲示のない Stage・Player・MK 2 の扱い。",
     "category": "brand"
+  },
+  {
+    "slug": "prefla-piano-kaitori",
+    "title": "プリフラのピアノ買取",
+    "shortTitle": "プリフラ",
+    "badge": "業者を知る",
+    "description": "出張買取のプリフラ（株式会社TSO）の会社概要・古物商許可・訪問査定と支払いの条件・参考価格表を公式情報で整理。",
+    "category": "howto"
   }
 ]
