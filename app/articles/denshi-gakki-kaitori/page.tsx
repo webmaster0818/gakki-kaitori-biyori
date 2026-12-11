@@ -3,7 +3,7 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-18）「電子楽器 買取」。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-18 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-18 取得・HTMLコメントと script は除外）から。2026-12-11 に9ページを取り直し＝7社の記載すべて一致（食い違い0）・ASOF 更新。
 //   島村楽器 https://www.shimamura.co.jp/used/ （買取取り扱いのない楽器）
 //   イケベ楽器 https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx （買取時のご注意事項・預かり代行販売・店頭）
 //   ハードオフ 宅配買取 https://takuhai-kaitori.hardoff.co.jp/not-covered （楽器の条件）
@@ -13,7 +13,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   ロッキン https://www.rockin.co.jp/buy/ （委託販売できない商品）
 //   7社の条件を同じ項目に並べた比較表は当サイトが作成したもの。買取相場の金額は書かない。口コミ・評価は載せない。
 
-const ASOF = "2026年11月18日";
+const ASOF = "2026年12月11日";
 
 const SRC = {
   shimamura: "https://www.shimamura.co.jp/used/",
@@ -159,7 +159,7 @@ export default function Page() {
         "@type": "Article",
         headline: "電子楽器の買取で断られる条件は？PSE表示・DTMソフト・付属品の扱いを楽器店7社の公式情報で比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-11",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-gakki-kaitori/",
       },

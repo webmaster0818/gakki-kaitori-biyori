@@ -9,6 +9,7 @@ import medians from "@/data/yahoo-medians-gakki.json";
 // 2026-12-07 相場表の「数十万〜100万円超」「数十万〜数百万円」（出典なし）を外し、
 //   頁上部カードと同じ data/yahoo-medians-gakki.json（ヤフオク!過去180日・週次取得）の値に寄せた（12/6 宣言の既定案A）。
 //   週次の再ビルドで表・FAQ・FAQ schema が自動で同じ値になる。
+// 2026-12-11 「状態ランク別の査定額の目安」の比率表（90〜100%・55〜75% 等・出典なし）を表ごと削除（12/10 宣言の既定案A）。
 type Med = { median?: number | null; filtered_n?: number; min?: number | null; max?: number | null; fetched_at?: string; query_used?: string; insufficient?: boolean };
 const MED = (medians as unknown as Record<string, Med>)["selmer-markvi-kaitori"] ?? {};
 const HAS_MED = !!MED.median && !MED.insufficient;
@@ -36,7 +37,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-28\", \"dateModified\": \"2026-12-07\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u306e\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-28\", \"dateModified\": \"2026-12-11\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"\u30db\u30fc\u30e0\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"\u30b5\u30c3\u30af\u30b9\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/saxophone-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Selmer\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"\u30bb\u30eb\u30de\u30fc \u30de\u30fc\u30afVI\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-markvi-kaitori/\"}]}" }} />
     </>
   );
@@ -124,21 +125,6 @@ export default function Page() {
             <li><strong>付属品</strong>: オリジナルケース・ネック・マウスピース。</li>
           </ul>
 
-          <h3>状態ランク別の査定額の目安</h3>
-          <p>多くの買取業者は、外観・動作・付属品などを総合して状態ランクを判定します。同じセルマー マークVIでも、状態によって査定額は次のように差が出やすい傾向があります（あくまで一般的な目安です）。</p>
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">状態ランク</th><th className="px-4 py-3 text-left font-medium">目安となる評価比率</th><th className="px-4 py-3 text-left font-medium">主な状態</th></tr></thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">新品同様</td><td className="px-4 py-3 text-gold-dark font-bold">90〜100%</td><td className="px-4 py-3 text-warm-gray">使用感がほぼなく付属品も完備</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">非常に良い</td><td className="px-4 py-3 text-gold-dark font-bold">75〜90%</td><td className="px-4 py-3 text-warm-gray">わずかな使用感のみ。動作良好</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">良い</td><td className="px-4 py-3 text-gold-dark font-bold">55〜75%</td><td className="px-4 py-3 text-warm-gray">通常使用の傷あり。実用上問題なし</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">並</td><td className="px-4 py-3 text-gold-dark font-bold">35〜55%</td><td className="px-4 py-3 text-warm-gray">目立つ傷や経年劣化が見られる</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">難あり</td><td className="px-4 py-3 text-gold-dark font-bold">10〜35%</td><td className="px-4 py-3 text-warm-gray">要修理・付属品欠品など</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-warm-gray">※比率は同型同年式を基準とした一般的な目安で、セルマー マークVIの実際の査定額を示すものではありません。最終的な金額は実物確認で決まります。</p>
 
         <div className="bg-cream border border-warm-border rounded-2xl p-6 my-8">
           <p className="font-bold text-base mb-4 text-center text-accent-dark">セルマー マークVIの買取価格を今すぐ無料でチェック</p>
@@ -169,7 +155,7 @@ export default function Page() {
         <p>ウリエルは出張買取に対応しており、ピアノ・アンプ・ドラムなど運搬が難しい楽器も自宅で査定・搬出してもらえます。</p>
         <h3>ティファナ ── 店頭・宅配で手軽に現金化</h3>
         <ServiceCapture id="tifana" />
-        <p className="text-sm bg-cream border border-warm-border rounded-lg px-4 py-3"><strong>注意：</strong>ティファナの宅配買取は、公式サイトのお知らせによると「リニューアルのため一時停止」しています（2026年12月10日確認・再開時期の記載なし）。宅配で売る場合は、申し込む前に公式サイトで受付状況を確認してください。</p>
+        <p className="text-sm bg-cream border border-warm-border rounded-lg px-4 py-3"><strong>注意：</strong>ティファナの宅配買取は、公式サイトのお知らせによると「リニューアルのため一時停止」しています（2026年12月11日確認・再開時期の記載なし）。宅配で売る場合は、申し込む前に公式サイトで受付状況を確認してください。</p>
         <p>ティファナの店舗は東京都と埼玉県だけで、公式の「店舗一覧」では19店舗（東京都16・埼玉県3）です。このうち店頭買取ができるのは公式の「買取店舗一覧」（店頭買取ページ）の17店舗（東京都15・埼玉県2〔川口店・イオンモール上尾店〕。Reuse&amp;Vintage 豪徳寺店とイオンモール川口前川店は販売のみ。2026年10月24日確認）で、予約不要・その場で現金払い。店頭・宅配での査定に対応しています。</p>
 
         <div className="bg-cream border border-warm-border rounded-2xl p-6 my-8">
