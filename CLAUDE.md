@@ -1221,3 +1221,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - wagakki: ウリエル /instrument/「和楽器（三味線、琴など）」・/visit/ 6エリア＋沖縄対象外・/shop/ 川崎店のみ営業／ティファナ /music/「三味線や琴、横笛、尺八、和太鼓」・出張4都県の一部・その場で現金／楽器の買取屋さん 和楽器事例7件（同じ7件）・フッター「無料出張見積対応エリア」45県（北海道・沖縄なし。トップの /area/hokkaido/ リンクは事例欄）／島村 /used/「買取取り扱いのない楽器」・買取価格検索 三味線/箏/琴/尺八 0件／イシバシ「和琴/大正琴」＝全一致 → ASOF・本文の確認日を 12/10 に
 - ティファナ /shipping/ 一時停止継続・online.tifana.net SSL 不可 → update-tifana-pause-date.py 12/10＋生成器 CHECKED 12/10。sitemap は2頁のみ 12-10
 - build EXIT0（ロック 09:26・約35秒）・precheck（out 675）全項目OK・felmat 7,178=7,178・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。点検 12/10 C3 /author/ は否定文＝誤検知（未変更）。10日超の次は 11/15 の organ-kaitori 以降
+
+### 2026-12-11 朝ルーチン: selmer-markvi 状態ランク別比率表の削除（12/10 宣言の既定案A）／07:00 点検 denshi-gakki-kaitori（11/18）の取り直し・ティファナ注記 12/11（src df478ae4 / deploy 553ba5b36f）
+- selmer-markvi-kaitori: h3「状態ランク別の査定額の目安」＋導入文＋比率表（新品同様 90〜100%〜難あり 10〜35%・出典なし）＋注記を表ごと削除。相場表・FAQ（ヤフオク!週次値）は不変。dateModified 12-11・sitemap 本頁 12-11
+- denshi-gakki-kaitori: 9頁（島村 /used/・イケベ 買取方法・ハードオフ宅配 not-covered・イシバシ /kaitori/・/kaitori/tentou/・クロサワ 規約・/kaikuro/・楽器の買取屋さん FAQ・ロッキン /buy/）を 12/11 curl（UA 指定なし・HTMLコメント/script 除外）＝7社の PSE・ソフト・その他・FAQ の記載すべて一致（食い違い0）→ ASOF 12/11・dateModified 12-11・sitemap 本頁 12-11
+- ティファナ /shipping/ 一時停止継続・online.tifana.net SSL 不可 → update-tifana-pause-date.py 12/11（388ファイル・1154か所・日付以外の差分0）＋生成器 CHECKED 12/11
+- build EXIT0（ロック 10:15・約35秒）・precheck（out 675）全項目OK・felmat 7,178=7,178・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。本番 ?cb= で比率表 0・denshi 12月11日 12・ティファナ 12/11。Indexing 2本（selmer・denshi）。点検 12/11 C3 /author/ は否定文・Person 0＝誤検知（未変更）
