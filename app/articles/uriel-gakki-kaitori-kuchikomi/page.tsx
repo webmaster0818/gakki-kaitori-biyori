@@ -4,10 +4,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 import { URIEL } from "@/data/affiliate";
 
 const PUBLISHED = "2026-10-09";
-const UPDATED = "2026-12-01";
-const UPDATED_JA = "2026年12月1日";
-/** 公式各ページ・お客様の声・ヒカカクを通しで確認した日（キャンペーンのみ UPDATED_JA に再確認） */
-const CHECKED_JA = "2026年11月20日";
+const UPDATED = "2026-12-11";
+const UPDATED_JA = "2026年12月11日";
+/** 公式各ページ・お客様の声・ヒカカクを通しで確認した日 */
+const CHECKED_JA = "2026年12月11日";
 const URL = "https://gakkikaitori-biyori.com/articles/uriel-gakki-kaitori-kuchikomi/";
 const TITLE = "ウリエルの楽器買取 口コミ・評判は悪い？公式の声279件とヒカカク3件を集計｜手数料・出張エリア【2026年12月最新】";
 const DESC =
@@ -20,19 +20,23 @@ const faqs = [
   },
   {
     q: "ウリエルの口コミは悪いのですか？",
-    a: "誰でも投稿できる第三者サイトでは、ヒカカク！のウリエル掲載ページに3件（星5・星2・星1、総合2.67点）しかなく、楽器の取引に関する投稿はありません（2026年11月20日確認）。件数が少ないため、点数だけで良し悪しは判断できません。公式サイトの「お客様の声」は全279件で、そのうち楽器は7件です（当サイト集計）。楽器の声は、運べない楽器を自宅で手放せた点と査定士の対応を評価する内容が中心で、価格は「妥当な線」「そこそこ」と書く声もあります。",
+    a: "誰でも投稿できる第三者サイトでは、ヒカカク！のウリエル掲載ページに3件（星5・星2・星1、総合2.67点）しかなく、楽器の取引に関する投稿はありません（2026年12月11日確認）。件数が少ないため、点数だけで良し悪しは判断できません。公式サイトの「お客様の声」は全279件で、そのうち楽器は7件です（当サイト集計）。楽器の声は、運べない楽器を自宅で手放せた点と査定士の対応を評価する内容が中心で、価格は「妥当な線」「そこそこ」と書く声もあります。",
   },
   {
     q: "どの地域で出張買取を頼めますか？",
-    a: "出張買取ページでは関東・中部（岐阜・静岡・愛知）・近畿・中国・四国・九州が対応エリアとされ、沖縄県は対象外、一部対応できない市町村があると書かれています。楽器買取ページには「買取対応エリア」の見出しがありますが、2026年11月20日時点で地域の一覧は表示されていません。申込時に住所で確認してください。",
+    a: "出張買取ページでは関東・中部（岐阜・静岡・愛知）・近畿・中国・四国・九州が対応エリアとされ、沖縄県は対象外、一部対応できない市町村があると書かれています。楽器買取ページには「買取対応エリア」の見出しがありますが、2026年12月11日時点で地域の一覧は表示されていません。申込時に住所で確認してください。",
   },
   {
     q: "ウリエルのキャンペーンは楽器でも使えますか？",
-    a: "公式のキャンペーンページの条件は「広告・WEBサイトを見て申し込んだ出張買取1回で成約金額5,000円以上」で、品目の限定は書かれていません。直近の2026年11月分（11月1日〜30日）は、抽選で2名に買取金額を含めて7倍の金額を還元、1回の当せんにつき上限10万円、クーリングオフを申請した場合は対象外という条件でした。11月分の対象期間は終了しており、2026年12月1日の確認時点では12月分の期間・条件は公式ページに掲載されていません。申込前に公式ページで対象期間をご確認ください。抽選のため、売るかどうかはキャンペーンを除いた査定額で判断するのが確実です。",
+    a: "公式のキャンペーンページの条件は「広告・WEBサイトを見て申し込んだ出張買取1回で成約金額5,000円以上」で、品目の限定は書かれていません。2026年12月分の抽選対象期間は12月1日〜31日に成約した出張買取で、抽選で2名に買取金額を含めて7倍の金額を還元、1回の当せんにつき上限10万円、クーリングオフを申請した場合は対象外です（2026年12月11日・公式キャンペーンページで確認。条件は11月分と同じ）。1月以降の期間は申込前に公式ページでご確認ください。抽選のため、売るかどうかはキャンペーンを除いた査定額で判断するのが確実です。",
+  },
+  {
+    q: "年末年始も申し込めますか？",
+    a: "公式サイトの電話受付は「24時間受付（年末年始除く）」と案内されています。2026年12月11日時点で、公式のお知らせに年末年始の休業日程は掲載されていません。12月分のキャンペーンは12月31日までの成約が対象で、訪問日は混雑状況により希望に沿えない場合があると公式に書かれているため、年内に売りたい場合は早めに予約してください。電話のほかメール・LINEでも申し込めます。",
   },
   {
     q: "女性の査定士に来てもらえますか？",
-    a: "出張買取ページに「女性スタッフに対応してもらいたい」「部屋に上がらず玄関で査定してほしい」などを事前に希望できると書かれています。以前の女性向けプラン（レディースパック）の公式ページは、2026年11月20日時点で表示されません。希望は申込時に伝えてください。",
+    a: "出張買取ページに「女性スタッフに対応してもらいたい」「部屋に上がらず玄関で査定してほしい」などを事前に希望できると書かれています。以前の女性向けプラン（レディースパック）の公式ページは、2026年11月20日時点で表示されません（12月11日時点も、公式の案内は出張買取ページの「事前に希望できる」という記載のみです）。希望は申込時に伝えてください。",
   },
   {
     q: "ギター1本だけでも来てもらえますか？",
@@ -151,7 +155,7 @@ export default function UrielGakkiKuchikomiPage() {
             <li>ウリエルは<strong>株式会社クオーレ（愛知県大府市）</strong>が運営する総合買取店。楽器は公式に買取品目の1つで、ギター・ベース・弦楽器・管楽器・和楽器・デジタル楽器を扱う。</li>
             <li>中心は<strong>出張買取</strong>。出張料・査定料・キャンセル料・買取手数料はすべて無料、査定額に納得すればその場で現金払い。</li>
             <li>第三者の口コミは<strong>ヒカカク！に3件（総合2.67点）だけで、楽器の投稿は0件</strong>。公式の「お客様の声」は<strong>全279件のうち楽器7件</strong>（当サイト集計）で、「運べない楽器を自宅で手放せた」「査定士の対応が良い」が中心。価格は「妥当な線」「そこそこ」と書く声もある。</li>
-            <li>出張買取には<strong>抽選で2名に買取金額を含めて7倍を還元するキャンペーン</strong>を実施している（直近の2026年11月分＝11/1〜11/30・成約5,000円以上・1回の当せんにつき上限10万円は<strong>終了</strong>。12/1時点で12月分の期間は未掲載）。抽選のため、査定額そのもので判断したい。</li>
+            <li>出張買取には<strong>抽選で2名に買取金額を含めて7倍を還元するキャンペーン</strong>を実施している（<strong>2026年12月分＝12/1〜12/31に成約</strong>・成約5,000円以上・1回の当せんにつき上限10万円。12/11に公式で確認）。抽選のため、査定額そのもので判断したい。</li>
             <li>向いているのは<strong>持ち運べない楽器（琴・ドラム・アンプ）や、複数本・他の品物とまとめて売りたい人</strong>。型番の分かるギター1本を最高値で売りたいなら、一括査定や店頭と比べてから決めたい。</li>
           </ul>
 
@@ -164,16 +168,17 @@ export default function UrielGakkiKuchikomiPage() {
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream w-36">サービス名</th><td className="px-4 py-3">買取専門店ウリエル（uriel）</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">運営会社</th><td className="px-4 py-3">株式会社クオーレ（設立 平成23年3月・代表 竹本泰志・資本金5,000万円）本社 愛知県大府市。東京支社・東京営業所（品川区）、大阪営業所あり</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">古物商許可</th><td className="px-4 py-3">愛知県公安委員会 第542791100800号（会社概要の記載）</td></tr>
-                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">買取方法</th><td className="px-4 py-3">出張買取・催事買取・店舗買取。店舗は「ウリエル川崎 ラ チッタデッラ店」（川崎市川崎区小川町・ラ チッタデッラ内 マッジョーレ2階、11時〜21時・最終受付20時）のみで、他店舗は準備中・来店は事前の電話予約が必須。宅配買取は現在の案内にない</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">買取方法</th><td className="px-4 py-3">出張買取・催事買取・店舗買取。店舗は「ウリエル川崎 ラ チッタデッラ店」（川崎市川崎区小川町・ラ チッタデッラ内 マッジョーレ2階、2026年9月17日開店、<strong>11時〜20時・最終受付19時</strong>）のみで、他店舗は準備中・来店は事前の電話予約が必須。宅配買取は現在の案内にない</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">楽器買取の開始</th><td className="px-4 py-3">2023年9月11日に「楽器買取」のページを公開（公式のお知らせ）。総合買取の中では比較的新しい品目</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">料金</th><td className="px-4 py-3">査定料・買取手数料・キャンセル料・出張費用すべて無料</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">楽器の対象</th><td className="px-4 py-3">ギター・ベース／弦楽器／管楽器／和楽器（三味線・琴など）／デジタル楽器。「基本的に買取・査定ができない楽器はございません」とFAQで回答</td></tr>
-                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">受付</th><td className="px-4 py-3">電話 0120-242-556（24時間受付・年末年始除く）、メール・LINE</td></tr>
-                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">運営側の表示</th><td className="px-4 py-3">「創業15年以上」「年間15万点以上の買取実績」「対応満足度93.29%」（満足度は自社調べ・2025年7月〜2026年6月の出張査定利用者アンケート、有効回答283件）</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">受付</th><td className="px-4 py-3">電話 0120-242-556（24時間受付・<strong>年末年始は除く</strong>）、メール・LINE</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">運営側の表示</th><td className="px-4 py-3">「創業15年以上」「年間15万点以上の買取実績」（2025年3月〜2026年2月の全品目の買取件数）「対応満足度93.29%」（満足度は自社調べ・2025年7月〜2026年6月の出張査定利用者アンケート、有効回答283件）</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">女性スタッフ・玄関査定</th><td className="px-4 py-3">出張買取ページに「女性スタッフに対応してもらいたい」「部屋に上がらず玄関で査定してほしい」などを事前に希望できると記載。女性向けプラン（レディースパック）の公式ページは表示されない</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">※ いずれも{CHECKED_JA}にウリエル公式サイト（会社概要・楽器買取・出張買取・店頭買取ページ）を確認して記載。実績・満足度は運営会社の自己申告です。</p>
+          <p className="text-xs text-warm-gray">※ いずれも{CHECKED_JA}にウリエル公式サイト（会社概要・楽器買取・出張買取・店頭買取ページ・お知らせ）を確認して記載。実績・満足度は運営会社の自己申告です。川崎店の営業時間は、開店時のお知らせ（9月17日）では11時〜21時（最終受付20時）でしたが、12月11日の店頭買取ページの表示（11時〜20時）に合わせています。</p>
           <p>
             買取品目は着物・切手・ブランド品・お酒・オーディオなど幅広く、楽器専門店ではありません。そのぶん<strong>実家の片付けや遺品整理で、楽器と他の品物をまとめて1回で見てもらえる</strong>のが特徴です。公式の楽器ページでも、切手やゲームソフトなどと合わせた「まとめ売り」が多いと紹介しています。遺品の楽器の扱い方は<Link href="/articles/ihin-gakki-kaitori/" className={linkCls}>遺品の楽器買取ガイド</Link>にまとめています。
           </p>
@@ -184,7 +189,7 @@ export default function UrielGakkiKuchikomiPage() {
               <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">公式ページ</th><th className="px-4 py-3 text-left font-medium">対応エリアの記載</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
                 <tr className="bg-white"><td className="px-4 py-3">出張買取ページ</td><td className="px-4 py-3">関東（茨城・栃木・埼玉・千葉・東京・神奈川）／中部（岐阜・静岡・愛知）／近畿（兵庫・京都・滋賀・大阪・奈良・和歌山・三重）／中国（島根・鳥取・岡山・広島・山口）／四国4県／九州（福岡・長崎・大分・佐賀・熊本・宮崎・鹿児島）。<strong>沖縄県は対象外</strong>、一部対応できない市町村あり</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">楽器買取ページ</td><td className="px-4 py-3">「出張買取で以下の地域からの買取に対応」「買取対応エリア」の見出しのみで、地域の一覧は表示されていない（2026年11月20日確認。10月9日の確認時は関東6都県・中部3県・近畿7府県・岡山のみの記載）</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">楽器買取ページ</td><td className="px-4 py-3">「出張買取で以下の地域からの買取に対応」「買取対応エリア」の見出しのみで、地域の一覧は表示されていない（2026年11月20日・12月11日確認。10月9日の確認時は関東6都県・中部3県・近畿7府県・岡山のみの記載）</td></tr>
               </tbody>
             </table>
           </div>
@@ -227,7 +232,7 @@ export default function UrielGakkiKuchikomiPage() {
           <h3>第三者の口コミサイト：ヒカカク！のウリエル掲載ページ</h3>
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">項目</th><th className="px-4 py-3 text-left font-medium">表示（2026年11月20日確認）</th></tr></thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">項目</th><th className="px-4 py-3 text-left font-medium">表示（2026年12月11日確認）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
                 <tr className="bg-white"><td className="px-4 py-3">総合評価</td><td className="px-4 py-3">2.67（5点満点）</td></tr>
                 <tr className="bg-cream/50"><td className="px-4 py-3">件数の内訳</td><td className="px-4 py-3">星5：1件／星4：0件／星3：0件／星2：1件／星1：1件（合計3件。10月9日の確認時から増減なし）</td></tr>
@@ -244,7 +249,7 @@ export default function UrielGakkiKuchikomiPage() {
           </p>
 
           <h3 id="voice-count">公式「お客様の声」全279件の集計（当サイト集計）</h3>
-          <p>ウリエル公式サイトの「お客様の声」一覧（全28ページ）を{CHECKED_JA}に取得し、1件ずつ数えました。楽器かどうかは、タイトル・本文・査定士コメントに書かれた品物で判定しています。</p>
+          <p>ウリエル公式サイトの「お客様の声」一覧（全28ページ）を2026年11月20日に取得し、1件ずつ数えました。楽器かどうかは、タイトル・本文・査定士コメントに書かれた品物で判定しています。12月11日の再確認でも、一覧は28ページ（1〜27ページは各10件・28ページ目は9件）で総数279件のまま、楽器ページ掲載の声も同じ6件でした。</p>
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">項目</th><th className="px-4 py-3 text-left font-medium">件数</th></tr></thead>
@@ -280,15 +285,15 @@ export default function UrielGakkiKuchikomiPage() {
             <li><strong>キャンペーンの当選連絡</strong>：公式に載った当選者の声9件のうち2件は、最初は当選の連絡を詐欺ではないかと疑ったと書いています。キャンペーンページでは、当選者には当せん通知を郵送すると案内しています。</li>
           </ul>
 
-          <h2 id="campaign">買取金額7倍キャンペーンの条件（直近の2026年11月分は終了）</h2>
+          <h2 id="campaign">買取金額7倍キャンペーンの条件（2026年12月分）</h2>
           <p>
-            2026年11月分の抽選対象期間（11月1日〜30日）は終了しています。{UPDATED_JA}に公式のキャンペーンページを確認した時点では、対象期間は11月分の表示のままで、12月分の期間・条件は掲載されていません（サイト上部の「買取価格最大7倍キャンペーンを実施中」の表示は継続）。公式は翌月以降も同条件または別条件で実施する予定としているため、申込前に公式ページで対象期間をご確認ください。以下は直近の11月分の条件です。
+            {UPDATED_JA}に公式のキャンペーンページを確認したところ、抽選対象期間は<strong>2026年12月1日（火）〜12月31日（木）</strong>に更新されていました。対象・特典・上限・対象外の条件は11月分と同じです。年末に出張買取を検討している場合、12月31日までの成約が12月分の抽選対象になります（訪問日は混雑状況で希望に沿えない場合があると公式に注記あり）。電話の受付は年末年始を除くと案内されているため、年末の申込は早めが確実です。
           </p>
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream w-36">対象期間</th><td className="px-4 py-3">2026年11月1日〜11月30日に成約した出張買取（終了。12月分は{UPDATED_JA}時点で未掲載）</td></tr>
-                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">対象</th><td className="px-4 py-3">広告・WEBサイトを見て出張買取を申し込み、1回の成約金額が5,000円以上（品目の限定は記載なし）</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream w-36">対象期間</th><td className="px-4 py-3">2026年12月1日〜12月31日に成約した出張買取（11月分＝11月1日〜30日は終了）</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">対象</th><td className="px-4 py-3">ウリエルの広告・WEBサイトを見て出張買取を申し込み、1回の成約金額が5,000円以上（品目の限定は記載なし）</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">特典</th><td className="px-4 py-3">期間中、抽選で2名に買取金額を含めて7倍の金額を還元。1回の当せんにつき上限10万円</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">対象外</th><td className="px-4 py-3">クーリングオフを申請した場合。当せん通知の郵送後に連絡が取れない場合は無効</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">翌月以降</th><td className="px-4 py-3">「同条件または別条件でのキャンペーン実施を予定」。予告なく変更・終了する場合あり</td></tr>
@@ -298,7 +303,7 @@ export default function UrielGakkiKuchikomiPage() {
           <p>
             公式に掲載された当選者9件を見ると、当選金額は買取金額の6倍で、買取金額と合わせて7倍になります（例：買取15,000円→当選90,000円）。ただし上限が10万円のため、計算上は買取金額がおよそ16,700円を超えると当選金額は10万円で頭打ちです（9件中6件が10万円）。<strong>月2名の抽選なので、売るかどうかはキャンペーンを除いた査定額で判断</strong>し、当選したら上乗せと考えるのが確実です。クーリングオフを使うと対象外になる点にも注意してください。
           </p>
-          <p className="text-xs text-warm-gray">※ 条件はウリエル公式のキャンペーンページ（{UPDATED_JA}確認。当選者の声9件の内容は11月20日から変化なし）。毎月内容が変わる可能性があるため、申込時に公式でご確認ください。</p>
+          <p className="text-xs text-warm-gray">※ 条件はウリエル公式のキャンペーンページ（{UPDATED_JA}確認。当選者の声は9件のままで、11月20日から変化なし）。毎月内容が変わる可能性があるため、申込時に公式でご確認ください。</p>
 
           <h2 id="caution">楽器を出す前の注意点</h2>
           <h3>1. 売る物を先に決め、それ以外は見せない</h3>
@@ -380,13 +385,14 @@ export default function UrielGakkiKuchikomiPage() {
             <li><a href="https://www.uriel-cuore.co.jp/visit/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウリエル 出張買取（対応エリア・訪問時間・最短日・女性スタッフの希望・FAQ）</a></li>
             <li><a href="https://www.uriel-cuore.co.jp/voice/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウリエル お客様の声（全28ページ・279件を当サイトで集計）</a></li>
             <li><a href="https://www.uriel-cuore.co.jp/campaign/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウリエル 買取金額7倍キャンペーン（条件・当選者の声）</a></li>
+            <li><a href="https://www.uriel-cuore.co.jp/info/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウリエル お知らせ（2023年9月11日「楽器買取」リリース・2026年9月17日 川崎店オープン）</a></li>
             <li><a href="https://www.uriel-cuore.co.jp/shop/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウリエル 店頭・持込買取（川崎店・予約制）</a></li>
             <li><a href="https://www.uriel-cuore.co.jp/coolingoff/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウリエル クーリングオフ</a>／<a href="https://www.uriel-cuore.co.jp/company/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">会社概要（古物商許可番号）</a></li>
             <li><a href="https://hikakaku.com/company/23566/reviews/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヒカカク！ ウリエルのクチコミ・評判（総合評価・件数内訳）</a></li>
             <li><a href="https://www.kokusen.go.jp/news/data/n-20230927_1.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">国民生活センター「訪問購入のトラブルが増えています」（2023年9月27日）</a></li>
             <li><a href="https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">消費者庁 特定商取引法ガイド「訪問購入」</a></li>
           </ul>
-          <p className="text-xs text-warm-gray">※ いずれも{CHECKED_JA}に各ページを確認して記載しています（キャンペーンページは{UPDATED_JA}に再確認）。サービス内容・エリア・件数は変わることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。</p>
+          <p className="text-xs text-warm-gray">※ ウリエル公式・ヒカカク！は{CHECKED_JA}に各ページを確認して記載しています（お客様の声の集計は11月20日に全件取得し、12月11日に件数を再確認）。サービス内容・エリア・件数は変わることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。</p>
         </section>
 
         <RelatedArticles currentSlug="uriel-gakki-kaitori-kuchikomi" relatedSlugs={["gakki-kaitori-osusume", "gakki-shucchou-kaitori", "hikakaku-gakki-kaitori-kuchikomi", "kaitori-houhou-hikaku", "fender-kaitori", "gakki-kaitori-sagi", "ihin-gakki-kaitori"]} />
