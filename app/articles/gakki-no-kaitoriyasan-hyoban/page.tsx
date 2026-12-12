@@ -43,7 +43,7 @@ const FAQ = [
 
 export default function Page() {
   const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
-  const articleLd = { "@context": "https://schema.org", "@type": "Article", headline: "楽器の買取屋さんとは？店舗一覧・評判・運営会社と手数料を検証【2026年12月】", datePublished: "2026-07-08", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleLd = { "@context": "https://schema.org", "@type": "Article", headline: "楽器の買取屋さんとは？店舗一覧・評判・運営会社と手数料を検証【2026年12月】", datePublished: "2026-07-08", dateModified: "2026-12-12", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "楽器の買取屋さんの評判", item: "https://gakkikaitori-biyori.com/articles/gakki-no-kaitoriyasan-hyoban/" }] };
   return (
     <>
@@ -53,7 +53,7 @@ export default function Page() {
       <Breadcrumb />
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold mt-4 mb-3">楽器の買取屋さんとは？店舗一覧・評判・運営会社と手数料を検証【2026年12月】</h1>
-        <p className="text-xs text-warm-gray mb-6">最終更新: 2026年12月1日／編集部調べ（各社公式・公開情報より）</p>
+        <p className="text-xs text-warm-gray mb-6">最終更新: 2026年12月12日／編集部調べ（各社公式・公開情報より）</p>
 
         <div className="bg-cream border border-warm-border rounded-2xl p-5 mb-8">
           <p className="font-bold mb-2 text-accent-dark">概要</p>
@@ -66,7 +66,7 @@ export default function Page() {
           <ul className="space-y-2 text-sm leading-relaxed">
             <li>・<strong>運営会社</strong>：UNI SOUND株式会社（古物商許可：神奈川県公安委員会 第451310006356号）。実在する許可事業者です。</li>
             <li>・<strong>手数料</strong>：公式で査定料・出張料・キャンセル料が0円と案内されています（宅配時の送料・入金日数は公式に明記がないため要確認）。</li>
-            <li>・<strong>買取方法</strong>：出張・宅配・店頭の3方式。店頭は全店舗で持ち込み対応（10店舗は事前予約制）。</li>
+            <li>・<strong>買取方法</strong>：出張・宅配・店頭の3方式。店頭は全店舗で持ち込み対応（8店舗は事前予約制）。</li>
             <li>・<strong>「怪しい」と感じたら</strong>：古物商許可番号が公開されている点は確認材料になります。ただし提示額の妥当性は1社では判断できないため、<strong>複数社の査定額を比べるのが確実</strong>です。</li>
           </ul>
           <p className="mt-3 text-xs text-warm-gray">※本ページは公式サイトおよび公開されている利用者の声をもとに、当編集部が中立の立場で整理したものです（2026年12月時点）。</p>
@@ -76,7 +76,7 @@ export default function Page() {
         <div className="overflow-x-auto"><table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden"><tbody>
           <tr className="border-b border-warm-border"><th className="bg-cream text-left px-4 py-2 font-medium w-32">運営会社</th><td className="px-4 py-2">UNI SOUND株式会社（2025年に株式会社GRACE楽器事業部から会社分割で独立）※旧社名表記が残る記事があるため要確認</td></tr>
           <tr className="border-b border-warm-border"><th className="bg-cream text-left px-4 py-2 font-medium">古物商許可</th><td className="px-4 py-2">神奈川県公安委員会 第451310006356号</td></tr>
-          <tr className="border-b border-warm-border"><th className="bg-cream text-left px-4 py-2 font-medium">所在地</th><td className="px-4 py-2">神奈川県横浜市中区新山下3-4-17 カリカチュアビル1F（宅配の送付先倉庫は横浜市金沢区）</td></tr>
+          <tr className="border-b border-warm-border"><th className="bg-cream text-left px-4 py-2 font-medium">所在地</th><td className="px-4 py-2">神奈川県横浜市中区新山下3-4-17 カリカチュアビル1F（宅配買取の送り先は横浜市中区万代町の横浜本倉庫）</td></tr>
           <tr className="border-b border-warm-border"><th className="bg-cream text-left px-4 py-2 font-medium">買取方法</th><td className="px-4 py-2">出張／宅配／店頭／LINE査定（法人・遺品/生前整理買取にも対応）</td></tr>
           <tr className="border-b border-warm-border"><th className="bg-cream text-left px-4 py-2 font-medium">対応地域</th><td className="px-4 py-2">公式は「全国出張買取対応」。ただし地域・点数により出張非対応の場合あり（要確認）</td></tr>
           <tr><th className="bg-cream text-left px-4 py-2 font-medium">手数料</th><td className="px-4 py-2">査定料・出張料・キャンセル料0円（公式）。宅配の送料負担・入金日数は公式に明記が乏しく要確認</td></tr>
@@ -125,7 +125,7 @@ export default function Page() {
         <p className="text-sm mb-6"><strong>迷ったときの目安は1つです。</strong>楽器の買取価格は業者・時期・状態で数万円単位の差が出ます。<strong>「この金額が妥当か分からない」なら、先に一括査定で相場を掴んでから個社に依頼する</strong>ほうが失敗しません。逆に<strong>金額より早さ・手間のなさを優先するなら、出張の強い業者に直接依頼する</strong>ほうが早く終わります。詳しい比較は<a href="/articles/gakki-kaitori-osusume/" className="text-accent-dark underline">楽器買取おすすめ業者の比較</a>にまとめています。</p>
 
         <h2 className="text-xl font-bold mt-8 mb-3">店舗一覧（店頭買取・持ち込み対応）</h2>
-        <p className="text-sm mb-3">楽器の買取屋さんは全国に店舗を展開しており、<strong>全店舗で店頭買取（持ち込み）に対応</strong>しています（来店前の電話予約でよりスムーズに対応可能と公式に案内されています。群馬桐生店・厚木店・新潟店・福井花堂中店・長野松本店・富士津田店・広島店・鹿児島店の8店舗は事前予約制）。以下は公式店舗ページで確認できる店舗の一覧です（2026年11月25日時点・当サイト確認／公式掲載23店舗）。住所詳細・営業時間・電話番号は<a href="https://gakkikaitori.co.jp/kaitori/shop/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">公式の店舗一覧ページ</a>でご確認ください。</p>
+        <p className="text-sm mb-3">楽器の買取屋さんは全国に店舗を展開しており、<strong>全店舗で店頭買取（持ち込み）に対応</strong>しています（来店前の電話予約でよりスムーズに対応可能と公式に案内されています。群馬桐生店・厚木店・新潟店・福井花堂中店・長野松本店・富士津田店・広島店・鹿児島店の8店舗は事前予約制）。以下は公式店舗ページで確認できる店舗の一覧です（2026年12月12日時点・当サイト確認／公式掲載23店舗）。住所詳細・営業時間・電話番号は<a href="https://gakkikaitori.co.jp/kaitori/shop/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">公式の店舗一覧ページ</a>でご確認ください。</p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
             <thead className="bg-cream"><tr><th className="px-3 py-2 text-left border-b border-warm-border">地方</th><th className="px-3 py-2 text-left border-b border-warm-border">店舗（所在地）</th></tr></thead>

@@ -3,16 +3,17 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-25 深夜02時の回）「防音室 買取」。
-// 一次情報（2026-11-25 取得）:
+// 一次情報（2026-11-25 取得・2026-12-12 全件取り直し）:
 //   島村楽器 防音室の買取ページ https://www.shimamura.co.jp/used/gakki/soundproof/（対象モデル・出張エリア・買取できない条件・費用・支払い・公開実績5件）
 //   三木楽器 MIKI MUSIC DESIGN+ 防音室買取 https://design.miki.co.jp/purchase/（対象モデルと発売年・買取できない商品・手順・支払い・対象地区）
 //   楽器の買取屋さん 防音室の買取事例（2件）
 //   ヤマハ 防音室 製品情報（定型タイプ 0.8〜4.3畳・移設可）
 //   ヤフオクの落札済み検索「防音室」「アビテックス」（重複を除いて113件）→ ユニット型15件・簡易防音室50件を当サイトで分類・集計。
+//   2026-12-12 取り直し：重複を除いて111件 → ユニット型14件（ヤマハ12・カワイ2）・簡易防音室50件。分類は 11/25 と同じ基準（メーカー不明・ペット用・卓上・マスク型・吸音材・床材・テレカ・消音器・プレハブを除外）。公式4ページも12/12に再照合＝食い違い0。
 //     除外：吸音材・遮音シート・床材・テレカ・管楽器用消音器・カラオケ用マスク・ペット用・プレハブ・卓上ブース・メーカー不明。
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月25日";
+const ASOF = "2026年12月12日";
 const SHIMA = "https://www.shimamura.co.jp/used/gakki/soundproof/";
 const MIKI = "https://design.miki.co.jp/purchase/";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=audio-equipment&small-cat=soundproof-room";
@@ -47,16 +48,16 @@ const CONDITIONS: { item: string; shima: string; miki: string }[] = [
 ];
 
 const UNIT: { label: string; n: string; median: string; note: string }[] = [
-  { label: "ヤマハ（アビテックス・セフィーネ・ウッディ）", n: "13件", median: "101,000円", note: "40,000〜251,000円。3畳前後は241,001円・251,000円、セフィーネ 1.2畳 Dr-35 は166,000円" },
+  { label: "ヤマハ（アビテックス・セフィーネ・ウッディ）", n: "12件", median: "133,500円", note: "40,000〜251,000円。3畳前後は241,001円・251,000円、セフィーネ 1.2畳 Dr-35 は166,000円" },
   { label: "カワイ（ナサール）", n: "2件", median: "—", note: "20,000円・50,000円" },
-  { label: "ユニット型の合計", n: "15件", median: "82,000円", note: "14件が「解体済み」「引取限定」「エリア限定」のいずれか" },
+  { label: "ユニット型の合計", n: "14件", median: "91,500円", note: "12件が「解体済み」「引取限定」「エリア限定」のいずれか" },
 ];
 
 const SIMPLE: { label: string; n: string; median: string }[] = [
   { label: "だんぼっち（神田産業）", n: "14件", median: "30,800円" },
-  { label: "OTODASU（オトダス）", n: "10件", median: "62,650円" },
+  { label: "OTODASU（オトダス）", n: "12件", median: "75,650円" },
   { label: "ヤマハ DIY.M（組立型簡易防音室）", n: "4件", median: "29,500〜45,590円" },
-  { label: "簡易防音室の合計", n: "50件", median: "34,900円" },
+  { label: "簡易防音室の合計", n: "50件", median: "42,000円" },
 ];
 
 const SERIES: { name: string; code: string; years: string }[] = [
@@ -78,7 +79,7 @@ const SHIMA_RECORDS: { model: string; size: string; years: string; home: string;
 const FAQ = [
   {
     q: "だんぼっちなどの簡易防音室は買い取ってもらえますか？",
-    a: `島村楽器は「簡易防音室を含む」対象モデル以外を買取対象外としています。三木楽器もカワイ ナサール・だんぼっちなどヤマハ以外の防音製品は取り扱いません（${ASOF}確認）。簡易防音室はヤフオクで50件の落札があり、中央値は34,900円でした。`,
+    a: `島村楽器は「簡易防音室を含む」対象モデル以外を買取対象外としています。三木楽器もカワイ ナサール・だんぼっちなどヤマハ以外の防音製品は取り扱いません（${ASOF}確認）。簡易防音室はヤフオクで50件の落札があり、中央値は42,000円でした。`,
   },
   {
     q: "古い防音室でも売れますか？",
@@ -122,13 +123,13 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/bouonshitsu-kaitori/" },
-  title: "防音室の買取｜島村楽器・三木楽器の買取条件と落札65件の価格【2026年12月】",
+  title: "防音室の買取｜島村楽器・三木楽器の買取条件と落札64件の価格【2026年12月】",
   description:
-    "防音室の買取について、島村楽器と三木楽器の対象モデル・対象地域・買取できない条件（製造11年以上・解体済み・喫煙など）・解体費用・支払い時期を公式情報で比較しました。ヤフオクの落札からユニット型15件と簡易防音室50件の価格も集計しています。",
+    "防音室の買取について、島村楽器と三木楽器の対象モデル・対象地域・買取できない条件（製造11年以上・解体済み・喫煙など）・解体費用・支払い時期を公式情報で比較しました。ヤフオクの落札からユニット型14件と簡易防音室50件の価格も集計しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "防音室の買取｜島村楽器・三木楽器の買取条件と落札65件の価格【2026年12月】",
-    description: "買取対象はヤマハ・カワイのユニット型が中心。簡易防音室は対象外。落札はユニット型の中央値82,000円。",
+    title: "防音室の買取｜島村楽器・三木楽器の買取条件と落札64件の価格【2026年12月】",
+    description: "買取対象はヤマハ・カワイのユニット型が中心。簡易防音室は対象外。落札はユニット型の中央値91,500円。",
   },
 };
 
@@ -138,9 +139,9 @@ export default function Page() {
     "@graph": [
       {
         "@type": "Article",
-        headline: "防音室の買取｜島村楽器・三木楽器の買取条件と落札65件の価格",
+        headline: "防音室の買取｜島村楽器・三木楽器の買取条件と落札64件の価格",
         datePublished: "2026-11-25",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-12",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/bouonshitsu-kaitori/",
       },
@@ -170,7 +171,7 @@ export default function Page() {
 
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
-          防音室の買取｜島村楽器・三木楽器の買取条件と落札65件の価格
+          防音室の買取｜島村楽器・三木楽器の買取条件と落札64件の価格
         </h1>
         <p className="text-xs text-warm-gray mb-8">
           買取の条件は{ASOF}に各社の公式サイトで確認し、落札価格は同日に取得したヤフオクのデータを当サイトで集計しています。当サイトは口コミ・評価の掲載を行っていません。
@@ -183,7 +184,7 @@ export default function Page() {
             島村楽器・三木楽器とも、だんぼっちなどの簡易防音室は対象に含めていません。島村楽器は<strong>製造から11年以上経過したもの</strong>や、喫煙・ペット使用・カビ・解体済みのものを買取できないとしています。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            ヤフオクの落札では、ユニット型15件の中央値が82,000円でした。ただし15件中14件が「解体済み」「引取限定」などの条件つきで、解体・運搬は落札者側の負担です。
+            ヤフオクの落札では、ユニット型14件の中央値が91,500円でした。ただし14件中12件が「解体済み」「引取限定」などの条件つきで、解体・運搬は落札者側の負担です。
             楽器店の買取では、解体・搬出・運搬の費用を差し引いた額が買取価格になります（島村楽器）。
           </p>
         </div>
@@ -296,7 +297,7 @@ export default function Page() {
           落札額だけで比べず、解体・運搬・再組立にかかる費用を含めて考える必要があります。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          出典：ヤフオクの落札済み検索「防音室」「アビテックス」（{ASOF}取得・重複を除いて113件）のうち、ユニット型15件と簡易防音室50件を当サイトで分類しました。
+          出典：ヤフオクの落札済み検索「防音室」「アビテックス」（{ASOF}取得・重複を除いて111件）のうち、ユニット型14件と簡易防音室50件を当サイトで分類しました。
           吸音材・遮音シート・床材・管楽器用の消音器・カラオケ用マスク・ペット用防音室・プレハブ・卓上ブース・メーカー不明の出品は除外しています。落札価格は個人間・業者の販売価格であり、買取価格ではありません。
         </p>
 
