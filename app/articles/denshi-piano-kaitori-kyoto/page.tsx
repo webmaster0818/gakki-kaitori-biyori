@@ -5,10 +5,11 @@ import RelatedArticles from "@/components/RelatedArticles";
 // kw-expansion（2026-11-29 深夜04時の回）「電子ピアノ 買取 京都」。競合 epco-inc.co.jp の棚卸し語。
 // decisions-20261128.json の check：京都府に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に京都府・船井郡、綾部市、福知山市、宮津市、京丹後市、与謝郡を除く）・楽器の買取屋さん（京都府全域が出張買取の対象・取扱いに電子ピアノ）・高く売れるドットコム（出張買取の対応エリアに京都）の3社を確認（2026-11-29）。
+// 2026-12-13 朝ルーチン（07:00 点検 10日超）：公式4頁＋京都市告示第19号を curl（UA 指定なし）で再照合＝表・FAQ の記載すべて一致。高く売れるドットコムの京都府の事例（PX-S1100WE 11/4）は実績ページから外れた（掲載は 11/10〜11/26 分）→ 11/29 確認と明記
 // 楽器全般の店舗一覧は /articles/kyoto-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月13日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -40,7 +41,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "京都府で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（京都府の船井郡・綾部市・福知山市・宮津市・京丹後市・与謝郡を除く地域）、楽器の買取屋さん（京都府全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに京都）の3社を確認しました。",
+    a: "2026年12月13日時点の公式サイトで、島村楽器（京都府の船井郡・綾部市・福知山市・宮津市・京丹後市・与謝郡を除く地域）、楽器の買取屋さん（京都府全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに京都）の3社を確認しました。",
   },
   {
     q: "福知山市や京丹後市でも電子ピアノの出張買取は頼めますか？",
@@ -102,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "京都で電子ピアノを売るには？出張買取3社の対象地域と京都市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-13",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kyoto/",
       },
@@ -194,7 +195,7 @@ export default function Page() {
 
         <h2 id="record" className="text-xl font-bold mt-12 mb-4">京都府での電子ピアノの買取事例</h2>
         <p className="text-sm leading-relaxed mb-4">
-          高く売れるドットコムの電子ピアノの買取実績ページに、京都府での買取が1件掲載されていました（{ASOF}確認）。
+          高く売れるドットコムの電子ピアノの買取実績ページには、2026年11月29日の確認時点で京都府での買取が1件掲載されていました。{ASOF}の確認時点では、同ページに掲載されている事例（2026年11月10日〜11月26日の買取分）に京都府のものはありません。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -219,7 +220,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノの買取実績</a>（{ASOF}確認）。事例であり、同じ機種の買取価格を保証するものではありません。
+          出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノの買取実績</a>（2026年11月29日確認）。事例であり、同じ機種の買取価格を保証するものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           楽器の買取屋さんの京都府のページに掲載されている買取事例には、電子ピアノはありませんでした（鍵盤楽器は YAMAHA シンセサイザー 15,000円〈2026年8月14日・京都市〉の1件）。島村楽器・クラビノーバとローランドの実績ページにも京都府の電子ピアノはありませんでした（{ASOF}確認）。

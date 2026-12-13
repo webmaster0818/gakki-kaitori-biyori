@@ -4,6 +4,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-16）「ハードオフ 楽器 買取」。
 // ⚠️ 本文の事実はすべてハードオフの公式サイト（2026-11-16 取得・HTMLコメントと script は除外）から。
+// 2026-12-13 朝ルーチン（07:00 点検 10日超）：同じ公式11頁＋店舗検索 全15ページを curl（UA 指定なし）で取り直し＝442件・○228（千葉 ○12→11・福岡 13→14店・一時閉店中の表示0）。ほかの記載は一致
 //   売りたい（買取サービス一覧・取扱商品）: https://www.hardoff.co.jp/sell/ ・ /sell/all-items/
 //   店頭買取: https://www.hardoff.co.jp/sell/tentou/  出張買取: https://www.hardoff.co.jp/sell/shuccho/
 //   店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on（全15ページ・440件）・?t12=on（ハードオフ楽器館 3件）
@@ -12,7 +13,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   都道府県別の店舗数・出張買取受付の件数は、店舗検索の結果を当サイトが数えたもの。
 //   口コミ・評価は載せない。
 
-const ASOF = "2026年11月16日";
+const ASOF = "2026年12月13日";
 const SELL = "https://www.hardoff.co.jp/sell/";
 const ITEMS = "https://www.hardoff.co.jp/sell/all-items/";
 const TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
@@ -50,18 +51,18 @@ const METHODS: { name: string; how: string; pay: string; note: string }[] = [
   },
 ];
 
-// 店舗検索「hard off」の結果（440件）を当サイトが都道府県別に数えた上位10。2026-11-16
+// 店舗検索「hard off」の結果（442件）を当サイトが都道府県別に数えた上位10。2026-12-13（11/16 は 440件）
 const PREF_TOP: { pref: string; shops: number; visit: number }[] = [
   { pref: "埼玉県", shops: 48, visit: 19 },
   { pref: "東京都", shops: 33, visit: 16 },
   { pref: "北海道", shops: 25, visit: 15 },
-  { pref: "千葉県", shops: 25, visit: 12 },
+  { pref: "千葉県", shops: 25, visit: 11 },
   { pref: "愛知県", shops: 25, visit: 14 },
   { pref: "神奈川県", shops: 23, visit: 16 },
   { pref: "大阪府", shops: 21, visit: 6 },
   { pref: "新潟県", shops: 19, visit: 17 },
   { pref: "静岡県", shops: 18, visit: 5 },
-  { pref: "福岡県", shops: 13, visit: 5 },
+  { pref: "福岡県", shops: 14, visit: 5 },
 ];
 
 const GAKKIKAN_SHOPS: { name: string; addr: string; visit: string }[] = [
@@ -77,7 +78,7 @@ const FAQ = [
   },
   {
     q: "どの店舗でも出張買取をしてもらえますか？",
-    a: `いいえ。店舗検索の各店舗に「出張買取受付」の○×が表示されており、${ASOF}時点で「ハードオフ」440件のうち○は229件でした（当サイト集計・閉店済みなどの表示を含む件数）。出張を頼む場合は、○の店舗に電話で申し込みます。`,
+    a: `いいえ。店舗検索の各店舗に「出張買取受付」の○×が表示されており、${ASOF}時点で「ハードオフ」442件のうち○は228件でした（当サイト集計・閉店済みなどの表示を含む件数）。出張を頼む場合は、○の店舗に電話で申し込みます。`,
   },
   {
     q: "宅配買取で送れない楽器はありますか？",
@@ -123,7 +124,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/hardoff-gakki-kaitori/" },
   title: "ハードオフの楽器買取とは？4つの買取方法・出張を受ける店舗の数・宅配で送れない楽器を公式情報で整理【2026年12月】",
   description:
-    "ハードオフで楽器を売る方法（店頭・出張・宅配・オファー買取）の違い、出張買取を受け付ける店舗の数（440件中229件・当サイト集計）、宅配で送れない楽器の条件を公式サイトの内容で整理しました。",
+    "ハードオフで楽器を売る方法（店頭・出張・宅配・オファー買取）の違い、出張買取を受け付ける店舗の数（442件中228件・当サイト集計）、宅配で送れない楽器の条件を公式サイトの内容で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
     title: "ハードオフの楽器買取とは？買取方法・出張受付店の数・宅配の条件【2026年12月】",
@@ -132,8 +133,8 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  const totalShops = 440;
-  const totalVisit = 229;
+  const totalShops = 442;
+  const totalVisit = 228;
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -141,7 +142,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ハードオフの楽器買取とは？4つの買取方法・出張を受ける店舗の数・宅配で送れない楽器を公式情報で整理",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-13",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/hardoff-gakki-kaitori/",
       },
@@ -228,7 +229,7 @@ export default function Page() {
 
         <h2 id="visit" className="text-xl font-bold mt-12 mb-4">出張買取を受け付ける店舗の数（当サイト集計）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          公式の店舗検索では、店舗ごとに「出張買取受付：○／×」が表示されます。種類「hard off」で全国を検索した{totalShops}件（閉店済み2件・一時閉店中2件の表示を含む）を数えると、
+          公式の店舗検索では、店舗ごとに「出張買取受付：○／×」が表示されます。種類「hard off」で全国を検索した{totalShops}件（閉店済み2件の表示を含む）を数えると、
           <strong>○は{totalVisit}件（約{Math.round((totalVisit / totalShops) * 100)}%）</strong>でした。店舗の多い10都道府県は次のとおりです。
         </p>
         <div className="overflow-x-auto mb-4">
