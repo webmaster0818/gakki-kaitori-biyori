@@ -80,11 +80,18 @@
       "sample_n": 21,
       "raw_n": 22,
       "dedup": true
+    },
+    {
+      "date": "2026-12-14",
+      "median_jpy": 44950,
+      "sample_n": 21,
+      "raw_n": 22,
+      "dedup": true
     }
   ],
   "latest": {
-    "date": "2026-12-07",
-    "median_jpy": 46000,
+    "date": "2026-12-14",
+    "median_jpy": 44950,
     "sample_n": 21,
     "raw_n": 22,
     "dedup": true,
