@@ -3,18 +3,18 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-20 深夜02時の回）「民族楽器 買取」。
-// 一次データ: ヤフオクの落札済み検索（2026-11-20 取得・各2ページ）「シタール」「チャランゴ」「バグパイプ」「ディジュリドゥ」「バラライカ」「カリンバ」。
+// 一次データ: ヤフオクの落札済み検索（2026-11-20 初回取得・2026-12-14 取り直し・各2ページ・curl UA 指定なし・分類結果 /tmp/b1214g/minzoku-classified-20261214.json）「シタール」「チャランゴ」「バグパイプ」「ディジュリドゥ」「バラライカ」「カリンバ」。
 //   取得は scripts/fetch-yahoo-medians-gakki.py と同じ方法（__NEXT_DATA__ の出品）を /tmp の別スクリプトで実行（データファイルには書いていない）。
 //   楽器本体以外（CD・LP・本・切手・絵葉書・ぬいぐるみ・カード・ライター・フィギュア・同名のアニメキャラクター商品・エフェクター・交換用パーツ・ケース単体・練習用チャンター・新品/未使用）を除外。
 //   シタールはミニシタールとタンプーラを除外し、エレクトリックシタール（STARS・Jerry Jones など）を分けて集計。スティールパンはハンドパンが大半で本体が1件のため載せていない。
-// 業者の対応は各社公式（2026-11-20 取得・HTMLコメントと script 除外）:
+// 業者の対応は各社公式（2026-11-20 取得・2026-12-14 再取得で一致・HTMLコメントと script 除外。島村の区分は /used/get-options.php?cat=11・12）:
 //   楽器の買取屋さん https://gakkikaitori.co.jp/purchase/category/?big-cat=ethnic-instrument（取扱いカテゴリ7種・買取事例はバラライカ1件 61,000円 2018/02/03 静岡県）
 //   ウリエル https://www.uriel-cuore.co.jp/instrument/（和楽器・民族楽器の取引が活発な例に「二胡（古月琴坊）」）
 //   島村楽器 https://www.shimamura.co.jp/used/search.html（買取価格検索の楽器区分：弦楽器＝バイオリン・ビオラ・チェロ、ドラム・パーカッション＝電子ドラム・シンバル・スネアドラム・その他ハードウェア）
 //   ブックオフ https://www.bookoff.co.jp/sell/electronic/music/（買取対象外に「民芸品、手工芸品」）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月20日";
+const ASOF = "2026年12月14日";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=ethnic-instrument";
 const URIEL = "https://www.uriel-cuore.co.jp/instrument/";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html";
@@ -22,13 +22,13 @@ const BOOKOFF = "https://www.bookoff.co.jp/sell/electronic/music/";
 
 // ヤフオク落札（当サイト集計）
 const KINDS: { kind: string; origin: string; n: number; median: string; range: string; note: string }[] = [
-  { kind: "エレクトリックシタール", origin: "インド（電気楽器版）", n: 10, median: "97,950円", range: "70,000〜180,000円", note: "STARS ELS-1 が中心。Jerry Jones は180,000円" },
-  { kind: "シタール（アコースティック）", origin: "インド", n: 12, median: "5,682円", range: "310〜40,000円", note: "工房名入りの出品も5,390円（ジャンク）〜36,500円と幅がある" },
-  { kind: "バグパイプ", origin: "スコットランドほか", n: 9, median: "17,846円", range: "7,975〜42,000円", note: "グレート・ハイランド・バグパイプの記載が3件（17,846〜42,000円）" },
-  { kind: "チャランゴ", origin: "南米アンデス", n: 25, median: "13,200円", range: "830〜83,000円", note: "acha（アチャ）の記載が5件・中央値21,500円" },
-  { kind: "ディジュリドゥ", origin: "オーストラリア", n: 20, median: "5,711円", range: "1〜155,000円", note: "製作者名（D. Gurruwiwi）入りの3件は45,000〜155,000円" },
-  { kind: "バラライカ", origin: "ロシア", n: 12, median: "2,250円", range: "1,000〜32,980円", note: "12件中6件に旧ソ連製の記載。最高はルナチャルスキー工場製" },
-  { kind: "カリンバ", origin: "アフリカ（親指ピアノ）", n: 36, median: "1,900円", range: "1〜11,699円", note: "5,000円以上の7件のうち4件が32〜34キー" },
+  { kind: "エレクトリックシタール", origin: "インド（電気楽器版）", n: 14, median: "91,900円", range: "23,507〜180,000円", note: "STARS（Star's）が中心。Jerry Jones の3件は168,300〜180,000円" },
+  { kind: "シタール（アコースティック）", origin: "インド", n: 14, median: "12,125円", range: "310〜40,000円", note: "工房名入りの出品も5,589円（ジャンク）〜36,500円と幅がある" },
+  { kind: "バグパイプ", origin: "スコットランドほか", n: 9, median: "28,600円", range: "5,500〜147,741円", note: "グレート・ハイランド・バグパイプの記載が3件（17,846〜42,000円）。最高はスコティッシュ・スモールパイプ（EJ Jones）" },
+  { kind: "チャランゴ", origin: "南米アンデス", n: 35, median: "15,400円", range: "1,900〜83,000円", note: "acha（アチャ）の記載が6件・中央値30,775円" },
+  { kind: "ディジュリドゥ", origin: "オーストラリア", n: 24, median: "5,403円", range: "1〜155,000円", note: "製作者名（D. Gurruwiwi）入りの2件は45,000円と155,000円" },
+  { kind: "バラライカ", origin: "ロシア", n: 7, median: "3,960円", range: "1,200〜32,980円", note: "7件中4件にソ連製・ロシア製の記載。最高はルナチャルスキー工場製" },
+  { kind: "カリンバ", origin: "アフリカ（親指ピアノ）", n: 71, median: "1,300円", range: "109〜11,160円", note: "5,000円以上は5件（34キー・2段配列・サンスラなど）。8キー前後のミニカリンバが30件" },
 ];
 
 const BUYERS: { name: string; status: string; detail: string; src: string }[] = [
@@ -61,7 +61,7 @@ const BUYERS: { name: string; status: string; detail: string; src: string }[] = 
 const FAQ = [
   {
     q: "民族楽器はいくらくらいで取引されていますか？",
-    a: `${ASOF}に取得したヤフオクの落札データを種類別に集計すると、中央値はエレクトリックシタール97,950円、バグパイプ17,846円、チャランゴ13,200円、シタール（アコースティック）5,682円、ディジュリドゥ5,711円、バラライカ2,250円、カリンバ1,900円でした。チャランゴ・ディジュリドゥでは、工房名・製作者名の記載がある出品が高くなる傾向がありました。`,
+    a: `${ASOF}に取得したヤフオクの落札データを種類別に集計すると、中央値はエレクトリックシタール91,900円、バグパイプ28,600円、チャランゴ15,400円、シタール（アコースティック）12,125円、ディジュリドゥ5,403円、バラライカ3,960円、カリンバ1,300円でした。チャランゴ・ディジュリドゥでは、工房名・製作者名の記載がある出品が高くなる傾向がありました。`,
   },
   {
     q: "民族楽器を買い取ってくれる業者はありますか？",
@@ -69,7 +69,7 @@ const FAQ = [
   },
   {
     q: "お土産で買った民族楽器も売れますか？",
-    a: "落札データでは、製作者名や工房名の記載がない出品は数千円以下で取引されるものが多く、カリンバ（中央値1,900円）やバラライカ（中央値2,250円）は低い価格帯に集中していました。楽器店の査定では値段が付かない場合もあるため、査定の前に作られた地域・工房名・寸法を確認しておくと説明がしやすくなります。",
+    a: "落札データでは、カリンバ（中央値1,300円）やバラライカ（中央値3,960円）は数千円以下の価格帯に集中していました。楽器店の査定では値段が付かない場合もあるため、査定の前に作られた地域・工房名・寸法を確認しておくと説明がしやすくなります。",
   },
   {
     q: "大きくて運べない場合はどうすればよいですか？",
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "民族楽器の買取相場と売り先｜シタール・チャランゴ・バグパイプなど7種類の落札を集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-14",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/minzoku-gakki-kaitori/",
       },
@@ -162,7 +162,7 @@ export default function Page() {
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
-            ヤフオクの落札を種類別に集計すると、中央値は<strong>エレクトリックシタール97,950円、バグパイプ17,846円、チャランゴ13,200円</strong>で、アコースティックのシタール・ディジュリドゥは5,000円台、<strong>バラライカ・カリンバは2,000円前後</strong>でした。
+            ヤフオクの落札を種類別に集計すると、中央値は<strong>エレクトリックシタール91,900円、バグパイプ28,600円、チャランゴ15,400円</strong>で、アコースティックのシタールは12,125円、ディジュリドゥは5,403円、<strong>バラライカ・カリンバは4,000円以下</strong>でした。
             チャランゴ・ディジュリドゥでは、工房名や製作者名がタイトルに書かれた出品が高い価格帯に分かれています。
           </p>
           <p className="text-sm leading-relaxed mb-0">
@@ -199,10 +199,10 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          シタールは、電気楽器のエレクトリックシタール（10件すべてが7万円以上）と、インドの伝統的なシタール（12件の中央値5,682円）で価格帯がまったく異なります。ディジュリドゥも、製作者名のある3件を除いた17件の中央値は5,000円でした。
+          シタールは、電気楽器のエレクトリックシタール（14件中13件が7万円以上・メーカー不明の1件は23,507円）と、インドの伝統的なシタール（14件の中央値12,125円）で価格帯がまったく異なります。ディジュリドゥも、製作者名のある2件を除いた22件の中央値は5,125円でした。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          集計方法：ヤフオクの落札済み検索（{ASOF}取得・各2ページ・落札日は種類により2026年5月〜11月）。CD・本・切手・同名のキャラクター商品・交換用パーツ・新品などを除いた楽器本体の件数です。落札価格には送料を含まず、出品者の手数料も差し引いていません。二胡は<Link href="/articles/niko-kaitori/" className="text-accent underline">二胡の買取</Link>、打楽器は<Link href="/articles/dagakki-kaitori/" className="text-accent underline">打楽器の買取</Link>にまとめています。
+          集計方法：ヤフオクの落札済み検索（{ASOF}取得・各2ページ・落札日は種類により2026年6月〜12月）。CD・本・切手・同名のキャラクター商品・交換用パーツ・エフェクター・新品などを除いた楽器本体の件数です。落札価格には送料を含まず、出品者の手数料も差し引いていません。二胡は<Link href="/articles/niko-kaitori/" className="text-accent underline">二胡の買取</Link>、打楽器は<Link href="/articles/dagakki-kaitori/" className="text-accent underline">打楽器の買取</Link>にまとめています。
         </p>
 
         <h2 id="buyers" className="text-xl font-bold mt-12 mb-4">民族楽器の売り先（公式サイトの記載）</h2>
@@ -236,7 +236,7 @@ export default function Page() {
 
         <h2 id="check" className="text-xl font-bold mt-12 mb-4">査定の前に確認すること</h2>
         <ul className="list-disc pl-6 text-sm leading-relaxed mb-10 space-y-2">
-          <li><strong>工房名・製作者名</strong>：チャランゴの acha（アチャ）は5件の中央値21,500円、ディジュリドゥの D. Gurruwiwi は3件とも45,000円以上で、いずれも同じ種類の中央値を上回っていました。楽器の内側や裏側のラベル・刻印を確認します。</li>
+          <li><strong>工房名・製作者名</strong>：チャランゴの acha（アチャ）は6件の中央値30,775円、ディジュリドゥの D. Gurruwiwi は2件とも45,000円以上で、いずれも同じ種類の中央値を上回っていました。楽器の内側や裏側のラベル・刻印を確認します。</li>
           <li><strong>大きさと送り方</strong>：シタール・ディジュリドゥは全長1.2m前後の出品が多く、直接引取を条件にした出品もありました。出張買取に対応する業者か、送料を含めて採算が合うかを確かめます。</li>
           <li><strong>付属品</strong>：ケース・替えの部品・バグパイプのバッグやドローンなど、演奏に必要な部品がそろっているかを確認します。</li>
         </ul>
