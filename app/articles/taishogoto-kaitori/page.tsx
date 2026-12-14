@@ -3,35 +3,35 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-16）「大正琴 買取」。
-// ⚠️ 相場はヤフオクの落札済み出品（2026-11-16 取得・「大正琴」で検索・新しい順の上位200件）を当サイトが集計した値。
+// ⚠️ 相場はヤフオクの落札済み出品（2026-11-16 初回・2026-12-14 取り直し〔curl UA 指定なし〕・「大正琴」で検索・新しい順の上位200件）を当サイトが集計した値。
 //    取得は scripts/fetch-yahoo-medians-gakki.py の fetch / extract_listings / iqr_filter を流用（データファイルには書いていない）。
-//    出品タイトルで本体以外（調律器・楽譜・教本・CD/LP/カセット・アンプ・弦・ケース単体ほか）と複数台のまとめ売りを除外し、140件を残した。
+//    出品タイトルで本体以外（調律器・楽譜・教本・CD/LP/カセット・アンプ・弦・ケース単体ほか）と複数台のまとめ売りを除外し、147件を残した（12/14・アンプ単体・ケース単体・ヤマハ ヴィオリラも除外。分類結果 /tmp/b1214t/taisho-classified-20261214.json）。
 //    除外はタイトルの機械判定のため、本体に調律器などが同梱された出品が一部除外されている。
-//  定価: 鈴木楽器製作所 公式の製品ページ（税込価格・2026-11-16 確認）
+//  定価: 鈴木楽器製作所 公式の製品ページ（税込価格・2026-11-16 確認・2026-12-14 再確認で一致）
 //    https://www.suzuki-music.co.jp/product_category/taisho-harp/kohaku/ ・ /tokumatu-asunaro/ ・ /hakogata/
 //  買う・買わない: 島村楽器 https://www.shimamura.co.jp/used/ ・イシバシ楽器 https://www.ishibashi.co.jp/kaitori/
 //    ハードオフ宅配買取 https://takuhai-kaitori.hardoff.co.jp/category-3 ・ティファナ https://www.tifana.net/music/
 //    ウリエル https://www.uriel-cuore.co.jp/instrument/
 //  口コミ・評価は載せない。
 
-const ASOF = "2026年11月16日";
+const ASOF = "2026年12月14日";
 const YAHOO = "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E5%A4%A7%E6%AD%A3%E7%90%B4";
 const SZ_KOHAKU = "https://www.suzuki-music.co.jp/product_category/taisho-harp/kohaku/";
 const SZ_TOKU = "https://www.suzuki-music.co.jp/product_category/taisho-harp/tokumatu-asunaro/";
 const SZ_HAKO = "https://www.suzuki-music.co.jp/product_category/taisho-harp/hakogata/";
 
 // 当サイト集計（落札価格・円）
-const TOTAL = { n: 140, iqrN: 132, median: 1555, yen1: 18, under1000: 51, over10000: 14 };
+const TOTAL = { n: 147, iqrN: 136, median: 1400, yen1: 20, under1000: 58, over10000: 20 };
 
 const SERIES: { name: string; n: number; median: number; range: string; list: string }[] = [
-  { name: "鈴木楽器 電子大正琴「あゆ」（TES-151）", n: 4, median: 21600, range: "18,500〜31,500", list: "—" },
-  { name: "鈴木楽器 電気大正琴「こはく」（CHK）", n: 14, median: 9900, range: "1,300〜26,800", list: "ソプラノ 104,500／アルト・バス 121,000" },
-  { name: "ライリッシュ", n: 8, median: 8300, range: "1〜22,550", list: "—" },
-  { name: "ヤマハ", n: 5, median: 4990, range: "573〜6,800", list: "—" },
-  { name: "全音（ゼンオン）", n: 6, median: 4190, range: "500〜9,800", list: "—" },
-  { name: "カワイ", n: 5, median: 2000, range: "565〜3,800", list: "—" },
-  { name: "鈴木楽器「蘭」", n: 18, median: 1540, range: "1〜10,571", list: "—" },
-  { name: "琴伝流", n: 15, median: 640, range: "1〜10,050", list: "—" },
+  { name: "鈴木楽器 電子大正琴「あゆ」（TES-151）", n: 1, median: 31500, range: "31,500", list: "—" },
+  { name: "鈴木楽器 電気大正琴「こはく」（CHK）", n: 19, median: 9350, range: "1,300〜17,980", list: "ソプラノ 104,500／アルト・バス 121,000" },
+  { name: "ライリッシュ", n: 9, median: 6800, range: "1〜34,234", list: "—" },
+  { name: "ヤマハ", n: 5, median: 5000, range: "573〜12,000", list: "—" },
+  { name: "カワイ", n: 1, median: 2000, range: "2,000", list: "—" },
+  { name: "鈴木楽器「蘭」", n: 20, median: 1400, range: "11〜14,300", list: "—" },
+  { name: "琴伝流", n: 16, median: 570, range: "1〜4,500", list: "—" },
+  { name: "全音（ゼンオン）", n: 6, median: 525, range: "1〜10,000", list: "—" },
 ];
 
 const BUYERS: { name: string; status: string; src: string; label: string }[] = [
@@ -70,11 +70,11 @@ const BUYERS: { name: string; status: string; src: string; label: string }[] = [
 const FAQ = [
   {
     q: "大正琴の買取相場はいくらですか？",
-    a: `当サイトが${ASOF}にヤフオクの落札済み出品（本体のみ140件）を集計したところ、外れ値を除いた132件の中央値は1,555円でした。1円で落札された出品が18件ある一方、1万円以上も14件あり、機種による差が大きい楽器です。お店の買取額は、この落札額より低くなるのが一般的です。`,
+    a: `当サイトが${ASOF}にヤフオクの落札済み出品（本体のみ147件）を集計したところ、外れ値を除いた136件の中央値は1,400円でした。1円で落札された出品が20件ある一方、1万円以上も20件あり、機種による差が大きい楽器です。お店の買取額は、この落札額より低くなるのが一般的です。`,
   },
   {
     q: "高く売れやすい大正琴はどれですか？",
-    a: "今回の集計では、鈴木楽器の電子大正琴「あゆ」（4件・中央値21,600円）と電気大正琴「こはく」（14件・中央値9,900円）が高めでした。こはくは現行品で、メーカーの税込価格はソプラノ104,500円です。琴伝流（15件・中央値640円）や鈴木楽器の「蘭」（18件・中央値1,540円）は低めでした。",
+    a: "今回の集計では、鈴木楽器の電気大正琴「こはく」（19件・中央値9,350円）が高めで、電子大正琴「あゆ」は1件（31,500円）でした。こはくは現行品で、メーカーの税込価格はソプラノ104,500円です。琴伝流（16件・中央値570円）や鈴木楽器の「蘭」（20件・中央値1,400円）は低めでした。",
   },
   {
     q: "島村楽器で大正琴は売れますか？",
@@ -82,7 +82,7 @@ const FAQ = [
   },
   {
     q: "値段がつかなかった大正琴はどうすればよいですか？",
-    a: "今回の集計でも、1,000円以下の落札が51件ありました。教室やサークルでの譲渡、フリマアプリでの出品、自治体の粗大ごみ・不燃ごみとしての処分などが選択肢です。処分の区分と手数料は自治体ごとに異なるため、お住まいの自治体の案内を確認してください。",
+    a: "今回の集計でも、1,000円以下の落札が58件ありました。教室やサークルでの譲渡、フリマアプリでの出品、自治体の粗大ごみ・不燃ごみとしての処分などが選択肢です。処分の区分と手数料は自治体ごとに異なるため、お住まいの自治体の案内を確認してください。",
   },
 ];
 
@@ -114,13 +114,13 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/taishogoto-kaitori/" },
-  title: "大正琴の買取相場は機種で10倍以上違う｜落札140件の集計と買い取る業者・買い取らない楽器店【2026年12月】",
+  title: "大正琴の買取相場は機種で10倍以上違う｜落札147件の集計と買い取る業者・買い取らない楽器店【2026年12月】",
   description:
-    "大正琴のヤフオク落札140件を当サイトが集計。全体の中央値は1,555円、こはく（中央値9,900円）・あゆ（21,600円）は高め、琴伝流（640円）は低め。島村楽器は買取対象外など各社の対応も公式情報で整理しました。",
+    "大正琴のヤフオク落札147件を当サイトが集計。全体の中央値は1,400円、こはく（中央値9,350円）は高め、琴伝流（570円）は低め。島村楽器は買取対象外など各社の対応も公式情報で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "大正琴の買取相場｜落札140件の機種別集計と買い取る業者【2026年12月】",
-    description: "ヤフオク落札140件を機種別に集計。島村楽器・イシバシ楽器など各社の大正琴の扱いも整理。",
+    title: "大正琴の買取相場｜落札147件の機種別集計と買い取る業者【2026年12月】",
+    description: "ヤフオク落札147件を機種別に集計。島村楽器・イシバシ楽器など各社の大正琴の扱いも整理。",
   },
 };
 
@@ -130,9 +130,9 @@ export default function Page() {
     "@graph": [
       {
         "@type": "Article",
-        headline: "大正琴の買取相場は機種で10倍以上違う｜落札140件の集計と買い取る業者・買い取らない楽器店",
+        headline: "大正琴の買取相場は機種で10倍以上違う｜落札147件の集計と買い取る業者・買い取らない楽器店",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-14",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/taishogoto-kaitori/",
       },
@@ -162,7 +162,7 @@ export default function Page() {
 
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
-          大正琴の買取相場は機種で10倍以上違う｜落札140件の集計と買い取る業者・買い取らない楽器店
+          大正琴の買取相場は機種で10倍以上違う｜落札147件の集計と買い取る業者・買い取らない楽器店
         </h1>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}にヤフオクの落札済み出品を当サイトが集計し、各社の公式サイトを確認して記載しています。当サイトは口コミ・評価の掲載を行っていません。
@@ -171,8 +171,8 @@ export default function Page() {
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
-            ヤフオクで落札された大正琴（本体のみ140件）の<strong>中央値は1,555円</strong>（外れ値を除いた132件）でした。
-            ただし機種の差が大きく、鈴木楽器の<strong>「あゆ」は中央値21,600円、「こはく」は9,900円</strong>、琴伝流は640円でした。
+            ヤフオクで落札された大正琴（本体のみ147件）の<strong>中央値は1,400円</strong>（外れ値を除いた136件）でした。
+            ただし機種の差が大きく、鈴木楽器の<strong>「こはく」は中央値9,350円</strong>（電子大正琴「あゆ」は1件で31,500円）、琴伝流は570円でした。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             楽器店では扱わないことがあり、<strong>島村楽器は大正琴を買取対象外</strong>と明記しています。
@@ -217,13 +217,13 @@ export default function Page() {
         <p className="text-sm leading-relaxed mb-4">
           全体では、外れ値を除いた{TOTAL.iqrN}件の中央値が¥{TOTAL.median.toLocaleString()}です。
           <strong>1円で落札された出品が{TOTAL.yen1}件</strong>、1,000円以下が{TOTAL.under1000}件ある一方、1万円以上も{TOTAL.over10000}件ありました。
-          「こはく」の中央値9,900円は、ソプラノの税込価格104,500円の約1割にあたります。
+          「こはく」の中央値9,350円は、ソプラノの税込価格104,500円の約1割にあたります。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           鈴木楽器は現在も大正琴を販売しており、公式の税込価格は「特松」60,500円・「あすなろ TAS-12」38,500円・箱型の電気大正琴「桂 TAS-11」82,500円です（
           <a href={SZ_TOKU} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">特松・あすなろ</a>・
           <a href={SZ_HAKO} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">箱型</a>）。
-          今回の集計で特松は4件（1円・1円・1,500円・2,000円）、桂は3件（1,200円・5,904円・7,000円）と、中古の落札額は新品価格を大きく下回っていました。
+          今回の集計で特松は3件（1円・11円・1,500円）、桂は2件（7,000円・7,601円）と、中古の落札額は新品価格を大きく下回っていました。
         </p>
 
         <h2 id="buyers" className="text-xl font-bold mt-12 mb-4">大正琴を買い取る業者・買い取らない楽器店</h2>
