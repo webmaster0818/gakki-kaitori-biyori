@@ -1252,3 +1252,10 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - taishogoto: 「大正琴」新しい順200件を再取得 → 機械除外（調律器・楽譜・CD/LP/カセット・アダプター・接続器・アンプ単体・ケース単体・ヴィオリラ・まとめ）で 140→147件、IQR 136件 中央値 1,555→1,400円・1円 18→20・1,000円以下 51→58・1万円以上 14→20。機種別：あゆ 4→1件（31,500）・こはく 19件 9,350・ライリッシュ 9件 6,800・ヤマハ 5件 5,000・カワイ 1件・蘭 20件 1,400・琴伝流 16件 570・全音 6件 525（表を中央値順に並べ替え）。特松 3件・桂 2件。title/h1/description/articles-metadata の「落札140件」→147件。公式（島村 /used/・イシバシ・ハードオフ /not-covered・ティファナ /music/・ウリエル・鈴木楽器 3頁の税込価格）は一致
 - ティファナ /shipping/ 一時停止継続 → update-tifana-pause-date.py 12/14（388ファイル・1154か所）＋生成器 CHECKED 12/14
 - build EXIT0 ×2（ロック 09:20・09:31）・precheck 全項目OK・felmat 7,186=7,186。点検 12/14 C3 /author/ は否定文・Person 0＝誤検知（未変更）
+
+### 2026-12-15 朝ルーチン: 07:00 点検 denshi-piano-kaitori-shiga（11/29）＋10日超の最古 saitama-ken-gakki-kaitori（11/16）の取り直し・ティファナ注記 12/15（src b0769da7 / deploy 034d87b5b6）
+- 点検は例1本だけなので deploy 済み out に daily-site-check と同じ日付抽出をかけて 10日超を一覧化（最古 11/16 saitama-ken・次 11/17 chuko-gakkido・kurosawa・miki）。例示の shiga と最古の saitama-ken を対象に
+- shiga: 楽器の買取屋さん /area/shiga/（全域・13市・近隣3店・費用・鍵盤の事例は Roland シンセ 6/17 長浜の1件）・高く売れるドットコム /flow/visit/（近畿2府5県・現金/振込）・/gakki/denshi-piano/（5年目安）・clavinova/roland（滋賀の事例なし）・島村 /used/gakki/digital-piano/（滋賀なし）・大津市ガイド令和8年版 PDF（重さ4区分・エレクトーン 2,800・1階まで・LINE）を 12/15 curl（UA 指定なし）＝全項目一致 → ASOF・FAQ 12/15
+- saitama-ken: ハードオフ ?t1=on&a=11（pg=2 で2頁）48件・出張○19・市町村別32行一致・楽器館 狭山×・東京33＝埼玉最多のまま／島村 店舗一覧 13店中 purchase 12（li class="off" で判定）・中古取扱7・出張条件 30,000/20,000・/used/flow/shop/ 現金なし／楽器の買取屋さん 大宮店・全域／イケベ 南東部・預かり→振込（確認日 11/14→12/15）／ハードオフ /sell/tentou・shuccho 現金・希望で振込。🆕 楽器の買取屋さん 埼玉の事例12件が入替（Gibson エレアコ 190,000〈3/16 蓮田〉外れ→Franz Kirschnek バイオリン 55,000〈11/24 川口〉）＝表・FAQ 上限 169,000円・品目にバイオリン。🆕 ティファナ /visit/ でイオンモール川口前川店は「買取 NG」→店舗欄・FAQ を「買取 OK は川口店・イオンモール上尾店の2店」に（型番頁の 10/24 記述と一致）
+- ティファナ /shipping/ 一時停止継続 → update-tifana-pause-date.py 12/15（388ファイル・1154か所）＋生成器 CHECKED 12/15。sitemap は2頁のみ 12-15
+- build EXIT0（ロック 09:19・約35秒）・precheck（out 676）全項目OK・felmat 7,186=7,186・dry の deleting は旧 buildId のみ → rsync --exclude=*.txt。点検 12/15 C3 /author/ は「掲載していないもの」の否定文・Person 0＝誤検知（未変更）
