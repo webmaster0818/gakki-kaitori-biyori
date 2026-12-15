@@ -8,7 +8,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 // 楽器全般の店舗一覧は /articles/shiga-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月15日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -32,11 +32,11 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "滋賀県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、楽器の買取屋さん（滋賀県全域が出張買取の対象）と高く売れるドットコム（出張買取の対応エリアに滋賀）の2社を確認しました。",
+    a: "2026年12月15日時点の公式サイトで、楽器の買取屋さん（滋賀県全域が出張買取の対象）と高く売れるドットコム（出張買取の対応エリアに滋賀）の2社を確認しました。",
   },
   {
     q: "島村楽器の電子ピアノ出張買取は滋賀で使えますか？",
-    a: "島村楽器の電子ピアノ出張買取の対象地域に滋賀県は入っていません。近畿では大阪府・兵庫県・京都府・奈良県が対象です（2026年11月29日確認）。",
+    a: "島村楽器の電子ピアノ出張買取の対象地域に滋賀県は入っていません。近畿では大阪府・兵庫県・京都府・奈良県が対象です（2026年12月15日確認）。",
   },
   {
     q: "大津市で電子ピアノを大型ごみに出すといくらですか？",
@@ -104,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "滋賀で電子ピアノを売るには？出張買取2社の対応と大津市の大型ごみ料金",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-15",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shiga/",
       },

@@ -3,7 +3,7 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-16）「楽器買取 埼玉」。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-16 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-16 取得・12-15 全項目を取り直し・HTMLコメントと script は除外）から。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=11（48件・2ページ）・?t12=on（楽器館）
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shop/（埼玉の各店の「買取受付」「中古取扱」表示）・出張 /used/flow/visit/
 //   楽器の買取屋さん: https://gakkikaitori.co.jp/area/saitama/（出張対象・埼玉県の買取事例）・/kaitori/shop/（大宮店）
@@ -11,7 +11,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   イケベ楽器: https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx（11/14 確認の出張エリア・ikebe-gakki-kaitori と同じ）
 //   市町村別の店舗数・出張受付の件数は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月16日";
+const ASOF = "2026年12月15日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=11";
 const SHIMA = "https://www.shimamura.co.jp/shop/";
 const SHIMA_VISIT = "https://www.shimamura.co.jp/used/flow/visit/";
@@ -24,7 +24,7 @@ const COMPANIES: { name: string; shop: string; visit: string; pay: string }[] = 
   { name: "ハードオフ", shop: "48店（うち出張買取受付「○」19店）", visit: "受付店舗に電話で申し込み", pay: "店頭・出張ともその場で現金（出張は振込も可）" },
   { name: "島村楽器", shop: "店舗一覧の13店のうち「買取受付」表示12店", visit: "埼玉県は出張買取の対象（査定額の下限あり）", pay: "銀行振込のみ" },
   { name: "楽器の買取屋さん", shop: "大宮店（さいたま市大宮区桜木町）", visit: "埼玉県全域が出張対象", pay: "出張はその場で現金" },
-  { name: "ティファナ", shop: "川口店・イオンモール川口前川店・イオンモール上尾店", visit: "埼玉県の一部地域", pay: "出張はその場で現金" },
+  { name: "ティファナ", shop: "川口店・イオンモール上尾店（県内3店のうちイオンモール川口前川店は「買取 NG」の表示）", visit: "埼玉県の一部地域", pay: "出張はその場で現金" },
   { name: "イケベ楽器", shop: "県内に買取窓口なし", visit: "さいたま市・川口市・戸田市・草加市など南東部", pay: "預かり後に査定して振込" },
 ];
 
@@ -80,8 +80,9 @@ const SHIMA_SHOPS: { name: string; used: boolean }[] = [
   { name: "イオンモール羽生店", used: false },
 ];
 
-// 楽器の買取屋さん「埼玉県の買取事例」（公式に掲載の12件・2026-11-16 確認）
+// 楽器の買取屋さん「埼玉県の買取事例」（公式に掲載の12件・2026-12-15 確認。11/16 から Gibson エレアコ 190,000円〈3/16・蓮田市〉が外れ、11/24 のバイオリンが入った）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
+  { date: "2026/11/24", item: "Franz Kirschnek バイオリン", price: 55000, city: "川口市" },
   { date: "2026/11/12", item: "Bach トランペット（ゴールド）", price: 103500, city: "吉川市" },
   { date: "2026/10/23", item: "Takamine エレアコ", price: 9775, city: "幸手市" },
   { date: "2026/09/08", item: "Roland 電子ドラム", price: 20000, city: "川越市" },
@@ -93,7 +94,6 @@ const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/04/21", item: "Killer エレキギター", price: 50000, city: "さいたま市" },
   { date: "2026/04/14", item: "PRS エレキギター（サンタナ）", price: 40000, city: "久喜市" },
   { date: "2026/03/27", item: "YANAGISAWA アルトサックス", price: 169000, city: "狭山市" },
-  { date: "2026/03/16", item: "Gibson エレアコ", price: 190000, city: "蓮田市" },
 ];
 
 const CITY_PAGES: { slug: string; name: string }[] = [
@@ -109,7 +109,7 @@ const CITY_PAGES: { slug: string; name: string }[] = [
 const FAQ = [
   {
     q: "埼玉県で楽器を持ち込んで売れる店はどこですか？",
-    a: `${ASOF}時点の各社公式サイトでは、ハードオフが県内48店（都道府県別で最多・当サイト集計）、島村楽器は「買取受付」表示のある店舗が12店、楽器の買取屋さんは大宮店、ティファナは川口市・上尾市に3店を掲載しています。狭山市にはハードオフ楽器館（16号狭山店）もあります。`,
+    a: `${ASOF}時点の各社公式サイトでは、ハードオフが県内48店（都道府県別で最多・当サイト集計）、島村楽器は「買取受付」表示のある店舗が12店、楽器の買取屋さんは大宮店、ティファナは買取 OK の表示がある川口店・イオンモール上尾店の2店を掲載しています（県内3店のうちイオンモール川口前川店は「買取 NG」の表示）。狭山市にはハードオフ楽器館（16号狭山店）もあります。`,
   },
   {
     q: "埼玉県で出張買取を頼める業者はどこですか？",
@@ -121,7 +121,7 @@ const FAQ = [
   },
   {
     q: "埼玉県ではどんな楽器が買い取られていますか？",
-    a: "楽器の買取屋さんの公式サイトに掲載された埼玉県の買取事例12件（2026年3〜11月）は、ギター・ベース・サックス・トランペット・電子ドラムで、金額は9,775円〜190,000円でした。",
+    a: "楽器の買取屋さんの公式サイトに掲載された埼玉県の買取事例12件（2026年3〜11月）は、ギター・ベース・サックス・トランペット・電子ドラム・バイオリンで、金額は9,775円〜169,000円でした。",
   },
 ];
 
@@ -171,7 +171,7 @@ export default function Page() {
         "@type": "Article",
         headline: "埼玉県の楽器買取はどこがいい？ハードオフ48店・島村楽器12店の市町村別一覧と出張対応を比較",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-15",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/saitama-ken-gakki-kaitori/",
       },
@@ -250,7 +250,7 @@ export default function Page() {
           <a href={GK_AREA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 埼玉県</a>・
           <a href={GK_SHOP} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">同 店舗一覧</a>・
           <a href={TIF} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ティファナ 出張買取</a>（以上{ASOF}確認）・
-          <a href={IKEBE} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">イケベリユース「買取方法」</a>（2026年11月14日確認）。
+          <a href={IKEBE} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">イケベリユース「買取方法」</a>（2026年12月15日確認）。
           各社の詳しい条件は<Link href="/articles/hardoff-gakki-kaitori/" className="text-accent underline">ハードオフ</Link>・
           <Link href="/articles/shimamura-gakki-kaitori/" className="text-accent underline">島村楽器</Link>・
           <Link href="/articles/gakki-no-kaitoriyasan/" className="text-accent underline">楽器の買取屋さん</Link>・
