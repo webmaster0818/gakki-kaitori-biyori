@@ -7,10 +7,11 @@ import RelatedArticles from "@/components/RelatedArticles";
 //    本文の事実はすべて中古楽器堂の公式サイト（2026-11-17 取得・HTMLコメントと script は除外）から。
 //   売却方法 https://gakkidou.co.jp/purchase-method/（/shop/・/trip/・/delivery/）
 //   会社概要・古物表示 https://gakkidou.co.jp/company/
-//   店舗一覧 https://gakkidou.co.jp/shop/（41店）と各店舗ページの「店頭買取時間」「出張買取時間」を当サイトが1店ずつ確認して集計。
-//   福岡博多店 https://gakkidou.co.jp/shop/fukuoka/hakata/ は一覧に載っていない（出張買取専門）。
+//   店舗一覧 https://gakkidou.co.jp/shop/（41店）と各店舗ページの「店頭買取時間」「電話受付時間」を当サイトが1店ずつ確認して集計。
+//   2026-12-17 再取得：41店の住所・店頭買取時間は 11/17 と一致。店舗ページの「出張買取時間（毎日9:00〜20:30）」と新宿本店・渋谷店の個別の注記は掲載がなくなったため削除。
+//   福岡博多店 https://gakkidou.co.jp/shop/fukuoka/hakata/ は一覧に載っていない（店頭買取は完全予約制。12/17 時点で「出張買取専門」「振込」の記載はない）。
 
-const ASOF = "2026年11月17日";
+const ASOF = "2026年12月17日";
 const METHOD = "https://gakkidou.co.jp/purchase-method/";
 const M_SHOP = "https://gakkidou.co.jp/purchase-method/shop/";
 const M_TRIP = "https://gakkidou.co.jp/purchase-method/trip/";
@@ -73,7 +74,7 @@ const METHODS: { name: string; how: string; pay: string; note: string }[] = [
     name: "出張買取",
     how: "電話またはフォームで連絡し、日時を決めて自宅で査定。当日の出張にも対応",
     pay: "その場で現金（高額の場合は一部振込の場合あり）",
-    note: "出張料・査定料は無料。見積もりのみの出張査定も可。各店舗ページの出張買取時間は毎日9:00〜20:30",
+    note: "出張料・査定料は無料。見積もりのみの出張査定も可。本人確認は運転免許証・パスポートなど（マイナンバーカードは使えない）",
   },
   {
     name: "店舗買取",
@@ -85,7 +86,7 @@ const METHODS: { name: string; how: string; pay: string; note: string }[] = [
     name: "宅配買取",
     how: "電話またはメールで申し込み、買取の可否の回答を受けてから、届いた宅配キットの着払伝票で発送",
     pay: "本人名義の口座へ、成約後3営業日以内に振込",
-    note: "送料無料。宅配キットは本人確認つきの配送で届く。不成立の場合の返送料・査定料も無料。マイナンバーカードは本人確認書類に使えない",
+    note: "送料無料。宅配キットは本人確認つきの配送で届く。不成立の場合の返送料・査定料も無料。本人確認書類（運転免許証・パスポートなど）のコピーを同封",
   },
 ];
 
@@ -100,7 +101,7 @@ const FAQ = [
   },
   {
     q: "買取代金はいつ受け取れますか？",
-    a: "出張買取と店舗買取は、成約するとその場で現金で支払われます（出張で高額の場合は一部振込の場合あり）。宅配買取は、査定額に同意したあと、本人名義の口座へ金融機関の3営業日以内に振り込まれます。福岡博多店の店頭買取は振込です。",
+    a: "出張買取と店舗買取は、成約するとその場で現金で支払われます（出張で高額の場合は一部振込の場合あり）。宅配買取は、査定額に同意したあと、本人名義の口座へ金融機関の3営業日以内に振り込まれます。",
   },
   {
     q: "宅配買取の送料はかかりますか？",
@@ -108,7 +109,7 @@ const FAQ = [
   },
   {
     q: "福岡に中古楽器堂の店舗はありますか？",
-    a: "店舗一覧には福岡県の店舗は掲載されていませんが、福岡博多店（福岡市博多区美野島）の店舗ページがあります。出張買取専門で、店頭での買取は予約制、支払いは振込と案内されています。",
+    a: "店舗一覧には福岡県の店舗は掲載されていませんが、福岡博多店（福岡市博多区美野島）の店舗ページがあります。店頭買取時間は「完全予約制」で、店頭買取のほか出張買取も行っていると案内されています。",
   },
 ];
 
@@ -158,7 +159,7 @@ export default function Page() {
         "@type": "Article",
         headline: "中古楽器堂の買取とは？出張・店舗・宅配の流れと41店舗の店頭買取時間を公式情報で整理",
         datePublished: "2026-11-17",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-17",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/chuko-gakkido-kaitori/",
       },
@@ -248,7 +249,7 @@ export default function Page() {
         <p className="text-sm leading-relaxed mb-4">
           公式の店舗一覧に載っている店舗について、各店舗ページの「店頭買取時間」を確認しました。
           {withHours.length}店は時間を掲載し、{reserveOnly.length}店（{reserveOnly.map((s) => s.name).join("・")}）は「要予約」です。
-          店舗ページの電話受付は41店とも「24時間対応」、出張買取時間は「毎日（9:00〜20:30）」でした。
+          店舗ページの電話受付時間は41店とも「24時間対応」でした（会社概要の連絡先欄は「電話受付 9:15～20:30（年中無休）」）。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -275,13 +276,13 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          新宿本店の店舗ページには、店頭買取時間外でも出張スタッフの都合がつけば店頭での買取に対応できる場合がある、と記載されています。
-          渋谷店（道玄坂）の店舗ページでは、掲載している営業時間は電話受付の時間で、来店での買取は完全予約制と案内されています。
+          各店舗ページのよくある質問では、店舗買取には事前予約が必要として、希望日時の予約を勧めています。
+          時間を掲載している店舗についても、売却方法のページでは予約した人を優先すると案内されています。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           一覧には載っていない
           <a href={HAKATA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">福岡博多店</a>
-          （福岡市博多区美野島）は出張買取専門で、店頭での買取は予約制・支払いは振込です。福岡の他の買取店は
+          （福岡市博多区美野島）は、店頭買取時間を「完全予約制」としています。店舗ページには店頭買取のほか出張買取も行っていると記載されています。福岡の他の買取店は
           <Link href="/articles/fukuoka-gakki-kaitori/" className="text-accent underline">福岡の楽器買取</Link>で整理しています。
         </p>
         <p className="text-xs text-warm-gray mb-10">
@@ -296,7 +297,7 @@ export default function Page() {
           <li>本人確認書類のコピー（運転免許証・パスポートなど。裏面に住所の記載がある場合は裏面も）</li>
         </ul>
         <p className="text-sm leading-relaxed mb-10">
-          宅配キットは本人確認つきの配送で届くため、受け取りの際に本人確認書類の提示が必要です。マイナンバーカードは本人確認書類として使えません。
+          宅配キットは本人確認つきの配送で届くため、受け取りの際に運転免許証などの本人確認書類の提示が必要です。
           楽器ごとの梱包の注意は<Link href="/articles/gakki-takuhai-kaitori/" className="text-accent underline">楽器の宅配買取</Link>でまとめています。
         </p>
 

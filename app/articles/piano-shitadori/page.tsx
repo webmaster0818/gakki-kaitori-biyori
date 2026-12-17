@@ -4,13 +4,13 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-12-06 深夜02時の回）「ピアノ 下取り」。競合 sellpiano-highprc.net の queue から。
 // /articles/piano-kaitori/ に GSC「ピアノ 下取り 相場」1回（67位）のみ＝重複扱いにせず、下取りと買取の違い（新品購入時の条件）に絞る。
-// ⚠️ 事実は公式（2026-12-06 取得）：
+// ⚠️ 事実は公式（2026-12-06 取得・2026-12-17 再取得で全項目一致）：
 //   島村楽器 https://www.shimamura.co.jp/used/gakki/acoustic-piano（下取と買取の定義・査定5%UPの条件・下取の流れ・支払い）
 //   河合楽器製作所 よくあるご質問「ピアノを買い取ってほしい」（直営店で製造後の年数に応じた査定基準価格）
 //   比較の買取専門業者は既存記事と同じ公式：ピアノプラザ /buy/・/faq/、タケモトピアノ /kaitori/
 // 島村の店舗ブログにある「下取り10%UP」等は期間・店舗限定の告知のため使わない（本体ページの記載だけ）。
 
-const ASOF = "2026年12月6日";
+const ASOF = "2026年12月17日";
 const SHIMAMURA = "https://www.shimamura.co.jp/used/gakki/acoustic-piano";
 const KAWAI_FAQ =
   "https://www.kawai.jp/support_faq/%E3%83%94%E3%82%A2%E3%83%8E%E3%82%92%E8%B2%B7%E3%81%84%E5%8F%96%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84/";
@@ -90,7 +90,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの下取りとは？買取との違い・査定5%UPの条件・メーカー直営店の査定を公式情報で確認",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-17",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-shitadori/",
       },
