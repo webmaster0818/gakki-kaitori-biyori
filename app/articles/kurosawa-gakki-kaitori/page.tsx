@@ -4,13 +4,13 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-17）「クロサワ楽器 買取 評判」。
 // ⚠️ 口コミ・評価は載せない（第三者の投稿を転載しない方針）。title/h1 に「評判」を入れない（trust-audit C5）。
-//    本文の事実はすべてクロサワ楽器店の公式サイト「KAIKURO（カイクロ）」（2026-11-17 取得・HTMLコメントと script は除外）から。
+//    本文の事実はすべてクロサワ楽器店の公式サイト「KAIKURO（カイクロ）」（2026-11-17 取得・2026-12-18 再取得・HTMLコメントと script は除外）から。
 //   買取トップ https://www.kurosawagakki.com/kaikuro/
 //   店頭買取 /kaikuro/store.html（各店舗の住所と「買取お取扱い楽器種別」）・宅配買取 /kaikuro/takuhai.html
 //   出張買取 /kaikuro/syuchou.html・買取規約 /kaikuro/kiyaku.html
 //   店舗ごとの取扱楽器の集計は、店頭買取ページの19店舗の記載を当サイトが数えたもの。
 
-const ASOF = "2026年11月17日";
+const ASOF = "2026年12月18日";
 const TOP = "https://www.kurosawagakki.com/kaikuro/";
 const STORE = "https://www.kurosawagakki.com/kaikuro/store.html";
 const TAKUHAI = "https://www.kurosawagakki.com/kaikuro/takuhai.html";
@@ -142,7 +142,7 @@ export default function Page() {
         "@type": "Article",
         headline: "クロサワ楽器の買取とは？店頭・宅配・出張の条件と店舗ごとの買取対象楽器を公式情報で整理",
         datePublished: "2026-11-17",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-18",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kurosawa-gakki-kaitori/",
       },
@@ -295,7 +295,7 @@ export default function Page() {
           <Link href="/articles/organ-kaitori/" className="text-accent underline">オルガン買取</Link>のページで、扱っている業者を確認できます。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          なお、公式サイトの「買取強化中」の欄には、クラシックギター・ギブソン・フェンダージャパン・バンジョー/マンドリン/リゾネーター・ドラム・Nord のシンセ・生産完了から3年以内の電子ピアノ・ヴィンテージのローランドが挙がっています（{ASOF}時点）。
+          なお、公式サイトの「買取強化中」の欄には、クラシックギター・ギブソン・フェンダージャパン・メタル系のギター・バンジョー/マンドリン/リゾネーター・ドラム/パーカッション・Nord のシンセ・生産完了から3年以内の電子ピアノ・ヴィンテージのローランドが挙がっています（{ASOF}時点）。
         </p>
 
         <h2 id="compare" className="text-xl font-bold mt-12 mb-4">他社と比べるときの見かた</h2>

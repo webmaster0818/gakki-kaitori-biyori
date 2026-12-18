@@ -3,15 +3,15 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-17）「三木楽器 買取」。
-// 本文の事実はすべて三木楽器の公式サイト（2026-11-17 取得・HTMLコメントと script は除外）から。
+// 本文の事実はすべて三木楽器の公式サイト（2026-11-17 取得・2026-12-18 再取得・HTMLコメントと script は除外）から。
 //   中古楽器買取（窓口の案内） https://www.miki.co.jp/used/
-//   楽器買取・下取り・委託販売 https://www.mikigakki.com/shop/appraisal/contact.aspx（受付店舗10店・方法・本人確認）
+//   楽器買取・下取り・委託販売 https://www.mikigakki.com/shop/appraisal/contact.aspx（受付店舗11店・方法・本人確認）
 //   ピアノ買取センター https://piano.miki.co.jp/purchase/（買取対象地域・対象のピアノ・標準買取価格一覧・FAQ）
 //   防音室の買取 https://design.miki.co.jp/purchase/
 //   ピアノ標準買取価格一覧の件数・分布は、当サイトが一覧の305行を数えたもの。
 // 口コミ・評価は載せない。
 
-const ASOF = "2026年11月17日";
+const ASOF = "2026年12月18日";
 const USED = "https://www.miki.co.jp/used/";
 const GAKKI = "https://www.mikigakki.com/shop/appraisal/contact.aspx";
 const PIANO = "https://piano.miki.co.jp/purchase/";
@@ -44,11 +44,12 @@ const SHOPS: { name: string; kind: string; addr: string }[] = [
   { name: "アメリカ村店", kind: "エレキギター専門店", addr: "大阪市中央区西心斎橋1-7-18" },
   { name: "RHYTHM SQUARE BassSide", kind: "エレキベース専門フロア", addr: "大阪市中央区西心斎橋1-16-8-3F" },
   { name: "RHYTHM SQUARE DrumCenter", kind: "ドラム・コンサートパーカッション専門フロア", addr: "大阪市中央区西心斎橋1-16-8-3F" },
-  { name: "WindForest", kind: "管楽器専門店", addr: "大阪市中央区南船場3-10-26 吉川ビル8F（公式サイトに移転の告知あり）" },
-  { name: "LowBrassCenter", kind: "トロンボーン・ユーフォニアム・テューバ専門店", addr: "大阪市北区梅田1-2-2-100 大阪駅前第2ビル1F" },
+  { name: "WindForest", kind: "管楽器専門店", addr: "大阪市中央区南本町3-3-22 WEAVE HONMACHI 1F" },
+  { name: "LowBrassCenter", kind: "トロンボーン・ユーフォニアム・テューバ専門店", addr: "大阪市北区梅田1-2-2-100 大阪駅前第2ビル1F 8-1C" },
   { name: "DZONE", kind: "DJ・デジタル専門店", addr: "（受付フォームに所在地の記載なし）" },
   { name: "Smalls guitar shop", kind: "ギター専門店", addr: "東京都千代田区神田駿河台1-8-5 1F" },
   { name: "COCO GUITAR SHOP", kind: "ギター専門店", addr: "東京都渋谷区代官山13-4 B1F" },
+  { name: "Bass it.", kind: "ベース専門店", addr: "東京都千代田区神田駿河台1-8-5 2F" },
 ];
 
 // ピアノ買取センター「標準買取価格一覧」からの抜粋（年は「〜」付きの製造年の目安）
@@ -130,7 +131,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/miki-gakki-kaitori/" },
   title: "三木楽器の買取とは？楽器・ピアノ・防音室の窓口と条件、ピアノの標準買取価格を公式情報で整理【2026年12月】",
   description:
-    "三木楽器の買取について、楽器（店舗持ち込み・宅配・下取り・委託販売）、ピアノ買取センター、防音室の3つの窓口の条件と支払い方法、受付店舗10店、ピアノの買取対象地域と標準買取価格一覧の内容を公式サイトで確認して整理しました。",
+    "三木楽器の買取について、楽器（店舗持ち込み・宅配・下取り・委託販売）、ピアノ買取センター、防音室の3つの窓口の条件と支払い方法、受付店舗11店、ピアノの買取対象地域と標準買取価格一覧の内容を公式サイトで確認して整理しました。",
   openGraph: {
     images: ["/og-image.png"],
     title: "三木楽器の買取とは？3つの窓口とピアノの標準買取価格【2026年12月】",
@@ -146,7 +147,7 @@ export default function Page() {
         "@type": "Article",
         headline: "三木楽器の買取とは？楽器・ピアノ・防音室の窓口と条件、ピアノの標準買取価格を公式情報で整理",
         datePublished: "2026-11-17",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-18",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/miki-gakki-kaitori/",
       },
@@ -190,7 +191,7 @@ export default function Page() {
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
             三木楽器（三木楽器株式会社・1825年創業、大阪・関西を中心に展開）の買取は、<strong>楽器・ピアノ・防音室で窓口が分かれています</strong>。
-            ギターや管楽器などは大阪・東京の専門店10店が受付、ピアノは「ピアノ買取センター」、防音室は「MIKI MUSIC DESIGN+」です。
+            ギターや管楽器などは大阪・東京の専門店11店が受付、ピアノは「ピアノ買取センター」、防音室は「MIKI MUSIC DESIGN+」です。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             ピアノは<strong>型番・製造年ごとの標準買取価格を公開</strong>しており、一覧の{PIANO_TOTAL}行のうち{PIANO_FREE}行は「〜無料」でした。
@@ -240,7 +241,7 @@ export default function Page() {
           <li>下取り：購入する楽器の販売価格から差し引く。下取り額が上回れば差額を現金で受け取れる</li>
           <li>委託販売：販売価格は店舗と相談して決め、販売完了後に振込。委託手数料は取り扱い店舗に確認</li>
         </ul>
-        <h3 className="text-lg font-bold mt-8 mb-3">受付店舗（10店）</h3>
+        <h3 className="text-lg font-bold mt-8 mb-3">受付店舗（11店）</h3>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
             <thead className="bg-warm-50">
@@ -262,7 +263,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-10">
-          受付店舗は大阪7店・東京2店と DZONE（DJ・デジタル専門店。受付フォームに所在地の記載なし）で、いずれも楽器の種類ごとの専門店です。売りたい楽器を扱う店舗に送る・持ち込む形になります。
+          受付店舗は大阪7店・東京3店と DZONE（DJ・デジタル専門店。受付フォームに所在地の記載なし）で、いずれも楽器の種類ごとの専門店です。売りたい楽器を扱う店舗に送る・持ち込む形になります。
           大阪で他の買取店も比べたい場合は<Link href="/articles/osaka-gakki-kaitori/" className="text-accent underline">大阪の楽器買取</Link>、
           梅田周辺は<Link href="/articles/umeda-gakki-kaitori/" className="text-accent underline">梅田の楽器買取</Link>で整理しています。
         </p>
