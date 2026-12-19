@@ -3,13 +3,14 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-18）「ロッキン 買取」。kurosawa-gakki-kaitori（11/17）と同じ「業者を知る」型。
-// ⚠️ 本文の事実はすべてロッキン（有限会社平野楽器）の公式サイト（2026-11-18 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべてロッキン（有限会社平野楽器）の公式サイト（2026-11-18 取得、2026-12-19 に9ページを再取得して一致・HTMLコメントと script は除外）から。
+//   12/19 追記: 出張買取ページの「ご利用の際には買取楽器と合わせて「運転免許証のコピー」をご用意ください」を出張の行に追加。
 //   買取・委託販売 https://www.rockin.co.jp/buy/ ／出張買取 /buy/purchase/ ／名古屋市のギター買取 /buy/nagoya_guitar/
 //   店舗ページ /shopinfo/kariya/・toyota/・nagoya/・historicguitars/・gifu/・hamamatsu/（6ページを1件ずつ取得）
 //   店舗ごとの取扱いの違い（総合店か専門店か）は各店舗ページの「〜について」の記載を当サイトが表にしたもの。
 //   口コミ・評価は載せない（title/h1 に「評判」を入れない）。
 
-const ASOF = "2026年11月18日";
+const ASOF = "2026年12月19日";
 const BUY = "https://www.rockin.co.jp/buy/";
 const PURCHASE = "https://www.rockin.co.jp/buy/purchase/";
 const NAGOYA_GUITAR = "https://www.rockin.co.jp/buy/nagoya_guitar/";
@@ -70,7 +71,7 @@ const METHODS: { name: string; area: string; pay: string; note: string }[] = [
     name: "出張買取",
     area: "愛知県・岐阜県・静岡県・三重県の全域（最短即日）",
     pay: "訪問時に品物を預ける方式で、その場での代金の受け渡しはなし",
-    note: "1点から・土日祝や夜間も対応。品物によっては関東圏・関西圏など車で日帰りできる地域、一部の高額ヴィンテージは全国",
+    note: "1点から・土日祝や夜間も対応。利用時は運転免許証のコピーを用意。品物によっては関東圏・関西圏など車で日帰りできる地域、一部の高額ヴィンテージは全国",
   },
   {
     name: "宅配買取",
@@ -151,7 +152,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ロッキン（平野楽器）の楽器買取とは？店頭・出張・宅配・委託の条件と東海5店舗",
         datePublished: "2026-11-18",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-19",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/rockin-kaitori/",
       },
