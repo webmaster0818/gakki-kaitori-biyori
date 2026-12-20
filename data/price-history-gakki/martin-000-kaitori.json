@@ -183,13 +183,20 @@
       "sample_n": 44,
       "raw_n": 48,
       "dedup": true
+    },
+    {
+      "date": "2026-12-21",
+      "median_jpy": 286000,
+      "sample_n": 42,
+      "raw_n": 45,
+      "dedup": true
     }
   ],
   "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "median_jpy": 286000,
-    "sample_n": 44,
-    "raw_n": 48,
+    "sample_n": 42,
+    "raw_n": 45,
     "dedup": true,
     "insufficient": false
   },
