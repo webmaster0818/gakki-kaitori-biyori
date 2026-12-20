@@ -11,7 +11,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 // 他社との比較は同日に各社公式を取得：タケモト /kaitori/・三木 /purchase/・島村 /used/gakki/acoustic-piano
 // 「ピアノプラザ」を名乗る楽器店は他地域にもある（群馬・広島）＝本ページは千葉県野田市の株式会社ピアノプラザのみ。
 
-const ASOF = "2026年12月2日";
+// 2026-12-20 再取得（UA 指定なし）：/ppcorporation/・/buy/・/faq/・/buy-purchase/・タケモト・三木・島村＝全項目一致。
+//   会社概要の事業所一覧（郡山出張所・梅郷/野田/浜松のサービスセンター・埼玉倉庫）を「支店・事業所」に追加
+const ASOF = "2026年12月20日";
 const TOP = "https://www.pianoplaza.co.jp/";
 const CORP = "https://www.pianoplaza.co.jp/ppcorporation/";
 const BUY = "https://www.pianoplaza.co.jp/buy/";
@@ -27,7 +29,7 @@ const COMPANY: { k: string; v: string }[] = [
   { k: "設立", v: "昭和54年（1979年）9月" },
   { k: "古物営業許可", v: "千葉県公安委員会 第441080000565号" },
   { k: "そのほかの許可・登録", v: "一般建設業 千葉県知事 許可（般－5）第56457号、日本輸出入者標準コード登録" },
-  { k: "支店・事業所", v: "ピアノプラザ札幌店（札幌市中央区）、山崎サービスセンター（野田市・通販事業所。ショールームではない）" },
+  { k: "支店・事業所", v: "ピアノプラザ札幌店（札幌市中央区）、山崎サービスセンター（野田市・通販事業所。ショールームではない）、郡山出張所（福島県郡山市）、梅郷サービスセンター（野田市・ピアノセレクションセンター）。「修理工場」の項に野田サービスセンター（野田市）、サービスセンター浜松店（浜松市）、埼玉倉庫（新座市）" },
   { k: "事業内容", v: "各種楽器の買取・販売、防音室の買取・販売、楽器の輸入・輸出、音楽教室、ピアノ調律・修理・塗装、鍵盤楽器の配送・保管、ホールレンタル" },
   { k: "加盟団体など", v: "鍵盤楽器公正取引協議会会員。日本ピアノ調律師協会会員・国家試験1級調律技能士などの社員が在籍と記載" },
 ];
@@ -149,7 +151,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノプラザのピアノ買取とは？運営会社・費用・査定の有効期限を公式情報で確認",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-02",
+        dateModified: "2026-12-20",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-plaza-kaitori/",
       },
