@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】楽器買取 池袋おすすめ3選｜出張・店頭・宅配を比較",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-21",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -109,7 +109,7 @@ export default function Page() {
           <p className="text-warm-gray text-sm leading-relaxed">
             池袋で楽器を売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、池袋エリア対応の楽器買取おすすめ3社（ヒカカク！・ティファナ・ウリエル）を比較し、池袋・板橋・練馬など主要エリアの買取事情から、高く売るコツまで詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月21日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -245,7 +245,7 @@ export default function Page() {
           <h3>クロサワ楽器 池袋店 ── 南池袋・池袋駅東口近く</h3>
           <p>買取方式：店頭/出張/宅配。アコギ・ウクレレ・クラシックギター中心(アコースティック館)。査定料無料（<a href="https://www.kurosawagakki.com/sh_ike/ag_cg/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>中古楽器堂 池袋本店 ── 西池袋・1b出口約1分</h3>
-          <p>買取方式：店頭/出張/宅配。楽器買取専門店。自社リペアで傷・故障ありも査定対象。出張は毎日9:00〜20:30（<a href="https://gakkidou.co.jp/shop/tokyo/ikebukuro/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
+          <p>買取方式：店頭/出張/宅配。楽器買取専門店。自社リペアで傷・故障ありも査定対象。店頭買取は10:00〜19:00・電話受付は24時間対応（2026年12月21日確認・<a href="https://gakkidou.co.jp/shop/tokyo/ikebukuro/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>楽器の買取屋さん 池袋店 ── 西池袋・池袋駅3出口徒歩約1分</h3>
           <p>買取方式：店頭/出張(最短30分)/宅配。自社リペア対応。その場で現金の即日買取・相見積もりに対応。汚れ・故障品も可（<a href="https://gakkikaitori.co.jp/kaitori/shop/ikebukuro/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>セカンドストリート 池袋P'パルコ店 ── 東池袋・P'PARCO B1</h3>

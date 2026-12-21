@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】楽器買取 渋谷おすすめ3選｜出張・店頭・宅配を比較",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-21",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -109,12 +109,12 @@ export default function Page() {
           <p className="text-warm-gray text-sm leading-relaxed">
             渋谷で楽器を売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、渋谷エリア対応の楽器買取おすすめ3社（ヒカカク！・ティファナ・ウリエル）を比較し、渋谷・原宿・恵比寿など主要エリアの買取事情から、高く売るコツまで詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月21日</p>
         </header>
 
         <section id="hayami" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
           <h2 className="font-bold text-lg mb-2">渋谷で持ち込みできる楽器買取店の早見表</h2>
-          <p className="text-sm text-warm-gray leading-relaxed mb-3">渋谷駅から歩ける主な実店舗は次の4店です（2026年11月15日に各店の公式で確認）。イシバシ楽器は予約なしでも受付と明記、中古楽器堂は完全予約制です。</p>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">渋谷駅から歩ける主な実店舗は次の4店です（2026年11月15日に各店の公式で確認）。イシバシ楽器は予約なしでも受付と明記、中古楽器堂は要予約です（中古楽器堂は2026年12月21日に再確認）。</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店名・所在地</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">駅から</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店頭の受付</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取品目</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">予約・支払い</th></tr></thead>
@@ -122,7 +122,7 @@ export default function Page() {
                 <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.ishibashi.co.jp/kaitori/tentou/shibuya.html" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器 渋谷店</a><br />宇田川町31-2 渋谷BEAM 2F</td><td className="px-3 py-2">渋谷駅 徒歩5分</td><td className="px-3 py-2">12:00〜20:00</td><td className="px-3 py-2">ギター・ベース・管楽器・シンセ・PA・DJ・ドラムほか</td><td className="px-3 py-2">予約なしで可。店頭は即日その場で現金（高額は振込・現金書留の場合あり）</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://www.kurosawagakki.com/sh_gcshibuya/access/" target="_blank" rel="nofollow noopener" className="underline">クロサワ楽器 G-CLUB SHIBUYA</a><br />道玄坂2-29-17</td><td className="px-3 py-2">渋谷駅ハチ公口 徒歩5分</td><td className="px-3 py-2">平日・土 11:00〜20:00<br />日・祝 11:00〜19:00</td><td className="px-3 py-2">ギター・ベース・ウクレレの専門フロア（<a href="https://www.kurosawagakki.com/kaikuro/" target="_blank" rel="nofollow noopener" className="underline">KAIKURO</a>の買取対象は楽器類全般）</td><td className="px-3 py-2">問い合わせ・事前査定のあと持ち込み。<a href="https://www.kurosawagakki.com/sh_gcshibuya/kaitori2021/index.html" target="_blank" rel="nofollow noopener" className="underline">店頭は即現金</a>（高額は後日振込の場合あり）</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.ikebe-gakki.com/Page/shopdetail/ikeshibu-reuse.aspx" target="_blank" rel="nofollow noopener" className="underline">イケシブリユース（イケベ楽器）</a><br />桜丘町24-2 第3富士商事ビル5〜6F</td><td className="px-3 py-2">JR渋谷駅西口 徒歩3分</td><td className="px-3 py-2">11:00〜20:00<br />元日を除き無休</td><td className="px-3 py-2">種類・ジャンルを問わず相談可（鍵盤・デジタル・レコーディング・DJ機材は原則お預かり）</td><td className="px-3 py-2">その場で支払い可（金額・店舗の状況で振込の場合あり。<a href="https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx" target="_blank" rel="nofollow noopener" className="underline">買取方法</a>）</td></tr>
-                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://gakkidou.co.jp/shop/tokyo/dogenzaka/" target="_blank" rel="nofollow noopener" className="underline">中古楽器堂 渋谷店</a><br />道玄坂2-6-2 藤山恒産第一ビル5階</td><td className="px-3 py-2">渋谷駅ハチ公改札 約5分</td><td className="px-3 py-2">完全予約制<br />（電話は24時間）</td><td className="px-3 py-2">ギター・ベース・アンプ・ドラム・弦楽器・シンセ・DJ・PA／録音機器ほか</td><td className="px-3 py-2">来店は要予約。駐車場なし。支払い方法は店舗ページに記載なし</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://gakkidou.co.jp/shop/tokyo/dogenzaka/" target="_blank" rel="nofollow noopener" className="underline">中古楽器堂 渋谷店</a><br />道玄坂2-6-2 藤山恒産第一ビル5階</td><td className="px-3 py-2">渋谷駅ハチ公改札 約5分</td><td className="px-3 py-2">要予約<br />（電話は24時間）</td><td className="px-3 py-2">ギター・ベース・アンプ・ドラム・弦楽器・シンセ・DJ・PA／録音機器ほか</td><td className="px-3 py-2">来店は要予約。駐車場なし。支払い方法は店舗ページに記載なし</td></tr>
               </tbody>
             </table>
           </div>
@@ -270,7 +270,7 @@ export default function Page() {
           <h3>イシバシ楽器 渋谷店 ── 宇田川町・渋谷BEAM 2F（渋谷駅徒歩5分）</h3>
           <p>買取方式：店頭/出張/宅配(EXPRESS買取・LINE査定)。渋谷区内に実店舗を持つ大手。ギター〜管楽器・DJ/PA・ドラムまで幅広い（<a href="https://www.ishibashi.co.jp/kaitori/tentou/shibuya.html" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>中古楽器堂 渋谷店 ── 道玄坂・渋谷駅ハチ公改札徒歩約5分</h3>
-          <p>買取方式：店頭(完全予約制)/出張(毎日9:00〜20:30)/宅配。楽器買取専門店。弦楽器〜PA/録音機器まで。出張対応時間が長い（<a href="https://gakkidou.co.jp/shop/tokyo/dogenzaka/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
+          <p>買取方式：店頭(要予約)/出張/宅配。楽器買取専門店。弦楽器〜PA/録音機器まで。電話受付は24時間対応（2026年12月21日確認・<a href="https://gakkidou.co.jp/shop/tokyo/dogenzaka/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>クロサワ楽器 G-CLUB SHIBUYA（KAIKURO） ── 道玄坂・渋谷駅</h3>
           <p>買取方式：店頭/出張/宅配（KAIKURO）。所在地は渋谷区道玄坂2-29-17。買取対象はエレキギター・エレキベース・アンプ・エフェクター・アコースティックギター・ウクレレ・クラシックギター・デジタル機器・ピアノ/キーボード（<a href="https://www.kurosawagakki.com/sh_gcshibuya/kaitori2021/index.html" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>イケシブリユース（池部楽器店） ── 桜丘町・渋谷駅徒歩圏</h3>

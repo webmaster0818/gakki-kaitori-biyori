@@ -68,7 +68,7 @@ function FaqSchema() {
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: "福岡で楽器を高く売るにはどうすればよいですか？", acceptedAnswer: { "@type": "Answer", text: "福岡で楽器を高く売るには、(1)ヒカカク！で複数業者に一括査定を依頼する、(2)天神・博多エリアのイシバシ楽器やクロサワ楽器などの専門店も含めて比較する、(3)付属品を揃えてクリーニングしてから査定に出す、の3つが重要です。九州最大の楽器市場である福岡の競争環境を活かしてください。" } },
-      { "@type": "Question", name: "福岡で出張買取に対応している楽器買取業者は？", acceptedAnswer: { "@type": "Answer", text: "ウリエルは福岡県（一部対応できない市町村あり）への出張買取に対応しています。ティファナの出張買取は東京都・埼玉県・神奈川県・千葉県の一部のみのため、福岡からは宅配買取になります。なお、ティファナの宅配買取は2026年12月15日時点で一時停止中です（公式のお知らせ）。また、中古楽器堂 福岡博多店も出張買取専門で対応しています。出張料・査定料は無料です。" } },
+      { "@type": "Question", name: "福岡で出張買取に対応している楽器買取業者は？", acceptedAnswer: { "@type": "Answer", text: "ウリエルは福岡県（一部対応できない市町村あり）への出張買取に対応しています。ティファナの出張買取は東京都・埼玉県・神奈川県・千葉県の一部のみのため、福岡からは宅配買取になります。なお、ティファナの宅配買取は2026年12月15日時点で一時停止中です（公式のお知らせ）。また、中古楽器堂 福岡博多店も店頭買取のほか出張買取を行っており、出張見積もりの費用はかかりません。" } },
       { "@type": "Question", name: "福岡の天神と博多、楽器を売るならどちらがいい？", acceptedAnswer: { "@type": "Answer", text: "天神エリアにはイシバシ楽器 福岡店（福岡パルコ8F）やクロサワ楽器福岡ミーナ天神店など大手楽器専門チェーンが集中しており、専門的な査定が受けられます。博多エリアには島村楽器アミュプラザ博多店があり、JR博多駅直結でアクセスが便利です。どちらも充実していますが、専門性重視なら天神、アクセス重視なら博多がおすすめです。" } },
       { "@type": "Question", name: "福岡の楽器買取で即日現金化は可能ですか？", acceptedAnswer: { "@type": "Answer", text: "店頭買取なら可能です。イシバシ楽器 福岡店（福岡パルコ8F）の店頭買取は即日現金払い、高く売れるドットコム 福岡リユースセンターも店頭はその場で現金払いです。ウリエルの出張買取も成約後その場で現金払いですが、訪問は最短で翌日以降です。島村楽器（アミュプラザ博多店を含む）は買取代金が銀行振込のみで、現金払いはありません（いずれも2026年10月27日 公式で確認）。" } },
       { "@type": "Question", name: "ピアノやドラムなど大型楽器は福岡でどのように売ればよいですか？", acceptedAnswer: { "@type": "Answer", text: "大型楽器はウリエルの出張買取がおすすめです。出張エリアは福岡県（一部対応できない市町村あり）で、大きな品物も買取可能です（申込時におおよその大きさを伝えます）。出張料・査定料は無料です。また、ヒカカク！の一括査定で福岡対応の大型楽器買取業者を探すこともできます。" } },
@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年12月最新】楽器買取 福岡おすすめ3選｜天神・博多エリア別に比較",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-21",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -109,12 +109,12 @@ export default function FukuokaGakkiKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             福岡で楽器を売りたいものの、どの業者を選べばよいかわからない方へ。本記事では、福岡エリア対応の楽器買取おすすめ3社を比較します。天神・博多エリア別の特徴から、出張買取・店頭買取・宅配買取それぞれのメリット・デメリット、福岡ならではの高く売るためのコツまで詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月21日</p>
         </header>
 
         <section id="mochikomi" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
           <h2 className="font-bold text-lg mb-2">福岡（博多・天神）で楽器を持ち込める店（早見表）</h2>
-          <p className="text-sm text-warm-gray leading-relaxed mb-3">博多駅の近くで持ち込むなら、JR博多駅直結の島村楽器 アミュプラザ博多店があります（支払いは銀行振込のみ）。その場で現金を受け取りたいなら、天神駅直結のイシバシ楽器 福岡店（店頭買取は即日現金）です。ギター・ベースはクロサワ楽器 福岡ミーナ天神店も買取を受け付けています。博多区美野島の中古楽器堂 福岡博多店は出張買取専門で、店頭は完全予約制です（各社の公式ページで2026年11月14日に確認）。</p>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">博多駅の近くで持ち込むなら、JR博多駅直結の島村楽器 アミュプラザ博多店があります（支払いは銀行振込のみ）。その場で現金を受け取りたいなら、天神駅直結のイシバシ楽器 福岡店（店頭買取は即日現金）です。ギター・ベースはクロサワ楽器 福岡ミーナ天神店も買取を受け付けています。博多区美野島の中古楽器堂 福岡博多店は店頭買取が完全予約制で、出張買取も行っています（各社の公式ページで2026年11月14日に確認・中古楽器堂は2026年12月21日に再確認）。</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">所在地・駅から</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">受付時間</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取の方法・品目</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">支払い</th></tr></thead>
@@ -122,7 +122,7 @@ export default function FukuokaGakkiKaitoriPage() {
                 <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.shimamura.co.jp/shop/hakata/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器 アミュプラザ博多店</a></td><td className="px-3 py-2">博多区博多駅中央街1-1 JR博多シティ アミュプラザ7F／JR博多駅 中央改札口から徒歩2分</td><td className="px-3 py-2">10:00〜20:00</td><td className="px-3 py-2">店頭でその場で査定。持ち込みで査定額5%UP。電子ピアノ・ピアノ・防音室は出張買取、ドラムセット一式はイオンモール筑紫野店など指定店のみ</td><td className="px-3 py-2">銀行振込のみ・現金なし（10万円以上は1週間ほど）</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://www.ishibashi.co.jp/kaitori/tentou/fukuoka.html" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器 福岡店</a></td><td className="px-3 py-2">中央区天神2丁目11-1 福岡パルコ8F／地下鉄天神駅・西鉄福岡（天神）駅 直結</td><td className="px-3 py-2">10:00〜20:30（予約なしでも可）</td><td className="px-3 py-2">店頭買取・下取。宅配買取・出張買取も実施</td><td className="px-3 py-2">店頭は即日その場で現金（高額買取などは最短2営業日で振込または現金書留）</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.kurosawagakki.com/sh_fuk/index.html" target="_blank" rel="nofollow noopener" className="underline">クロサワ楽器 福岡ミーナ天神店</a></td><td className="px-3 py-2">中央区天神4丁目3-8 ミーナ天神8F／地下鉄天神駅 徒歩3分</td><td className="px-3 py-2">11:00〜20:00</td><td className="px-3 py-2">ギター・ベース専門店。買取・委託販売</td><td className="px-3 py-2">店舗ページに記載なし</td></tr>
-                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://gakkidou.co.jp/shop/fukuoka/hakata/" target="_blank" rel="nofollow noopener" className="underline">中古楽器堂 福岡博多店</a></td><td className="px-3 py-2">博多区美野島2丁目27-13／西鉄平尾駅 徒歩約7分（駐車場なし）</td><td className="px-3 py-2">出張買取 毎日9:00〜20:30／店頭は完全予約制</td><td className="px-3 py-2">出張買取専門。電話（0120-979-576）での査定あり</td><td className="px-3 py-2">店頭は振込</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://gakkidou.co.jp/shop/fukuoka/hakata/" target="_blank" rel="nofollow noopener" className="underline">中古楽器堂 福岡博多店</a></td><td className="px-3 py-2">博多区美野島2丁目27-13／西鉄平尾駅 徒歩約7分（駐車場なし）</td><td className="px-3 py-2">店頭は完全予約制／出張買取も対応（電話受付 9:00〜20:30）</td><td className="px-3 py-2">自社リペアの楽器買取専門店。電話 0120-979-576</td><td className="px-3 py-2">店舗買取は即金（公式の売却方法の案内）</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.takakuureru.com/region/frc/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム 福岡リユースセンター</a></td><td className="px-3 py-2">南区清水2-2-18／西鉄高宮駅 徒歩14分・バス「パナソニック前」徒歩1分</td><td className="px-3 py-2">店頭受付 10:30〜18:30・年中無休（年末年始を除く）</td><td className="px-3 py-2">総合買取（楽器も買取品目）。店頭・出張・宅配</td><td className="px-3 py-2">店頭は現金または銀行振込</td></tr>
               </tbody>
             </table>
@@ -201,7 +201,7 @@ export default function FukuokaGakkiKaitoriPage() {
 
           <h3>福岡市内その他のエリア</h3>
           <p><strong>福岡楽器買取センター（楽器王福岡店）</strong>は福岡エリアに特化した地域密着型の買取店で、店舗（赤坂店）は福岡市中央区大名2-4-31 Shin-Akasaka 4F（地下鉄赤坂駅から徒歩1分）にあります。店頭買取は完全予約制で、LINEまたはメールでの写真査定と来店予約が必要です（10:00〜20:00）。LINEで写真を送ると最短数秒で概算額がわかるAI査定があり、見積もり・相談だけでも利用できます。出張買取は福岡県内限定で、出張料・キャンセル料はかかりません（公式サイト・2026年10月28日確認）。</p>
-          <p><strong>中古楽器堂 福岡博多店</strong>は福岡市博多区美野島2丁目27-13（西鉄平尾駅から徒歩約7分・駐車場なし）にある出張買取専門の店舗です。出張買取は毎日9:00〜20:30、店頭買取は完全予約制で、店頭の買取代金は銀行振込です（公式の店舗ページ・2026年10月28日確認）。熟練のリペアマンが一本一本の楽器と向き合い、自社で修復を行うため、最大限の査定額を提示できるのが強みです。電話（0120-979-576）での査定サービスも利用できます。</p>
+          <p><strong>中古楽器堂 福岡博多店</strong>は福岡市博多区美野島2丁目27-13（西鉄平尾駅から徒歩約7分・駐車場なし）にある店舗で、店頭買取は完全予約制（予約時間に準ずる）、店頭買取のほか出張買取も行っています。電話受付は9:00〜20:30です（公式の店舗ページ・2026年12月21日確認）。熟練のリペアマンが一本一本の楽器と向き合い、自社で修復を行うため、最大限の査定額を提示できるのが強みです。電話番号は0120-979-576です。</p>
 
           <CtaBox />
 
@@ -222,7 +222,7 @@ export default function FukuokaGakkiKaitoriPage() {
           <p>福岡エリアに特化した買取店で、LINEで写真を送ると概算額がわかるAI査定を用意しています。店頭買取は完全予約制、出張買取は福岡県内限定です。地元の相場に精通しており、福岡ならではの需要を反映した査定が期待できます。見積もり・相談だけの利用も歓迎しています。</p>
 
           <h3>中古楽器堂 福岡博多店 ── リペア力で高額査定</h3>
-          <p>出張買取専門の店舗で、店頭買取は完全予約制です。自社に熟練のリペアマンが在籍しているため、傷や不具合がある楽器でも修復を前提とした高い査定額を提示できるのが最大の強みです。電話での事前査定も受け付けています。</p>
+          <p>店頭買取は完全予約制で、店頭買取のほか出張買取も行っています。自社に熟練のリペアマンが在籍しているため、傷や不具合がある楽器でも修復を前提とした高い査定額を提示できるのが最大の強みです。</p>
 
           <CtaBox />
 
@@ -320,7 +320,7 @@ export default function FukuokaGakkiKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                ウリエルは福岡県（一部対応できない市町村あり）への出張買取に対応しています。ティファナの出張買取は東京都・埼玉県・神奈川県・千葉県の一部のみのため、福岡からは宅配買取になります。なお、ティファナの宅配買取は2026年12月15日時点で一時停止中です（公式のお知らせ）。また、中古楽器堂 福岡博多店も出張買取専門で対応しています。出張料・査定料は無料です。
+                ウリエルは福岡県（一部対応できない市町村あり）への出張買取に対応しています。ティファナの出張買取は東京都・埼玉県・神奈川県・千葉県の一部のみのため、福岡からは宅配買取になります。なお、ティファナの宅配買取は2026年12月15日時点で一時停止中です（公式のお知らせ）。また、中古楽器堂 福岡博多店も店頭買取のほか出張買取を行っており、出張見積もりの費用はかかりません。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
