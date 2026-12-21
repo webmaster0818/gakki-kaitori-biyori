@@ -3,7 +3,9 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-18）「楽器買取 岩手」。gunma-gakki-kaitori（11/16）と同じ構成。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-18 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-18 取得・2026-12-21 全項目を取り直し・HTMLコメントと script は除外）から。
+//   12-21: 中古楽器堂の店舗ページから「出張買取時間（毎日9:00〜20:30）」が消えた → 公式の現表記（店頭買取のほか出張買取も対応）に。
+//          楽器の買取屋さんの岩手県の事例は 12/08 二戸市を追加・02/11 北上市が掲載外に（掲載12件のまま）。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=03（3件・出張買取受付の表示）・店頭 /sell/tentou/
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shops/（各店の「買取受付」「中古取扱」表示）・店舗ページの所在地・出張 /used/flow/visit/
 //   中古楽器堂: https://gakkidou.co.jp/shop/ ・県別ページ
@@ -11,7 +13,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   クロサワ楽器 /kaikuro/syuchou.html・イケベ楽器 /Page/reuse_purchase_method.aspx の出張対応エリア
 //   店舗数・出張受付の件数は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月18日";
+const ASOF = "2026年12月21日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=03";
 const HO_TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
 const SHIMA = "https://www.shimamura.co.jp/shops/";
@@ -28,8 +30,9 @@ const HO_SHOPS: { name: string; addr: string; visit: string }[] = [
   { name: "ハードオフ一関店", addr: "一関市上日照5-36番地", visit: "○" },
 ];
 
-// 楽器の買取屋さん「岩手県の買取事例」（公式に掲載の12件・2026-11-18 確認）
+// 楽器の買取屋さん「岩手県の買取事例」（公式に掲載の12件・2026-12-21 確認）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
+  { date: "2026/12/08", item: "CHAI YUKIHIRO クラシックギター", price: 20000, city: "二戸市" },
   { date: "2026/11/16", item: "YAMAHA テナーサックス（ゴールド）", price: 303000, city: "盛岡市" },
   { date: "2026/11/04", item: "YAMAHA クラシックギター", price: 11573, city: "遠野市" },
   { date: "2026/10/14", item: "Martin アコースティックギター", price: 40250, city: "八幡平市" },
@@ -41,7 +44,6 @@ const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/04/10", item: "Gibson レスポール", price: 175000, city: "奥州市" },
   { date: "2026/04/10", item: "YAMAHA アルトサックス", price: 140000, city: "久慈市" },
   { date: "2026/03/06", item: "Buffet Crampon クラリネット R13", price: 85000, city: "久慈市" },
-  { date: "2026/02/11", item: "B.C.Rich エレキギター", price: 36800, city: "北上市" },
 ];
 
 const CITY_PAGES: { slug: string; name: string }[] = [
@@ -49,10 +51,10 @@ const CITY_PAGES: { slug: string; name: string }[] = [
 ];
 
 const FAQ = [
-  { q: "岩手県で楽器を持ち込んで売れる店はどこですか？", a: "2026年11月18日時点の各社公式サイトでは、ハードオフが県内3店（盛岡上堂店・奥州水沢店・一関店）、島村楽器がイオンモール盛岡南店、中古楽器堂が岩手盛岡店（店舗買取は事前予約制）を掲載しています。" },
-  { q: "岩手県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは岩手県全域を出張対象としています。ハードオフは県内3店すべてが出張買取受付「○」です。中古楽器堂は岩手盛岡店が毎日9:00〜20:30に出張買取を行っています。島村楽器・クロサワ楽器・イケベ楽器の出張対象地域に岩手県は含まれていません。" },
+  { q: "岩手県で楽器を持ち込んで売れる店はどこですか？", a: "2026年12月21日時点の各社公式サイトでは、ハードオフが県内3店（盛岡上堂店・奥州水沢店・一関店）、島村楽器がイオンモール盛岡南店、中古楽器堂が岩手盛岡店（店舗買取は事前予約制）を掲載しています。" },
+  { q: "岩手県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは岩手県全域を出張対象としています。ハードオフは県内3店すべてが出張買取受付「○」です。中古楽器堂の岩手盛岡店は、店頭買取のほか出張買取も行っていると案内しています。島村楽器・クロサワ楽器・イケベ楽器の出張対象地域に岩手県は含まれていません。" },
   { q: "その場で現金を受け取れるのはどこですか？", a: "ハードオフの店頭買取はその場で現金、楽器の買取屋さんの出張買取もその場で現金と案内されています。島村楽器は店舗・宅配のいずれも銀行振込のみです。" },
-  { q: "岩手県ではどんな楽器が買い取られていますか？", a: "楽器の買取屋さんの公式サイトに掲載された岩手県の買取事例12件（2026年2〜11月）は、サックス・クラリネット・トランペット・トロンボーン・ギターで、金額は6,900円〜303,000円でした。" },
+  { q: "岩手県ではどんな楽器が買い取られていますか？", a: "楽器の買取屋さんの公式サイトに掲載された岩手県の買取事例12件（2026年3〜12月）は、サックス・クラリネット・トランペット・トロンボーン・ギターで、金額は6,900円〜303,000円でした。" },
 ];
 
 function Breadcrumb() {
@@ -101,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "岩手県の楽器買取はどこがいい？ハードオフ3店・島村楽器・中古楽器堂の店舗と県全域の出張を比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-21",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/iwate-gakki-kaitori/",
       },
@@ -194,11 +196,11 @@ export default function Page() {
             <tbody>
               <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">所在地</th><td className="px-4 py-3">岩手県盛岡市本町通3丁目15-30</td></tr>
               <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">店頭買取時間</th><td className="px-4 py-3">11:00〜18:30（店舗買取は事前予約）</td></tr>
-              <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">出張買取時間</th><td className="px-4 py-3">毎日 9:00〜20:30（出張見積もりは無料）</td></tr>
+              <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">出張買取</th><td className="px-4 py-3">対応（出張見積もりは無料）</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-sm leading-relaxed mb-4">店舗買取は事前予約制です。電話受付は24時間、出張買取は毎日9:00〜20:30と掲載されています。</p>
+        <p className="text-sm leading-relaxed mb-4">店舗買取は事前予約制です。電話受付は24時間対応で、店頭買取のほか出張買取も行っていると案内されています。</p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
           <a href="https://gakkidou.co.jp/shop/iwate/moriokaten/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">中古楽器堂 岩手盛岡店</a>（{ASOF}確認）。
@@ -231,7 +233,7 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm leading-relaxed mb-4">12件のうち7件（北上市2件・久慈市2件・遠野市・八幡平市・花巻市）は、このページで挙げた店舗がない市の事例です。金額は6,900円〜303,000円で、管楽器が7件を占めます。</p>
+        <p className="text-sm leading-relaxed mb-4">12件のうち7件（久慈市2件・二戸市・北上市・遠野市・八幡平市・花巻市）は、このページで挙げた店舗がない市の事例です。金額は6,900円〜303,000円で、管楽器が7件を占めます。</p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
           <a href={GK_AREA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん「岩手県周辺の楽器買取・出張買取」</a>・

@@ -3,7 +3,9 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-18）「楽器買取 山梨」。gunma-gakki-kaitori（11/16）と同じ構成。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-18 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-18 取得・2026-12-21 全項目を取り直し・HTMLコメントと script は除外）から。
+//   12-21: 中古楽器堂の店舗ページから「出張買取時間（毎日9:00〜20:30）」と「出張で店を空けるため来店前に電話で確認」の注記が消えた
+//          → 公式の現表記（店頭買取のほか出張買取も対応・FAQ「店舗買取には事前予約が必要」）に。ほかの項目は一致。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=19（6件・出張買取受付の表示）・店頭 /sell/tentou/
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shops/（各店の「買取受付」「中古取扱」表示）・店舗ページの所在地・出張 /used/flow/visit/
 //   中古楽器堂: https://gakkidou.co.jp/shop/ ・県別ページ
@@ -11,7 +13,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   クロサワ楽器 /kaikuro/syuchou.html・イケベ楽器 /Page/reuse_purchase_method.aspx の出張対応エリア
 //   店舗数・出張受付の件数は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月18日";
+const ASOF = "2026年12月21日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=19";
 const HO_TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
 const SHIMA = "https://www.shimamura.co.jp/shops/";
@@ -31,7 +33,7 @@ const HO_SHOPS: { name: string; addr: string; visit: string }[] = [
   { name: "ハードオフ河口湖店", addr: "南都留郡富士河口湖町船津2988-1", visit: "○" },
 ];
 
-// 楽器の買取屋さん「山梨県の買取事例」（公式に掲載の12件・2026-11-18 確認）
+// 楽器の買取屋さん「山梨県の買取事例」（公式に掲載の12件・2026-12-21 確認＝11/18 と同じ12件）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/09/28", item: "Gibson SG", price: 120000, city: "南アルプス市" },
   { date: "2026/07/07", item: "YAMAHA フルート", price: 11500, city: "甲府市" },
@@ -52,7 +54,7 @@ const CITY_PAGES: { slug: string; name: string }[] = [
 ];
 
 const FAQ = [
-  { q: "山梨県で楽器を持ち込んで売れる店はどこですか？", a: "2026年11月18日時点の各社公式サイトでは、ハードオフが県内6店（甲府市3店・甲斐市・山梨市・富士河口湖町）、島村楽器がイオンモール甲府昭和店、中古楽器堂が山梨甲府店（来店前に電話で確認）を掲載しています。" },
+  { q: "山梨県で楽器を持ち込んで売れる店はどこですか？", a: "2026年12月21日時点の各社公式サイトでは、ハードオフが県内6店（甲府市3店・甲斐市・山梨市・富士河口湖町）、島村楽器がイオンモール甲府昭和店、中古楽器堂が山梨甲府店（店舗買取は事前予約制）を掲載しています。" },
   { q: "山梨県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは山梨県全域、クロサワ楽器も山梨県を出張対応エリアとしています。ハードオフは県内6店のうち4店が出張買取受付「○」です。中古楽器堂は山梨甲府店が出張買取を行っています。島村楽器とイケベ楽器の出張対象地域に山梨県は含まれていません。" },
   { q: "その場で現金を受け取れるのはどこですか？", a: "ハードオフの店頭買取はその場で現金、楽器の買取屋さんの出張買取もその場で現金と案内されています。クロサワ楽器の出張買取はその場での支払いが基本で、高額品は後日振込の場合があります。島村楽器は銀行振込のみです。" },
   { q: "山梨県ではどんな楽器が買い取られていますか？", a: "楽器の買取屋さんの公式サイトに掲載された山梨県の買取事例12件（2025年1月〜2026年9月）は、エレキベース・サックス・フルート・クラリネット・ギター・アンプ・エフェクター・シンセサイザーで、金額は11,500円〜250,000円でした。" },
@@ -104,7 +106,7 @@ export default function Page() {
         "@type": "Article",
         headline: "山梨県の楽器買取はどこがいい？ハードオフ6店・島村楽器・中古楽器堂の店舗と出張対応の業者を比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-21",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamanashi-gakki-kaitori/",
       },
@@ -197,11 +199,11 @@ export default function Page() {
             <tbody>
               <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">所在地</th><td className="px-4 py-3">山梨県甲府市住吉2丁目4-10</td></tr>
               <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">店頭買取時間</th><td className="px-4 py-3">10:00〜16:30（店舗買取は事前予約）</td></tr>
-              <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">出張買取時間</th><td className="px-4 py-3">毎日 9:00〜20:30（出張見積もりは無料）</td></tr>
+              <tr className="border-t border-warm-200"><th className="text-left px-4 py-3 font-medium bg-warm-50 whitespace-nowrap">出張買取</th><td className="px-4 py-3">対応（出張見積もりは無料）</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-sm leading-relaxed mb-4">出張で店を空けることがあるため、来店前に電話で確認するよう案内されています。出張買取は毎日9:00〜20:30と掲載されています。</p>
+        <p className="text-sm leading-relaxed mb-4">店舗買取は事前予約制です。電話受付は24時間対応で、店頭買取のほか出張買取も行っていると案内されています。</p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
           <a href="https://gakkidou.co.jp/shop/yamanashi/kofu/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">中古楽器堂 山梨甲府店</a>（{ASOF}確認）。
