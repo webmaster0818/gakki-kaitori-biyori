@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：埼玉県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に埼玉県・注記なし）・楽器の買取屋さん（埼玉県全域が出張買取の対象・取扱いに電子ピアノ・大宮店）・高く売れるドットコム（出張買取の対応エリアに埼玉・リユースセンター埼玉）の3社を確認（2026-11-29）。
 // 楽器全般の店舗一覧は /articles/saitama-ken-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -40,7 +41,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "埼玉県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（出張買取の対象地域に埼玉県）、楽器の買取屋さん（埼玉県全域が出張買取の対象・大宮店）、高く売れるドットコム（出張買取の対応エリアに埼玉）の3社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（出張買取の対象地域に埼玉県）、楽器の買取屋さん（埼玉県全域が出張買取の対象・大宮店）、高く売れるドットコム（出張買取の対応エリアに埼玉）の3社を確認しました。",
   },
   {
     q: "その場で現金で受け取れますか？",
@@ -102,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "埼玉で電子ピアノを売るには？出張買取3社の比較とさいたま市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-saitama/",
       },
@@ -197,7 +198,7 @@ export default function Page() {
           高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページと、楽器の買取屋さんの埼玉県のページの買取事例を確認しました（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          いずれにも、埼玉県で買い取った電子ピアノの事例はありませんでした（埼玉県の掲載は、ピアノ用の補助ペダル 7,000円〈2026年11月1日〉、ローランドの電子ドラムなど）。県内の事例がないため、機種別の相場は全国の掲示買取価格と実績で確認してください。
+          高く売れるドットコムの<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">電子ピアノの買取実績</a>に、埼玉県で買い取った Roland FP-90X（2021年製・美品）<strong>67,000円</strong>（2026年11月26日）が掲載されています。また、<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 電子ピアノの買取事例一覧</a>に春日部市のヤマハの電子ピアノ20,000円（2024年9月11日・型番の記載なし）があります。いずれも過去の実績で、同じ金額を保証するものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。

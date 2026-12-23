@@ -9,9 +9,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // 楽器全般の福岡の店舗一覧は /articles/fukuoka-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
 // ⚠️ 事実の出典（2026-11-28 取得）: 上記3社の公式／楽器の買取屋さん 電子ピアノの買取事例一覧（福岡県 2025/10/08 ヤマハ 11,500円）／
 //   高く売れるドットコム 電子ピアノ買取の実績（CASIO PX-S1100 2021年製 福岡県 2026/11/4 12,000円）／福岡市 粗大ごみ受付 品目一覧・持ち出しサービス
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月28日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; src: string }[] = [
   {
@@ -41,7 +42,7 @@ const RECORDS: { shop: string; model: string; date: string; price: string; src: 
   {
     shop: "高く売れるドットコム",
     model: "CASIO Privia PX-S1100（2021年製・ペダル・スタンド付き）",
-    date: "2026年11月4日",
+    date: "2026年11月4日（11月28日に掲載を確認）",
     price: "12,000円",
     src: "https://www.takakuureru.com/gakki/denshi-piano/",
   },
@@ -119,7 +120,7 @@ export default function Page() {
         "@type": "Article",
         headline: "福岡で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と福岡市の粗大ごみ手数料",
         datePublished: "2026-11-28",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-fukuoka/",
       },
@@ -206,7 +207,7 @@ export default function Page() {
         </p>
 
         <h2 id="records" className="text-xl font-bold mt-12 mb-4">福岡県での電子ピアノの買取実績</h2>
-        <p className="text-sm leading-relaxed mb-4">各社が公開している電子ピアノの買取実績のうち、福岡県の分です（{ASOF}確認）。</p>
+        <p className="text-sm leading-relaxed mb-4">各社が公開している電子ピアノの買取実績のうち、福岡県の分です。高く売れるドットコムの1件は2026年11月28日に確認したもので、{ASOF}時点では掲載が新しい実績に入れ替わっています。</p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
             <thead className="bg-warm-50">
@@ -234,7 +235,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          出典：業者名のリンク先の買取実績・買取事例。実績であり、同じ機種の買取価格を保証するものではありません。楽器の買取屋さんの電子ピアノの事例一覧から当サイトが取得できた33件のうち、福岡県は1件でした。
+          出典：業者名のリンク先の買取実績・買取事例。実績であり、同じ機種の買取価格を保証するものではありません。楽器の買取屋さんの電子ピアノの事例一覧に掲載されている49件のうち、福岡県は1件でした（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノ買取相場ガイド</Link>、

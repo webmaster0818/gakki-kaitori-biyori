@@ -7,9 +7,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   → 島村楽器（電子ピアノ出張買取の対象地域に静岡県・榛原郡吉田町／川根本町〔公式表記は「根本町」〕・賀茂郡の5町・下田市を除く）・
 //     楽器の買取屋さん（静岡県全域が出張買取の対象・取扱いに電子ピアノ・県内に富士津田店）・高く売れるドットコム（出張買取の対応エリアの中部に静岡）の3社を確認（2026-11-30）。
 // 楽器全般の店舗一覧は /articles/shizuoka-gakki-kaitori/・/articles/hamamatsu-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月30日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -31,7 +32,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
   {
     name: "高く売れるドットコム",
     area: "出張買取の対応エリアに中部（山梨・長野・岐阜・静岡・愛知）",
-    age: "年数の上限の記載なし（製造年が新しいほど高くなる傾向と記載）",
+    age: "製造から5年ほどが目安（それ以上の人気シリーズも相談可と記載）",
     cost: "出張料・査定料は無料。部屋からの運び出しもスタッフが行うと記載",
     pay: "事前査定→訪問。原則その場で現金（高額品は振込の場合あり）",
     src: "https://www.takakuureru.com/flow/visit/"
@@ -41,7 +42,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "静岡県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月30日時点の公式サイトで、島村楽器（静岡県の一部地域を除く）、楽器の買取屋さん（静岡県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに静岡）の3社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（静岡県の一部地域を除く）、楽器の買取屋さん（静岡県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに静岡）の3社を確認しました。",
   },
   {
     q: "下田市や伊豆半島の南部でも電子ピアノの出張買取は頼めますか？",
@@ -103,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "静岡で電子ピアノを売るには？出張買取3社の対象地域と静岡市の粗大ごみ",
         datePublished: "2026-11-30",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shizuoka/",
       },
@@ -195,7 +196,7 @@ export default function Page() {
 
         <h2 id="record" className="text-xl font-bold mt-12 mb-4">静岡県での電子ピアノの買取事例</h2>
         <p className="text-sm leading-relaxed mb-4">
-          楽器の買取屋さんの静岡県のページに掲載されている買取事例と、高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページを確認しました（{ASOF}確認）。静岡県の電子ピアノの事例は次の2件です。
+          楽器の買取屋さんの静岡県のページに掲載されている買取事例と、高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページを確認しました（{ASOF}確認）。静岡県の電子ピアノの主な事例は次の3件です。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -211,7 +212,7 @@ export default function Page() {
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-4 py-3">楽器の買取屋さん</td>
                 <td className="px-4 py-3">Roland 電子ピアノ（型番の記載なし）</td>
-                <td className="px-4 py-3">静岡市・2026年4月22日</td>
+                <td className="px-4 py-3">静岡市・2026年5月14日</td>
                 <td className="px-4 py-3">100,000円</td>
               </tr>
               <tr className="border-t border-warm-200 align-top">
@@ -220,14 +221,20 @@ export default function Page() {
                 <td className="px-4 py-3">静岡県・2026年9月19日</td>
                 <td className="px-4 py-3">8,000円</td>
               </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-4 py-3">楽器の買取屋さん</td>
+                <td className="px-4 py-3">Roland 電子ピアノ（型番の記載なし）</td>
+                <td className="px-4 py-3">藤枝市・2024年10月31日</td>
+                <td className="px-4 py-3">22,000円</td>
+              </tr>
             </tbody>
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          出典：<a href="https://gakkikaitori.co.jp/area/shizuoka/" target="_blank" rel="noopener noreferrer" className="underline">楽器の買取屋さん 静岡県</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/clavinova/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム クラビノーバ買取</a>。{ASOF}確認。過去の実績で、同じ金額を保証するものではありません。
+          出典：<a href="https://gakkikaitori.co.jp/area/shizuoka/" target="_blank" rel="noopener noreferrer" className="underline">楽器の買取屋さん 静岡県</a>・<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline">同 電子ピアノの買取事例一覧</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/clavinova/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム クラビノーバ買取</a>。{ASOF}確認。過去の実績で、同じ金額を保証するものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          CLP-470 は製造から15年ほどたった機種で、島村楽器の基準（製造から8年以上は買取不可）では対象外になる年式です。古い電子ピアノは、年数の上限を記載していない業者にも査定を頼むと比べられます。
+          CLP-470 は製造から15年ほどたった機種で、島村楽器の基準（製造から8年以上は買取不可）では対象外になる年式です。高く売れるドットコムは製造から5年ほどを目安としつつ、それ以上の人気シリーズも相談可としています。年式の古い電子ピアノは、年数で一律に断らない業者にも査定を頼むと比べられます。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。静岡県内の楽器全般の買取店は<Link href="/articles/shizuoka-gakki-kaitori/" className="text-accent underline">静岡の楽器買取</Link>・<Link href="/articles/hamamatsu-gakki-kaitori/" className="text-accent underline">浜松の楽器買取</Link>をご覧ください。

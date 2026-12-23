@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：新潟県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に新潟県・離島地域は対象外）・楽器の買取屋さん（新潟県全域が出張買取の対象・取扱いに電子ピアノ・新潟店）の2社を確認（2026-11-29）。高く売れるドットコムの出張買取の対応エリア一覧に新潟はない（その他エリアは相談と記載）。
 // 楽器全般の店舗一覧は /articles/niigata-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -32,7 +33,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "新潟県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（電子ピアノ出張買取の対象地域に新潟県）と楽器の買取屋さん（新潟県全域が出張買取の対象・新潟店）の2社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（電子ピアノ出張買取の対象地域に新潟県）と楽器の買取屋さん（新潟県全域が出張買取の対象・新潟店）の2社を確認しました。",
   },
   {
     q: "佐渡市でも電子ピアノの出張買取は頼めますか？",
@@ -44,7 +45,7 @@ const FAQ = [
   },
   {
     q: "高く売れるドットコムは新潟で使えますか？",
-    a: "高く売れるドットコムの出張買取の対応エリア一覧に新潟県はありません（その他エリアは相談と記載）。電子ピアノの買取実績ページには「新潟県で買取」の KORG PA300 15,000円（2026年11月16日）が1件掲載されています。",
+    a: "高く売れるドットコムの出張買取の対応エリア一覧に新潟県はありません（その他エリアは相談と記載）。電子ピアノの買取実績ページには、2026年11月29日の確認時点で「新潟県で買取」の KORG PA300 15,000円（2026年11月16日）が1件掲載されていましたが、12月23日時点では新潟県の事例はありません。",
   },
 ];
 
@@ -94,7 +95,7 @@ export default function Page() {
         "@type": "Article",
         headline: "新潟で電子ピアノを売るには？出張買取2社の対応と新潟市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-niigata/",
       },
@@ -186,7 +187,7 @@ export default function Page() {
 
         <h2 id="record" className="text-xl font-bold mt-12 mb-4">新潟県での電子ピアノの買取事例</h2>
         <p className="text-sm leading-relaxed mb-4">
-          高く売れるドットコムの電子ピアノの買取実績ページに、新潟県での買取が1件掲載されていました（{ASOF}確認）。買取方法（出張・宅配など）は記載されていません。
+          高く売れるドットコムの電子ピアノの買取実績ページに、2026年11月29日の確認時点で新潟県での買取が1件掲載されていました。{ASOF}時点では掲載が新しい実績に入れ替わり、新潟県の事例はありません。買取方法（出張・宅配など）は記載されていませんでした。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -209,10 +210,10 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノの買取実績</a>（{ASOF}確認）。同社は電子ピアノの実績として掲載していますが、商品名ではシンセサイザーとも表記されています。事例であり、同じ機種の買取価格を保証するものではありません。
+          出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノの買取実績</a>（2026年11月29日確認）。同社は電子ピアノの実績として掲載していましたが、商品名ではシンセサイザーとも表記されていました。事例であり、同じ機種の買取価格を保証するものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          楽器の買取屋さんの新潟県のページに掲載されている買取事例には、電子ピアノはありませんでした（鍵盤楽器は AKAI シンセサイザー 33,000円〈2025年5月20日・上越市〉の1件）。
+          楽器の買取屋さんの新潟県のページに掲載されている買取事例には、電子ピアノを含む鍵盤楽器はありませんでした（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。

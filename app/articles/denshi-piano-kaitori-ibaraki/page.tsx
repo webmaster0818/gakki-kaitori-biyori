@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：茨城県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 楽器の買取屋さん（茨城県全域が出張買取の対象・取扱いに電子ピアノ・県内店舗なし）・高く売れるドットコム（出張買取の対応エリアの関東に茨城）の2社を確認（2026-11-29）。島村楽器の電子ピアノ出張買取の対象地域に茨城県はない（関東は東京・千葉・埼玉・神奈川）。
 // 楽器全般の店舗一覧は /articles/mito-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -32,11 +33,11 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "茨城県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、楽器の買取屋さん（茨城県全域が出張買取の対象）と高く売れるドットコム（出張買取の対応エリアに茨城）の2社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、楽器の買取屋さん（茨城県全域が出張買取の対象）と高く売れるドットコム（出張買取の対応エリアに茨城）の2社を確認しました。",
   },
   {
     q: "島村楽器の電子ピアノ出張買取は茨城で使えますか？",
-    a: "島村楽器の電子ピアノ出張買取の対象地域に茨城県は入っていません。関東では東京都・千葉県・埼玉県・神奈川県が対象です（2026年11月29日確認）。",
+    a: "島村楽器の電子ピアノ出張買取の対象地域に茨城県は入っていません。関東では東京都・千葉県・埼玉県・神奈川県が対象です（2026年12月23日確認）。",
   },
   {
     q: "水戸市で電子ピアノを粗大ごみに出せますか？",
@@ -94,7 +95,7 @@ export default function Page() {
         "@type": "Article",
         headline: "茨城で電子ピアノを売るには？出張買取2社の対応と水戸市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-ibaraki/",
       },
@@ -189,7 +190,7 @@ export default function Page() {
           楽器の買取屋さんの茨城県のページに掲載されている買取事例と、高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページを確認しました（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          いずれにも、茨城県で買い取った電子ピアノの事例はありませんでした（楽器の買取屋さんの茨城県の鍵盤楽器の事例は Roland シンセサイザー JUNO 75,000円〈2026年11月19日・水戸市〉の1件）。関東の電子ピアノの実績は<Link href="/articles/denshi-piano-kaitori-tokyo/" className="text-accent underline">東京の電子ピアノ買取</Link>・<Link href="/articles/denshi-piano-kaitori-chiba/" className="text-accent underline">千葉の電子ピアノ買取</Link>に掲載しています。
+          いずれにも茨城県で買い取った電子ピアノはありませんでした（楽器の買取屋さんの茨城県の鍵盤楽器の事例は Roland シンセサイザー JUNO 75,000円〈2026年11月19日・水戸市〉の1件）。<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 電子ピアノの買取事例一覧</a>には茨城県のローランドの電子ピアノ126,900円が掲載されていますが、2019年5月8日の古い事例です。関東の電子ピアノの実績は<Link href="/articles/denshi-piano-kaitori-tokyo/" className="text-accent underline">東京の電子ピアノ買取</Link>・<Link href="/articles/denshi-piano-kaitori-chiba/" className="text-accent underline">千葉の電子ピアノ買取</Link>に掲載しています。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。
@@ -209,7 +210,7 @@ export default function Page() {
           当サイトが<Link href="/articles/denshi-piano-hakobu/" className="text-accent underline">メーカー公式の仕様で確認した7機種</Link>のうち、据え置き型の6機種（ヤマハ CLP-835 57kg〜CLP-885 87kg・カワイ CA401 58.0kg・ローランド HP704 59.5kg）は<strong>いずれも50kgを超えます</strong>。50kg以内はポータブル型のヤマハ P-145BT（11.1kg）だけでした。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          また、水戸市の<a href="https://www.city.mito.lg.jp/site/gomi/3166.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">市では収集できないもの</a>（2026年5月26日更新）には、ピアノ・オルガン・エレクトーンが市清掃工場で処理できないものとして挙げられています。電子ピアノの品目名は記載がないため、出す前にごみ減量課へご確認ください。県内の楽器買取店（店頭）は<Link href="/articles/mito-gakki-kaitori/" className="text-accent underline">水戸の楽器買取</Link>をご覧ください。
+          また、水戸市の<a href="https://www.city.mito.lg.jp/site/gomi/3166.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">市では収集できないもの</a>（2026年12月21日更新）には、ピアノ・オルガン・エレクトーンが市清掃工場で処理できないものとして挙げられています。電子ピアノの品目名は記載がないため、出す前にごみ減量課へご確認ください。県内の楽器買取店（店頭）は<Link href="/articles/mito-gakki-kaitori/" className="text-accent underline">水戸の楽器買取</Link>をご覧ください。
         </p>
 
         <p className="mb-12">

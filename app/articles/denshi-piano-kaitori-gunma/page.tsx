@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：群馬県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 楽器の買取屋さん（群馬県全域が出張買取の対象・取扱いに電子ピアノ・群馬桐生店）・高く売れるドットコム（出張買取の対応エリアに群馬・リユースセンター北関東）の2社を確認（2026-11-29）。島村楽器の電子ピアノ出張買取の対象地域に群馬県はない。
 // 楽器全般の店舗一覧は /articles/gunma-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -32,11 +33,11 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "群馬県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、楽器の買取屋さん（群馬県全域が出張買取の対象・群馬桐生店）と高く売れるドットコム（出張買取の対応エリアに群馬）の2社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、楽器の買取屋さん（群馬県全域が出張買取の対象・群馬桐生店）と高く売れるドットコム（出張買取の対応エリアに群馬）の2社を確認しました。",
   },
   {
     q: "島村楽器の電子ピアノ出張買取は群馬で使えますか？",
-    a: "島村楽器の電子ピアノ出張買取の対象地域に群馬県は入っていません。関東では東京都・千葉県・埼玉県・神奈川県が対象です（2026年11月29日確認）。",
+    a: "島村楽器の電子ピアノ出張買取の対象地域に群馬県は入っていません。関東では東京都・千葉県・埼玉県・神奈川県が対象です（2026年12月23日確認）。",
   },
   {
     q: "前橋市で電子ピアノを粗大ごみに出せますか？",
@@ -94,7 +95,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬で電子ピアノを売るには？出張買取2社の対応と前橋市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-gunma/",
       },
@@ -189,7 +190,7 @@ export default function Page() {
           楽器の買取屋さんの群馬県のページに掲載されている買取事例と、高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページを確認しました（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          いずれにも、群馬県で買い取った電子ピアノの事例はありませんでした（楽器の買取屋さんの群馬県の鍵盤楽器の事例は Roland のアコーディオン 102,000円〈2026年2月23日・館林市〉の1件）。機種別の相場は全国の掲示買取価格と実績で確認してください。
+          いずれにも群馬県で買い取った電子ピアノはありませんでしたが、<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 電子ピアノの買取事例一覧</a>には、群馬県の事例として安中市のローランドの電子ピアノ<strong>127,000円</strong>（2025年3月6日）などが掲載されています。型番と製造年の記載はないため、機種別の相場は全国の掲示買取価格と実績で確認してください。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。

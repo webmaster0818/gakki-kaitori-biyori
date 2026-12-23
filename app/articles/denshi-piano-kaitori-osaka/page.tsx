@@ -7,9 +7,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   → 島村楽器（電子ピアノ出張買取の対象地域に大阪府）・楽器の買取屋さん（大阪府全域が出張買取の対象・取扱いに電子ピアノ）・
 //     高く売れるドットコム（出張買取の対応エリアに大阪・電子ピアノ買取ページあり）の3社を確認（2026-11-28）。
 // 楽器全般の大阪の店舗一覧は /articles/osaka-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月28日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -103,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大阪で電子ピアノを売るには？出張買取3社の対象地域・年式の基準・搬出費",
         datePublished: "2026-11-28",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-osaka/",
       },

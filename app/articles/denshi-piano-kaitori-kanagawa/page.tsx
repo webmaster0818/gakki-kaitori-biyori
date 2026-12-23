@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：神奈川県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に神奈川県）・楽器の買取屋さん（神奈川県全域が出張買取の対象・取扱いに電子ピアノ）・高く売れるドットコム（出張買取の対応エリアに神奈川）の3社を確認（2026-11-29）。
 // 楽器全般の店舗一覧は /articles/yokohama-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -40,7 +41,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "神奈川県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（電子ピアノ出張買取の対象地域に神奈川県）、楽器の買取屋さん（神奈川県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに神奈川）の3社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（電子ピアノ出張買取の対象地域に神奈川県）、楽器の買取屋さん（神奈川県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに神奈川）の3社を確認しました。",
   },
   {
     q: "10年以上前のクラビノーバでも神奈川で売れますか？",
@@ -86,7 +87,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kanagawa/" },
   title: "神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と県内の買取実績【2026年12月】",
   description:
-    "神奈川県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費を公式情報で比較。神奈川県でのクラビノーバの買取実績2件と、横浜市の粗大ごみの申し込み方法も掲載。",
+    "神奈川県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費を公式情報で比較。神奈川県での電子ピアノの買取実績3件と、横浜市の粗大ごみの申し込み方法も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "神奈川で電子ピアノを売るには？出張買取3社の比較【2026年12月】",
@@ -102,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kanagawa/",
       },
@@ -197,7 +198,7 @@ export default function Page() {
 
         <h2 id="record" className="text-xl font-bold mt-12 mb-4">神奈川県での電子ピアノの買取実績</h2>
         <p className="text-sm leading-relaxed mb-4">
-          高く売れるドットコムがクラビノーバのページで公開している買取実績に、神奈川県の2件があります（{ASOF}確認）。
+          高く売れるドットコムが電子ピアノとクラビノーバのページで公開している買取実績に、神奈川県の3件があります（{ASOF}確認）。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -225,6 +226,13 @@ export default function Page() {
                 <td className="px-4 py-3">高く売れるドットコム</td>
                 <td className="px-4 py-3 text-right tabular-nums">23,000円</td>
               </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-4 py-3 font-medium">Roland RP401R</td>
+                <td className="px-4 py-3">2015年製</td>
+                <td className="px-4 py-3">2026年12月2日</td>
+                <td className="px-4 py-3">高く売れるドットコム</td>
+                <td className="px-4 py-3 text-right tabular-nums">2,000円</td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -232,7 +240,7 @@ export default function Page() {
           出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノ買取</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/clavinova/" target="_blank" rel="noopener noreferrer" className="underline">クラビノーバ買取</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/roland/" target="_blank" rel="noopener noreferrer" className="underline">ローランド買取</a>の買取実績（{ASOF}確認）。製造年は商品名の表記どおりです。実績であり、同じ機種の買取価格を保証するものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          CLP-685B はクラビノーバの上位機種で、商品名に製造年の記載はありません。CLP-545WA は2015年製で、2026年時点で製造から11年にあたります。同じ CLP-545WA は千葉県で2016年製が15,000円（2026年9月1日）という実績もあり、状態や付属品で金額は変わります。
+          CLP-685B はクラビノーバの上位機種で、商品名に製造年の記載はありません。CLP-545WA は2015年製で、2026年時点で製造から11年にあたります。同じ CLP-545WA は千葉県で2016年製が15,000円（2026年9月1日）という実績もあり、状態や付属品で金額は変わります。Roland RP401R は CLP-545WA と同じ2015年製ですが2,000円で、年式が同じでも機種によって10倍以上の差がついています。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           電子ピアノの部品の保有期間や修理の受付状況は<Link href="/articles/denshi-piano-jumyou/" className="text-accent underline">電子ピアノの寿命</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。
@@ -240,7 +248,7 @@ export default function Page() {
 
         <h2 id="sodaigomi" className="text-xl font-bold mt-12 mb-4">売れなかった場合：粗大ごみの申し込み（横浜市の例）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          横浜市の<a href="https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/gomi/shushu/sodaigomi/dashikata/sodaigomi.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">粗大ごみの申込み</a>のページ（最終更新日 2026年10月30日）では、一番長い辺が30cm以上の金属製品、50cm以上の金属以外の製品を粗大ごみとし、処分には事前の申し込みと手数料が必要としています。品目ごとの手数料は「粗大ごみ処理手数料（インターネット品目一覧）」で案内されています。
+          横浜市の<a href="https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/gomi/shushu/sodaigomi/dashikata/sodaigomi.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">粗大ごみの申込み</a>のページ（最終更新日 2026年12月11日）では、一番長い辺が30cm以上の金属製品、50cm以上の金属以外の製品を粗大ごみとし、処分には事前の申し込みと手数料が必要としています。品目ごとの手数料は「粗大ごみ処理手数料（インターネット品目一覧）」で案内されています。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           川崎市・相模原市など県内のほかの市町村は、それぞれの品目一覧で手数料が異なります。手数料を公式で確認できた自治体の比較は<Link href="/articles/denshi-piano-sodaigomi/" className="text-accent underline">電子ピアノの粗大ごみ（5市区の比較）</Link>、県内の楽器買取店（店頭）は<Link href="/articles/yokohama-gakki-kaitori/" className="text-accent underline">横浜の楽器買取</Link>・<Link href="/articles/kawasaki-gakki-kaitori/" className="text-accent underline">川崎の楽器買取</Link>をご覧ください。

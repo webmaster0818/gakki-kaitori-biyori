@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：岡山県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 楽器の買取屋さん（岡山県全域が出張買取の対象・取扱いに電子ピアノ）・高く売れるドットコム（出張買取の対応エリアに岡山）の2社を確認（2026-11-29）。島村楽器の電子ピアノ出張買取の対象地域に岡山県はない。
 // 楽器全般の店舗一覧は /articles/okayama-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -32,11 +33,11 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "岡山県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、楽器の買取屋さん（岡山県全域が出張買取の対象）と高く売れるドットコム（出張買取の対応エリアに岡山）の2社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、楽器の買取屋さん（岡山県全域が出張買取の対象）と高く売れるドットコム（出張買取の対応エリアに岡山）の2社を確認しました。",
   },
   {
     q: "島村楽器の電子ピアノ出張買取は岡山で使えますか？",
-    a: "島村楽器の電子ピアノ出張買取の対象地域に岡山県は入っていません。中国地方では広島県（庄原市・神石郡を除く）のみです（2026年11月29日確認）。",
+    a: "島村楽器の電子ピアノ出張買取の対象地域に岡山県は入っていません。中国地方では広島県（庄原市・神石郡を除く）のみです（2026年12月23日確認）。",
   },
   {
     q: "岡山市で電子ピアノを粗大ごみに出せますか？",
@@ -94,7 +95,7 @@ export default function Page() {
         "@type": "Article",
         headline: "岡山で電子ピアノを売るには？出張買取2社の対応と岡山市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-okayama/",
       },

@@ -9,9 +9,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   中古楽器堂: https://gakkidou.co.jp/shop/ ・県別ページ
 //   楽器の買取屋さん: https://gakkikaitori.co.jp/area/shiga/（出張対象・滋賀県の買取事例）・/kaitori/shop/（店舗一覧に滋賀県なし）
 //   クロサワ楽器 /kaikuro/syuchou.html・イケベ楽器 /Page/reuse_purchase_method.aspx の出張対応エリア
+//   2026-12-23 全ページを再照合＝中古楽器堂の滋賀県ページの表示だけ変更（「近隣に店舗が見つかりません」→店舗の掲載なし・買取強化地域の一覧）。
 //   店舗数・出張受付の件数は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月18日";
+const ASOF = "2026年12月23日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=25";
 const HO_TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
 const SHIMA = "https://www.shimamura.co.jp/shops/";
@@ -28,7 +29,7 @@ const HO_SHOPS: { name: string; addr: string; visit: string }[] = [
   { name: "ハードオフ長浜店", addr: "長浜市宮司町1148", visit: "○" },
 ];
 
-// 楽器の買取屋さん「滋賀県の買取事例」（公式に掲載の12件・2026-11-18 確認）
+// 楽器の買取屋さん「滋賀県の買取事例」（公式に掲載の12件・2026-12-23 再確認で変更なし）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/06/30", item: "YAMAHA エレキギター", price: 64400, city: "大津市" },
   { date: "2026/06/17", item: "Roland シンセサイザー", price: 38000, city: "長浜市" },
@@ -52,7 +53,7 @@ const CITY_PAGES: { slug: string; name: string }[] = [
 ];
 
 const FAQ = [
-  { q: "滋賀県で楽器を持ち込んで売れる店はどこですか？", a: "2026年11月18日時点の各社公式サイトでは、ハードオフが県内3店（西大津店・草津栗東店・長浜店）、島村楽器がイオンモール草津店を掲載しています。中古楽器堂は滋賀県内に店舗がなく、出張・宅配買取を案内しています。" },
+  { q: "滋賀県で楽器を持ち込んで売れる店はどこですか？", a: "2026年12月23日時点の各社公式サイトでは、ハードオフが県内3店（西大津店・草津栗東店・長浜店）、島村楽器がイオンモール草津店を掲載しています。中古楽器堂は滋賀県内に店舗がなく、出張・宅配買取を案内しています。" },
   { q: "滋賀県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは滋賀県全域を出張対象としています。ハードオフは県内3店すべてが出張買取受付「○」です。島村楽器・イケベ楽器・クロサワ楽器の出張対象地域に滋賀県は含まれていません。" },
   { q: "その場で現金を受け取れるのはどこですか？", a: "ハードオフの店頭買取はその場で現金、楽器の買取屋さんの出張買取もその場で現金と案内されています。島村楽器は店舗・宅配のいずれも銀行振込のみです。" },
   { q: "滋賀県ではどんな楽器が買い取られていますか？", a: "楽器の買取屋さんの公式サイトに掲載された滋賀県の買取事例12件（2026年2〜6月）は、ギター・ベース・サックス・クラリネット・トランペット・アンプ・シンセサイザー・電子ドラムで、金額は11,500円〜190,000円でした。" },
@@ -104,7 +105,7 @@ export default function Page() {
         "@type": "Article",
         headline: "滋賀県の楽器買取はどこがいい？ハードオフ3店・島村楽器イオンモール草津店と県全域の出張を比較",
         datePublished: "2026-11-18",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shiga-gakki-kaitori/",
       },
@@ -142,7 +143,7 @@ export default function Page() {
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
-          <p className="text-sm leading-relaxed mb-3">滋賀県内で楽器を持ち込める店として公式サイトで確認できたのは、<strong>ハードオフ3店（大津市・栗東市・長浜市）と島村楽器 イオンモール草津店</strong>です。中古楽器堂の滋賀県のページは「近隣に店舗が見つかりません」と表示し、出張・宅配買取を案内しています。</p>
+          <p className="text-sm leading-relaxed mb-3">滋賀県内で楽器を持ち込める店として公式サイトで確認できたのは、<strong>ハードオフ3店（大津市・栗東市・長浜市）と島村楽器 イオンモール草津店</strong>です。中古楽器堂の滋賀県のページには対応する店舗の掲載がなく、出張・宅配買取を案内しています。</p>
           <p className="text-sm leading-relaxed mb-0">出張買取は、<strong>楽器の買取屋さんが滋賀県全域</strong>を対象とし、ハードオフは3店すべてが受け付けています。島村楽器（関西は大阪府・兵庫県）とイケベ楽器（大阪府北部・東部と兵庫県尼崎市・伊丹市）の出張対象地域に、滋賀県は含まれていません。</p>
         </div>
 
@@ -191,7 +192,7 @@ export default function Page() {
           条件の詳細は<Link href="/articles/shimamura-gakki-kaitori/" className="text-accent underline">島村楽器の買取</Link>にまとめています。
         </p>
 
-        <p className="text-sm leading-relaxed mb-10">中古楽器堂の滋賀県のページ（https://gakkidou.co.jp/shop/shiga/）は「近隣に店舗が見つかりません」と表示し、出張買取・宅配買取の利用を案内しています。</p>
+        <p className="text-sm leading-relaxed mb-10">中古楽器堂の<a href="https://gakkidou.co.jp/shop/shiga/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">滋賀県のページ</a>は、対応する店舗を掲載していません。大津市・草津市・彦根市・近江八幡市・長浜市・高島市など県内の15の市・郡を「買取強化地域」に挙げ、売却方法として出張買取・店舗買取・宅配買取を案内しています（{ASOF}確認）。県内に店舗がないため、利用は出張か宅配が中心になります。</p>
 
         <h2 id="kaitoriyasan" className="text-xl font-bold mt-12 mb-4">楽器の買取屋さん（滋賀県全域の出張）</h2>
         <p className="text-sm leading-relaxed mb-4">

@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：千葉県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に千葉県）・楽器の買取屋さん（千葉県全域が出張買取の対象・取扱いに電子ピアノ）・高く売れるドットコム（出張買取の対応エリアに千葉）の3社を確認（2026-11-29）。
 // 楽器全般の店舗一覧は /articles/chiba-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -40,11 +41,11 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "千葉県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（電子ピアノ出張買取の対象地域に千葉県）、楽器の買取屋さん（千葉県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに千葉）の3社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（電子ピアノ出張買取の対象地域に千葉県）、楽器の買取屋さん（千葉県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに千葉）の3社を確認しました。",
   },
   {
     q: "千葉県でクラビノーバはいくらで売れていますか？",
-    a: "高く売れるドットコムが公開している千葉県の実績は、CLP-735WA（2021年製）45,000円、CLP-545WA（2016年製）15,000円、CLP-280PE（2007年製）5,000円の3件です（2026年8〜9月）。実績であり、同じ機種の価格を保証するものではありません。",
+    a: "高く売れるドットコムが公開している千葉県の実績は、CLP-735WA（2021年製）45,000円、CLP-545WA（2016年製）15,000円、CLP-280PE（2007年製）5,000円の3件です（2026年8〜9月。CLP-280PE は11月29日の確認時点の掲載で、12月23日時点では掲載から外れています）。実績であり、同じ機種の価格を保証するものではありません。",
   },
   {
     q: "千葉市で電子ピアノを粗大ごみに出すといくらですか？",
@@ -102,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-chiba/",
       },
@@ -197,7 +198,7 @@ export default function Page() {
 
         <h2 id="record" className="text-xl font-bold mt-12 mb-4">千葉県での電子ピアノの買取実績（クラビノーバ3件）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          高く売れるドットコムがクラビノーバのページで公開している買取実績のうち、「千葉県で買取」とあるものは次の3件でした（{ASOF}確認）。
+          高く売れるドットコムがクラビノーバのページで公開している買取実績のうち、「千葉県で買取」とあるものは次の3件でした（2026年11月29日確認）。{ASOF}時点では、このうち CLP-735WA と CLP-545WA の2件が引き続き掲載されており、CLP-280PE は掲載から外れています。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -236,10 +237,13 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノ買取</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/clavinova/" target="_blank" rel="noopener noreferrer" className="underline">クラビノーバ買取</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/roland/" target="_blank" rel="noopener noreferrer" className="underline">ローランド買取</a>の買取実績（{ASOF}確認）。製造年は商品名の表記どおりです。実績であり、同じ機種の買取価格を保証するものではありません。
+          出典：<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="noopener noreferrer" className="underline">高く売れるドットコム 電子ピアノ買取</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/clavinova/" target="_blank" rel="noopener noreferrer" className="underline">クラビノーバ買取</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/roland/" target="_blank" rel="noopener noreferrer" className="underline">ローランド買取</a>の買取実績（{ASOF}に再確認）。製造年は商品名の表記どおりです。実績であり、同じ機種の買取価格を保証するものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           3件はいずれもヤマハのクラビノーバです。製造から5年の CLP-735WA（45,000円）に対し、10年の CLP-545WA は15,000円、19年の CLP-280PE は5,000円でした。製造から19年でも値段がついている点は、島村楽器の「製造から8年以上は買取不可」の基準と大きく異なります。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          このほか、<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 電子ピアノの買取事例一覧</a>には、市川市のヤマハの電子ピアノ31,500円（2024年10月18日）とカシオの電子ピアノ16,500円（2024年11月4日）が掲載されています（{ASOF}確認）。型番と製造年の記載はありません。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           ただし、同じ CLP-545WA でも神奈川県では2015年製が23,000円（2026年10月10日）で、年式だけで金額が決まるわけではありません。クラビノーバの機種別の情報は<Link href="/articles/yamaha-clavinova-kaitori/" className="text-accent underline">ヤマハ クラビノーバの買取</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>をご覧ください。

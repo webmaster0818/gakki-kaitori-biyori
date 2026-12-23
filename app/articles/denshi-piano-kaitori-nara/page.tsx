@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：奈良県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に奈良県・吉野郡、宇陀郡、宇陀市、五條市を除く）・楽器の買取屋さん（奈良県全域が出張買取の対象・取扱いに電子ピアノ）・高く売れるドットコム（出張買取の対応エリアの近畿に奈良）の3社を確認（2026-11-29）。
 // 楽器全般の店舗一覧は /articles/nara-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -40,7 +41,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "奈良県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（奈良県の吉野郡・宇陀郡・宇陀市・五條市を除く地域）、楽器の買取屋さん（奈良県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに奈良）の3社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（奈良県の吉野郡・宇陀郡・宇陀市・五條市を除く地域）、楽器の買取屋さん（奈良県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに奈良）の3社を確認しました。",
   },
   {
     q: "吉野郡や五條市でも電子ピアノの出張買取は頼めますか？",
@@ -102,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "奈良で電子ピアノを売るには？出張買取3社の対象地域と奈良市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-nara/",
       },
@@ -197,7 +198,7 @@ export default function Page() {
           楽器の買取屋さんの奈良県のページに掲載されている買取事例と、高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページを確認しました（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          いずれにも、奈良県で買い取った電子ピアノの事例はありませんでした（楽器の買取屋さんの奈良県の事例12件にも鍵盤楽器はありません）。近畿の電子ピアノの実績は<Link href="/articles/denshi-piano-kaitori-osaka/" className="text-accent underline">大阪の電子ピアノ買取</Link>・<Link href="/articles/denshi-piano-kaitori-kyoto/" className="text-accent underline">京都の電子ピアノ買取</Link>に掲載しています。
+          いずれにも奈良県で買い取った電子ピアノはありませんでしたが、<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 電子ピアノの買取事例一覧</a>には、奈良市のローランドの電子ピアノ<strong>52,000円</strong>（2025年2月4日）が掲載されています。型番と製造年の記載はありません。近畿の電子ピアノの実績は<Link href="/articles/denshi-piano-kaitori-osaka/" className="text-accent underline">大阪の電子ピアノ買取</Link>・<Link href="/articles/denshi-piano-kaitori-kyoto/" className="text-accent underline">京都の電子ピアノ買取</Link>に掲載しています。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。

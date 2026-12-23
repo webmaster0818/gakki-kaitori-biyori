@@ -6,9 +6,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 // decisions-20261128.json の check：熊本県に出張（または宅配）で電子ピアノを買い取る業者を公式で2社以上確認できた場合だけ作る
 //   → 島村楽器（電子ピアノ出張買取の対象地域に熊本県・注記なし）・楽器の買取屋さん（熊本県全域が出張買取の対象・取扱いに電子ピアノ）・高く売れるドットコム（出張買取の対応エリアに熊本）の3社を確認（2026-11-29）。
 // 楽器全般の店舗一覧は /articles/kumamoto-gakki-kaitori/ にあるので書き直さない（電子ピアノの出張買取・搬出・処分費に絞る）。
+// 2026-12-23 再照合: 3社・自治体の公式と買取実績を開き直し（掲載から外れた実績は確認日を明記して残す）。
 // ⚠️ 電話番号は転載しない（サイトの方針）。
 
-const ASOF = "2026年11月29日";
+const ASOF = "2026年12月23日";
 
 const SHOPS: { name: string; area: string; age: string; cost: string; pay: string; src: string }[] = [
   {
@@ -40,7 +41,7 @@ const SHOPS: { name: string; area: string; age: string; cost: string; pay: strin
 const FAQ = [
   {
     q: "熊本県で電子ピアノを出張買取してくれる業者はありますか？",
-    a: "2026年11月29日時点の公式サイトで、島村楽器（出張買取の対象地域に熊本県）、楽器の買取屋さん（熊本県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに熊本）の3社を確認しました。",
+    a: "2026年12月23日時点の公式サイトで、島村楽器（出張買取の対象地域に熊本県）、楽器の買取屋さん（熊本県全域が出張買取の対象）、高く売れるドットコム（出張買取の対応エリアに熊本）の3社を確認しました。",
   },
   {
     q: "熊本県内に電子ピアノを持ち込める買取店はありますか？",
@@ -102,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "熊本で電子ピアノを売るには？出張買取3社の対象地域と熊本市での処分",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-23",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kumamoto/",
       },
@@ -197,7 +198,7 @@ export default function Page() {
           高く売れるドットコムの電子ピアノ・クラビノーバ・ローランドの各買取実績ページと、楽器の買取屋さんの熊本県のページの買取事例を確認しました（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          いずれにも、熊本県で買い取った電子ピアノの事例はありませんでした。近県では、福岡県で CASIO Privia PX-S1100（2021年製）12,000円（高く売れるドットコム・2026年11月4日）の実績があります。詳しくは<Link href="/articles/denshi-piano-kaitori-fukuoka/" className="text-accent underline">福岡の電子ピアノ買取</Link>をご覧ください。
+          いずれにも熊本県で買い取った電子ピアノはありませんでしたが、<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=keyboard-instruments&amp;small-cat=electronic-piano" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん 電子ピアノの買取事例一覧</a>には、熊本市のローランドの電子ピアノ<strong>15,000円</strong>（2024年10月17日）が掲載されています。型番と製造年の記載はありません。近県では、福岡県で CASIO Privia PX-S1100（2021年製）12,000円（高く売れるドットコム・2026年11月4日買取、11月28日に掲載を確認）の実績がありました。詳しくは<Link href="/articles/denshi-piano-kaitori-fukuoka/" className="text-accent underline">福岡の電子ピアノ買取</Link>をご覧ください。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           機種別の相場の目安は<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline">電子ピアノの買取相場</Link>、年式ごとの各社の条件は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。
