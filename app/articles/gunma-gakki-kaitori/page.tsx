@@ -3,30 +3,38 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-16）「楽器買取 群馬」。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-16 取得・2026-11-30 再照合・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-16 取得・2026-11-30・12-24 再照合・HTMLコメントと script は除外）から。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=10（9件）
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shop/（関東エリアのうち群馬県の3店・「買取受付」「中古取扱」表示）・出張 /used/flow/visit/
 //   楽器の買取屋さん: https://gakkikaitori.co.jp/area/gunma/（出張対象・群馬県の買取事例）・/kaitori/shop/（群馬桐生店）
-//   イケベ楽器・ティファナの出張エリアに群馬県が含まれないこと: 各社公式（ikebe 11/14・tifana /visit/ 11/16。いずれも 11/30 に再確認）
+//   イケベ楽器・ティファナの出張エリアに群馬県が含まれないこと: 各社公式（ikebe 11/14・tifana /visit/ 11/16。いずれも 12/24 に再確認）
+//   クロサワ楽器 /kaikuro/syuchou.html（出張対応可能エリアに群馬県・12/24）
 //   店舗数・出張受付の件数は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月30日";
+const ASOF = "2026年12月24日";
+const KURO = "https://www.kurosawagakki.com/kaikuro/syuchou.html";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=10";
 const SHIMA = "https://www.shimamura.co.jp/shop/";
 const SHIMA_VISIT = "https://www.shimamura.co.jp/used/flow/visit/";
 const GK_AREA = "https://gakkikaitori.co.jp/area/gunma/";
 const GK_SHOP = "https://gakkikaitori.co.jp/kaitori/shop/";
 
-const HO_SHOPS: { name: string; addr: string; visit: string }[] = [
-  { name: "ハードオフ前橋天川店", addr: "前橋市天川町4-8", visit: "○" },
-  { name: "ハードオフ17号前橋北店", addr: "前橋市関根町2丁目15-2", visit: "×" },
-  { name: "ハードオフ高崎高関店", addr: "高崎市高関町321-1", visit: "○" },
-  { name: "ハードオフ高前バイパス高崎緑店", addr: "高崎市緑町4-11-1", visit: "×" },
-  { name: "ハードオフ伊勢崎茂呂店", addr: "伊勢崎市南千木町5202-3", visit: "○" },
-  { name: "ハードオフスーパーモールいせさき店", addr: "伊勢崎市宮子町3417-2", visit: "○" },
-  { name: "ハードオフ50号桐生広沢店", addr: "桐生市広沢町6-933-1", visit: "○" },
-  { name: "ハードオフ50号桐生西店", addr: "みどり市笠懸町鹿3950", visit: "○" },
-  { name: "ハードオフ大泉店", addr: "邑楽郡大泉町坂田269-1", visit: "○" },
+// 早見表（各店の公式店舗ページ・2026-12-24 取得）
+type Store = { name: string; url: string; addr: string; hours: string; visit: string; pay: string };
+const STORES: Store[] = [
+  { name: "楽器の買取屋さん 群馬桐生店", url: "https://gakkikaitori.co.jp/kaitori/shop/kiryu/", addr: "桐生市相生町5丁目473-1", hours: "10:00〜19:00。店舗一覧は「事前予約制」の表示のため、来店前に連絡", visit: "○（群馬県全域）", pay: "その場で現金" },
+  { name: "ハードオフ50号桐生広沢店", url: "https://www.hardoff.co.jp/shop/detail/?p=201265", addr: "桐生市広沢町6-933-1", hours: "10:00〜19:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ50号桐生西店", url: "https://www.hardoff.co.jp/shop/detail/?p=201015", addr: "みどり市笠懸町鹿3950", hours: "10:00〜19:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ前橋天川店", url: "https://www.hardoff.co.jp/shop/detail/?p=101019", addr: "前橋市天川町4-8", hours: "10:00〜20:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ17号前橋北店", url: "https://www.hardoff.co.jp/shop/detail/?p=201179", addr: "前橋市関根町2丁目15-2", hours: "10:00〜19:00・年中無休", visit: "×", pay: "その場で現金" },
+  { name: "島村楽器 けやきウォーク前橋店", url: "https://www.shimamura.co.jp/shop/maebashi/used/", addr: "前橋市文京町2-1-1 けやきウォーク前橋1F", hours: "10:00〜21:00（査定がスムーズなのは11:00〜19:00）", visit: "○（県内対象・査定額の条件あり）", pay: "銀行振込のみ（10万円以上は1週間ほど）" },
+  { name: "ハードオフ高崎高関店", url: "https://www.hardoff.co.jp/shop/detail/?p=101033", addr: "高崎市高関町321-1", hours: "10:00〜20:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ高前バイパス高崎緑店", url: "https://www.hardoff.co.jp/shop/detail/?p=201310", addr: "高崎市緑町4-11-1", hours: "10:00〜19:00・年中無休", visit: "×", pay: "その場で現金" },
+  { name: "島村楽器 イオンモール高崎店", url: "https://www.shimamura.co.jp/shop/takasaki/used/", addr: "高崎市棟高町1400 イオンモール高崎3F", hours: "10:00〜21:00（査定がスムーズなのは11:00〜19:00）", visit: "○（県内対象・査定額の条件あり）", pay: "銀行振込のみ（10万円以上は1週間ほど）" },
+  { name: "ハードオフ伊勢崎茂呂店", url: "https://www.hardoff.co.jp/shop/detail/?p=201223", addr: "伊勢崎市南千木町5202-3", hours: "10:00〜19:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフスーパーモールいせさき店", url: "https://www.hardoff.co.jp/shop/detail/?p=201296", addr: "伊勢崎市宮子町3417-2", hours: "10:00〜19:00・元日休業", visit: "○", pay: "その場で現金" },
+  { name: "島村楽器 イオンモール太田店", url: "https://www.shimamura.co.jp/shop/oota/used/", addr: "太田市石原町81 イオンモール太田2F", hours: "10:00〜21:00（査定がスムーズなのは13:00〜20:00）", visit: "○（県内対象・査定額の条件あり）", pay: "銀行振込のみ（10万円以上は1週間ほど）" },
+  { name: "ハードオフ大泉店", url: "https://www.hardoff.co.jp/shop/detail/?p=201016", addr: "邑楽郡大泉町坂田269-1", hours: "10:00〜19:00・年中無休", visit: "○", pay: "その場で現金" },
 ];
 
 const SHIMA_SHOPS: { name: string; used: boolean }[] = [
@@ -35,8 +43,9 @@ const SHIMA_SHOPS: { name: string; used: boolean }[] = [
   { name: "イオンモール太田店", used: false },
 ];
 
-// 楽器の買取屋さん「群馬県の買取事例」（公式に掲載の新しい順12件・2026-11-30 確認。11/23 前橋市が加わり 2026/02/19 渋川市 Selmer が掲載外に）
+// 楽器の買取屋さん「群馬県の買取事例」（公式に掲載の新しい順12件・2026-12-24 確認。12/15 みどり市が加わり 2026/02/23 館林市 Roland が掲載外に）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
+  { date: "2026/12/15", item: "EDWARDS エレキベース（ホワイト）", price: 17000, city: "みどり市" },
   { date: "2026/11/23", item: "YAMAHA 管楽器（その他の管楽器・シルバー）", price: 46000, city: "前橋市" },
   { date: "2026/11/05", item: "S.YAIRI アコースティックギター", price: 40250, city: "安中市" },
   { date: "2026/10/21", item: "YAMAHA トロンボーン（ゴールド）", price: 32200, city: "藤岡市" },
@@ -48,7 +57,6 @@ const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/04/02", item: "YAMAHA エレキギター", price: 34500, city: "安中市" },
   { date: "2026/03/30", item: "Fender ストラトキャスター（White）", price: 40250, city: "沼田市" },
   { date: "2026/03/24", item: "Fender ギターアンプ", price: 45000, city: "渋川市" },
-  { date: "2026/02/23", item: "Roland アコーディオン", price: 102000, city: "館林市" },
 ];
 
 const CITY_PAGES: { slug: string; name: string }[] = [
@@ -65,15 +73,19 @@ const FAQ = [
   },
   {
     q: "群馬県で出張買取を頼める業者はどこですか？",
-    a: "楽器の買取屋さんは群馬県全域を出張対象としています。島村楽器も群馬県を出張対象に含めていますが、LINE/Web査定額が単品30,000円以上（複数なら各20,000円以上）という条件があります。ハードオフは県内9店のうち7店が出張買取受付「○」でした。イケベ楽器とティファナの出張エリアには群馬県が含まれていません。",
+    a: "楽器の買取屋さんは群馬県全域を出張対象としています。島村楽器も群馬県を出張対象に含めていますが、LINE/Web査定額が単品30,000円以上（複数なら各20,000円以上）という条件があります。ハードオフは県内9店のうち7店が出張買取受付「○」でした。クロサワ楽器も出張対応可能エリアに群馬県を挙げています。イケベ楽器とティファナの出張エリアには群馬県が含まれていません。",
+  },
+  {
+    q: "桐生市で楽器を持ち込める店はどこですか？",
+    a: "桐生市内では、楽器の買取屋さん 群馬桐生店（相生町5丁目473-1・10:00〜19:00・事前予約制の表示）と、ハードオフ50号桐生広沢店（広沢町6-933-1・10:00〜19:00）が楽器の買取を案内しています。隣のみどり市笠懸町にはハードオフ50号桐生西店（10:00〜19:00）があります。いずれもその場で現金を受け取れます。",
   },
   {
     q: "その場で現金を受け取れるのはどこですか？",
-    a: "ハードオフの店頭買取はその場で現金、楽器の買取屋さんの出張買取もその場で現金と案内されています。島村楽器は店舗・出張・宅配のいずれも銀行振込のみです。",
+    a: "ハードオフの店頭買取と、楽器の買取屋さんの店頭買取・出張買取は、その場で現金と案内されています。島村楽器は店舗・出張・宅配のいずれも銀行振込のみです。",
   },
   {
     q: "群馬県ではどんな楽器が買い取られていますか？",
-    a: "楽器の買取屋さんの公式サイトに掲載された群馬県の買取事例12件（2026年2〜11月）は、サックス・ギター・トロンボーン・その他の管楽器・アコーディオン・エフェクター・アンプで、金額は17,250円〜265,000円でした。",
+    a: "楽器の買取屋さんの公式サイトに掲載された群馬県の買取事例12件（2026年3〜12月）は、サックス・ギター・ベース・トロンボーン・その他の管楽器・エフェクター・アンプで、金額は17,000円〜265,000円でした。",
   },
 ];
 
@@ -123,7 +135,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-24",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/gunma-gakki-kaitori/",
       },
@@ -155,6 +167,41 @@ export default function Page() {
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
           群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較
         </h1>
+        <h2 id="mochikomi" className="text-xl font-bold mb-3">群馬県で楽器を持ち込める店（早見表）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          <strong>桐生市なら楽器の買取屋さん 群馬桐生店とハードオフ50号桐生広沢店</strong>、隣のみどり市ならハードオフ50号桐生西店が持ち込み先です。前橋・高崎・伊勢崎・太田・大泉にもハードオフか島村楽器があります。その場で現金を受け取れるのは楽器の買取屋さんとハードオフで、島村楽器は銀行振込のみです。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full min-w-[760px] text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-2 font-medium">店舗</th>
+                <th className="text-left px-3 py-2 font-medium">所在地（群馬県）</th>
+                <th className="text-left px-3 py-2 font-medium">営業時間・定休日</th>
+                <th className="text-left px-3 py-2 font-medium">出張買取</th>
+                <th className="text-left px-3 py-2 font-medium">持ち込み時の支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              {STORES.map((s) => (
+                <tr key={s.name} className="border-t border-warm-200 align-top">
+                  <td className="px-3 py-2 font-medium">
+                    <a href={s.url} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">{s.name}</a>
+                  </td>
+                  <td className="px-3 py-2 leading-relaxed">{s.addr}</td>
+                  <td className="px-3 py-2 leading-relaxed">{s.hours}</td>
+                  <td className="px-3 py-2 leading-relaxed">{s.visit}</td>
+                  <td className="px-3 py-2 leading-relaxed">{s.pay}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="list-disc pl-5 text-sm leading-relaxed space-y-2 mb-4">
+          <li><strong>年末年始</strong>：ハードオフは12月31日が17:00閉店、1月1日は原則休業、1月2日から通常営業です。<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のお知らせ</a>にある元日営業店舗の一覧に、群馬県の店舗はありません。楽器の買取屋さん 群馬桐生店と島村楽器3店の店舗ページには、年末年始の案内がありません（{ASOF}時点）。</li>
+          <li><strong>島村楽器の年末キャンペーン</strong>：2026年12月1日〜12月31日は、Fender JAPAN・Rickenbacker・Suhr のエレキギター（<a href="https://www.shimamura.co.jp/p/campaign/used/eg-fenderjapan_rickenbacker_suhr-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）と、HISTORY・Fender JAPAN・DINGWALL のエレキベース（<a href="https://www.shimamura.co.jp/p/campaign/used/eb-history_fenderjapan_dingwall-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）の買取価格が10%アップします。申込時にキャンペーンコードの提示が必要です。</li>
+          <li><strong>桐生市のこのほかの相談先</strong>：<a href="https://kiryu-daikichi.com/items/instrument.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">買取大吉 桐生相生町店</a>（相生町二丁目588-70・10:00〜19:00・木曜定休）は、ギター・バイオリン・管楽器・三味線などの査定を案内しています。</li>
+        </ul>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}に各社の公式サイト（店舗検索・店舗一覧・出張エリアのページ）を確認して記載しています。店舗数は当サイトが数えたものです。当サイトは口コミ・評価の掲載を行っていません。
         </p>
@@ -162,39 +209,19 @@ export default function Page() {
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
-            群馬県で楽器を持ち込める店は、<strong>ハードオフ9店・島村楽器3店・楽器の買取屋さん群馬桐生店（事前予約制）</strong>です。
-            3社の店舗は前橋・高崎・伊勢崎・太田・桐生周辺に集まっており、沼田・渋川・安中・藤岡などには3社の店舗がありません。
+            群馬県で楽器を持ち込める主な店は、<strong>ハードオフ9店・島村楽器3店・楽器の買取屋さん群馬桐生店（事前予約制）</strong>です。
+            3社の店舗は前橋・高崎・伊勢崎・太田・桐生周辺に集まっており、沼田・渋川・安中・藤岡・館林などには3社の店舗がありません。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             店舗が遠い地域では出張買取が現実的です。<strong>楽器の買取屋さんは群馬県全域を出張対象</strong>とし、ハードオフも9店中7店が出張買取を受け付けています。
-            首都圏で出張を行うイケベ楽器・ティファナは、群馬県を対象にしていません。
+            クロサワ楽器も<a href={KURO} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">出張対応可能エリア</a>に群馬県を挙げています。首都圏で出張を行うイケベ楽器・ティファナは、群馬県を対象にしていません。
           </p>
         </div>
 
         <h2 id="hardoff" className="text-xl font-bold mt-12 mb-4">ハードオフ（9店）</h2>
-        <div className="overflow-x-auto mb-4">
-          <table className="w-full text-sm border border-warm-200">
-            <thead className="bg-warm-50">
-              <tr>
-                <th className="text-left px-4 py-3 font-medium">店舗</th>
-                <th className="text-left px-4 py-3 font-medium">所在地（群馬県）</th>
-                <th className="text-left px-4 py-3 font-medium whitespace-nowrap">出張買取受付</th>
-              </tr>
-            </thead>
-            <tbody>
-              {HO_SHOPS.map((s) => (
-                <tr key={s.name} className="border-t border-warm-200 align-top">
-                  <td className="px-4 py-3 font-medium">{s.name}</td>
-                  <td className="px-4 py-3 leading-relaxed">{s.addr}</td>
-                  <td className="px-4 py-3 text-center">{s.visit}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
         <p className="text-sm leading-relaxed mb-4">
           店頭買取は予約不要で、査定後その場で現金が支払われます。出張買取は「○」の店舗に電話で申し込みます。
-          群馬県の出張受付の割合（9店中7店）は、全国のハードオフ（441件中228件・当サイト集計）より高い水準です。
+          群馬県の出張受付の割合（9店中7店）は、全国のハードオフ（442件中228件・2026年12月13日の当サイト集計）より高い水準です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
@@ -263,7 +290,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          12件のうち8件（安中市3件・沼田市2件・渋川市1件・藤岡市1件・館林市1件）は、このページで挙げた3社の店舗がない市の事例です。
+          12件のうち7件（安中市3件・沼田市2件・渋川市1件・藤岡市1件）は、このページで挙げた3社の店舗がない市の事例です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
           出典：

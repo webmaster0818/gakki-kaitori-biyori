@@ -3,16 +3,16 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-20 深夜02時の回）「楽器買取 香川」。shiga-gakki-kaitori（11/18）と同じ構成。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-20 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-20 取得・2026-12-24 再取得・HTMLコメントと script は除外）から。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=37（5件・出張買取受付の表示）・店頭 /sell/tentou/
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shops/index.html（イオンモール綾川店は「買取受付」on・「中古取扱」off）・/shop/ayagawa/・出張 /used/flow/visit/
-//   中古楽器堂: https://gakkidou.co.jp/shop/kagawa/（高松店・出張買取 毎日9:15〜20:30）
+//   中古楽器堂: https://gakkidou.co.jp/shop/kagawa/・/takamatsu/（店頭買取 11:00〜18:30。旧記載の出張 毎日9:15〜20:30 は 12/24 時点で掲載なし＝削除）
 //   楽器の買取屋さん: https://gakkikaitori.co.jp/area/kagawa/（県全域が出張対象・香川県の買取事例12件・近隣店舗に高松店）
 //   三木楽器 ピアノ買取: https://piano.miki.co.jp/purchase/（買取対象地域に香川県〈離島を除く〉）
 //   クロサワ楽器 /kaikuro/syuchou.html・イケベ楽器 /Page/reuse_purchase_method.aspx の出張対応エリア
 //   店舗数・事例の内訳は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月20日";
+const ASOF = "2026年12月24日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=37";
 const HO_TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
 const SHIMA = "https://www.shimamura.co.jp/shops/index.html";
@@ -24,19 +24,17 @@ const MIKI = "https://piano.miki.co.jp/purchase/";
 const IKEBE = "https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx";
 const KURO = "https://www.kurosawagakki.com/kaikuro/syuchou.html";
 
-const HO_SHOPS: { name: string; addr: string; visit: string }[] = [
-  { name: "ハードオフ高松やしま店", addr: "高松市屋島西町2486-13", visit: "○" },
-  { name: "ハードオフ高松郷東店", addr: "高松市郷東町3-2", visit: "×" },
-  { name: "ハードオフ高松桜町店", addr: "高松市桜町2-15-52", visit: "○" },
-  { name: "ハードオフ宇多津店", addr: "綾歌郡宇多津町浜二番丁15-10", visit: "○" },
-  { name: "ハードオフ丸亀店", addr: "丸亀市田村町446", visit: "×" },
-];
-
-// 県内で楽器を持ち込める楽器店（各社公式・2026-11-20 確認）
-const SHOPS: { name: string; addr: string; note: string }[] = [
-  { name: "楽器の買取屋さん 高松店", addr: "高松市十川東町144-1", note: "10:00〜19:00・駐車場あり。香川県全域が出張買取の対象" },
-  { name: "中古楽器堂 高松店", addr: "高松市木太町2796-4 エクセル木太1階", note: "出張買取は毎日9:15〜20:30。店頭買取の時間外も、出張スタッフの都合がつけば店頭で対応可と案内" },
-  { name: "島村楽器 イオンモール綾川店", addr: "綾歌郡綾川町萱原822-1 イオンモール綾川2F", note: "店舗一覧で「買取受付」は対象、「中古取扱」は対象外の表示" },
+// 早見表（各店の公式店舗ページ・2026-12-24 取得）
+type Store = { name: string; url: string; addr: string; hours: string; visit: string; pay: string };
+const STORES: Store[] = [
+  { name: "楽器の買取屋さん 高松店", url: "https://gakkikaitori.co.jp/kaitori/shop/takamatsu/", addr: "高松市十川東町144-1", hours: "10:00〜19:00・水曜定休。予約なしでも可（事前連絡を推奨）", visit: "○（香川県全域）", pay: "その場で現金" },
+  { name: "中古楽器堂 高松店", url: "https://gakkidou.co.jp/shop/kagawa/takamatsu/", addr: "高松市木太町2796-4 エクセル木太1階（木太町駅 徒歩約3分）", hours: "店頭買取 11:00〜18:30。予約した人を優先し、休みの日もあるため来店前に問い合わせが確実", visit: "○", pay: "その場で現金" },
+  { name: "島村楽器 イオンモール綾川店", url: "https://www.shimamura.co.jp/shop/ayagawa/used/", addr: "綾歌郡綾川町萱原822-1 イオンモール綾川2F（綾川駅 徒歩3分）", hours: "10:00〜21:00（査定がスムーズなのは13:00〜18:00）", visit: "×（香川県は対象外）", pay: "銀行振込のみ（10万円以上は1週間ほど）" },
+  { name: "ハードオフ高松桜町店", url: "https://www.hardoff.co.jp/shop/detail/?p=201379", addr: "高松市桜町2-15-52", hours: "10:00〜19:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ高松やしま店", url: "https://www.hardoff.co.jp/shop/detail/?p=201052", addr: "高松市屋島西町2486-13", hours: "10:00〜20:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ高松郷東店", url: "https://www.hardoff.co.jp/shop/detail/?p=201060", addr: "高松市郷東町3-2", hours: "10:00〜19:00（定休日の記載なし）", visit: "×", pay: "その場で現金" },
+  { name: "ハードオフ宇多津店", url: "https://www.hardoff.co.jp/shop/detail/?p=201102", addr: "綾歌郡宇多津町浜二番丁15-10（宇多津駅 徒歩5分）", hours: "10:00〜19:00・年中無休", visit: "○", pay: "その場で現金" },
+  { name: "ハードオフ丸亀店", url: "https://www.hardoff.co.jp/shop/detail/?p=201287", addr: "丸亀市田村町446", hours: "10:00〜19:00・年中無休", visit: "×", pay: "その場で現金" },
 ];
 
 // 楽器の買取屋さん「香川県の買取事例」（公式に掲載の12件・2026-11-20 確認）
@@ -63,8 +61,8 @@ const CITY_PAGES: { slug: string; name: string }[] = [
 ];
 
 const FAQ = [
-  { q: "香川県で楽器を持ち込んで売れる店はどこですか？", a: "2026年11月20日時点の各社公式サイトでは、ハードオフが県内5店（高松市3店・宇多津町・丸亀市）、楽器店では楽器の買取屋さん 高松店・中古楽器堂 高松店・島村楽器 イオンモール綾川店（買取受付）を掲載しています。" },
-  { q: "香川県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは香川県全域を出張対象とし、中古楽器堂 高松店も毎日9:15〜20:30に出張買取を行っています。ハードオフは高松やしま店・高松桜町店・宇多津店の3店が出張買取受付「○」です。島村楽器（中国・四国は広島市のみ）・イケベ楽器・クロサワ楽器の出張対象地域に香川県は含まれていません。" },
+  { q: "香川県で楽器を持ち込んで売れる店はどこですか？", a: "2026年12月24日時点の各社公式サイトでは、ハードオフが県内5店（高松市3店・宇多津町・丸亀市）、楽器店では楽器の買取屋さん 高松店（水曜定休）・中古楽器堂 高松店・島村楽器 イオンモール綾川店（買取受付）を掲載しています。その場で現金を受け取れるのは島村楽器以外で、島村楽器は銀行振込のみです。" },
+  { q: "香川県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは香川県全域を出張対象とし、中古楽器堂 高松店も出張買取を行っています。ハードオフは高松やしま店・高松桜町店・宇多津店の3店が出張買取受付「○」です。島村楽器（中国・四国は広島市のみ）・イケベ楽器・クロサワ楽器の出張対象地域に香川県は含まれていません。" },
   { q: "ピアノを売りたい場合はどこに相談できますか？", a: "三木楽器のピアノ買取は、買取対象地域に香川県（離島を除く）を挙げています。グランドピアノ・アップライトピアノは買取可能、電子ピアノ・エレクトーンは「ご相談下さい」、オルガン・電子キーボードは買取不可と案内されています。" },
   { q: "香川県ではどんな楽器が買い取られていますか？", a: "楽器の買取屋さんの公式サイトに掲載された香川県の買取事例12件（2025年10月〜2026年10月）は、ギター・ベース・アンプ・シンセサイザー・トランペット・DJコントローラーで、金額は9,775円〜207,000円でした。Martin のギターが3件含まれています。" },
 ];
@@ -115,7 +113,7 @@ export default function Page() {
         "@type": "Article",
         headline: "香川県の楽器買取はどこがいい？ハードオフ5店・高松の楽器店2店と県全域の出張を比較",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-24",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kagawa-gakki-kaitori/",
       },
@@ -147,37 +145,53 @@ export default function Page() {
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
           香川県の楽器買取はどこがいい？ハードオフ5店・高松の楽器店2店と県全域の出張を比較
         </h1>
+        <h2 id="mochikomi" className="text-xl font-bold mb-3">香川県で楽器を持ち込める店（早見表）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          <strong>高松市内なら楽器の買取屋さん 高松店・中古楽器堂 高松店・ハードオフ3店</strong>が、いずれもその場で現金を受け取れる持ち込み先です。中讃では、ハードオフの宇多津店・丸亀店と、綾川町の島村楽器（銀行振込のみ）があります。重い楽器は、出張買取「○」の店に自宅まで来てもらえます。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full min-w-[760px] text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-2 font-medium">店舗</th>
+                <th className="text-left px-3 py-2 font-medium">所在地（香川県）</th>
+                <th className="text-left px-3 py-2 font-medium">営業時間・定休日</th>
+                <th className="text-left px-3 py-2 font-medium">出張買取</th>
+                <th className="text-left px-3 py-2 font-medium">持ち込み時の支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              {STORES.map((s) => (
+                <tr key={s.name} className="border-t border-warm-200 align-top">
+                  <td className="px-3 py-2 font-medium">
+                    <a href={s.url} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">{s.name}</a>
+                  </td>
+                  <td className="px-3 py-2 leading-relaxed">{s.addr}</td>
+                  <td className="px-3 py-2 leading-relaxed">{s.hours}</td>
+                  <td className="px-3 py-2 leading-relaxed">{s.visit}</td>
+                  <td className="px-3 py-2 leading-relaxed">{s.pay}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="list-disc pl-5 text-sm leading-relaxed space-y-2 mb-4">
+          <li><strong>年末年始</strong>：ハードオフは12月31日が17:00閉店、1月1日は原則休業、1月2日から通常営業です。<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のお知らせ</a>にある元日営業店舗の一覧に、香川県の店舗はありません。楽器の買取屋さん・中古楽器堂の高松店と島村楽器 綾川店の店舗ページには、年末年始の案内がありません（{ASOF}時点）。</li>
+          <li><strong>島村楽器の年末キャンペーン</strong>：2026年12月1日〜12月31日は、Fender JAPAN・Rickenbacker・Suhr のエレキギター（<a href="https://www.shimamura.co.jp/p/campaign/used/eg-fenderjapan_rickenbacker_suhr-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）と、HISTORY・Fender JAPAN・DINGWALL のエレキベース（<a href="https://www.shimamura.co.jp/p/campaign/used/eb-history_fenderjapan_dingwall-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）の買取価格が10%アップします。申込時にキャンペーンコードの提示が必要です。</li>
+          <li><strong>ピアノを売る場合</strong>：<a href="https://www.takamatsu-gakki.jp/used/kaitori" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">たかまつ楽器</a>（高松市伏石町2062-5・10:00〜18:00・第1火曜と毎週水曜定休）が自宅での査定に対応し、引き取り費用は同社の負担と案内しています。</li>
+          <li><strong>このほかの相談先</strong>：<a href="https://www.gakkido-opus.jp/form/purchase" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">楽器堂オーパス イオンモール高松店</a>（香西本町1-1 イオンモール高松1F・10:00〜21:00）は管楽器・鍵盤楽器などの買取相談、<a href="https://treve-1.com/news/7529/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">トレリバ 高松レインボー通り店</a>（松縄町1053-21・10:00〜19:00・年末年始を除き無休）は和楽器や小物の持ち込みも受け付けています。</li>
+        </ul>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}に各社の公式サイト（店舗検索・店舗一覧・出張エリアのページ）を確認して記載しています。店舗数と事例の内訳は当サイトが数えたものです。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
-          <p className="text-sm leading-relaxed mb-3">香川県内で楽器を持ち込める店として公式サイトで確認できたのは、<strong>ハードオフ5店（高松市3店・宇多津町・丸亀市）</strong>と、<strong>楽器の買取屋さん 高松店・中古楽器堂 高松店</strong>、買取受付の表示がある<strong>島村楽器 イオンモール綾川店</strong>です。</p>
-          <p className="text-sm leading-relaxed mb-0">出張買取は、<strong>楽器の買取屋さんが香川県全域</strong>を対象とし、中古楽器堂 高松店も毎日出張買取を行っています。ハードオフは5店のうち3店が受け付けています。島村楽器・イケベ楽器・クロサワ楽器の出張対象地域に香川県は含まれていません。</p>
+          <p className="text-sm leading-relaxed mb-3">このページで持ち込みの条件を比較しているのは、<strong>ハードオフ5店（高松市3店・宇多津町・丸亀市）</strong>と、<strong>楽器の買取屋さん 高松店・中古楽器堂 高松店</strong>、買取受付の表示がある<strong>島村楽器 イオンモール綾川店</strong>です。</p>
+          <p className="text-sm leading-relaxed mb-0">出張買取は、<strong>楽器の買取屋さんが香川県全域</strong>を対象とし、中古楽器堂 高松店も出張買取を行っています。ハードオフは5店のうち3店が受け付けています。島村楽器・イケベ楽器・クロサワ楽器の出張対象地域に香川県は含まれていません。</p>
         </div>
 
-        <h2 id="shops" className="text-xl font-bold mt-12 mb-4">県内で楽器を持ち込める楽器店（3店）</h2>
-        <div className="overflow-x-auto mb-4">
-          <table className="w-full text-sm border border-warm-200">
-            <thead className="bg-warm-50">
-              <tr>
-                <th className="text-left px-4 py-3 font-medium">店舗</th>
-                <th className="text-left px-4 py-3 font-medium">所在地（香川県）</th>
-                <th className="text-left px-4 py-3 font-medium">公式の記載</th>
-              </tr>
-            </thead>
-            <tbody>
-              {SHOPS.map((s) => (
-                <tr key={s.name} className="border-t border-warm-200 align-top">
-                  <td className="px-4 py-3 font-medium">{s.name}</td>
-                  <td className="px-4 py-3 leading-relaxed">{s.addr}</td>
-                  <td className="px-4 py-3 leading-relaxed">{s.note}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <h2 id="shops" className="text-xl font-bold mt-12 mb-4">楽器店3店の違い</h2>
         <p className="text-sm leading-relaxed mb-4">
           楽器の買取屋さんの香川県のページに載っている近隣店舗は高松店・広島店・大阪門真店の3店で、県内の店舗は高松店です。中古楽器堂の香川県のページは、対応する店舗として高松店を掲載しています。
           島村楽器の綾川店は買取を受け付けていますが、店舗での中古品の取扱いは対象外の表示です。島村楽器の店舗買取の支払いは銀行振込のみです。
@@ -194,26 +208,6 @@ export default function Page() {
         </p>
 
         <h2 id="hardoff" className="text-xl font-bold mt-12 mb-4">ハードオフ（5店）</h2>
-        <div className="overflow-x-auto mb-4">
-          <table className="w-full text-sm border border-warm-200">
-            <thead className="bg-warm-50">
-              <tr>
-                <th className="text-left px-4 py-3 font-medium">店舗</th>
-                <th className="text-left px-4 py-3 font-medium">所在地（香川県）</th>
-                <th className="text-left px-4 py-3 font-medium whitespace-nowrap">出張買取受付</th>
-              </tr>
-            </thead>
-            <tbody>
-              {HO_SHOPS.map((s) => (
-                <tr key={s.name} className="border-t border-warm-200 align-top">
-                  <td className="px-4 py-3 font-medium">{s.name}</td>
-                  <td className="px-4 py-3 leading-relaxed">{s.addr}</td>
-                  <td className="px-4 py-3 text-center">{s.visit}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
         <p className="text-sm leading-relaxed mb-4">
           店頭買取は予約不要で、査定は10〜15分程度、その場で現金が支払われます。5店のうち3店（高松やしま店・高松桜町店・宇多津店）が出張買取受付「○」です。東かがわ市・さぬき市・三豊市・観音寺市にはハードオフの店舗がありません。
         </p>
