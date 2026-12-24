@@ -6,12 +6,12 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/gibson-kaitori/' },
-  title: "【2026年12月 週次相場更新】Gibson(ギブソン)買取相場・おすすめ業者3選｜高く売るコツ",
+  title: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
   description:
-    "Gibson(ギブソン)の買取相場を解説します。Les Paul・SG・ES-335などモデル別の買取価格目安、ヴィンテージGibsonの査定ポイント、高く売るコツまで。おすすめ買取業者3社の比較で最高値がわかります。",
+    "ギブソンの買取価格を島村楽器の掲示で比較。レスポール・スタンダード（50s）は6.5万〜11.6万円、J-45 Standardは12.3万〜20.1万円、SG Standardは4.8万〜8.5万円（2026年12月24日確認）。17モデルの価格表と、おすすめ業者3社を紹介します。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月 週次相場更新】Gibson(ギブソン)買取相場・おすすめ業者3選｜高く売るコツ",
-    description: "Gibsonギターの買取相場をモデル別に解説します。Les Paul・SG・ES-335の相場目安と高く売るコツを解説します。",
+    title: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
+    description: "ギブソンの買取価格を島村楽器の掲示で比較。レスポール・スタンダード（50s）は6.5万〜11.6万円、J-45 Standardは12.3万〜20.1万円、SG Standardは4.8万〜8.5万円（2026年12月24日確認）。17モデルの価格表と、おすすめ業者3社を紹介します。",
   },
 };
 
@@ -69,7 +69,7 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "Gibsonギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Gibsonギターの買取相場はモデル・年式・状態により大きく異なります。Les Paul Standardが10万〜30万円、SG Standardが5万〜15万円、ES-335が10万〜25万円が目安です。1950〜60年代のヴィンテージは50万〜数百万円になることもあります。" } },
+      { "@type": "Question", name: "Gibsonギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Gibsonギターの買取相場はモデル・年式・状態により大きく異なります。島村楽器の掲示（2026年12月24日確認・状態の悪い方から良い方）では、50s Les Paul Standardが65,000〜116,000円、SG Standardが48,000〜85,000円、ES-335 Figuredが116,000〜206,000円、J-45 Standardが123,000〜201,000円です。" } },
       { "@type": "Question", name: "Gibsonのシリアルナンバーはどこにありますか？", acceptedAnswer: { "@type": "Answer", text: "Gibsonのシリアルナンバーは、ヘッド裏面に刻印されているのが一般的です。年式によって表記方法が異なり、1977年以降は8桁の数字で製造年・日・工場が特定できます。シリアルナンバーは査定時に必ず確認されるポイントです。" } },
       { "@type": "Question", name: "Gibson Epiphone（エピフォン）も高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "EpiphoneはGibson傘下のブランドで、本家Gibsonと比べると買取価格は低めです。一般的なEpiphoneモデルは3,000〜3万円程度ですが、日本製のElitistシリーズやヴィンテージのEpiphoneは5万〜15万円で取引されることもあります。" } },
       { "@type": "Question", name: "壊れたGibsonでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、Gibsonは壊れていても、多くの場合買取が可能です。特にヘッド折れ（ネック折れ）はGibsonの構造上よく起きる症状で、修理が可能なため、多くの場合は値段がつきます。パーツ単体でも価値があるため、まずは査定に出してみることをおすすめします。" } },
@@ -79,9 +79,9 @@ function FaqSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "【2026年12月 週次相場更新】Gibson(ギブソン)買取相場・おすすめ業者3選｜高く売るコツ",
+    headline: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-24",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -89,7 +89,7 @@ function FaqSchema() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Gibson(ギブソン)買取相場・おすすめ業者3選｜高く売るコツを解説\", \"item\": \"https://gakkikaitori-biyori.com/articles/gibson-kaitori/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】\", \"item\": \"https://gakkikaitori-biyori.com/articles/gibson-kaitori/\"}]}" }} />
     </>
   );
 }
@@ -107,19 +107,19 @@ export default function GibsonKaitoriPage() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">
-            【2026年12月 週次相場更新】Gibson(ギブソン)買取相場・おすすめ業者3選｜高く売るコツを解説
+            Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】
           </h1>
           <p className="text-warm-gray text-sm leading-relaxed">
             Gibson(ギブソン)のギターを売りたいとお考えの方へ。本記事では、Les Paul・SG・ES-335などGibsonの人気モデル別の買取相場を詳しく解説し、おすすめの買取業者3社を比較します。ヴィンテージGibsonの査定ポイントや、少しでも高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月24日</p>
         </header>
 
         {/* Table of Contents */}
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
           <ol className="space-y-1.5 text-sm text-accent list-decimal list-inside">
-            <li><a href="#market-price" className="hover:underline">Gibsonモデル別 買取相場一覧</a></li>
+            <li><a href="#market-price" className="hover:underline">Gibsonのモデル別 買取価格</a></li>
             <li><a href="#vintage" className="hover:underline">ヴィンテージGibsonの査定ポイント</a></li>
             <li><a href="#comparison" className="hover:underline">おすすめ買取業者3社比較</a></li>
             <li><a href="#tips" className="hover:underline">Gibsonを高く売る5つのコツ</a></li>
@@ -131,6 +131,47 @@ export default function GibsonKaitoriPage() {
 
         <div className="article-body">
           {/* Section 1: モデル別買取相場 */}
+
+          <h2 id="market-price">Gibsonのモデル別 買取価格（2026年12月24日確認）</h2>
+          <p><strong>レスポール・スタンダード（50s）は状態に応じて65,000〜116,000円、J-45 Standard は123,000〜201,000円</strong>が島村楽器の掲示買取価格です。A／B／C は「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」の状態ランクです。</p>
+
+          <h3>エレキギター</h3>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">代表的な型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">A ／ B ／ C</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示件数・Aの中央値</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Standard</td><td className="px-3 py-2">50s Les Paul Standard (EB)</td><td className="px-3 py-2">¥116,000 ／ ¥94,000 ／ ¥65,000</td><td className="px-3 py-2">215件・143,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Standard</td><td className="px-3 py-2">60s Les Paul Standard (LB)</td><td className="px-3 py-2">¥120,000 ／ ¥97,000 ／ ¥67,000</td><td className="px-3 py-2">215件・143,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Custom</td><td className="px-3 py-2">1957 Les Paul Custom Black Beauty (EB)</td><td className="px-3 py-2">¥200,000 ／ ¥163,000 ／ ¥113,000</td><td className="px-3 py-2">51件・193,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Classic</td><td className="px-3 py-2">Les Paul Classic (EB)</td><td className="px-3 py-2">¥117,000 ／ ¥95,000 ／ ¥65,000</td><td className="px-3 py-2">49件・114,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Studio</td><td className="px-3 py-2">Les Paul Studio (WR)</td><td className="px-3 py-2">¥74,000 ／ ¥61,000 ／ ¥42,000</td><td className="px-3 py-2">79件・69,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Junior</td><td className="px-3 py-2">Les Paul Junior (EB)</td><td className="px-3 py-2">¥97,000 ／ ¥79,000 ／ ¥55,000</td><td className="px-3 py-2">35件・68,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Special</td><td className="px-3 py-2">Les Paul Special (VC)</td><td className="px-3 py-2">¥108,000 ／ ¥88,000 ／ ¥61,000</td><td className="px-3 py-2">46件・104,500円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SG Standard</td><td className="px-3 py-2">SG Standard (EB)</td><td className="px-3 py-2">¥85,000 ／ ¥69,000 ／ ¥48,000</td><td className="px-3 py-2">56件・107,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ES-335</td><td className="px-3 py-2">ES-335 Figured (TBL)</td><td className="px-3 py-2">¥206,000 ／ ¥167,000 ／ ¥116,000</td><td className="px-3 py-2">97件・176,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ES-339</td><td className="px-3 py-2">ES-339 (ANR)</td><td className="px-3 py-2">¥112,000 ／ ¥91,000 ／ ¥63,000</td><td className="px-3 py-2">13件・112,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Flying V</td><td className="px-3 py-2">Flying V (AN)</td><td className="px-3 py-2">¥85,000 ／ ¥68,000 ／ ¥47,000</td><td className="px-3 py-2">51件・85,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Explorer</td><td className="px-3 py-2">Explorer (AN)</td><td className="px-3 py-2">¥85,000 ／ ¥68,000 ／ ¥47,000</td><td className="px-3 py-2">44件・79,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Firebird</td><td className="px-3 py-2">Firebird 2019 (VS)</td><td className="px-3 py-2">¥100,000 ／ ¥81,000 ／ ¥56,000</td><td className="px-3 py-2">48件・100,000円</td></tr>
+                </tbody>
+            </table>
+          </div>
+
+          <h3>アコースティックギター</h3>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">代表的な型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">A ／ B ／ C</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示件数・Aの中央値</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">J-45</td><td className="px-3 py-2">J-45 Standard</td><td className="px-3 py-2">¥201,000 ／ ¥167,000 ／ ¥123,000</td><td className="px-3 py-2">172件・156,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Hummingbird</td><td className="px-3 py-2">Hummingbird Standard(VCS)</td><td className="px-3 py-2">¥285,000 ／ ¥238,000 ／ ¥174,000</td><td className="px-3 py-2">94件・182,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Dove</td><td className="px-3 py-2">Dove Original</td><td className="px-3 py-2">¥359,000 ／ ¥299,000 ／ ¥219,000</td><td className="px-3 py-2">31件・207,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SJ-200</td><td className="px-3 py-2">SJ-200 Standard Maple</td><td className="px-3 py-2">¥391,000 ／ ¥326,000 ／ ¥239,000</td><td className="px-3 py-2">26件・253,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">L-00</td><td className="px-3 py-2">L-00 Standard</td><td className="px-3 py-2">¥118,000 ／ ¥98,000 ／ ¥72,000</td><td className="px-3 py-2">34件・140,000円</td></tr>
+                </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=4&inst=&brand=&model=Les%20Paul%20Standard&num=100&pg=1" target="_blank" rel="nofollow noopener noreferrer" className="underline">島村楽器 買取価格検索</a>（2026年12月24日確認・モデル名で検索した Gibson の全件を当サイトで集計）。件数には復刻版・限定モデル・左用も含むため、中央値は代表的な型番の価格と差があります。掲示額は税込の目安で、買取価格を保証するものではなく、現物確認で決まり、予告なく変わります。</p>
+          <p>同じモデル名でも、カスタムショップ製の復刻版は価格帯が変わります。たとえば「1959 Les Paul Standard Vintage Original Spec」の掲示はAランクで456,000円です。モデル名・年式・カラーが分かる状態で、複数社に査定を依頼してください。</p>
 
           {/* 2026-08-26 型番クエリの受け皿。ハブに着地していた型番検索を、型番ページへ振り分ける */}
           <div className="bg-warm-bg border border-warm-border rounded-xl p-5 my-6">
@@ -149,66 +190,6 @@ export default function GibsonKaitoriPage() {
               <li><a href="/articles/gibson-sg-kaitori/" className="text-accent-dark underline">ギブソン SGの買取相場</a></li>
             </ul>
           </div>
-
-          <h2 id="market-price">Gibsonモデル別 買取相場一覧【2026年12月 週次相場更新】</h2>
-
-          <p>Gibson(ギブソン)はアメリカを代表するギターブランドで、中古市場でも高い人気を誇ります。ここでは、2026年現在のGibsonの主要モデル別買取相場をエレキギターとアコースティックギターに分けてご紹介します。</p>
-
-          <h3>Gibson エレキギターの買取相場</h3>
-
-          <p>Gibsonのエレキギターは、Les Paul・SG・ES-335の3モデルが特に高額買取されます。年式やコンディション、カラーによっても価格が大きく変動します。</p>
-
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Les Paul Standard（2015年以降）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">最も人気の高いモデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Les Paul Custom</td><td className="px-4 py-3 text-gold-dark font-bold">12万〜30万円</td><td className="px-4 py-3 text-warm-gray">ブラックビューティーは高評価</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Les Paul Classic</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">スリムテーパーネックが特徴</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Les Paul Studio</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜10万円</td><td className="px-4 py-3 text-warm-gray">装飾を省いたコスパモデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Les Paul Junior / Special</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜8万円</td><td className="px-4 py-3 text-warm-gray">P-90搭載のシンプルモデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">SG Standard</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">軽量で演奏性が高い</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">ES-335</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">セミホロウの名機</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">ES-339</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜18万円</td><td className="px-4 py-3 text-warm-gray">ES-335の小型版</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Flying V</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">個性的なデザインで根強い人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Explorer</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">ロック系で人気</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Firebird</td><td className="px-4 py-3 text-gold-dark font-bold">6万〜18万円</td><td className="px-4 py-3 text-warm-gray">スルーネック構造</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">1950〜60年代ヴィンテージ</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜数百万円</td><td className="px-4 py-3 text-warm-gray">状態により大幅変動</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3>Gibson アコースティックギターの買取相場</h3>
-
-          <p>Gibsonのアコースティックギターは、J-45やHummingbird、Doveなど伝統的なモデルが中古市場で高い人気を維持しています。</p>
-
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">J-45 Standard</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">Gibson アコギの代名詞</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Hummingbird</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">華やかなピックガードが特徴</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Dove</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜22万円</td><td className="px-4 py-3 text-warm-gray">メイプルバック＆サイド</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">J-200 / SJ-200</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜35万円</td><td className="px-4 py-3 text-warm-gray">キング・オブ・フラットトップ</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">L-00 / L-1</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td><td className="px-4 py-3 text-warm-gray">小ぶりなブルース向きモデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">J-15</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">ウォルナットの渋い外観</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p>上記はあくまで目安であり、実際の買取価格は楽器の状態やその時の市場需要によって変動します。<strong>Gibsonは業者によって査定額の差が大きいブランドのため、必ず複数社に査定をご依頼ください。</strong></p>
 
           <CtaBox />
 
@@ -381,7 +362,7 @@ export default function GibsonKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                Gibsonギターの買取相場はモデル・年式・状態により大きく異なります。Les Paul Standardが10万〜30万円、SG Standardが5万〜15万円、ES-335が10万〜25万円が目安です。1950〜60年代のヴィンテージは50万〜数百万円になることもあります。正確な買取価格は複数業者に査定依頼して比較してください。
+                Gibsonギターの買取相場はモデル・年式・状態により大きく異なります。島村楽器の掲示（2026年12月24日確認・状態の悪い方から良い方）では、50s Les Paul Standardが65,000〜116,000円、SG Standardが48,000〜85,000円、ES-335 Figuredが116,000〜206,000円、J-45 Standardが123,000〜201,000円です。正確な買取価格は複数業者に査定依頼して比較してください。
               </div>
             </details>
 
