@@ -3,7 +3,9 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-19）「スネアドラム 買取」。
-// 一次データ:
+// 2026-12-25 朝ルーチン：島村 cat=12（8,077行・スネア 2,914型番のまま）・ヤフオク「スネアドラム」200件・公式3社を取り直し。
+//   ヤフオク 125→144件（除外の基準は同じ。ティンバレス・DVD・楽譜・ミュート類も本体ではないため除外）。GRETSCH 1件・CANOPUS 3件は「その他」に含めた。
+// 一次データ（初回 2026-11-19）:
 //   ① 島村楽器「買取価格検索」のドラムカテゴリ（cat=12）全件を取得（2026-11-19・8,073行）→ 楽器カテゴリー「スネアドラム」2,914型番を当サイトで集計。
 //   ② ヤフオクの落札済み検索「スネアドラム」（2026-11-19 取得・200件）。取得は scripts/fetch-yahoo-medians-gakki.py の fetch / extract_listings を流用（データファイルには書いていない）。
 //      タイトルでスネア本体以外（スティック・マイク・スタンド・ヘッド単体・フープ・ラグ・ストレイナー・ケース単体・練習パッド・電子ドラム・まとめ売り・新品/未使用・マーチング）を除外＝125件。
@@ -14,7 +16,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   島村楽器 https://www.shimamura.co.jp/used/（支払いは振込のみ）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月19日";
+const ASOF = "2026年12月25日";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=12&inst=&brand=&model=&num=100&pg=1";
 const SHIMA_USED = "https://www.shimamura.co.jp/used/";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=drums&small-cat=snare";
@@ -27,8 +29,8 @@ const S_BANDS = [
   { band: "5,000円未満", n: 28 },
   { band: "5,000〜1万円未満", n: 284 },
   { band: "1万〜2万円未満", n: 976 },
-  { band: "2万〜5万円未満", n: 1211 },
-  { band: "5万〜10万円未満", n: 392 },
+  { band: "2万〜5万円未満", n: 1212 },
+  { band: "5万〜10万円未満", n: 391 },
   { band: "10万円以上", n: 23 },
 ];
 const S_BRANDS: { brand: string; n: number; median: string; max: string }[] = [
@@ -44,16 +46,14 @@ const S_BRANDS: { brand: string; n: number; median: string; max: string }[] = [
 ];
 
 // ② ヤフオク落札（当サイト集計）
-const Y_TOTAL = 125;
-const Y_MEDIAN = 25501;
+const Y_TOTAL = 144;
+const Y_MEDIAN = 22000;
 const Y_BRANDS: { brand: string; n: number; median: string }[] = [
-  { brand: "Pearl", n: 47, median: "21,550円" },
-  { brand: "Ludwig", n: 17, median: "71,000円" },
-  { brand: "YAMAHA", n: 17, median: "26,291円" },
-  { brand: "TAMA", n: 10, median: "19,200円" },
-  { brand: "GRETSCH", n: 6, median: "56,375円" },
-  { brand: "CANOPUS", n: 4, median: "51,900円" },
-  { brand: "その他（SONOR・NEGI・DW ほか）", n: 24, median: "—" },
+  { brand: "Pearl", n: 50, median: "19,289円" },
+  { brand: "YAMAHA", n: 29, median: "26,000円" },
+  { brand: "TAMA", n: 22, median: "34,000円" },
+  { brand: "Ludwig", n: 16, median: "45,000円" },
+  { brand: "その他（SONOR・CANOPUS・GRETSCH・DW ほか）", n: 27, median: "—" },
 ];
 
 // ③ 楽器の買取屋さん（公式の買取事例）
@@ -75,7 +75,7 @@ const FAQ = [
   },
   {
     q: "ヴィンテージのLudwigは島村楽器の掲示額で売るべきですか？",
-    a: "島村楽器の掲示ではLudwig LM400のAランクが17,000円ですが、ヤフオクでは1970年代のLM400・LM402が7万〜15万円で落札されています。掲示は型番ごとの目安で、製造年代は区別されていません。年代物はヴィンテージの扱いがある店にも査定を依頼し、金額を比べることをおすすめします。",
+    a: "島村楽器の掲示ではLudwig LM400のAランクが17,000円ですが、ヤフオクではLM400が44,000円〜77,000円、1966年製のLM402が175,000円で落札されています。掲示は型番ごとの目安で、製造年代は区別されていません。年代物はヴィンテージの扱いがある店にも査定を依頼し、金額を比べることをおすすめします。",
   },
   {
     q: "ヘッドが古いままでも買い取ってもらえますか？",
@@ -115,12 +115,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/snare-drum-kaitori/" },
-  title: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札125件をブランド別に集計【2026年12月】",
+  title: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札144件をブランド別に集計【2026年12月】",
   description:
-    "スネアドラムの買取価格を、島村楽器の買取価格検索に掲示された2,914型番とヤフオク落札125件からブランド別に集計しました。ヴィンテージで掲示額と落札額が大きく離れる例や、査定で見られる項目も整理しています。",
+    "スネアドラムの買取価格を、島村楽器の買取価格検索に掲示された2,914型番とヤフオク落札144件からブランド別に集計しました。ヴィンテージで掲示額と落札額が大きく離れる例や、査定で見られる項目も整理しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "スネアドラムの買取価格｜掲示2,914型番と落札125件をブランド別に集計【2026年12月】",
+    title: "スネアドラムの買取価格｜掲示2,914型番と落札144件をブランド別に集計【2026年12月】",
     description: "島村楽器の掲示額とヤフオク落札をブランド別に比較。ヴィンテージの扱いと査定の確認項目。",
   },
 };
@@ -131,9 +131,9 @@ export default function Page() {
     "@graph": [
       {
         "@type": "Article",
-        headline: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札125件をブランド別に集計",
+        headline: "スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札144件をブランド別に集計",
         datePublished: "2026-11-19",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-25",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/snare-drum-kaitori/",
       },
@@ -163,7 +163,7 @@ export default function Page() {
 
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
-          スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札125件をブランド別に集計
+          スネアドラムの買取価格｜島村楽器の掲示2,914型番とヤフオク落札144件をブランド別に集計
         </h1>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}に島村楽器の買取価格検索とヤフオクの落札データを取得して当サイトで集計し、業者の対応は各社の公式サイトで確認しています。当サイトは口コミ・評価の掲載を行っていません。
@@ -176,7 +176,7 @@ export default function Page() {
             全体の4割強が2万〜5万円未満に入り、10万円を超えるのは限定モデルなど23型番だけでした。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            ブランド別ではDW・SONOR・Ludwigの掲示が高めです。ただし<strong>1970年代のLudwig LM400・LM402は、ヤフオクで掲示額の4倍以上で落札</strong>されており、
+            ブランド別ではDW・SONOR・Ludwigの掲示が高めです。ただし<strong>Ludwig のLM400・LM402は、ヤフオクで掲示額の2.5倍以上で落札</strong>されており（1966年製のLM402は175,000円）、
             年代物は型番の掲示額だけで判断しないことが大切です。
           </p>
         </div>
@@ -230,7 +230,7 @@ export default function Page() {
         <p className="text-xs text-warm-gray mb-10">
           集計方法：
           <a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（ドラムカテゴリ）</a>
-          の全8,073行を{ASOF}に取得し、楽器カテゴリーが「スネアドラム」の行を集計しました。Aランク＝新品同様で傷や汚れがなく機能に問題がない状態の上限額です（島村楽器の定義）。
+          の全8,077行を{ASOF}に取得し、楽器カテゴリーが「スネアドラム」の行を集計しました。Aランク＝新品同様で傷や汚れがなく機能に問題がない状態の上限額です（島村楽器の定義）。
           掲示は査定の目安で、実際の買取額は状態・付属品で変わります。
         </p>
 
@@ -261,12 +261,12 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          落札全体の中央値（{yen(Y_MEDIAN)}円）は島村楽器の掲示の中央値に近い水準でした。目立って離れていたのは Ludwig で、
-          落札された LM400・LM402（スープラフォニック）6件は69,300円〜150,000円、タイトルに「1970年代」「ヴィンテージ」とある出品が中心です。
+          落札全体の中央値は{yen(Y_MEDIAN)}円で、島村楽器の掲示の中央値と同じ額でした。目立って離れていたのは Ludwig で、
+          落札された LM400・LM402（スープラフォニック）5件は44,000円〜175,000円でした。最高額はタイトルに「1966年製」とある LM402、次は100周年モデルの LM400（77,000円）です。
           同じ型番の島村楽器の掲示（Aランク17,000円・18,000円）は年代を区別しておらず、イシバシ楽器はスネアの買取ページで Ludwig・SONOR・GRETSCH・ROGERS・SLINGERLAND の「ビンテージ大歓迎」を掲げています。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          集計方法：ヤフオクの落札済み検索「スネアドラム」の結果200件（{ASOF}取得）から、スネア本体以外（スティック・マイク・スタンド・ヘッド単体・フープ・ラグ・ストレイナー・ケース単体・練習パッド・電子ドラム・まとめ売り・新品/未使用・マーチング用）を除いた{Y_TOTAL}件です。
+          集計方法：ヤフオクの落札済み検索「スネアドラム」の結果200件（{ASOF}取得）から、スネア本体以外（スティック・マイク・スタンド・ヘッド単体・フープ・ラグ・ストレイナー・ケース単体・練習パッド・電子ドラム・ティンバレス・教則DVD・楽譜・まとめ売り・新品/未使用・マーチング用など）を除いた{Y_TOTAL}件です。
           ブランドはタイトルに最初に出るブランド名で分けました。落札価格は個人間・業者の販売価格であり、買取価格ではありません。
         </p>
 

@@ -5,6 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 // kw-expansion（2026-11-16）「ハードオフ 楽器 買取」。
 // ⚠️ 本文の事実はすべてハードオフの公式サイト（2026-11-16 取得・HTMLコメントと script は除外）から。
 // 2026-12-13 朝ルーチン（07:00 点検 10日超）：同じ公式11頁＋店舗検索 全15ページを curl（UA 指定なし）で取り直し＝442件・○228（千葉 ○12→11・福岡 13→14店・一時閉店中の表示0）。ほかの記載は一致
+// 2026-12-25 朝ルーチン（07:00 点検 10日超）：同じ公式ページ＋店舗検索 全15ページ（?pg=N&t1=on）を取り直し＝442件・○228・上位10県・楽器館3店・古物表示39件とも変化なし。確認日のみ更新
 //   売りたい（買取サービス一覧・取扱商品）: https://www.hardoff.co.jp/sell/ ・ /sell/all-items/
 //   店頭買取: https://www.hardoff.co.jp/sell/tentou/  出張買取: https://www.hardoff.co.jp/sell/shuccho/
 //   店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on（全15ページ・440件）・?t12=on（ハードオフ楽器館 3件）
@@ -13,7 +14,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   都道府県別の店舗数・出張買取受付の件数は、店舗検索の結果を当サイトが数えたもの。
 //   口コミ・評価は載せない。
 
-const ASOF = "2026年12月13日";
+const ASOF = "2026年12月25日";
 const SELL = "https://www.hardoff.co.jp/sell/";
 const ITEMS = "https://www.hardoff.co.jp/sell/all-items/";
 const TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
@@ -51,7 +52,7 @@ const METHODS: { name: string; how: string; pay: string; note: string }[] = [
   },
 ];
 
-// 店舗検索「hard off」の結果（442件）を当サイトが都道府県別に数えた上位10。2026-12-13（11/16 は 440件）
+// 店舗検索「hard off」の結果（442件）を当サイトが都道府県別に数えた上位10。2026-12-25（12/13 も 442件・11/16 は 440件）
 const PREF_TOP: { pref: string; shops: number; visit: number }[] = [
   { pref: "埼玉県", shops: 48, visit: 19 },
   { pref: "東京都", shops: 33, visit: 16 },
@@ -142,7 +143,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ハードオフの楽器買取とは？4つの買取方法・出張を受ける店舗の数・宅配で送れない楽器を公式情報で整理",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-13",
+        dateModified: "2026-12-25",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/hardoff-gakki-kaitori/",
       },
