@@ -71,9 +71,9 @@ function FaqSchema() {
     mainEntity: [
       { "@type": "Question", name: "Gibsonギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Gibsonギターの買取相場はモデル・年式・状態により大きく異なります。島村楽器の掲示（2026年12月24日確認・状態の悪い方から良い方）では、50s Les Paul Standardが65,000〜116,000円、SG Standardが48,000〜85,000円、ES-335 Figuredが116,000〜206,000円、J-45 Standardが123,000〜201,000円です。" } },
       { "@type": "Question", name: "Gibsonのシリアルナンバーはどこにありますか？", acceptedAnswer: { "@type": "Answer", text: "Gibsonのシリアルナンバーは、ヘッド裏面に刻印されているのが一般的です。年式によって表記方法が異なり、1977年以降は8桁の数字で製造年・日・工場が特定できます。シリアルナンバーは査定時に必ず確認されるポイントです。" } },
-      { "@type": "Question", name: "Gibson Epiphone（エピフォン）も高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "EpiphoneはGibson傘下のブランドで、本家Gibsonと比べると買取価格は低めです。一般的なEpiphoneモデルは3,000〜3万円程度ですが、日本製のElitistシリーズやヴィンテージのEpiphoneは5万〜15万円で取引されることもあります。" } },
+      { "@type": "Question", name: "Gibson Epiphone（エピフォン）も高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "EpiphoneはGibson傘下のブランドで、本家Gibsonと比べると買取価格は低めです。イケベリユースが公開しているEpiphoneのエレキギターの買取実績119件は、中央値が24,000円（2,000〜240,000円）でした。Elitistシリーズは4件が106,000〜168,000円と高めです（税込・2026年12月25日確認）。" } },
       { "@type": "Question", name: "壊れたGibsonでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、Gibsonは壊れていても、多くの場合買取が可能です。特にヘッド折れ（ネック折れ）はGibsonの構造上よく起きる症状で、修理が可能なため、多くの場合は値段がつきます。パーツ単体でも価値があるため、まずは査定に出してみることをおすすめします。" } },
-      { "@type": "Question", name: "Gibsonを最も高く売る方法は？", acceptedAnswer: { "@type": "Answer", text: "Gibsonを最も高く売るには、(1)ヒカカク！で複数業者に一括査定を依頼する、(2)純正ハードケース・保証書・COA（認定証）を揃える、(3)弦を張り替えボディをクリーニングする、(4)改造している場合は純正パーツに戻す、の4つがポイントです。業者間で5万円以上差がつくことも珍しくありません。" } },
+      { "@type": "Question", name: "Gibsonを最も高く売る方法は？", acceptedAnswer: { "@type": "Answer", text: "Gibsonを最も高く売るには、(1)ヒカカク！で複数業者に一括査定を依頼する、(2)純正ハードケース・保証書・COA（認定証）を揃える、(3)弦を張り替えボディをクリーニングする、(4)改造している場合は純正パーツに戻す、の4つがポイントです。査定額は業者によって変わるため、比べてから決めてください。" } },
     ],
   };
   const articleData = {
@@ -256,7 +256,7 @@ export default function GibsonKaitoriPage() {
           <h3>ヒカカク！ ── 一括査定でGibsonの最高値が見つかる</h3>
           <ServiceCapture id="hikakaku" />
 
-          <p>Gibsonのように高額なギターこそ、複数業者の査定を比較することが重要です。ヒカカク！なら一度の入力で複数の専門業者から査定額が届くため、<strong>業者間の競争原理で最高値を引き出せます</strong>。Les Paul Standardのように業者間で5万円以上の差がつくモデルでは、一括査定の効果は絶大です。</p>
+          <p>Gibsonのように高額なギターこそ、複数業者の査定を比較することが重要です。ヒカカク！なら一度の入力で複数の専門業者から査定額が届くため、<strong>業者間の競争原理で最高値を引き出せます</strong>。</p>
 
           <h3>ティファナ ── 状態を問わず査定対応</h3>
           <ServiceCapture id="tifana" />
@@ -280,7 +280,7 @@ export default function GibsonKaitoriPage() {
 
           <h3>コツ2: 純正ケース・COA・保証書を揃える</h3>
 
-          <p>Gibsonの純正ハードケースは、それだけで1万〜3万円の価値があります。特にヴィンテージのブラウンケースやピンクライニングのケースは高額です。Custom Shop製品のCOA（認定証）も必ず一緒に出してください。</p>
+          <p>Gibsonの純正ハードケースは、ケースだけでも売買されています。<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=Gibson+%E7%B4%94%E6%AD%A3+%E3%83%8F%E3%83%BC%E3%83%89%E3%82%B1%E3%83%BC%E3%82%B9" target="_blank" rel="nofollow noopener" className="underline">ヤフオクの落札</a>では、ケース単体42件の中央値が19,900円（9,250〜50,000円）でした（2026年6月28日〜12月23日の落札を当サイトで集計・販売価格であり買取の加算額ではありません）。ケースが残っていれば、必ずギターと一緒に出してください。Custom Shop製品のCOA（認定証）も必ず一緒に出してください。</p>
 
           <h3>コツ3: シリアルナンバーを事前に調べておく</h3>
 
@@ -378,7 +378,7 @@ export default function GibsonKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                EpiphoneはGibson傘下のブランドで、本家Gibsonと比べると買取価格は低めです。一般的なEpiphoneモデルは3,000〜3万円程度ですが、日本製のElitistシリーズやヴィンテージのEpiphoneは5万〜15万円で取引されることもあります。
+                EpiphoneはGibson傘下のブランドで、本家Gibsonと比べると買取価格は低めです。イケベリユースが公開しているEpiphoneのエレキギターの買取実績119件は、中央値が24,000円（2,000〜240,000円）でした。Elitistシリーズは4件が106,000〜168,000円と高めです（税込・2026年12月25日確認）。出典：<a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=01_egt&rbid=10992" target="_blank" rel="nofollow noopener" className="underline">イケベリユース 買取実績</a>
               </div>
             </details>
 
@@ -398,7 +398,7 @@ export default function GibsonKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                Gibsonを最も高く売るには、(1)ヒカカク！で複数業者に一括査定を依頼する、(2)純正ハードケース・保証書・COA（認定証）を揃える、(3)弦を張り替えボディをクリーニングする、(4)改造している場合は純正パーツに戻す、の4つがポイントです。業者間で5万円以上差がつくことも珍しくありません。
+                Gibsonを最も高く売るには、(1)ヒカカク！で複数業者に一括査定を依頼する、(2)純正ハードケース・保証書・COA（認定証）を揃える、(3)弦を張り替えボディをクリーニングする、(4)改造している場合は純正パーツに戻す、の4つがポイントです。査定額は業者によって変わるため、比べてから決めてください。
               </div>
             </details>
           </div>
