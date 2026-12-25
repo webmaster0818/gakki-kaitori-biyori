@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -112,7 +112,7 @@ export default function GibsonKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             Gibson(ギブソン)のギターを売りたいとお考えの方へ。本記事では、Les Paul・SG・ES-335などGibsonの人気モデル別の買取相場を詳しく解説し、おすすめの買取業者3社を比較します。ヴィンテージGibsonの査定ポイントや、少しでも高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月24日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
         </header>
 
         {/* Table of Contents */}
@@ -196,28 +196,24 @@ export default function GibsonKaitoriPage() {
           {/* Section 2: ヴィンテージ */}
           <h2 id="vintage">ヴィンテージGibsonの査定ポイント</h2>
 
-          <p>Gibsonのヴィンテージギターは、年代によって数十万〜数百万円の価値があります。特に1950年代〜1960年代の「ゴールデンエラ」と呼ばれる時期のモデルは、コレクターズアイテムとして非常に高い需要があります。</p>
+          <p>Gibsonのヴィンテージは年代だけでなく、モデル・塗装や部品がオリジナルかどうかで価格が大きく変わります。年代ごとに公開された買取価格の一覧は見つからなかったため、ヤフオクで実際に落札された価格を製造年代別に集計しました。</p>
 
-          <h3>年代別の価値目安</h3>
+          <h3>年代別の落札価格（ヤフオク133本・当サイト集計）</h3>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">年代</th>
-                  <th className="px-4 py-3 text-left font-medium">価値レベル</th>
-                  <th className="px-4 py-3 text-left font-medium">特徴</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">製造年代</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">本数</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">中央値</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">範囲</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">落札の例</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">1950年代</td><td className="px-4 py-3 text-gold-dark font-bold">最高額（100万〜1000万円超）</td><td className="px-4 py-3 text-warm-gray">PAFピックアップ、ロングテノン</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">1960年代前半</td><td className="px-4 py-3 text-gold-dark font-bold">超高額（50万〜500万円）</td><td className="px-4 py-3 text-warm-gray">ナンバードPAF、スリムネック</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">1960年代後半</td><td className="px-4 py-3 text-gold-dark font-bold">高額（30万〜200万円）</td><td className="px-4 py-3 text-warm-gray">T-Top期、パンケーキボディ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">1970年代</td><td className="px-4 py-3 text-gold-dark font-bold">中額（10万〜50万円）</td><td className="px-4 py-3 text-warm-gray">品質にばらつきあり</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">1980〜90年代</td><td className="px-4 py-3 text-gold-dark font-bold">安定（8万〜30万円）</td><td className="px-4 py-3 text-warm-gray">Nashville工場製</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">1950年代</td><td className="px-3 py-2">13</td><td className="px-3 py-2">¥498,000</td><td className="px-3 py-2">¥191,400〜¥920,700</td><td className="px-3 py-2">ES-175（1954年）¥920,700／J-45（1952年）¥880,000・¥704,000／LG-1（1956年）¥258,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">1960年代</td><td className="px-3 py-2">39</td><td className="px-3 py-2">¥369,000</td><td className="px-3 py-2">¥125,400〜¥1,270,500</td><td className="px-3 py-2">ES-335（1966年）¥998,000／SG Special（1965年）¥598,000／J-45（1963年）¥425,000／LG-0（1967年）¥200,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">1970年代</td><td className="px-3 py-2">41</td><td className="px-3 py-2">¥311,300</td><td className="px-3 py-2">¥89,000〜¥680,000</td><td className="px-3 py-2">Les Paul Custom（1978年）¥552,200・¥470,000／ES-335TD（1978年）¥437,800／J-45/50（1976年）¥137,666</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">1980年代</td><td className="px-3 py-2">40</td><td className="px-3 py-2">¥335,000</td><td className="px-3 py-2">¥75,900〜¥1,028,190</td><td className="px-3 py-2">Les Paul Custom（1988年）¥458,000／Les Paul Deluxe（1980年）¥398,000／SG（1981年）¥268,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-4">集計方法：ヤフオクの落札済み検索（「Gibson 1950年製」〜「Gibson 1989年製」「Gibson ヴィンテージ ギター」など・2026年12月25日取得、落札日 2026年6月28日〜12月25日）のうち、タイトルに製造年が書かれた Gibson のギター。復刻モデル・ベース・部品・ジャンク品は除き、塗り直しや改造のある個体は含めています。製造年は出品者の記載です。<strong>落札価格は販売価格で、買取店の査定額ではありません</strong>（<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=Gibson+%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B8+%E3%82%AE%E3%82%BF%E3%83%BC" target="_blank" rel="nofollow noopener" className="underline">ヤフオクの落札済み検索</a>）。</p>
+
+          <p>買取店が実際に支払った額としては、イケベリユースが 1962年の L-50 を110,000円、1987年の Les Paul Junior Double Cut を55,000円（いずれも状態B）、1990年代の ES-335 Dot を231,000円（状態C）で買い取った例を公開しています（<a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=01_egt&rbid=11207" target="_blank" rel="nofollow noopener" className="underline">エレキギター Gibson</a>・<a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=02_agt&rbid=11207" target="_blank" rel="nofollow noopener" className="underline">アコースティックギター Gibson</a>の買取実績・税込・2026年12月25日確認。買取日の記載なし）。</p>
 
           <h3>査定で重視されるポイント</h3>
 

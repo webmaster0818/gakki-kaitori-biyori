@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kobe-gakki-kaitori/' },
   title: "神戸の楽器買取はどこがいい？三宮の専門店・近くの店・出張の選び方とおすすめ業者【2026年12月】",
   description:
-    "神戸で楽器を持ち込むなら三宮のQsic神戸本店・島村楽器三宮オーパ店（振込のみ）。楽器の買取屋さんは兵庫県に店舗がなく、神戸市を含む兵庫県全域が出張対象。各店の住所・受付時間・支払い方法を公式で確認した早見表と3社比較。",
+    "神戸で楽器を持ち込むなら三宮のQsic神戸本店・島村楽器三宮オーパ店（振込のみ）。楽器の買取屋さんは兵庫県に店舗がなく、神戸市を含む兵庫県全域が出張対象。ギター・管楽器・電子ドラムの買取価格と神戸市の買取事例、各店の受付時間・支払い方法を公式で確認しました。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】楽器買取 神戸おすすめ3選｜出張・店頭・宅配を比較",
     description: "神戸で楽器を売るなら。おすすめ買取3社の比較と高く売るコツを解説します。",
@@ -80,7 +80,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】楽器買取 神戸おすすめ3選｜出張・店頭・宅配を比較",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-25",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,37 +110,60 @@ export default function KobeGakkiKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             神戸で楽器を売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、神戸エリア対応の楽器買取おすすめ3社（ヒカカク！・ティファナ・ウリエル）を比較し、三宮・元町・ハーバーランドなど主要エリアの買取事情から、高く売るコツまで詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
         </header>
 
-        <p className="text-sm bg-cream border border-warm-border rounded-lg px-4 py-3 mb-6"><strong>「楽器の買取屋さん（神戸・兵庫県）」の答え：</strong>兵庫県内に店舗はありません。神戸市を含む兵庫県全域が出張買取の対象で、出張費・査定料は無料、査定額に納得できない場合のキャンセル料もかかりません。近畿の店舗は大阪門真店（門真市）と大阪心斎橋店（大阪市中央区）で、どちらも営業時間は10:00〜19:00です。公式の地域ページには神戸市の買取事例が12件載っています（楽器の買取屋さん公式で2026年11月23日に確認）。 <a href="#kaitoriyasan-info" className="text-accent underline hover:opacity-80">運営会社・宅配の条件・買取事例を見る</a></p>
+        <p className="text-sm bg-cream border border-warm-border rounded-lg px-4 py-3 mb-6"><strong>「楽器の買取屋さん（神戸・兵庫県）」の答え：</strong>兵庫県内に店舗はありません。神戸市を含む兵庫県全域が出張買取の対象で、出張費・査定料は無料、査定額に納得できない場合のキャンセル料もかかりません。近畿の店舗は大阪門真店（門真市）と大阪心斎橋店（大阪市中央区）で、どちらも営業時間は10:00〜19:00です。公式の地域ページには神戸市の買取事例が12件載っており、最新は YAMAHA テナーサックス 153,000円（2026年12月4日）です（楽器の買取屋さん公式で2026年12月25日に確認）。 <a href="#kaitoriyasan-info" className="text-accent underline hover:opacity-80">運営会社・宅配の条件・買取事例を見る</a></p>
 
         <section id="mochikomi" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
           <h2 className="font-bold text-lg mb-2">神戸で楽器を持ち込める店（早見表）</h2>
-          <p className="text-sm text-warm-gray leading-relaxed mb-3">神戸で楽器を持ち込むなら、三宮駅の徒歩圏に中古楽器専門店のQsic 神戸本店と島村楽器 三宮オーパ店があります。島村楽器は銀行振込のみです。「楽器の買取屋さん」は兵庫県内に店舗がなく、神戸市は出張買取の対象です（各社の公式ページで2026年11月13日に確認）。</p>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">神戸で楽器を持ち込むなら、三宮駅の徒歩圏に中古楽器専門店のQsic 神戸本店と島村楽器 三宮オーパ店があります。島村楽器は銀行振込のみです。「楽器の買取屋さん」は兵庫県内に店舗がなく、神戸市は出張買取の対象です（各社の公式ページで2026年12月25日に確認）。</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">所在地・駅から</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">受付時間</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取の方法・品目</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">支払い</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.qsic.jp/?mode=f9" target="_blank" rel="nofollow noopener" className="underline">Qsic（キュージック）神戸本店</a></td><td className="px-3 py-2">中央区三宮町1丁目8-1 さんプラザ3階（三宮センター街を東側から入り70mほど右手）</td><td className="px-3 py-2">平日 12:00〜19:00／土日祝 11:00〜19:30（水曜定休・祝日の場合は翌日）</td><td className="px-3 py-2">中古楽器の買取・販売の専門店（ギター・ベースなど）</td><td className="px-3 py-2">店舗情報ページに記載なし</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.qsic.jp/?mode=f9" target="_blank" rel="nofollow noopener" className="underline">Qsic（キュージック）神戸本店</a></td><td className="px-3 py-2">中央区三宮町1丁目8-1 さんプラザ3階（三宮センター街を東側から入り70mほど右手）</td><td className="px-3 py-2">平日 12:00〜19:00／土日祝 11:00〜19:30（水曜定休・祝日の場合は翌日）</td><td className="px-3 py-2">中古楽器の買取・販売の専門店（ギター・ベースなど）</td><td className="px-3 py-2">店頭は即日現金。高額の場合は振込もあり（<a href="https://www.gakkikaitori.com/" target="_blank" rel="nofollow noopener" className="underline">Qsicの買取サイト</a>）</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://www.shimamura.co.jp/shop/koube/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器 三宮オーパ店</a></td><td className="px-3 py-2">中央区三宮町1-5-26 三宮オーパ5F・7F／JR三ノ宮駅西口・阪神三宮駅西口・阪急三宮駅南改札 徒歩3分</td><td className="px-3 py-2">11:00〜21:00（査定がスムーズなのは13:00〜20:00）</td><td className="px-3 py-2">楽器全般。店舗への持ち込みで査定額5%UP</td><td className="px-3 py-2">銀行振込のみ・現金なし（10万円以上は1週間ほど）</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="https://www.shimamura.co.jp/shop/kobe-k/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器 イオンモール神戸北店</a></td><td className="px-3 py-2">北区上津台8-1-1 イオンモール神戸北3F</td><td className="px-3 py-2">10:00〜21:00</td><td className="px-3 py-2">楽器全般。店舗への持ち込みで査定額5%UP</td><td className="px-3 py-2">銀行振込のみ・現金なし（10万円以上は1週間ほど）</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="https://www.hardoff.co.jp/shop/detail/?p=201165" target="_blank" rel="nofollow noopener" className="underline">ハードオフ 神戸玉津店</a></td><td className="px-3 py-2">西区玉津町高津橋132-1</td><td className="px-3 py-2">10:00〜19:30（年中無休・年末年始を除く）</td><td className="px-3 py-2">楽器・オーディオ・パソコンなど。電子ピアノは製造からおおよそ15年以内、音が出ないものは不可</td><td className="px-3 py-2">店舗ページに記載なし</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed">※各店の公式ページ（店名のリンク先）で2026年11月13日に確認。楽器の買取屋さんの近畿の店舗は大阪門真店・大阪心斎橋店で、兵庫県全域が出張買取の対象です（<a href="#kaitoriyasan-info" className="underline">楽器の買取屋さんの基本情報</a>）。ほかの店舗は<a href="#local-shops" className="underline">神戸の主要楽器買取店ガイド</a>に、ピアノなど運べない楽器は出張買取（ウリエル等）か一括査定をご利用ください。</p>
+          <p className="text-xs text-warm-gray leading-relaxed">※各店の公式ページ（店名のリンク先）で2026年12月25日に確認。楽器の買取屋さんの近畿の店舗は大阪門真店・大阪心斎橋店で、兵庫県全域が出張買取の対象です（<a href="#kaitoriyasan-info" className="underline">楽器の買取屋さんの基本情報</a>）。ほかの店舗は<a href="#local-shops" className="underline">神戸の主要楽器買取店ガイド</a>に、ピアノなど運べない楽器は出張買取（ウリエル等）か一括査定をご利用ください。</p>
+        </section>
+
+        <section id="kobe-price" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">神戸で売れる楽器の買取価格（三宮・神戸北に店舗のある島村楽器の掲示）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">島村楽器が公式に掲示している買取価格です。三宮オーパ店・神戸北店に持ち込むと、査定額が5%上がります。A・B・C は状態の良い順です（2026年12月25日確認）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">A</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">B</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">C</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Gibson 50s Les Paul Standard</td><td className="px-3 py-2">¥116,000</td><td className="px-3 py-2">¥94,000</td><td className="px-3 py-2">¥65,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Fender American Professional II Stratocaster Anniversary</td><td className="px-3 py-2">¥134,000</td><td className="px-3 py-2">¥109,000</td><td className="px-3 py-2">¥76,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Fender Player Stratocaster</td><td className="px-3 py-2">¥58,000</td><td className="px-3 py-2">¥47,000</td><td className="px-3 py-2">¥32,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Gibson J-45 Standard</td><td className="px-3 py-2">¥201,000</td><td className="px-3 py-2">¥167,000</td><td className="px-3 py-2">¥123,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Martin D-28 Standard</td><td className="px-3 py-2">¥211,000</td><td className="px-3 py-2">¥172,000</td><td className="px-3 py-2">¥119,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA YAS-62(3)（アルトサックス）</td><td className="px-3 py-2">¥120,000</td><td className="px-3 py-2">¥108,000</td><td className="px-3 py-2">¥96,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Selmer Axos（アルトサックス・GL）</td><td className="px-3 py-2">¥142,000</td><td className="px-3 py-2">¥120,000</td><td className="px-3 py-2">¥98,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA YTR-8335（2013年〜・トランペット）</td><td className="px-3 py-2">¥70,000</td><td className="px-3 py-2">¥63,000</td><td className="px-3 py-2">¥56,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Roland TD-07KV（電子ドラム）</td><td className="px-3 py-2">¥37,000</td><td className="px-3 py-2">¥29,000</td><td className="px-3 py-2">¥18,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed">出典：<a href="https://www.shimamura.co.jp/used/search.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器 買取価格検索</a>（2026年12月25日確認）。同じモデルでも色・仕様・年式で掲示価格が分かれます。掲示価格は目安で、査定額を保証するものではありません。</p>
         </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
           <ol className="space-y-1.5 text-sm text-accent list-decimal list-inside">
             <li><a href="#mochikomi" className="hover:underline">神戸で楽器を持ち込める店（早見表）</a></li>
+            <li><a href="#kobe-price" className="hover:underline">神戸で売れる楽器の買取価格</a></li>
             <li><a href="#kobe-overview" className="hover:underline">神戸の楽器買取事情</a></li>
             <li><a href="#comparison" className="hover:underline">おすすめ3社比較表</a></li>
             <li><a href="#kaitoriyasan-info" className="hover:underline">楽器の買取屋さん（神戸への出張・近畿の店舗）の基本情報</a></li>
             <li><a href="#area-guide" className="hover:underline">神戸エリア別ガイド</a></li>
-            <li><a href="#popular-instruments" className="hover:underline">神戸で人気の楽器と買取相場</a></li>
+            <li><a href="#popular-instruments" className="hover:underline">神戸市の買取事例</a></li>
             <li><a href="#flow" className="hover:underline">買取の流れ</a></li>
             <li><a href="#tips" className="hover:underline">神戸で楽器を高く売るコツ</a></li>
             <li><a href="#local-shops" className="hover:underline">神戸の主要買取店ガイド</a></li>
@@ -245,33 +268,28 @@ export default function KobeGakkiKaitoriPage() {
 
           <p>北区や西区は住宅地が多く、楽器店は少ない傾向にあります。ピアノや電子ピアノを自宅で使用しているファミリー層が多く、お子さんの成長に伴うピアノの売却ニーズがあります。このエリアではウリエルの出張買取が特に便利です。</p>
 
-          <h2 id="popular-instruments">神戸で人気の楽器と買取相場</h2>
+          <h2 id="popular-instruments">神戸市の買取事例</h2>
 
-          <p>神戸エリアで特に需要が高い楽器の買取相場をまとめました。以下は2026年現在の一般的な目安です。</p>
+          <p>楽器の買取屋さんが公式の地域ページに載せている、神戸市の買取事例12件のうち新しいものを中心に8件です。サックスは2件で38,000円と153,000円と、種類・モデルで大きく変わります。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">楽器</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium whitespace-nowrap">楽器</th><th className="px-4 py-3 text-left font-medium whitespace-nowrap">買取額</th><th className="px-4 py-3 text-left font-medium whitespace-nowrap">買取日</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Gibson Les Paul Standard</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜30万円</td><td className="px-4 py-3 text-warm-gray">年式・状態で大幅変動</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Fender Stratocaster (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜20万円</td><td className="px-4 py-3 text-warm-gray">Custom Shopは30万円超も</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA アップライトピアノ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜15万円</td><td className="px-4 py-3 text-warm-gray">モデル・年式による</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">SELMER サックス</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜50万円</td><td className="px-4 py-3 text-warm-gray">Series IIIは高額</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA トランペット</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜8万円</td><td className="px-4 py-3 text-warm-gray">Xenoシリーズは高め</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland 電子ピアノ</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜10万円</td><td className="px-4 py-3 text-warm-gray">上位機種ほど高額</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Martin D-28</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">アコギの定番名機</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Pearl ドラムセット</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜15万円</td><td className="px-4 py-3 text-warm-gray">Exportシリーズ等</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-medium">YAMAHA テナーサックス</td><td className="px-4 py-3">¥153,000</td><td className="px-4 py-3">2026/12/4</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">YAMAHA シンセサイザー</td><td className="px-4 py-3">¥16,100</td><td className="px-4 py-3">2026/8/31</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-medium">Gibson J-45 Vintage Sunburst</td><td className="px-4 py-3">¥175,000</td><td className="px-4 py-3">2026/4/22</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">YAMAHA ピッコロ</td><td className="px-4 py-3">¥23,000</td><td className="px-4 py-3">2025/12/5</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-medium">Roland 電子ドラム</td><td className="px-4 py-3">¥150,000</td><td className="px-4 py-3">2025/10/29</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">YAMAHA サックス</td><td className="px-4 py-3">¥38,000</td><td className="px-4 py-3">2025/8/11</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-medium">YAMAHA トランペット</td><td className="px-4 py-3">¥44,000</td><td className="px-4 py-3">2025/5/1</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">Line6 アンプ</td><td className="px-4 py-3">¥23,000</td><td className="px-4 py-3">2025/2/19</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray mb-4">出典：<a href="https://gakkikaitori.co.jp/area/hyogo/kobe/" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さん 神戸市の地域ページ</a>（2026年12月25日確認）。型番や状態の記載がないものがあり、同じ金額を保証するものではありません。</p>
 
-          <p>上記はあくまで目安です。実際の買取価格は楽器のコンディション、付属品の有無、市場の需給バランスによって変動します。<strong>正確な金額を知るには、複数の業者に査定を依頼することが重要です。</strong></p>
+          <p>ピアノは、この価格表と事例のどちらにも金額の公開がありませんでした。型番・製造番号を控えて、<Link href="/articles/piano-kaitori/">ピアノ買取ガイド</Link>の手順で複数社に見積もりを依頼してください。</p>
 
           <CtaBox />
 
@@ -350,11 +368,11 @@ export default function KobeGakkiKaitoriPage() {
           <h3>Qsic（キュージック）神戸本店 ── 三宮町さんプラザ3F（三宮・元町から徒歩圏）</h3>
           <p>買取方式：店頭/出張/宅配（宅配は当店着払いで送料無料）。神戸の中古楽器専門店。弦楽器中心(Gibson/Fender/Martin、ヴィンテージも)。営業時間は平日12:00〜19:00・土日祝11:00〜19:30、水曜定休（祝日の場合は翌日）。試奏動画配信（<a href="https://www.qsic.jp/?mode=f9" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>島村楽器 三宮オーパ店 ── 三宮オーパ5F・7F（三宮駅）</h3>
-          <p>買取方式：店頭/出張(ピアノ・電子ピアノ・防音室)/Web査定。1点から受付。営業時間11:00〜21:00。持込で査定5%UP・島村楽器での購入品5%UP・下取10%UP（最大20%UP・ピアノは対象外）。2026年11月28日時点では「弾き継ぐアコギ！」「一本からのギター整理応援！」「ベース機材の見直し応援！」「次のサウンドへペダルをつなぐ！」の4つの買取10%UPキャンペーンを実施中（対象と期間は公式で確認してください）。買取代金は銀行振込のみ（現金払いなし）。※周辺小物・和楽器は対象外（<a href="https://www.shimamura.co.jp/shop/koube/used/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
+          <p>買取方式：店頭/出張(ピアノ・電子ピアノ・防音室)/Web査定。1点から受付。営業時間11:00〜21:00。持込で査定5%UP・島村楽器での購入品5%UP・下取10%UP（最大20%UP・ピアノは対象外）。2026年12月25日時点では、エレキギター・エレキベース・エフェクターボードの3つの買取10%UPキャンペーンを案内しています（対象と期間は公式で確認してください）。買取代金は銀行振込のみ（現金払いなし）。※周辺小物・和楽器は対象外（<a href="https://www.shimamura.co.jp/shop/koube/used/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>島村楽器 イオンモール神戸北店 ── 北区・イオンモール神戸北</h3>
           <p>買取方式：店頭(下取/買取/中古販売)。郊外モール内店舗（<a href="https://www.shimamura.co.jp/shop/kobe-k/used/" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>ハードオフ（市内複数：玉津店=西区/鈴蘭台店=北区/星陵台店=垂水区/灘店=灘区） ── 西区・北区・垂水区・灘区ほか</h3>
-          <p>買取方式：店頭/出張。ギター類(Fender/Gibson/Martin/ESP、故障・部品欠品も可)・エフェクター等。灘店は2025/12新規（<a href="https://www.hardoff.co.jp/shop/detail/?p=201165" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
+          <p>買取方式：玉津店・<a href="https://www.hardoff.co.jp/shop/detail/?p=201316" target="_blank" rel="nofollow noopener" className="underline">星陵台店</a>・<a href="https://www.hardoff.co.jp/shop/detail/?p=201466" target="_blank" rel="nofollow noopener" className="underline">鈴蘭台店</a>は店頭/出張、灘店は店頭のみ（出張買取なし）。玉津・星陵台・鈴蘭台の受付は10:00〜19:30。ギター類(Fender/Gibson/Martin/ESP、故障・部品欠品も可)・エフェクター等。灘店は2025/12新規（<a href="https://www.hardoff.co.jp/shop/detail/?p=201165" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>セカンドストリート（神戸西店/伊川谷店=西区、神戸垂水店=垂水区ほか） ── 西区・垂水区ほか市内複数</h3>
           <p>買取方式：店頭(予約不要・その場現金)。総合リユース店。店舗により楽器買取不可の場合あり（<a href="https://www.2ndstreet.jp/sell/category/instruments" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <p className="text-sm text-warm-gray">※イシバシ楽器神戸三宮店は2019年8月閉店済で市内店舗なし(最寄り=大阪梅田/心斎橋)。JEUGIA・三木楽器も神戸市内店舗は確認できず(大阪/京都拠点)。神戸で売るなら上記チェーンか大阪持込。</p>
@@ -362,7 +380,7 @@ export default function KobeGakkiKaitoriPage() {
           <CtaBox />
 
           <h3>神戸での「店頭・出張・宅配」の選び方</h3>
-          <p>弦楽器で相場重視=三宮の専門Qsic(店頭/出張/宅配)+島村三宮オーパで相見積もり。ピアノ・電子ピアノ・防音室など大型=島村三宮オーパの出張が対応明記。まとめ売り・型番不問・故障品も=ハードオフ各店(店頭+出張)。近所で手早く現金化=西区/垂水区のセカスト/ハードオフ店頭(予約不要)。</p>
+          <p>弦楽器で相場重視=三宮の専門Qsic(店頭/出張/宅配)+島村三宮オーパで相見積もり。ピアノ・電子ピアノ・防音室など大型=島村三宮オーパの出張が対応明記。まとめ売り・型番不問・故障品も=ハードオフ各店(店頭。出張は灘店を除く)。近所で手早く現金化=西区/垂水区のセカスト/ハードオフ店頭(予約不要)。</p>
 
 
           <h2 id="faq">神戸の楽器買取に関するよくある質問</h2>

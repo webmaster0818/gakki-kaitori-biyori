@@ -17,7 +17,26 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   https://kamakahawaii.com/support/serial-no-warranty/（新品1年の限定保証・譲渡不可。シリアル番号は1999年からと記載）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月20日";
+const ASOF = "2026年11月20日"; // ヤフオク・Kamaka 公式
+// 2026-12-25：島村の KAMAKA 227型番・ウクレレ3,260行を取り直し（変化は tkitki の中央値 59,000→58,000円だけ）。
+//   h1 直下に基本型番とデラックスの A/B/C、イケベリユースの買取実績（ウクレレ76件中カマカ5件）、楽器の買取屋さんの事例を追加。
+const ASOF_S = "2026年12月25日"; // 島村楽器・イケベ・楽器の買取屋さん
+const IKEBE = "https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=04_uke";
+const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=guitar&small-cat=ukulele&maker=kamaka";
+const PRICES: { m: string; size: string; abc: string; ikebe: string }[] = [
+  { m: "HF-1", size: "ソプラノ", abc: "56,000円／45,000円／31,000円", ikebe: "HF-1L（2019年）58,000円" },
+  { m: "HF-1D", size: "ソプラノ", abc: "108,000円／88,000円／61,000円", ikebe: "—" },
+  { m: "HP-1（パイナップル）", size: "ソプラノ", abc: "55,000円／45,000円／31,000円", ikebe: "—" },
+  { m: "HP-1D", size: "ソプラノ", abc: "108,000円／88,000円／61,000円", ikebe: "100,000円" },
+  { m: "HF-2", size: "コンサート", abc: "68,000円／55,000円／38,000円", ikebe: "48,000円" },
+  { m: "HF-2D", size: "コンサート", abc: "119,000円／97,000円／67,000円", ikebe: "（2019年）140,000円" },
+  { m: "HB-2D", size: "コンサート", abc: "125,000円／102,000円／70,000円", ikebe: "91,000円" },
+  { m: "HF-3", size: "テナー", abc: "80,000円／64,000円／45,000円", ikebe: "—" },
+  { m: "HF-3D", size: "テナー", abc: "133,000円／108,000円／75,000円", ikebe: "—" },
+  { m: "HF-36（6弦）", size: "テナー", abc: "85,000円／69,000円／48,000円", ikebe: "—" },
+  { m: "HF-38（8弦）", size: "テナー", abc: "91,000円／74,000円／51,000円", ikebe: "—" },
+  { m: "HF-4", size: "バリトン", abc: "89,000円／72,000円／50,000円", ikebe: "—" },
+];
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=3&inst=&brand=307&model=&num=100&pg=1";
 const SHIMA_ALL = "https://www.shimamura.co.jp/used/search.html?cat=3&inst=&brand=&model=&num=100&pg=1";
 const K_COMPANY = "https://kamakahawaii.com/our-story/company/";
@@ -32,15 +51,15 @@ const S_SERIES: { s: string; size: string; n: number; base: string; median: stri
   { s: "HP-1（パイナップル）", size: "ソプラノ", n: 24, base: "55,000円", median: "123,000円" },
   { s: "HF-2", size: "コンサート", n: 32, base: "68,000円", median: "140,000円" },
   { s: "HF-3", size: "テナー", n: 32, base: "80,000円", median: "159,000円" },
-  { s: "HF-36（6弦）", size: "テナー", n: 25, base: "—", median: "157,000円" },
-  { s: "HF-38（8弦）", size: "テナー", n: 25, base: "—", median: "164,000円" },
+  { s: "HF-36（6弦）", size: "テナー", n: 25, base: "85,000円", median: "157,000円" },
+  { s: "HF-38（8弦）", size: "テナー", n: 25, base: "91,000円", median: "164,000円" },
   { s: "HF-4", size: "バリトン", n: 12, base: "89,000円", median: "158,000円" },
 ];
 const S_BRANDS: { brand: string; n: number; median: string }[] = [
   { brand: "KAMAKA（カマカ）", n: 227, median: "146,000円" },
   { brand: "G-string（ジーストリング）", n: 21, median: "100,000円" },
   { brand: "Martin（マーチン）", n: 39, median: "68,000円" },
-  { brand: "tkitki ukulele", n: 150, median: "59,000円" },
+  { brand: "tkitki ukulele", n: 150, median: "58,000円" },
   { brand: "KoAloha（コアロハ）", n: 208, median: "56,000円" },
   { brand: "Kanile`a（カニレア）", n: 138, median: "55,500円" },
   { brand: "ウクレレ全体（3,260型番）", n: 3260, median: "28,000円" },
@@ -73,7 +92,7 @@ const yen = (n: number) => n.toLocaleString("ja-JP");
 const FAQ = [
   {
     q: "カマカのウクレレはいくらで買い取ってもらえますか？",
-    a: `${ASOF}に島村楽器の買取価格検索で KAMAKA（カマカ）の${S_TOTAL}型番を集計すると、Aランクの買取価格の中央値は${yen(S_MEDIAN)}円でした。付記のない基本型番では HF-1 が56,000円、HF-2 が68,000円、HF-3 が80,000円、HF-4 が89,000円です。デラックス仕様や記念モデルなど付記のある型番はこれより高く掲示されています。`,
+    a: `${ASOF_S}に島村楽器の買取価格検索で KAMAKA（カマカ）の${S_TOTAL}型番を集計すると、Aランクの買取価格の中央値は${yen(S_MEDIAN)}円でした。付記のない基本型番では HF-1 が56,000円、HF-2 が68,000円、HF-3 が80,000円、HF-4 が89,000円です（Cランクは31,000〜50,000円）。デラックス仕様や記念モデルなど付記のある型番はこれより高く掲示されています。`,
   },
   {
     q: "古いカマカ（ゴールドラベル・ホワイトラベル）は高く売れますか？",
@@ -119,7 +138,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kamaka-ukulele-kaitori/" },
   title: "カマカ（KAMAKA）ウクレレの買取相場｜島村楽器の掲示227型番・ヤフオク落札155件を型番とラベル別に集計【2026年12月】",
   description:
-    "カマカ（KAMAKA）のウクレレの買取相場を、島村楽器の買取価格検索227型番とヤフオクの落札155件から型番（HF-1・HF-2・HF-3・HP-1 ほか）とラベル別に集計しました。他のウクレレブランドとの掲示価格の比較、公式サイトのラベルによる年代の見分け方も掲載しています。",
+    "カマカ（KAMAKA）のウクレレの買取価格は、HF-1が3.1万〜5.6万円、HF-2が3.8万〜6.8万円、HF-3が4.5万〜8万円（島村楽器の掲示・2026年12月25日確認）。イケベの買取実績、ヤフオク落札155件の型番・ラベル別の相場、年代の見分け方も掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
     title: "カマカのウクレレの買取相場｜掲示227型番と落札155件【2026年12月】",
@@ -135,7 +154,7 @@ export default function Page() {
         "@type": "Article",
         headline: "カマカ（KAMAKA）ウクレレの買取相場｜島村楽器の掲示227型番・ヤフオク落札155件を型番とラベル別に集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-25",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kamaka-ukulele-kaitori/",
       },
@@ -168,7 +187,42 @@ export default function Page() {
           カマカ（KAMAKA）ウクレレの買取相場｜島村楽器の掲示227型番・ヤフオク落札155件を型番とラベル別に集計
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に取得した島村楽器の買取価格検索とヤフオクの落札データを当サイトで集計し、メーカーの情報はカマカ（Kamaka Hawaii）の公式サイトで確認しています。当サイトは口コミ・評価の掲載を行っていません。
+          島村楽器の買取価格検索（{ASOF_S}取得）とヤフオクの落札データ（{ASOF}取得）を当サイトで集計し、メーカーの情報はカマカ（Kamaka Hawaii）の公式サイトで確認しています。当サイトは口コミ・評価の掲載を行っていません。
+        </p>
+
+        <h2 id="price" className="text-xl font-bold mt-4 mb-4">カマカの型番別 買取価格（島村楽器の掲示・イケベの買取実績）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          <strong>ソプラノの HF-1 は31,000〜56,000円、コンサートの HF-2 は38,000〜68,000円、テナーの HF-3 は45,000〜80,000円</strong>が島村楽器の掲示買取価格です。末尾に D の付くデラックス仕様は、同じサイズで5万円前後高くなります。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-4 py-3 font-medium">型番</th>
+                <th className="text-left px-4 py-3 font-medium">サイズ</th>
+                <th className="text-left px-4 py-3 font-medium">島村楽器の掲示（A／B／C）</th>
+                <th className="text-left px-4 py-3 font-medium">イケベの買取実績（状態B）</th>
+              </tr>
+            </thead>
+            <tbody>
+              {PRICES.map((p) => (
+                <tr key={p.m} className="border-t border-warm-200">
+                  <td className="px-4 py-3 font-medium whitespace-nowrap">{p.m}</td>
+                  <td className="px-4 py-3 whitespace-nowrap">{p.size}</td>
+                  <td className="px-4 py-3 tabular-nums whitespace-nowrap">{p.abc}</td>
+                  <td className="px-4 py-3 tabular-nums">{p.ikebe}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm leading-relaxed mb-4">
+          出張買取では、楽器の買取屋さんが兵庫県宝塚市でカマカのウクレレを32,200円で買い取った事例（2026年2月13日・型番の記載なし）を公開しています。
+        </p>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：<a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索</a>・
+          <a href={IKEBE} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">イケベリユース 買取実績（ウクレレ）</a>・
+          <a href={KAITORIYA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん カマカの買取事例</a>（{ASOF_S}確認）。A・B・C は状態の良い順です。イケベの実績は「お客様に支払いを行った買取価格の一例」（税込）で、買取日の記載はありません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -237,7 +291,7 @@ export default function Page() {
         <p className="text-xs text-warm-gray mb-10">
           出典：
           <a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（ウクレレ × KAMAKA）</a>・
-          <a href={SHIMA_ALL} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ウクレレ全件</a>（{ASOF}取得・当サイトで集計）。掲示価格は査定の目安で、実際の査定額は付属品や状態で変わります。島村楽器の買取条件は<Link href="/articles/shimamura-gakki-kaitori/" className="text-accent underline">島村楽器の買取</Link>にまとめています。
+          <a href={SHIMA_ALL} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ウクレレ全件</a>（{ASOF_S}取得・当サイトで集計）。掲示価格は査定の目安で、実際の査定額は付属品や状態で変わります。島村楽器の買取条件は<Link href="/articles/shimamura-gakki-kaitori/" className="text-accent underline">島村楽器の買取</Link>にまとめています。
         </p>
 
         <h2 id="yahoo" className="text-xl font-bold mt-12 mb-4">ヤフオクの落札価格（155件・当サイト集計）</h2>

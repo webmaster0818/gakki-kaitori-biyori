@@ -71,7 +71,7 @@ const AREA: Record<
     tripUrl: "https://gakkikaitori.co.jp/area/hyogo/kobe/",
     extraRow: {
       k: "神戸市の買取事例（公式掲載）",
-      v: "YAMAHA シンセサイザー 16,100円（2026/8/31）、Gibson J-45 Vintage Sunburst 175,000円（2026/4/22）、YAMAHA ピッコロ 23,000円（2025/12/5）、Roland 電子ドラム 150,000円（2025/10/29）など12件。いずれも過去の事例で、同じ金額を保証するものではありません",
+      v: "YAMAHA テナーサックス 153,000円（2026/12/4・2026年12月25日確認）、YAMAHA シンセサイザー 16,100円（2026/8/31）、Gibson J-45 Vintage Sunburst 175,000円（2026/4/22）、YAMAHA ピッコロ 23,000円（2025/12/5）、Roland 電子ドラム 150,000円（2025/10/29）など12件。いずれも過去の事例で、同じ金額を保証するものではありません",
     },
   },
   kawaguchi: {
