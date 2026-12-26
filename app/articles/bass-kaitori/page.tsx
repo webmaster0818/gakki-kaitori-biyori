@@ -69,7 +69,7 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "ベースの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "ベースの買取相場はブランド・モデル・状態により異なります。Fender Jazz Bass（USA）で5万〜18万円、Gibson Thunderbirdで5万〜15万円、Musicman StingRayで5万〜15万円が目安です。エントリーモデルは5,000〜3万円程度です。" } },
+      { "@type": "Question", name: "ベースの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "ベースの買取相場はブランド・モデル・状態により異なります。掲示額の例は、Fender American Professional II Jazz Bass（島村楽器 8.4万〜14.9万円・イシバシ楽器 10万〜13万円）、Musicman StingRay（同 6.8万〜12.2万円・12万〜14万円）、Rickenbacker 4003（同 8.8万〜15.5万円・16万〜20万円）です（2026年12月26日確認）。Squier Affinity Jazz Bass などの入門モデルは0.8万〜1.5万円です。" } },
       { "@type": "Question", name: "壊れたベースでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、多くの買取業者は壊れたベースでも査定可能です。特にFenderやGibsonなどの有名ブランドは、修理可能な状態であれば値段がつくことがあります。ネック折れやジャック不良があっても、まずは査定に出してください。" } },
       { "@type": "Question", name: "ベースとギターではどちらが買取相場が高いですか？", acceptedAnswer: { "@type": "Answer", text: "一般的に、同ブランド・同グレードで比較するとギターの方が中古市場の需要が大きく、買取相場もやや高い傾向があります。ただし、Musicman StingRayやRickenbacker 4003など人気モデルはベースでも高額買取が期待できます。" } },
       { "@type": "Question", name: "ベースのアンプやエフェクターも一緒に売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、ほとんどの買取業者はベース本体だけでなくアンプやエフェクターも買取対象です。まとめて売ると買取額がアップするキャンペーンを行っている業者もあります。特に出張買取なら重い機材もまとめて売却できて便利です。" } },
@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ベース買取おすすめ3社比較｜相場・高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-26",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -112,7 +112,7 @@ export default function BassKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             エレキベースやアコースティックベースを売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、ベース買取の人気3サービスを比較し、エレキベース・アコースティックベース・アップライトベースの買取相場、ブランド別の相場目安、そして少しでも高く売るためのコツを詳しく解説します。ベースはギターと比べて中古市場の流通量が少ないため、業者選びが買取価格を大きく左右します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
         </header>
 
         <section id="acoustic-kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -158,29 +158,26 @@ export default function BassKaitoriPage() {
 
           <p>エレキベースは、ベース買取市場で最も取引量が多いカテゴリです。Fender Jazz BassやPrecision Bassは定番中の定番で、USA製であれば安定した買取価格がつきます。近年はアクティブベースの人気も高まっており、Musicman StingRayやWarwickなどのモデルも高額買取の対象です。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Fender Jazz Bass (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td><td className="px-4 py-3 text-warm-gray">最も人気の高いベース。年式で変動</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Fender Precision Bass (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜16万円</td><td className="px-4 py-3 text-warm-gray">ロック系で根強い需要</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Musicman StingRay</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">アクティブベースの代名詞</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Gibson Thunderbird</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">独特のルックスで人気</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Gibson SG Bass</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜12万円</td><td className="px-4 py-3 text-warm-gray">ショートスケールモデルもあり</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Rickenbacker 4003</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">独特のトーンで根強いファン</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Warwick Thumb/Streamer</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td><td className="px-4 py-3 text-warm-gray">ドイツ製は高額。Rockbassは低め</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA BBシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">コスパ良好。BB734Aなど上位は高め</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Fender Player系（メキシコ製）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜5万円</td><td className="px-4 py-3 text-warm-gray">エントリー〜中級向け</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Squier各種</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜1.5万円</td><td className="px-4 py-3 text-warm-gray">Fender廉価ブランド</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Fender American Professional II Jazz Bass</td><td className="px-3 py-2">¥149,000／¥121,000／¥84,000</td><td className="px-3 py-2">¥130,000／¥115,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Fender American Professional II Precision Bass</td><td className="px-3 py-2">¥140,000／¥113,000／¥79,000</td><td className="px-3 py-2">¥120,000／¥110,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Fender Player II Jazz Bass（メキシコ製）</td><td className="px-3 py-2">¥53,000／¥43,000／¥29,000</td><td className="px-3 py-2">¥58,000／¥53,000／¥47,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Musicman StingRay</td><td className="px-3 py-2">¥122,000／¥99,000／¥68,000</td><td className="px-3 py-2">¥140,000／¥130,000／¥120,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Gibson Thunderbird Bass</td><td className="px-3 py-2">¥105,000／¥85,000／¥59,000</td><td className="px-3 py-2">¥140,000／¥130,000／¥120,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Gibson SG Standard Bass</td><td className="px-3 py-2">¥109,000／¥89,000／¥62,000</td><td className="px-3 py-2">¥110,000／¥100,000／¥90,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Rickenbacker 4003</td><td className="px-3 py-2">¥155,000／¥125,000／¥88,000</td><td className="px-3 py-2">¥200,000／¥180,000／¥160,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Warwick Thumb Bass 4</td><td className="px-3 py-2">¥181,000／¥147,000／¥102,000</td><td className="px-3 py-2">¥180,000／¥160,000／¥140,000（1990〜2000年代）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Warwick Streamer LX 4</td><td className="px-3 py-2">¥107,000／¥87,000／¥60,000</td><td className="px-3 py-2">¥90,000／¥80,000／¥70,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA BB734A</td><td className="px-3 py-2">¥49,000／¥40,000／¥27,000</td><td className="px-3 py-2">¥42,000／¥38,000／¥33,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Squier Affinity Jazz Bass</td><td className="px-3 py-2">¥15,000／¥12,000／¥8,000</td><td className="px-3 py-2">¥12,000／¥10,000／¥8,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Squier Classic Vibe 70s Jazz Bass</td><td className="px-3 py-2">¥31,000／¥25,000／¥17,000</td><td className="px-3 py-2">¥23,000／¥21,000／¥18,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Jazz%20Bass&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Jazz%20Bass&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月26日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認できなかったものです。イシバシ楽器は、StingRay が2017年までのモデル、4003 が Fireglo の額です。</p>
 
           <p>エレキベースの買取では、<strong>ネックの状態（反り・ねじれ）が特に重視されます</strong>。ベースはギターよりネックが長いため、保管状態が悪いと反りが出やすく、大きな減額要因となります。トラスロッドの調整余地があるかどうかも査定ポイントです。</p>
 
@@ -201,7 +198,7 @@ export default function BassKaitoriPage() {
                 <tr className="bg-white"><td className="px-4 py-3">Taylor GS Mini-e Bass</td><td className="px-4 py-3 text-gold-dark font-bold">1.4万〜6.5万円</td><td className="px-4 py-3 text-warm-gray">コンパクトで人気</td></tr>
                 <tr className="bg-cream/50"><td className="px-4 py-3">Fender Kingman Bass</td><td className="px-4 py-3 text-gold-dark font-bold">1.2万〜4.4万円</td><td className="px-4 py-3 text-warm-gray">Fenderブランドの安心感</td></tr>
                 <tr className="bg-white"><td className="px-4 py-3">Ibanez AEB/AEBFLシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">0.7万〜3万円</td><td className="px-4 py-3 text-warm-gray">フレットレスモデルもあり</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Tacoma Thunderchief</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">生産終了で希少価値あり</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">Tacoma Thunderchief（CB10）</td><td className="px-4 py-3 text-gold-dark font-bold">1.5万〜5.6万円</td><td className="px-4 py-3 text-warm-gray">生産終了。島村楽器の掲示（CB10 ¥42,000／¥30,000／¥15,000 など・2026年12月26日確認）</td></tr>
               </tbody>
             </table>
           </div>
@@ -210,23 +207,8 @@ export default function BassKaitoriPage() {
 
           <p>アップライトベース（コントラバス/ウッドベース）は、ジャズやクラシックで使用される大型の弦楽器です。サイズが大きいため、出張買取の利用がおすすめです。楽器の材質や製作者によって価格帯は非常に幅広くなります。</p>
 
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">種類</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">入門用アップライトベース</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">合板製が中心</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">中級アップライトベース</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜20万円</td><td className="px-4 py-3 text-warm-gray">単板使用モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">プロ用・オールドモデル</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜100万円以上</td><td className="px-4 py-3 text-warm-gray">ヨーロッパ製の手工品など</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">エレクトリックアップライト</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜10万円</td><td className="px-4 py-3 text-warm-gray">NS Design等は高額</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <p>アップライトベース本体の買取価格の掲示は、島村楽器とイシバシ楽器の検索では見つかりませんでした（2026年12月26日確認）。メーカー・製造国・単板か合板か・駒や弦の状態で額が変わるため、写真を添えて弦楽器を扱う店に査定を頼んでください。詳しくは<a href="/articles/contrabass-kaitori/" className="text-accent-dark font-medium underline">コントラバスの買取</a>で説明しています。</p>
+          <p>エレクトリックアップライトは、イシバシ楽器に NS Design の NXT4a-DB が ¥70,000／¥63,000／¥55,000 で掲示されています（<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=NS%20Design&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>・2026年12月26日確認）。</p>
 
           <p>アップライトベースは特に<strong>運搬が大変な楽器</strong>のため、ウリエルなどの出張買取サービスの利用が最適です。自宅で査定から買取まで完結するため、運搬中の破損リスクもありません。</p>
 
@@ -264,7 +246,7 @@ export default function BassKaitoriPage() {
 
           <p>ヒカカク！は、複数の買取業者に一括で査定依頼できるサービスです。ベース1本の情報を入力するだけで、複数の専門業者から査定額が届きます。ベースはギターに比べて業者ごとの査定額のばらつきが大きい傾向にあるため、<strong>一括査定で比較することが特に重要</strong>です。</p>
 
-          <p>Fender Jazz BassやMusicman StingRayなどの人気モデルは、業者によって3万円以上の差がつくことも珍しくありません。まずはヒカカク！で相場を把握してから判断するのが賢明です。</p>
+          <p>Rickenbacker 4003 は、島村楽器の掲示が最大 ¥155,000、イシバシ楽器の掲示（Fireglo）が最大 ¥200,000 で、4.5万円の差があります（2026年12月26日確認）。まずはヒカカク！で相場を把握してから判断するのが賢明です。</p>
 
           <h3>ティファナ ── 3つの方法から選べる総合買取</h3>
           <ServiceCapture id="tifana" />
@@ -286,20 +268,20 @@ export default function BassKaitoriPage() {
           {/* Section 3: ブランド別相場 */}
           <h2 id="brand-price">主要ブランド別 ベース買取相場ガイド</h2>
 
-          <p>ここでは、特に人気の高い5つのベースブランドについて、モデルごとの買取相場をより詳しく解説します。</p>
+          <p>ここでは、特に人気の高い5つのベースブランドについて、モデルごとの買取価格をまとめます。金額は島村楽器（A／B／Cランク）とイシバシ楽器（美品／良品／並品）の掲示額で、2026年12月26日に確認しました。掲示額は目安で、実際の査定額は状態と時期で変わります。</p>
 
           <h3>Fender（フェンダー）の買取相場</h3>
 
           <p>Fenderはベース市場で最も影響力のあるブランドです。Jazz BassとPrecision Bassは、あらゆるジャンルの音楽で使用されており、中古市場でも圧倒的な人気を誇ります。特にUSA製は安定して高額買取が期待できます。</p>
 
           <ul>
-            <li><strong>American Professional II Jazz Bass</strong>: 7万〜14万円</li>
-            <li><strong>American Professional II Precision Bass</strong>: 7万〜13万円</li>
-            <li><strong>American Ultra Jazz Bass</strong>: 8万〜16万円</li>
-            <li><strong>Player Jazz Bass（メキシコ製）</strong>: 2万〜5万円</li>
-            <li><strong>Custom Shop製品</strong>: 15万〜40万円以上</li>
-            <li><strong>Japan製（Made in Japan）</strong>: 2万〜7万円</li>
-            <li><strong>ヴィンテージ（1960〜70年代）</strong>: 30万〜200万円以上</li>
+            <li><strong>American Professional II Jazz Bass</strong>：島村楽器 ¥149,000／¥121,000／¥84,000、イシバシ楽器 ¥130,000／¥115,000／¥100,000</li>
+            <li><strong>American Professional II Precision Bass</strong>：島村楽器 ¥140,000／¥113,000／¥79,000、イシバシ楽器 ¥120,000／¥110,000／¥100,000</li>
+            <li><strong>American Ultra Jazz Bass（メイプル）</strong>：島村楽器 ¥161,000／¥131,000／¥91,000（American Ultra II は ¥190,000／¥154,000／¥107,000）</li>
+            <li><strong>Player Jazz Bass（メキシコ製）</strong>：島村楽器 ¥44,000／¥36,000／¥25,000、イシバシ楽器 ¥48,000／¥43,000／¥38,000</li>
+            <li><strong>Made in Japan Traditional 60s Jazz Bass（ソニックブルー）</strong>：島村楽器 ¥73,000／¥59,000／¥41,000</li>
+            <li><strong>Custom Shop の Custom Classic Jazz Bass（アルダー）</strong>：イシバシ楽器 ¥180,000／¥165,000／¥145,000</li>
+            <li><strong>1960年代のヴィンテージ</strong>：島村楽器の検索に掲示が見つからず、個別の査定になります</li>
           </ul>
 
           <p>Fenderベースは<strong>製造国（USA/メキシコ/日本/インドネシア）で価格帯が明確に分かれる</strong>ため、ヘッドのロゴやシリアルナンバーで確認しておいてください。</p>
@@ -309,11 +291,11 @@ export default function BassKaitoriPage() {
           <p>Gibsonのベースはギターほど種類が多くありませんが、ThunderbirdやSG Bassなど個性的なモデルがあり、特にロック系のプレイヤーに人気です。</p>
 
           <ul>
-            <li><strong>Thunderbird</strong>: 5万〜15万円</li>
-            <li><strong>SG Bass</strong>: 4万〜12万円</li>
-            <li><strong>EB-3（ヴィンテージ）</strong>: 10万〜30万円</li>
-            <li><strong>Les Paul Bass</strong>: 4万〜10万円</li>
-            <li><strong>Epiphone Thunderbird</strong>: 1万〜3万円</li>
+            <li><strong>Thunderbird Bass</strong>：島村楽器 ¥105,000／¥85,000／¥59,000、イシバシ楽器 ¥140,000／¥130,000／¥120,000</li>
+            <li><strong>SG Standard Bass</strong>：島村楽器 ¥109,000／¥89,000／¥62,000、イシバシ楽器 ¥110,000／¥100,000／¥90,000</li>
+            <li><strong>Les Paul Standard Bass</strong>：島村楽器 ¥87,000／¥71,000／¥49,000、イシバシ楽器 ¥145,000／¥130,000／¥115,000</li>
+            <li><strong>Epiphone Thunderbird 64</strong>：島村楽器 ¥35,000／¥26,000／¥14,000、イシバシ楽器 ¥40,000／¥35,000／¥30,000</li>
+            <li><strong>EB-3（ヴィンテージ）</strong>：Gibson の EB-3 の掲示は見つからず、個別の査定になります</li>
           </ul>
 
           <h3>Musicman（ミュージックマン）の買取相場</h3>
@@ -321,11 +303,11 @@ export default function BassKaitoriPage() {
           <p>Musicmanは、アクティブベースの先駆者として知られるブランドです。StingRayは世界中のベーシストに愛用されており、中古市場でも非常に人気があります。スラップ奏法に最適なサウンドが特徴です。</p>
 
           <ul>
-            <li><strong>StingRay</strong>: 5万〜15万円</li>
-            <li><strong>StingRay Special</strong>: 8万〜18万円</li>
-            <li><strong>Bongo</strong>: 5万〜12万円</li>
-            <li><strong>Sterling（USAライン）</strong>: 5万〜12万円</li>
-            <li><strong>Sterling by Musicman（廉価ライン）</strong>: 1万〜3万円</li>
+            <li><strong>StingRay</strong>：島村楽器 ¥122,000／¥99,000／¥68,000、イシバシ楽器 ¥140,000／¥130,000／¥120,000</li>
+            <li><strong>StingRay Special</strong>：島村楽器 ¥175,000／¥140,000／¥94,000、イシバシ楽器 ¥180,000／¥160,000／¥140,000</li>
+            <li><strong>Bongo 4 HH</strong>：島村楽器 ¥120,000／¥98,000／¥68,000、イシバシ楽器 ¥110,000／¥98,200／¥85,300</li>
+            <li><strong>Sterling（USAライン）</strong>：島村楽器 ¥109,000／¥89,000／¥61,000、イシバシ楽器 ¥110,000／¥100,000／¥90,000</li>
+            <li><strong>Sterling by Musicman RAY34</strong>：島村楽器 ¥32,000／¥26,000／¥18,000、イシバシ楽器 ¥50,000／¥45,000／¥40,000</li>
           </ul>
 
           <h3>Rickenbacker（リッケンバッカー）の買取相場</h3>
@@ -333,9 +315,9 @@ export default function BassKaitoriPage() {
           <p>Rickenbackerは独特のジャリジャリとしたトーンで知られるアメリカのブランドです。生産数が限られているため、中古市場での希少価値が高く、安定した高額買取が期待できます。ビートルズのポール・マッカートニーが使用したことでも有名です。</p>
 
           <ul>
-            <li><strong>4003</strong>: 8万〜20万円</li>
-            <li><strong>4003S</strong>: 8万〜18万円</li>
-            <li><strong>4001（ヴィンテージ）</strong>: 15万〜40万円以上</li>
+            <li><strong>4003</strong>：島村楽器 ¥155,000／¥125,000／¥88,000、イシバシ楽器 ¥200,000／¥180,000／¥160,000</li>
+            <li><strong>4003S</strong>：島村楽器 ¥126,000／¥102,000／¥72,000、イシバシ楽器 ¥200,000／¥180,000／¥160,000</li>
+            <li><strong>4001</strong>：島村楽器 ¥135,000／¥109,000／¥78,000（1973年製 ¥112,000／¥91,000／¥64,000、1974年製 ¥120,000／¥97,000／¥68,000）</li>
           </ul>
 
           <h3>YAMAHA（ヤマハ）の買取相場</h3>
@@ -343,11 +325,12 @@ export default function BassKaitoriPage() {
           <p>YAMAHAはコストパフォーマンスに優れたベースを多数ラインナップしています。BBシリーズはプロにも愛用者が多く、特にBB734Aなどの上位モデルは安定した買取価格がつきます。TRBシリーズの6弦ベースなども根強い需要があります。</p>
 
           <ul>
-            <li><strong>BB734A / BB734MS</strong>: 3万〜6万円</li>
-            <li><strong>BB434</strong>: 1万〜3万円</li>
-            <li><strong>TRBシリーズ</strong>: 2万〜8万円</li>
-            <li><strong>TRBX304/504</strong>: 1万〜3万円</li>
-            <li><strong>旧BBシリーズ（BB2024等）</strong>: 2万〜5万円</li>
+            <li><strong>BB734A</strong>：島村楽器 ¥49,000／¥40,000／¥27,000、イシバシ楽器 ¥42,000／¥38,000／¥33,000</li>
+            <li><strong>BB434</strong>：島村楽器 ¥34,000／¥28,000／¥19,000、イシバシ楽器 ¥28,000／¥25,000／¥22,000</li>
+            <li><strong>BB2024</strong>：島村楽器 ¥143,000／¥116,000／¥80,000、イシバシ楽器 ¥110,000／¥100,000／¥90,000</li>
+            <li><strong>TRB1004J</strong>：島村楽器 ¥58,000／¥47,000／¥32,000、イシバシ楽器 ¥36,000／¥32,200／¥28,100</li>
+            <li><strong>TRBX304</strong>：島村楽器 ¥23,000／¥19,000／¥13,000、イシバシ楽器 ¥16,000／¥14,000／¥12,000</li>
+            <li><strong>TRBX504</strong>：島村楽器 ¥35,000／¥28,000／¥19,000、イシバシ楽器 ¥18,000／¥16,000／¥14,000</li>
           </ul>
 
           <CtaBox />
@@ -385,7 +368,7 @@ export default function BassKaitoriPage() {
 
           <h3>コツ1: 複数の業者に査定を依頼する（相見積もり）</h3>
 
-          <p>最も効果的な方法です。ベースはギターと比べて買取業者ごとの査定額にばらつきが出やすい傾向にあります。ある業者ではFender Jazz Bassに8万円の査定がつく一方で、別の業者では12万円ということもあります。</p>
+          <p>最も効果的な方法です。ベースはギターと比べて買取業者ごとの査定額にばらつきが出やすい傾向にあります。たとえば YAMAHA BB2024 は、島村楽器の掲示が最大 ¥143,000、イシバシ楽器の掲示が最大 ¥110,000 です（2026年12月26日確認）。</p>
 
           <p>ヒカカク！を使えば、一度の入力で複数業者に一括査定ができます。<strong>最低でも3社以上の査定額を比較すること</strong>をおすすめします。特にRickenbackerやWarwickなど、やや特殊なブランドは業者によって評価が大きく分かれるため、相見積もりの効果が大きくなります。</p>
 
@@ -394,7 +377,7 @@ export default function BassKaitoriPage() {
           <p>ベースの買取価格は付属品の有無で大きく変わります。以下のものが揃っていると買取額アップが期待できます。</p>
 
           <ul>
-            <li><strong>純正ハードケース/ギグバッグ</strong>: 特にハードケースは1万円以上のプラスになることも</li>
+            <li><strong>純正ハードケース/ギグバッグ</strong>: 欠品は減額の対象になるため、購入時のものを揃える</li>
             <li><strong>保証書・購入証明書</strong>: 正規品の証明になり信頼性が上がる</li>
             <li><strong>トラスロッドレンチ・六角レンチ</strong>: 細かい付属品もポイント</li>
             <li><strong>純正ストラップ</strong>: ブランド純正のものは特に加点対象</li>
@@ -430,7 +413,7 @@ export default function BassKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                ベースの買取相場はブランド・モデル・状態により異なります。Fender Jazz Bass（USA）で5万〜18万円、Musicman StingRayで5万〜15万円、Rickenbacker 4003で8万〜20万円が目安です。エントリーモデルは5,000〜3万円程度になります。正確な買取価格は複数業者に査定依頼して比較してください。
+                ベースの買取相場はブランド・モデル・状態により異なります。掲示額の例は、Fender American Professional II Jazz Bass（島村楽器 8.4万〜14.9万円・イシバシ楽器 10万〜13万円）、Musicman StingRay（同 6.8万〜12.2万円・12万〜14万円）、Rickenbacker 4003（同 8.8万〜15.5万円・16万〜20万円）です（2026年12月26日確認）。Squier Affinity Jazz Bass などの入門モデルは0.8万〜1.5万円です。正確な買取価格は複数業者に査定依頼して比較してください。
               </div>
             </details>
 

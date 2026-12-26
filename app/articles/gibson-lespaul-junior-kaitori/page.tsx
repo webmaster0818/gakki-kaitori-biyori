@@ -22,13 +22,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "レスポール ジュニアの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "現行USA/Custom Shopで6万〜18万円、1950年代のヴィンテージは30万〜200万円以上が目安です。ダブルカッタウェイのオリジナルは特に高評価です。" } },
+      { "@type": "Question", name: "レスポール ジュニアの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "現行の Les Paul Junior は、島村楽器の掲示で5.5万〜9.7万円、イシバシ楽器の掲示で6万〜7.6万円です。Custom Shop の復刻は、イシバシ楽器の掲示で1957年型が21.8万〜27万円、1958年型ダブルカットが26万〜32万円（島村楽器は9.4万〜16.6万円）です（2026年12月26日確認）。1950年代のオリジナルは両店の検索で掲示が見つからないため、個別の査定になります。" } },
       { "@type": "Question", name: "P-90が1基だけでも需要はありますか？", acceptedAnswer: { "@type": "Answer", text: "はい。シンプルゆえの太いサウンドを好む層が多く、需要は安定しています。" } },
       { "@type": "Question", name: "ヘッド折れの修復歴があると売れませんか？", acceptedAnswer: { "@type": "Answer", text: "売却は可能ですが、ヘッド折れ・修復歴は減額要因です。修復品である旨を正確に伝え、複数社で査定するのがおすすめです。" } },
       { "@type": "Question", name: "TVモデルやスペシャルとの違いは？", acceptedAnswer: { "@type": "Answer", text: "TVイエロー塗装のものや2ピックアップのスペシャルは別評価です。仕様によって相場が変わるため、型番や年代をご確認ください。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社は査定・出張・送料・キャンセルすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ギブソン レスポール ジュニア買取相場｜年代・仕様別の価値と査定ポイント", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ギブソン レスポール ジュニア買取相場｜年代・仕様別の価値と査定ポイント", datePublished: "2026-06-05", dateModified: "2026-12-26", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -70,14 +70,37 @@ export default function GibsonLespaulJuniorKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】ギブソン レスポール ジュニア買取相場｜年代・仕様別の価値と査定ポイント</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Gibson Les Paul Junior（レスポール ジュニア）を売りたい方へ。P-90を1基搭載したシンプルな構成で、太いサウンドと弾きやすさから根強い人気を誇る機種です。本記事ではシングル／ダブルカッタウェイの違い、年代別の価値、ヴィンテージ個体の評価、状態が査定に与える影響を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
         </header>
 
         <div className="article-body">
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>ギブソン レスポール ジュニアの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、現行USA/Custom Shopで6万〜18万円、1950年代ヴィンテージは30万〜200万円以上とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p><strong>現行の Les Paul Junior は、島村楽器の掲示（エボニー・ヴィンテージタバコバースト）で ¥55,000〜¥97,000、イシバシ楽器の掲示で ¥60,000〜¥76,000 です。Custom Shop の復刻は、イシバシ楽器の掲示で 1957年型が ¥218,000〜¥270,000、1958年型ダブルカットが ¥260,000〜¥320,000（島村楽器は ¥94,000〜¥166,000）です</strong>（2026年12月26日確認）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Junior（エボニー）</td><td className="px-3 py-2">¥97,000／¥79,000／¥55,000</td><td className="px-3 py-2">¥76,000／¥68,000／¥60,000（2020年モデル）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Junior（ヴィンテージタバコバースト）</td><td className="px-3 py-2">¥97,000／¥79,000／¥55,000</td><td className="px-3 py-2">¥76,000／¥69,000／¥61,000（2019年モデル）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Junior 2018</td><td className="px-3 py-2">¥71,000／¥58,000／¥40,000</td><td className="px-3 py-2">¥50,000／¥45,000／¥40,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Junior Tribute DC 2019</td><td className="px-3 py-2">¥38,000／¥31,000／¥21,000</td><td className="px-3 py-2">¥90,000／¥80,000／¥70,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Junior（1986〜1992年・Tune-O-Matic）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥150,000／¥135,000／¥120,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Junior Double Cutaway（1986〜1992年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥150,000／¥136,000／¥120,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Custom Shop 1957 Single Cut VOS（2018年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥270,000／¥245,000／¥218,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Custom Shop 1958 Double Cut</td><td className="px-3 py-2">¥166,000／¥135,000／¥94,000（TVイエロー）</td><td className="px-3 py-2">¥320,000／¥290,000／¥260,000（VOS・2018年〜）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Junior&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Les%20Paul%20Junior&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月26日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認できなかったものです。島村楽器は現行モデルを色ごとに掲示しており、同じ Les Paul Junior でも色や年式で額が違います。</p>
+          <h3>1950〜60年代のヴィンテージ</h3>
+          <p>両店の検索では、1950〜60年代のオリジナルの掲示は見つかりませんでした。参考に、Yahoo!オークションで落札された例は次のとおりです。個人間などで売買された価格で、店の買取額ではありません。</p>
+          <ul>
+            <li>1956年製（リフィニッシュ）：¥800,000（2026年7月18日）</li>
+            <li>1958〜1960年代と記載の個体：¥1,003,000（2026年6月30日）</li>
+            <li>1963年製（SGボディ）：¥680,000（2026年12月7日）</li>
+          </ul>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=Gibson+Les+Paul+Junior" target="_blank" rel="nofollow noopener" className="underline">Yahoo!オークションの落札相場</a>（2026年12月26日確認・年式と状態は出品タイトルの記載）。1台ごとの落札額で、同じ年式が同じ額になるという意味ではありません。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>ギブソン レスポール ジュニアを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -118,7 +141,7 @@ export default function GibsonLespaulJuniorKaitoriPage() {
                 <span className="pr-4">レスポール ジュニアの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">現行USA/Custom Shopで6万〜18万円、1950年代のヴィンテージは30万〜200万円以上が目安です。ダブルカッタウェイのオリジナルは特に高評価です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">現行の Les Paul Junior は、島村楽器の掲示で5.5万〜9.7万円、イシバシ楽器の掲示で6万〜7.6万円です。Custom Shop の復刻は、イシバシ楽器の掲示で1957年型が21.8万〜27万円、1958年型ダブルカットが26万〜32万円（島村楽器は9.4万〜16.6万円）です（2026年12月26日確認）。1950年代のオリジナルは両店の検索で掲示が見つからないため、個別の査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "ミキサーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "小型アナログで数千〜2万円、中型〜デジタル卓やPioneer DJミキサーは2万〜十数万円以上が目安です。" } },
+      { "@type": "Question", name: "ミキサーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "島村楽器の掲示では、小型アナログの YAMAHA MG06・MG10XU・MG12XU が3,000〜1.8万円、デジタル卓の YAMAHA DM3 が6万〜10.2万円、DJミキサーの DJM-900NXS2 が7.9万〜11.9万円です（2026年12月26日確認）。" } },
       { "@type": "Question", name: "ガリ（接触不良）があっても売れますか？", acceptedAnswer: { "@type": "Answer", text: "軽度なら買取可能ですが減額されます。状態を正確に伝えてください。" } },
       { "@type": "Question", name: "DJミキサー（DJM等）は高いですか？", acceptedAnswer: { "@type": "Answer", text: "はい。Pioneer DJ DJMシリーズは中古需要が高く高評価です。" } },
       { "@type": "Question", name: "電源アダプタがないと売れませんか？", acceptedAnswer: { "@type": "Answer", text: "売却可能ですが、付属していると査定が有利です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ミキサー買取おすすめ3社比較｜PA・DJミキサーの相場", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ミキサー買取おすすめ3社比較｜PA・DJミキサーの相場", datePublished: "2026-06-05", dateModified: "2026-12-26", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,7 +71,7 @@ export default function MixerKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】ミキサー買取おすすめ3社比較｜PA・DJミキサーの相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ミキサー（PA卓・DJミキサー）を売りたい方へ。YAMAHA・Mackie・Allen & Heath・Pioneer DJ などメーカー別の価値、アナログ/デジタルの違い、チャンネル数、状態による査定差を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
         </header>
 
         <div className="article-body">
@@ -107,8 +107,28 @@ export default function MixerKaitoriPage() {
           </section>
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>ミキサーの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、小型アナログで数千〜2万円、中型〜デジタル卓は2万円以上が目安とされています。Pioneer DJ の DJM は、島村楽器の掲示で ¥4,000（DJM-250・Cランク）〜¥248,000（DJM-V10-LF・Aランク）です（上の表・2026年11月13日確認）。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>ミキサーの買取相場は、ブランド・モデル・状態によって大きく変わります。島村楽器の掲示では、PA用の小型アナログ（YAMAHA MG06・MG10XU・MG12XU）が ¥3,000〜¥18,000、デジタル卓は YAMAHA DM3 が ¥60,000〜¥102,000、QL1 が ¥148,000〜¥297,000 です（2026年12月26日確認）。Pioneer DJ の DJM は、島村楽器の掲示で ¥4,000（DJM-250・Cランク）〜¥248,000（DJM-V10-LF・Aランク）です（上の表・2026年11月13日確認）。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
+          <h3>PA・録音用ミキサーの掲示買取価格（島村楽器）</h3>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Aランク</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Bランク</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">Cランク</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">YAMAHA MG06</td><td className="px-3 py-2">¥5,000</td><td className="px-3 py-2">¥4,000</td><td className="px-3 py-2">¥3,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA MG10XU</td><td className="px-3 py-2">¥11,000</td><td className="px-3 py-2">¥9,000</td><td className="px-3 py-2">¥6,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">YAMAHA MG12XU</td><td className="px-3 py-2">¥18,000</td><td className="px-3 py-2">¥15,000</td><td className="px-3 py-2">¥10,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA MG16XU</td><td className="px-3 py-2">¥26,000</td><td className="px-3 py-2">¥22,000</td><td className="px-3 py-2">¥15,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">YAMAHA MG20XU</td><td className="px-3 py-2">¥39,000</td><td className="px-3 py-2">¥33,000</td><td className="px-3 py-2">¥23,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ALLEN&amp;HEATH ZED16FX</td><td className="px-3 py-2">¥44,000</td><td className="px-3 py-2">¥38,000</td><td className="px-3 py-2">¥28,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ALLEN&amp;HEATH CQ-18T</td><td className="px-3 py-2">¥75,000</td><td className="px-3 py-2">¥64,000</td><td className="px-3 py-2">¥48,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">TASCAM Model 24</td><td className="px-3 py-2">¥42,000</td><td className="px-3 py-2">¥35,000</td><td className="px-3 py-2">¥24,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Soundcraft Ui24R</td><td className="px-3 py-2">¥69,000</td><td className="px-3 py-2">¥58,000</td><td className="px-3 py-2">¥42,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA DM3</td><td className="px-3 py-2">¥102,000</td><td className="px-3 py-2">¥85,000</td><td className="px-3 py-2">¥60,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">PreSonus StudioLive III 32S</td><td className="px-3 py-2">¥134,000</td><td className="px-3 py-2">¥107,000</td><td className="px-3 py-2">¥67,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA QL1</td><td className="px-3 py-2">¥297,000</td><td className="px-3 py-2">¥238,000</td><td className="px-3 py-2">¥148,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=MG12&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月26日確認）。ランクの意味は上の表と同じです。掲示額は目安で、実際の買取額を保証するものではありません。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>ミキサーを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -149,7 +169,7 @@ export default function MixerKaitoriPage() {
                 <span className="pr-4">ミキサーの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">小型アナログで数千〜2万円、中型〜デジタル卓やPioneer DJミキサーは2万〜十数万円以上が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器の掲示では、小型アナログの YAMAHA MG06・MG10XU・MG12XU が3,000〜1.8万円、デジタル卓の YAMAHA DM3 が6万〜10.2万円、DJミキサーの DJM-900NXS2 が7.9万〜11.9万円です（2026年12月26日確認）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

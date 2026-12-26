@@ -6,10 +6,10 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/roland-kaitori/' },
   title: "【2026年最新】Roland買取おすすめ3社比較｜電子ピアノ・シンセ・電子ドラムの相場",
   description:
-    "Roland（ローランド）の電子ピアノ・ステージピアノの買取価格を島村楽器・イシバシ楽器の公式掲示で早見表に（FP-90X 最大7万円・RD-2000 最大10.5万円、2026年11月確認）。持ち込み・出張の条件、シンセ・電子ドラムの相場も比較します。",
+    "Roland（ローランド）の電子ピアノ・ステージピアノの買取価格を島村楽器・イシバシ楽器の公式掲示で早見表に（FP-90X 最大7万円・RD-2000 最大9.5万円、2026年12月確認）。持ち込み・出張の条件、シンセ・電子ドラムの相場も比較します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】Roland買取おすすめ3社比較｜電子ピアノ・シンセ・電子ドラムの相場",
-    description: "Roland（ローランド）の電子ピアノ・ステージピアノの買取価格を島村楽器・イシバシ楽器の公式掲示で早見表に（FP-90X 最大7万円・RD-2000 最大10.5万円、2026年11月確認）。持ち込み・出張の条件、シンセ・電子ドラムの相場も比較します。",
+    description: "Roland（ローランド）の電子ピアノ・ステージピアノの買取価格を島村楽器・イシバシ楽器の公式掲示で早見表に（FP-90X 最大7万円・RD-2000 最大9.5万円、2026年12月確認）。持ち込み・出張の条件、シンセ・電子ドラムの相場も比較します。",
   },
 };
 
@@ -66,9 +66,9 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "Rolandの電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Rolandの電子ピアノの買取相場は、モデルや状態によって異なります。エントリーモデルのRP701で1万〜3万円、中級機のHP704で3万〜8万円、上位機のLXシリーズ（LX706・LX708はいずれも販売完了。現行はLX-5/LX-6/LX-9）で5万〜12万円、最上位のGPシリーズで10万〜25万円程度が目安です。" } },
-      { "@type": "Question", name: "Roland V-Drumsの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "Roland V-Drums（電子ドラム）の買取相場は、TD-07KVで2万〜4万円、TD-17KVXで4万〜8万円、TD-27KV2で8万〜15万円、TD-50KV2で15万〜30万円程度です。パッド・スタンドの状態やモジュールの世代が査定に影響します。" } },
-      { "@type": "Question", name: "Rolandのシンセサイザーは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、Rolandのシンセサイザーは中古市場で人気があります。特にJUNO-106やJX-8Pなどのヴィンテージアナログシンセは10万〜30万円以上の高額買取が期待できます。現行モデルのFANTOMシリーズやJUPITER-Xも安定した買取価格がつきます。" } },
+      { "@type": "Question", name: "Rolandの電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Rolandの電子ピアノの買取相場は、モデルや状態によって異なります。エントリーのRP701が1万円、HP704が3万円、上位機のLX706GPが3.4万円・LX708GPが6.6万円です（ピアノワンの参考表・2026年10月更新）。ポータブルのFP-90Xは5万〜7万円です（イシバシ楽器の掲示・2026年12月26日確認）。GPシリーズは買取価格の公開が見つからないため、個別の査定になります。" } },
+      { "@type": "Question", name: "Roland V-Drumsの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "Roland V-Drums（電子ドラム）の買取相場は、島村楽器の掲示でTD-07KVが1.8万〜3.7万円、TD-17KVX2-Sが3.6万〜7.2万円、イシバシ楽器の掲示でTD-27KV2が11万〜15万円、VAD706が27.1万〜38万円です（2026年12月26日確認）。パッド・スタンドの状態やモジュールの世代が査定に影響します。" } },
+      { "@type": "Question", name: "Rolandのシンセサイザーは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、Rolandのシンセサイザーは中古市場で人気があります。イシバシ楽器の掲示では、JUNO-106が5.1万〜7.5万円、SH-101が6.2万〜9万円、JUPITER-8が10万〜60万円です。島村楽器の掲示では、FANTOM-08が10.6万〜15.1万円、JUPITER-Xが13.9万〜19.6万円です（2026年12月26日確認）。" } },
       { "@type": "Question", name: "Roland製品を高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "Roland製品を高く売るには、(1)複数業者に査定を依頼する、(2)電源アダプター・ペダル・スタンド等の付属品を揃える、(3)本体をクリーニングする、(4)新モデル発表前に売る、の4つがポイントです。特に電子ピアノは付属品（椅子・ヘッドフォン含む）の有無で大きく変わります。" } },
       { "@type": "Question", name: "大型のRoland電子ピアノは出張買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、ウリエルの出張買取なら、大型の電子ピアノも自宅で査定・買取が完結します。HP・LX・GPシリーズなど重量のある電子ピアノを運搬する必要がないため、大変便利です。査定料・出張料は無料です。" } },
     ],
@@ -78,7 +78,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】Roland買取おすすめ3社比較｜電子ピアノ・シンセ・電子ドラムの相場",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-26",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -108,7 +108,7 @@ export default function RolandKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             Roland（ローランド）の電子ピアノ、シンセサイザー、電子ドラム、ギターアンプを売りたい方へ。本記事では、Roland製品の買取に強い3社を比較し、製品カテゴリ別の買取相場、高く売るコツまで詳しく解説します。1972年創業の老舗電子楽器メーカーRolandは、中古市場でも安定した需要があります。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -117,10 +117,10 @@ export default function RolandKaitoriPage() {
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">種類</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／Cランク）</th></tr></thead>
-              <tbody className="divide-y divide-warm-border"><tr className="bg-white"><td className="px-3 py-2 font-medium">FP-30X</td><td className="px-3 py-2">ポータブル</td><td className="px-3 py-2">¥30,000／¥25,000／¥20,000</td><td className="px-3 py-2">検索に該当なし</td></tr><tr className="bg-cream/50"><td className="px-3 py-2 font-medium">FP-E50</td><td className="px-3 py-2">ポータブル</td><td className="px-3 py-2">¥55,000／¥48,000／¥40,000</td><td className="px-3 py-2">検索に該当なし</td></tr><tr className="bg-white"><td className="px-3 py-2 font-medium">FP-90X</td><td className="px-3 py-2">ポータブル</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td><td className="px-3 py-2">検索に該当なし</td></tr><tr className="bg-cream/50"><td className="px-3 py-2 font-medium">RD-88</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥55,000／¥46,000／¥38,000</td><td className="px-3 py-2">¥52,000／¥44,000／¥32,000</td></tr><tr className="bg-white"><td className="px-3 py-2 font-medium">RD-88EX</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td><td className="px-3 py-2">¥80,000／¥70,000／¥53,000</td></tr><tr className="bg-cream/50"><td className="px-3 py-2 font-medium">RD-2000</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥95,000／¥81,000／¥67,000</td><td className="px-3 py-2">¥105,000／¥90,000／¥75,000</td></tr><tr className="bg-white"><td className="px-3 py-2 font-medium">RD-2000EX</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥115,000／¥98,000／¥82,000</td><td className="px-3 py-2">¥155,000／¥135,000／¥103,000</td></tr></tbody>
+              <tbody className="divide-y divide-warm-border"><tr className="bg-white"><td className="px-3 py-2 font-medium">FP-30X</td><td className="px-3 py-2">ポータブル</td><td className="px-3 py-2">¥30,000／¥25,000／¥20,000</td><td className="px-3 py-2">検索に該当なし</td></tr><tr className="bg-cream/50"><td className="px-3 py-2 font-medium">FP-E50</td><td className="px-3 py-2">ポータブル</td><td className="px-3 py-2">¥55,000／¥48,000／¥40,000</td><td className="px-3 py-2">検索に該当なし</td></tr><tr className="bg-white"><td className="px-3 py-2 font-medium">FP-90X</td><td className="px-3 py-2">ポータブル</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td><td className="px-3 py-2">検索に該当なし</td></tr><tr className="bg-cream/50"><td className="px-3 py-2 font-medium">RD-88</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥55,000／¥46,000／¥38,000</td><td className="px-3 py-2">¥52,000／¥44,000／¥32,000</td></tr><tr className="bg-white"><td className="px-3 py-2 font-medium">RD-88EX</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td><td className="px-3 py-2">¥80,000／¥70,000／¥53,000</td></tr><tr className="bg-cream/50"><td className="px-3 py-2 font-medium">RD-2000</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥95,000／¥81,000／¥67,000</td><td className="px-3 py-2">¥44,000／¥33,000／¥16,000</td></tr><tr className="bg-white"><td className="px-3 py-2 font-medium">RD-2000EX</td><td className="px-3 py-2">ステージピアノ</td><td className="px-3 py-2">¥115,000／¥98,000／¥82,000</td><td className="px-3 py-2">¥155,000／¥135,000／¥103,000</td></tr></tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-4">出典: <a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Roland%20FP-90X&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器 買取価格検索</a>／<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=RD-&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器 買取価格検索</a>（いずれも2026年11月11日確認）。各社とも「商品状態や時期によって金額が増減する目安」としています。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-4">出典: <a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Roland%20FP-90X&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器 買取価格検索</a>／<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=RD-&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器 買取価格検索</a>（いずれも2026年12月26日確認）。RD-2000 の島村楽器の額は、以前の ¥105,000／¥90,000／¥75,000 から現在の掲示に直しました。各社とも「商品状態や時期によって金額が増減する目安」としています。</p>
           <h3 className="font-bold text-base mb-2">家庭用（HP・RP・DP）を含む年式つきの買取実績</h3>
           <p className="text-sm text-warm-gray leading-relaxed mb-3"><strong>家庭用の電子ピアノは、2015〜2017年製の一般中古で 5,000〜8,000円</strong> の買取実績です。2022〜2023年製の FP-60X・RD-88 は 20,000〜40,000円で、年式が新しくポータブル・ステージ系ほど高い傾向が実績からも読み取れます。</p>
           <div className="table-wrapper mb-3">
@@ -192,17 +192,17 @@ export default function RolandKaitoriPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">FPシリーズ（ポータブル）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜7万円</td><td className="px-4 py-3 text-warm-gray">FP-30X〜FP-90X。イシバシ楽器の掲示は FP-30X ¥20,000〜¥30,000・FP-90X ¥50,000〜¥70,000（2026年11月11日）</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">RPシリーズ（エントリー）</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜3万円</td><td className="px-4 py-3 text-warm-gray">RP701等。初心者向け</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">HPシリーズ（中級）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜8万円</td><td className="px-4 py-3 text-warm-gray">HP704等。家庭用の定番</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">LXシリーズ（上級）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">LX706/LX708（いずれも販売完了の旧世代。現行はLX-5/LX-6/LX-9）</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">GPシリーズ（グランド型）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">GP609（販売完了）/GP-6/GP-9。グランドピアノ型</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">RDシリーズ（ステージピアノ）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜15.5万円</td><td className="px-4 py-3 text-warm-gray">RD-88〜RD-2000EX。島村楽器・イシバシ楽器の掲示は RD-88 ¥32,000〜¥55,000・RD-2000EX ¥82,000〜¥155,000（2026年11月11日）</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">FPシリーズ（ポータブル）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜7万円</td><td className="px-4 py-3 text-warm-gray">FP-30X〜FP-90X。イシバシ楽器の掲示は FP-30X ¥20,000〜¥30,000・FP-90X ¥50,000〜¥70,000（2026年12月26日）</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">RPシリーズ（エントリー）</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜1万円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの参考表：RP701 ¥10,000・RP501R ¥6,000・RP401R ¥3,000</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">HPシリーズ（中級）</td><td className="px-4 py-3 text-gold-dark font-bold">6,000〜3万円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの参考表：HP704 ¥30,000・HP702（LA）¥28,000・HP605 ¥19,000・HP305GP ¥6,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">LXシリーズ（上級）</td><td className="px-4 py-3 text-gold-dark font-bold">1.9万〜6.6万円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの参考表：LX708GP ¥66,000・LX706GP ¥34,000・LX705 ¥19,000（LX706・LX708は販売完了。現行はLX-5/LX-6/LX-9）</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">GPシリーズ（グランド型）</td><td className="px-4 py-3 text-gold-dark font-bold">公開額なし</td><td className="px-4 py-3 text-warm-gray">GP609（販売完了）/GP-6/GP-9。買取価格の公開が見つからないため個別査定</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">RDシリーズ（ステージピアノ）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜15.5万円</td><td className="px-4 py-3 text-warm-gray">RD-88〜RD-2000EX。島村楽器・イシバシ楽器の掲示は RD-88 ¥32,000〜¥55,000・RD-2000EX ¥82,000〜¥155,000（2026年12月26日）</td></tr>
               </tbody>
             </table>
           </div>
 
-          <p className="text-xs text-warm-gray -mt-4 mb-6">LX706・LX708・GP609はローランドの製品ページに「販売完了」と表示されています。現行のLXシリーズはLX-9/LX-6/LX-5です（2026年11月1日確認）。買取相場の金額は従来の掲載値のままです。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">LX706・LX708・GP609はローランドの製品ページに「販売完了」と表示されています。現行のLXシリーズはLX-9/LX-6/LX-5です（2026年11月1日確認）。RP・HP・LX の金額は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月26日確認）、FP・RD は島村楽器とイシバシ楽器の掲示です。製造年や状態で変わる参考額です。</p>
 
           <p>電子ピアノは年式が新しいほど買取価格が高くなる傾向があります。発売から5年以上経過したモデルは、音源技術の進歩もあり、買取価格が大きく下がることがあります。<strong>使わなくなったら早めに売却するのが高額買取のコツです。</strong></p>
 
@@ -216,74 +216,67 @@ export default function RolandKaitoriPage() {
 
           <p>Rolandのシンセサイザーは、現行モデルからヴィンテージまで幅広い価格帯で取引されています。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">FANTOM-06/07/08</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">フラッグシップ。鍵盤数で変動</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">JUPITER-X / Xm</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">ZEN-Core搭載</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">JUNO-DS61/88</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜5万円</td><td className="px-4 py-3 text-warm-gray">軽量で持ち運びやすい</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">JUNO-106（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜30万円</td><td className="px-4 py-3 text-warm-gray">1984年発売。高騰中</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Jupiter-8（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜100万円超</td><td className="px-4 py-3 text-warm-gray">1981年発売。伝説的名機</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">JX-8P（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">1985年発売。再評価中</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">SH-101（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">テクノ/ハウスで人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">TR-808/TR-909（ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜80万円</td><td className="px-4 py-3 text-warm-gray">リズムマシンの伝説</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">FANTOM-06</td><td className="px-3 py-2">¥101,000／¥89,000／¥72,000</td><td className="px-3 py-2">¥85,000／¥72,000／¥61,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">FANTOM-07</td><td className="px-3 py-2">¥131,000／¥116,000／¥93,000</td><td className="px-3 py-2">¥90,000／¥76,000／¥63,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">FANTOM-08</td><td className="px-3 py-2">¥151,000／¥132,000／¥106,000</td><td className="px-3 py-2">¥105,000／¥90,000／¥75,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">JUPITER-X</td><td className="px-3 py-2">¥196,000／¥173,000／¥139,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">JUPITER-Xm</td><td className="px-3 py-2">¥62,000／¥52,000／¥36,000</td><td className="px-3 py-2">¥80,000／¥70,000／¥60,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">JUNO-DS61</td><td className="px-3 py-2">¥40,000／¥35,000／¥27,000</td><td className="px-3 py-2">¥40,000／¥34,000／¥28,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">JUNO-DS88</td><td className="px-3 py-2">¥67,000／¥58,000／¥44,000</td><td className="px-3 py-2">¥65,000／¥55,000／¥46,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">JUNO-106（1984年発売）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥75,000／¥63,000／¥51,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">JUPITER-8（1981年発売）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥600,000／¥300,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">JX-8P（1985年発売）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥18,000／¥15,000／¥12,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">SH-101</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥90,000／¥76,000／¥62,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=FANTOM&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Roland%20JUNO&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月26日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認できなかったものです。イシバシ楽器に掲示のない TR-808・TR-909 は、<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=Roland+TR-808" target="_blank" rel="nofollow noopener" className="underline">Yahoo!オークション</a>で TR-808 が ¥433,900〜¥661,100（9件）、TR-909 が ¥526,000〜¥600,600（3件）で落札されています（2026年7〜12月）。売買された価格で、店の買取額ではありません。</p>
 
-          <p>ヴィンテージシンセサイザーは年々価格が上昇しており、特にJUNO-106やTR-808/909は<strong>コレクター需要が非常に高く、状態が良ければ驚くほどの高額で取引</strong>されています。売却を検討している場合は、早めの行動をおすすめします。</p>
+          <p>ヴィンテージシンセサイザーは状態で差が大きく、イシバシ楽器の掲示ではJUPITER-8が美品と並品で6倍違います。JUNO-106は、Yahoo!オークションではおおむね8万〜16万円で落札されています。<strong>音が出るか・全鍵が反応するかを確認してから査定に出してください</strong>。売却を検討している場合は、早めの行動をおすすめします。</p>
 
           <CtaBox />
 
           <h2 id="drums">Roland V-Drums（電子ドラム）の買取相場</h2>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">TD-07KV</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜4万円</td><td className="px-4 py-3 text-warm-gray">エントリーモデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">TD-17KVX</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜8万円</td><td className="px-4 py-3 text-warm-gray">中級機の定番</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">TD-27KV2</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td><td className="px-4 py-3 text-warm-gray">上級機。表現力が高い</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">TD-50KV2</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜30万円</td><td className="px-4 py-3 text-warm-gray">フラッグシップ</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">VAD706</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜40万円</td><td className="px-4 py-3 text-warm-gray">木製シェル採用の最上位</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">TD-07KV</td><td className="px-3 py-2">¥37,000／¥29,000／¥18,000</td><td className="px-3 py-2">¥50,000／¥42,000／¥32,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">TD-17KVX-S</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥80,000／¥65,000／¥50,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">TD-17KVX2-S</td><td className="px-3 py-2">¥72,000／¥57,000／¥36,000</td><td className="px-3 py-2">¥85,000／¥70,000／¥55,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">TD-27KV2</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥150,000／¥130,000／¥110,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">TD-50K2-S</td><td className="px-3 py-2">¥91,000／¥64,000／¥27,000</td><td className="px-3 py-2">¥160,000／¥134,000／¥110,000（TD-50K2・KD-10付きセット）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">VAD506</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥200,000／¥170,000／¥140,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">VAD706</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥380,000／¥320,000／¥271,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">TD713</td><td className="px-3 py-2">¥157,000／¥123,000／¥78,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">TD713-S</td><td className="px-3 py-2">¥193,000／¥152,000／¥96,000</td><td className="px-3 py-2">—</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=TD-&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Roland%20TD&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月26日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認できなかったものです。イシバシ楽器の額は型番ごとに、スタンドやキックを含むセットの構成が決まっています。</p>
 
           <p>V-Drumsは<strong>パッド・ハイハット・シンバルの状態</strong>が査定に大きく影響します。ゴムパッドのへたりやメッシュヘッドの張り具合、ハイハットコントローラーの動作確認は査定前にチェックしておいてください。</p>
 
           <h2 id="amp">Rolandギターアンプの買取相場</h2>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">JC-120（Jazz Chorus）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜8万円</td><td className="px-4 py-3 text-warm-gray">定番クリーンアンプ。年式問わず人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">JC-40</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜4万円</td><td className="px-4 py-3 text-warm-gray">JC-120の小型版</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">CUBE Street II</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜1.5万円</td><td className="px-4 py-3 text-warm-gray">バッテリー駆動ストリート向け</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">BOSS KATANA-100 MkII</td><td className="px-4 py-3 text-gold-dark font-bold">1.5万〜3万円</td><td className="px-4 py-3 text-warm-gray">BOSS/Roland。コスパ高く人気</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">JC-120</td><td className="px-3 py-2">¥33,000／¥24,000／¥13,000</td><td className="px-3 py-2">年式別の掲示：美品で ¥23,000〜¥45,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">JC-120P</td><td className="px-3 py-2">¥50,000／¥39,000／¥25,000</td><td className="px-3 py-2">¥45,000／¥38,000／¥31,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">JC-40</td><td className="px-3 py-2">¥25,000／¥19,000／¥12,000</td><td className="px-3 py-2">¥30,000／¥25,000／¥20,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">BOSS CUBE Street II</td><td className="px-3 py-2">¥16,000／¥12,000／¥8,000</td><td className="px-3 py-2">¥17,500／¥15,000／¥12,500</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">BOSS KATANA-100 MkII</td><td className="px-3 py-2">¥17,000／¥13,000／¥7,000</td><td className="px-3 py-2">¥18,000／¥15,000／¥13,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=JC-&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Roland%20JC&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月26日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認できなかったものです。</p>
 
           <p>JC-120（Jazz Chorus）はスタジオやライブハウスの定番アンプとして長年愛用されており、<strong>中古市場でも安定した需要</strong>があります。年式が古くても状態が良ければ高額査定が期待できます。</p>
 
@@ -319,7 +312,7 @@ export default function RolandKaitoriPage() {
           <p>ヒカカク！で一括査定を行い、複数業者の査定額を比較してください。特にヴィンテージシンセは業者によって評価が大きく異なるため、必ず複数社の見積もりを取ることが重要です。</p>
 
           <h3>コツ2: 付属品を揃える</h3>
-          <p>電源アダプター・ペダル（ダンパーペダル含む）・スタンド・椅子・ヘッドフォン・取扱説明書・元箱など、購入時の付属品を可能な限り揃えてください。<strong>電子ピアノの場合、専用スタンドと椅子の有無で査定額が数千円〜1万円変わる</strong>ことがあります。</p>
+          <p>電源アダプター・ペダル（ダンパーペダル含む）・スタンド・椅子・ヘッドフォン・取扱説明書・元箱など、購入時の付属品を可能な限り揃えてください。<strong>電子ピアノは、専用スタンドと椅子の有無が査定に影響します</strong>。</p>
 
           <h3>コツ3: 動作確認とクリーニング</h3>
           <p>全鍵盤・全パッドが正常に動作するかご確認ください。鍵盤の黄ばみはメラミンスポンジで軽く拭き、本体のホコリはエアダスターで除去。ディスプレイの保護フィルムを貼ったまま使用していた場合は、そのままの方が好印象です。</p>
@@ -340,14 +333,14 @@ export default function RolandKaitoriPage() {
                 <span className="pr-4">Rolandの電子ピアノの買取相場はいくらですか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">Rolandの電子ピアノの買取相場は、エントリーモデルのRP701で1万〜3万円、中級機のHP704で3万〜8万円、上位機のLXシリーズ（LX706・LX708はいずれも販売完了。現行はLX-5/LX-6/LX-9）で5万〜12万円、最上位のGPシリーズで10万〜25万円程度が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">エントリーのRP701が1万円、HP704が3万円、上位機のLX706GPが3.4万円・LX708GPが6.6万円です（ピアノワンの参考表・2026年10月更新）。ポータブルのFP-90Xは5万〜7万円です（イシバシ楽器の掲示・2026年12月26日確認）。GPシリーズは買取価格の公開が見つからないため、個別の査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">Roland V-Drumsの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">TD-07KVで2万〜4万円、TD-17KVXで4万〜8万円、TD-27KV2で8万〜15万円、TD-50KV2で15万〜30万円程度です。パッドやモジュールの状態が査定に影響します。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器の掲示でTD-07KVが1.8万〜3.7万円、TD-17KVX2-Sが3.6万〜7.2万円、イシバシ楽器の掲示でTD-27KV2が11万〜15万円、VAD706が27.1万〜38万円です（2026年12月26日確認）。パッドやモジュールの状態が査定に影響します。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
