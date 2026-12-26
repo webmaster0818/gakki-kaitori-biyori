@@ -4,21 +4,21 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-19）「打楽器 買取」。
 // 一次データ:
-//   ① 島村楽器「買取価格検索」のドラムカテゴリ（cat=12）全8,073行を取得（2026-11-19）→ 楽器カテゴリーの内訳を当サイトで集計
-//      （シンバル3,781・スネアドラム2,914・その他ハードウェア1,256・電子ドラム122。ハンドパーカッション・コンサート打楽器の行は0）。
-//   ② ヤフオクの落札済み検索「コンガ」「ジャンベ」「ボンゴ」「ティンパニ」「グロッケン」「ビブラフォン」（2026-11-19 取得・各100件前後）。
+//   ① 島村楽器「買取価格検索」のドラムカテゴリ（cat=12）全8,077行を取得（2026-12-26・全81ページ）→ 楽器カテゴリーの内訳を当サイトで集計
+//      （シンバル3,784・スネアドラム2,914・その他ハードウェア1,256・電子ドラム122・その他ドラム・パーカッション1〔istanbul MEHMET 18 TRAD〕。ハンドパーカッション・コンサート打楽器の行は0）。
+//   ② ヤフオクの落札済み検索「コンガ」「ジャンベ」「ボンゴ」「ティンパニ」「グロッケン」「ビブラフォン」（2026-12-26 取得・各2ページ＝100件、ビブラフォンは全70件）。
 //      取得は scripts/fetch-yahoo-medians-gakki.py の fetch / extract_listings を流用（データファイルには書いていない）。
 //      タイトルに打楽器メーカー名（LP・Pearl・REMO・TOCA・MEINL・YAMAHA・ADAMS・Saito・KOROGI・Ludwig・KAWAI・KOSTH・Gon Bops・Nikkan・Tribal Beat など）があるものに限り、
-//      レコード・CD・ゲーム周辺機器・スカーフ・ヘッド単体・スタンド単体・マレット・チューニングキー・子供用・新品/未使用を除外。
+//      レコード・CD・ゲーム周辺機器・スカーフ・カタログ・ヘッド単体・スタンド単体・ケース単体・マレット・チューニングキー・子供用・新品/未使用・1,000円未満を除外。
 //      「直接引取」の件数は、タイトルに「引取」「引き取り」「手渡し」「配送不可」「店頭受取」「直接取引」のいずれかがある出品を数えた。
-// 業者の対応は各社公式（2026-11-19 取得・HTMLコメントと script 除外）:
+// 業者の対応は各社公式（2026-12-26 取得・HTMLコメントと script 除外）:
 //   島村楽器 https://www.shimamura.co.jp/used/（鍵盤打楽器は買取対象外・アコースティックドラムセットは一部店舗の店舗買取のみ）
 //   楽器の買取屋さん https://gakkikaitori.co.jp/purchase/category/?big-cat=percussion（パーカッションの買取事例68件・内訳）
 //   イシバシ楽器 https://www.ishibashi.co.jp/kaitori/（ドラム買取の対象品目）
 //   ティファナ https://www.tifana.net/music/（楽器の買取品目に「打楽器」）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月19日";
+const ASOF = "2026年12月26日";
 const SHIMA_USED = "https://www.shimamura.co.jp/used/";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=12&inst=&brand=&model=&num=100&pg=1";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=percussion";
@@ -26,10 +26,11 @@ const ISHIBASHI = "https://www.ishibashi.co.jp/kaitori/";
 const TIFANA = "https://www.tifana.net/music/";
 
 const SHIMA_CAT: { cat: string; n: number }[] = [
-  { cat: "シンバル", n: 3781 },
+  { cat: "シンバル", n: 3784 },
   { cat: "スネアドラム", n: 2914 },
   { cat: "その他 ハードウェア", n: 1256 },
   { cat: "電子ドラム", n: 122 },
+  { cat: "その他ドラム・パーカッション", n: 1 },
 ];
 
 const KAITORIYA_ROWS: { kind: string; n: number; min: string; mid: string; max: string }[] = [
@@ -41,12 +42,12 @@ const KAITORIYA_ROWS: { kind: string; n: number; min: string; mid: string; max: 
 ];
 
 const Y_ROWS: { kind: string; n: number; median: string; range: string; pickup: number }[] = [
-  { kind: "ティンパニ", n: 29, median: "65,010円", range: "6,000〜990,000円", pickup: 17 },
-  { kind: "ビブラフォン", n: 18, median: "62,700円", range: "1,100〜366,410円", pickup: 13 },
-  { kind: "コンガ", n: 23, median: "18,000円", range: "1,100〜132,000円", pickup: 4 },
-  { kind: "ジャンベ", n: 26, median: "14,960円", range: "1,430〜56,000円", pickup: 1 },
-  { kind: "グロッケン", n: 31, median: "11,244円", range: "1,000〜82,200円", pickup: 0 },
-  { kind: "ボンゴ", n: 7, median: "3,100円", range: "1,000〜22,500円", pickup: 0 },
+  { kind: "ティンパニ", n: 35, median: "46,750円", range: "5,775〜351,000円", pickup: 19 },
+  { kind: "ビブラフォン", n: 15, median: "70,400円", range: "1,100〜366,410円", pickup: 11 },
+  { kind: "コンガ", n: 40, median: "13,354円", range: "1,100〜127,600円", pickup: 2 },
+  { kind: "ジャンベ", n: 32, median: "12,430円", range: "1,100〜46,400円", pickup: 0 },
+  { kind: "グロッケン", n: 55, median: "9,075円", range: "1,012〜210,000円", pickup: 0 },
+  { kind: "ボンゴ", n: 6, median: "5,415円", range: "3,680〜6,500円", pickup: 0 },
 ];
 
 const yen = (n: number) => n.toLocaleString("ja-JP");
@@ -55,7 +56,7 @@ const SHIMA_TOTAL = SHIMA_CAT.reduce((a, b) => a + b.n, 0);
 const FAQ = [
   {
     q: "島村楽器でコンガやティンパニを売れますか？",
-    a: `島村楽器の買取価格検索のドラムカテゴリ（${yen(SHIMA_TOTAL)}行・${ASOF}取得）はシンバル・スネアドラム・ハードウェア・電子ドラムだけで、コンガやティンパニなどの掲示はありませんでした。マリンバ・ビブラフォンなどの鍵盤打楽器は「買取取り扱いのない楽器」に挙げられています。売れるかどうかは店舗に問い合わせて確認してください。`,
+    a: `島村楽器の買取価格検索のドラムカテゴリ（${yen(SHIMA_TOTAL)}行・${ASOF}取得）はシンバル・スネアドラム・ハードウェア・電子ドラムが中心で、コンガやティンパニなどの掲示はありませんでした。マリンバ・ビブラフォンなどの鍵盤打楽器は「買取取り扱いのない楽器」に挙げられています。売れるかどうかは店舗に問い合わせて確認してください。`,
   },
   {
     q: "打楽器の買取事例を公開している業者はありますか？",
@@ -63,11 +64,11 @@ const FAQ = [
   },
   {
     q: "大型の打楽器は宅配で送れますか？",
-    a: "ヤフオクで落札されたティンパニ29件のうち17件、ビブラフォン18件のうち13件は、タイトルに直接引取・配送不可などの条件が書かれていました。大型の打楽器は出張買取に対応する業者に相談するのが現実的です。",
+    a: "ヤフオクで落札されたティンパニ35件のうち19件、ビブラフォン15件のうち11件は、タイトルに直接引取・配送不可などの条件が書かれていました。大型の打楽器は出張買取に対応する業者に相談するのが現実的です。",
   },
   {
     q: "スネアやシンバルはどこで相場を調べられますか？",
-    a: "島村楽器の買取価格検索ではスネアドラム2,914型番・シンバル3,781型番の掲示買取価格を型番で調べられます。スネアの集計は当サイトのスネアドラムの買取ページで整理しています。",
+    a: "島村楽器の買取価格検索ではスネアドラム2,914型番・シンバル3,784型番の掲示買取価格を型番で調べられます。スネアの集計は当サイトのスネアドラムの買取ページで整理しています。",
   },
 ];
 
@@ -101,7 +102,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/dagakki-kaitori/" },
   title: "打楽器の買取｜種類別の落札相場と、コンガ・ティンパニを扱う業者・扱わない楽器店【2026年12月】",
   description:
-    "打楽器の買取相場を、ティンパニ・ビブラフォン・コンガ・ジャンベ・グロッケン・ボンゴのヤフオク落札から種類別に集計しました。島村楽器の掲示8,073行の内訳と、パーカッションの買取事例を公開している業者を公式情報で整理しています。",
+    "打楽器の買取相場を、ティンパニ・ビブラフォン・コンガ・ジャンベ・グロッケン・ボンゴのヤフオク落札から種類別に集計しました。島村楽器の掲示8,077行の内訳と、パーカッションの買取事例を公開している業者を公式情報で整理しています。",
   openGraph: {
     images: ["/og-image.png"],
     title: "打楽器の買取｜種類別の落札相場と、扱う業者・扱わない楽器店【2026年12月】",
@@ -117,7 +118,7 @@ export default function Page() {
         "@type": "Article",
         headline: "打楽器の買取｜種類別の落札相場と、コンガ・ティンパニを扱う業者・扱わない楽器店",
         datePublished: "2026-11-19",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-26",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/dagakki-kaitori/",
       },
@@ -160,7 +161,7 @@ export default function Page() {
             島村楽器の買取価格検索のドラムカテゴリ{yen(SHIMA_TOTAL)}行は<strong>すべてドラム関連で、コンガ・ジャンベ・ティンパニなどの掲示は0件</strong>でした。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            ヤフオクの落札では、<strong>ティンパニ・ビブラフォンの中央値が6万円台</strong>、コンガ・ジャンベ・グロッケンは1万円台でした。
+            ヤフオクの落札では、<strong>中央値はビブラフォンが7万円台、ティンパニが4万円台</strong>、コンガ・ジャンベは1万円台、グロッケンは9千円台でした。
             ティンパニ・ビブラフォンは半数以上が直接引取の条件つきで、出張に対応する業者が中心の売り先になります。
           </p>
         </div>
@@ -191,12 +192,12 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          高値の出品は、ティンパニが ADAMS の4台セット（990,000円）やヤマハのペダルティンパニ4台セット（501,000円）、ビブラフォンがヤマハ YV-3000AJ（278,300円・331,100円）、
-          コンガが LP・Gon Bops のペアでした。同じ種類でもセットか1台か、ペダル式か手締め式かで価格が大きく変わります。ボンゴは件数が7件と少なく、参考値です。
+          高値の出品は、ティンパニがヤマハの3台セット（TP-523C・TP-526C・TP-569C、300,000円・351,000円）、ビブラフォンが Saito（332,200円・366,410円）とヤマハ YV-3000AJ（278,300円・331,100円）、
+          コンガが LP の Galaxy Giovanni シリーズ（127,600円）でした。同じ種類でもセットか1台か、ペダル式か手締め式かで価格が大きく変わります。ボンゴは件数が6件と少なく、参考値です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          集計方法：ヤフオクの落札済み検索（{ASOF}取得・種類ごとに100件前後）から、タイトルに打楽器メーカー名（LP・Pearl・REMO・TOCA・MEINL・YAMAHA・ADAMS・Saito・KOROGI・Ludwig・KAWAI・KOSTH・Gon Bops・Nikkan など）があるものに限り、
-          レコード・CD・ゲーム周辺機器・ヘッド単体・スタンド単体・マレット・子供用・新品/未使用を除きました。「直接引取の記載」はタイトルに引取・手渡し・配送不可・店頭受取の記載がある件数です。
+          集計方法：ヤフオクの落札済み検索（{ASOF}取得・種類ごとに新しい順の100件。ビブラフォンは該当の全70件）から、タイトルに打楽器メーカー名（LP・Pearl・REMO・TOCA・MEINL・YAMAHA・ADAMS・Saito・KOROGI・Ludwig・KAWAI・KOSTH・Gon Bops・Nikkan・SONOR・Deagan・Musser など）があるものに限り、
+          レコード・CD・ゲーム周辺機器・カタログ・ヘッド単体・スタンド単体・マレット・子供用・新品/未使用と、1,000円未満の落札を除きました。「直接引取の記載」はタイトルに引取・手渡し・配送不可・店頭受取の記載がある件数です。
           落札価格は個人間・業者の販売価格であり、買取価格ではありません。
         </p>
 

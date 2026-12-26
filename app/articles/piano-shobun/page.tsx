@@ -3,7 +3,7 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-12-01 20時の回）「ピアノ 処分」。競合 pianocenter.jp の queue から。
-// ⚠️ 本文の事実は自治体の公式ページと業者の公式サイト（いずれも 2026-12-01 取得）だけから。
+// ⚠️ 本文の事実は自治体の公式ページと業者の公式サイト（2026-12-01 取得・2026-12-26 に全7ページを再取得して一致を確認）だけから。
 //   板橋区 粗大ごみFAQ https://www.city.itabashi.tokyo.jp/faq/tetsuduki/gomi/1044412/1044414.html
 //   名古屋市 粗大ごみ手数料 https://www.city.nagoya.jp/kurashi/gomi/1012183/1035058/1012184/1012185.html
 //   広島市 市で収集しないごみ https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026099/1026100/1003170.html
@@ -12,7 +12,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   タケモトピアノ https://www.takemotopiano.com/kaitori/ ／ ピアノの買取屋さん https://piano-kaitoriyasan.com/lp/
 //   電子ピアノの粗大ごみは /articles/denshi-piano-sodaigomi/、子どもが辞めた場合の判断は /articles/kodomo-piano-yameta/ に分けている（意図を重ねない）。
 
-const ASOF = "2026年12月1日";
+const ASOF = "2026年12月26日";
 const ITABASHI = "https://www.city.itabashi.tokyo.jp/faq/tetsuduki/gomi/1044412/1044414.html";
 const NAGOYA = "https://www.city.nagoya.jp/kurashi/gomi/1012183/1035058/1012184/1012185.html";
 const HIROSHIMA = "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026099/1026100/1003170.html";
@@ -134,7 +134,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの処分方法と費用｜粗大ごみに出せない4市区の案内と、無料で引き取られる条件",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-26",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-shobun/",
       },
