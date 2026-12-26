@@ -3,12 +3,12 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 const PUBLISHED = "2026-10-08";
-const UPDATED = "2026-12-17";
-const UPDATED_JA = "2026年12月17日";
+const UPDATED = "2026-12-27";
+const UPDATED_JA = "2026年12月27日";
 const URL = "https://gakkikaitori-biyori.com/articles/hikakaku-gakki-kaitori-kuchikomi/";
 const TITLE = "ヒカカクの楽器買取 口コミ・評判は？一括査定の仕組み・流れ・注意点【2026年12月最新】";
 const DESC =
-  "ヒカカク！で楽器を売る前に知りたい口コミ・評判を、公式クチコミの評価分布（総合3.4・1,083件）と傾向から出典付きで整理。無料・最大20社の一括査定の仕組み、楽器を出した人の投稿17件の集計、楽器カテゴリ（1,129社）の使い方、送料・電話連絡・本人確認・未成年・出張のクーリング・オフ、向いている人まで解説。";
+  "ヒカカク！で楽器を売る前に知りたい口コミ・評判を、公式クチコミの評価分布（総合3.4・1,083件）と傾向から出典付きで整理。無料・最大20社の一括査定の仕組み、楽器を出した人の投稿17件の集計、楽器カテゴリ（1,132社）の使い方、送料・電話連絡・本人確認・未成年・出張のクーリング・オフ、向いている人まで解説。";
 
 const faqs = [
   {
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "ピアノやドラムなど大型の楽器も一括査定できますか？",
-    a: "できます。ピアノは「ピアノ」の専用カテゴリ（2026年12月17日時点で616社掲載）、ドラム・ギター・管楽器などは「楽器」カテゴリ（同1,131社掲載）です。大型楽器は申込時の買取方法で「出張」を選んでおくと、自宅まで引き取りに来る業者が見つかりやすくなります。",
+    a: "できます。ピアノは「ピアノ」の専用カテゴリ（2026年12月27日時点で616社掲載）、ドラム・ギター・管楽器などは「楽器」カテゴリ（同1,132社掲載）です。大型楽器は申込時の買取方法で「出張」を選んでおくと、自宅まで引き取りに来る業者が見つかりやすくなります。",
   },
   {
     q: "査定後にキャンセルしたいときは？",
@@ -33,7 +33,11 @@ const faqs = [
   },
   {
     q: "ヒカカク！の口コミは悪いものが多いのですか？",
-    a: "公式クチコミページ（2026年12月17日時点）では総合評価3.4、星5が425件、星1が266件で、公式自身が「悪い・ひどい・買取が安いというクチコミの比率は32.5%」と表示しています。気になる内容は電話の多さと見積もり業者数の少なさに集中しています。運営がじげんに移った2024年10月以降の52件に限ると、星1〜2は5件（9.6%）です。楽器を出したと読める投稿17件の平均は3.59でした。詳しくは本文の評判の章をご覧ください。",
+    a: "公式クチコミページ（2026年12月27日時点）では総合評価3.4、星5が425件、星1が266件で、公式自身が「悪い・ひどい・買取が安いというクチコミの比率は32.5%」と表示しています。気になる内容は電話の多さと見積もり業者数の少なさに集中しています。運営がじげんに移った2024年10月以降の52件に限ると、星1〜2は5件（9.6%）です。楽器を出したと読める投稿17件の平均は3.59でした。詳しくは本文の評判の章をご覧ください。",
+  },
+  {
+    q: "楽器の査定額は業者によってどのくらい違いますか？",
+    a: "品物によります。公式の「楽器の査定実績」（2026年12月27日確認）では、同じテナーサックスに4社が1万円〜6万5,000円、同じEpiphoneのエレキギターに6社が5,000円〜3万3,000円を付けた例がある一方、Gibson J-45は2社とも11万円前後でした。いずれも査定額で、実際の買取額は実物の確認で変わることがあります。",
   },
   {
     q: "ヒカカク！の店舗に楽器を持ち込めますか？",
@@ -154,14 +158,15 @@ export default function HikakakuGakkiKuchikomiPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             「楽器を一括査定に出したいけれど、ヒカカク！の評判は実際どうなのか」を知りたい方向けに、公式サイトと公式クチコミページを2026年10月8日に確認して整理しました。2026年11月27日に公式クチコミの一覧（全13ページ・1,083件）を1件ずつ数え直し、{UPDATED_JA}にクチコミの総合評価・星別件数・最新の投稿日（いずれも変化なし）と、カテゴリの掲載数と買取実績・よくあるご質問・利用規約・運営者情報を再確認しています。本文の口コミは転載せず、件数・評価の集計と内容の要約だけを出典付きで示します。本記事は広告（PR）リンクを含みます。
           </p>
-          <p className="text-xs text-warm-gray mt-2">公開日: 2026年10月8日／更新日: {UPDATED_JA}（「やばい・怪しい？」への答え〔運営会社の適時開示と無料の仕組み〕と、業者とトラブルになったときの相談先を追加。カテゴリの掲載数を更新。12月7日に本人確認書類・未成年の同意・出張買取のクーリング・オフ・業者ごとのクチコミページの見方を追加）</p>
+          <p className="text-xs text-warm-gray mt-2">公開日: 2026年10月8日／更新日: {UPDATED_JA}（公式の査定実績から、同じ楽器に付いた査定額の差を追加。カテゴリの掲載数と、カテゴリ内の最新のクチコミを更新。12月17日に運営会社・無料の仕組みとトラブルの相談先、12月7日に本人確認書類・未成年の同意・出張買取のクーリング・オフ・業者ごとのクチコミページの見方を追加）</p>
         </header>
 
         <section className="article-body space-y-4 text-[15px] leading-relaxed">
           <h2 id="conclusion">ヒカカクの楽器買取が適している方</h2>
           <ul className="list-disc pl-6 space-y-2">
             <li>ヒカカク！は<strong>買取店を紹介する比較サイト</strong>で、自社では査定も買取もしない。利用は<strong>無料</strong>、最大20社から査定結果がメールで届く。</li>
-            <li>楽器カテゴリは<strong>1,131社・39,719点</strong>、ピアノは別カテゴリで<strong>616社・864点</strong>の掲載（2026年12月17日時点の公式カテゴリページ表記）。</li>
+            <li>楽器カテゴリは<strong>1,132社・39,780点</strong>、ピアノは別カテゴリで<strong>616社・864点</strong>の掲載（2026年12月27日時点の公式カテゴリページ表記）。</li>
+            <li>公式の査定実績では、<strong>同じテナーサックスに1万円〜6万5,000円</strong>と業者で大きく開いた例も、ほぼ同額だった例もある（<a href="#satei-rei" className="text-accent underline">査定額の差</a>）。</li>
             <li>公式クチコミは<strong>総合3.4・1,083件</strong>。良い声は「一度の入力で複数社から返事」「買取不可でも丁寧」、気になる声は「電話が多い」「見積もり業者が少ない」。投稿は2020〜2023年に集中し、最新は2026年3月19日（当サイトが一覧1,083件を年別に集計）。</li>
             <li>楽器を出したと読める投稿は<strong>17件・平均3.59</strong>。ギター専門店など楽器に詳しい業者に当たった人は高評価、「楽器の専門性のない業者ばかり」「仮査定より大きく下がった」という不満もある。</li>
             <li>無料なのはサイトの利用まで。<strong>送料・梱包費・入金方法などの取引条件は、利用者と各業者の間で決める</strong>と利用規約第6条に定められている。売るときは業者から<strong>本人確認書類</strong>を求められ（古物営業法第15条）、18歳未満は保護者の同意が要る。</li>
@@ -186,13 +191,13 @@ export default function HikakakuGakkiKuchikomiPage() {
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">査定社数</th><td className="px-4 py-3">最大20社から査定結果（買取不可の場合は返信がないこともある）</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">買取方法</th><td className="px-4 py-3">宅配・出張・店頭から最大3つを希望として選択</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">対応エリア</th><td className="px-4 py-3">申込フォームで47都道府県から「お住まいの地域」を選択（必須）。出張・店頭に対応できるかは、査定を返した各業者の対応範囲による。ヒカカク！自体に持ち込める店舗はない</td></tr>
-                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">楽器カテゴリ</th><td className="px-4 py-3">掲載 39,719点・1,131社。直近1年の買取実績は「最低1円〜最高1,100,000円」と表示。絞り込みにギター・ベース・アンプ・エフェクター・管楽器・弦楽器・ドラム・電子ピアノ・DTM機材・PA機器など</td></tr>
+                <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">楽器カテゴリ</th><td className="px-4 py-3">掲載 39,780点・1,132社。直近1年の買取実績は「最低1円〜最高1,100,000円」と表示。絞り込みにギター・ベース・アンプ・エフェクター・管楽器・弦楽器・ドラム・電子ピアノ・DTM機材・PA機器など</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">ピアノカテゴリ</th><td className="px-4 py-3">掲載 864点・616社。直近1年の買取実績は「最低1,000円〜最高1,000,000円」と表示。ヤマハ・カワイのアップライト／グランドで絞り込み可</td></tr>
                 <tr className="bg-white"><th className="px-4 py-3 text-left font-medium bg-cream">利用規模</th><td className="px-4 py-3">「月間300万人以上が利用する買取比較サイト」（使い方ガイドの記載）</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">※ 数値はいずれも2026年12月17日に公式サイトの各ページを確認したもの（初回の確認は2026年10月8日。11月17日は楽器 39,480点・1,125社、ピアノ 858点・616社。11月27日は楽器 39,558点・1,128社・最高1,700,000円、ピアノ 861点・616社。12月7日は楽器 39,643点・1,129社、ピアノ 864点・616社。楽器の「直近1年の最高」は期間の入れ替わりで下がっています）。掲載点数・社数は日々変動します。</p>
+          <p className="text-xs text-warm-gray">※ 数値はいずれも2026年12月27日に公式サイトの各ページを確認したもの（初回の確認は2026年10月8日。11月17日は楽器 39,480点・1,125社、ピアノ 858点・616社。11月27日は楽器 39,558点・1,128社・最高1,700,000円、ピアノ 861点・616社。12月7日は楽器 39,643点・1,129社、ピアノ 864点・616社。12月17日は楽器 39,719点・1,131社、ピアノは同じ。楽器の「直近1年の最高」は期間の入れ替わりで下がっています）。掲載点数・社数は日々変動します。</p>
           <p>
             押さえておきたいのは、<strong>ヒカカク！自身は査定も買取もしない</strong>点です。公式FAQに「買取業者のご紹介のみ行っており、査定や買取に関しましては直接買取業者よりご連絡」とあり、利用規約第5条でも「一切の買取業務は行わず、金銭の授受には関与しない」「取引の成立・内容について保証しない」と定められています。
             査定額の妥当性や対応の良し悪しは<strong>紹介先の買取店ごとに違う</strong>ため、届いた査定を比べて選ぶ作業が利用者側に残ります。当サイトの<Link href="/articles/gakki-kaitori-osusume/" className="text-accent underline hover:text-accent-dark">楽器買取おすすめ業者3社の比較</Link>では、この一括査定と出張専門・店頭型の業者を方式別に整理しています。
@@ -261,7 +266,7 @@ export default function HikakakuGakkiKuchikomiPage() {
             楽器はギターのハードケースやアンプなど、梱包の大きさで送料が変わりやすい品です。宅配に出す前に、<strong>送料・梱包資材（専用の箱を送ってもらえるか）・振込手数料・買取不成立時の返送料</strong>をどちらが負担するかを業者に確認し、発送時の伝票番号を控えておくと、到着や査定の連絡が来ないときに状況を確かめられます。宅配買取の流れと梱包のポイントは<Link href="/articles/gakki-takuhai-kaitori/" className="text-accent underline hover:text-accent-dark">楽器の宅配買取</Link>にまとめています。
           </p>
           <p>
-            条件の決め方は業者ごとにまったく違います。一例として、ヒカカク！経由で査定を受けた人向けの案内ページを公開している加盟業者（楽器買取Qsic、2026年12月7日確認）では、宅配は<strong>指定の宅配便の着払いのみ</strong>（元払いや他社便は送料が利用者負担になる場合あり）、<strong>事前査定の合計額に応じて送料が無料になる梱包数が決まる</strong>、同封物は買取申込書と身分証明書のコピー、という条件でした。これは1社の例で、ほかの業者に同じ条件が当てはまるわけではありません。査定が届いたら、業者ごとにこうした案内ページがあるかを確かめてから発送してください。
+            条件の決め方は業者ごとにまったく違います。一例として、ヒカカク！経由で査定を受けた人向けの案内ページを公開している加盟業者（楽器買取Qsic、2026年12月27日確認）では、宅配は<strong>指定の宅配便の着払いのみ</strong>（元払いや他社便は送料が利用者負担になる場合あり）、<strong>事前査定の合計額に応じて送料が無料になる梱包数が決まる</strong>、同封物は買取申込書と身分証明書のコピー、という条件でした。これは1社の例で、ほかの業者に同じ条件が当てはまるわけではありません。査定が届いたら、業者ごとにこうした案内ページがあるかを確かめてから発送してください。
           </p>
           <h3>7. 入力した情報は「ヒカカク！が適切と判断した提携業者」に渡る</h3>
           <p>
@@ -290,7 +295,7 @@ export default function HikakakuGakkiKuchikomiPage() {
             本記事の評判の章で扱う公式クチコミ（総合3.4・1,083件）は、<strong>ヒカカク！というサイトそのものへの評価</strong>です。これとは別に、ヒカカク！には掲載業者ごとのページ（hikakaku.com/company/業者番号/）があり、その業者に対するクチコミの総合評価・星別の件数・「悪い・ひどい・買取が安い」の比率・星の数での絞り込み・AIによる要約・査定実績を見られます。
           </p>
           <p>
-            たとえば「ヒカカク 口コミ」の検索で上位に出る楽器の買取屋さんの業者ページ（2026年12月7日確認）は、総合4.64・星5が2,673件／星1が65件で、悪い比率は2.5%と表示されていました。サイト全体の評価とは数字の出方がまったく違うため、<strong>査定が届いたら、その業者のクチコミページで星1〜2の投稿に絞って内容を読む</strong>のが、楽器に詳しい業者かどうかを見分ける近道です。業者ページの評価もヒカカク！が掲載しているもので、掲載基準は公開されていない点はサイト全体のクチコミと同じです。
+            たとえば「ヒカカク 口コミ」の検索で上位に出る楽器の買取屋さんの業者ページ（2026年12月27日確認・12月7日から変化なし）は、総合4.64・星5が2,673件／星1が65件で、悪い比率は2.5%と表示されていました。サイト全体の評価とは数字の出方がまったく違うため、<strong>査定が届いたら、その業者のクチコミページで星1〜2の投稿に絞って内容を読む</strong>のが、楽器に詳しい業者かどうかを見分ける近道です。業者ページの評価もヒカカク！が掲載しているもので、掲載基準は公開されていない点はサイト全体のクチコミと同じです。
           </p>
           <h3>11. 業者とトラブルになったときの相談先は3つに分かれる</h3>
           <p>
@@ -307,11 +312,11 @@ export default function HikakakuGakkiKuchikomiPage() {
 
           <h2 id="reviews">良い評判・気になる評判（出典付き）</h2>
           <p>
-            口コミは、ヒカカク！が自社サイトで公開している「ヒカカク！のクチコミ・評判」ページ（2026年10月8日確認・2026年11月27日に全13ページを再確認・12月7日に総合評価と件数の内訳を再確認）を出典にしています。本文の転載はせず、評価分布と内容の傾向だけを整理しました。このページは運営会社が自社サイトに掲載しているもので、掲載・非掲載の基準は公開されていません。利用者全体の評価ではなく、公開されている投稿の範囲での傾向としてお読みください。
+            口コミは、ヒカカク！が自社サイトで公開している「ヒカカク！のクチコミ・評判」ページ（2026年10月8日確認・2026年11月27日に全13ページを再確認・12月7日・12月17日・12月27日に総合評価と件数の内訳を再確認）を出典にしています。本文の転載はせず、評価分布と内容の傾向だけを整理しました。このページは運営会社が自社サイトに掲載しているもので、掲載・非掲載の基準は公開されていません。利用者全体の評価ではなく、公開されている投稿の範囲での傾向としてお読みください。
           </p>
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">項目</th><th className="px-4 py-3 text-left font-medium">公式クチコミページの表示（2026年12月7日時点・10月8日から変化なし）</th></tr></thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">項目</th><th className="px-4 py-3 text-left font-medium">公式クチコミページの表示（2026年12月27日時点・10月8日から変化なし）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
                 <tr className="bg-white"><td className="px-4 py-3">総合評価</td><td className="px-4 py-3">3.4（5点満点）</td></tr>
                 <tr className="bg-cream/50"><td className="px-4 py-3">件数の内訳</td><td className="px-4 py-3">星5：425件／星4：200件／星3：106件／星2：86件／星1：266件（合計1,083件）</td></tr>
@@ -334,7 +339,7 @@ export default function HikakakuGakkiKuchikomiPage() {
           </ul>
           <h3>楽器カテゴリのクチコミ欄で見える傾向</h3>
           <p>
-            公式の楽器カテゴリ・ピアノカテゴリのページには、紹介先の買取店に対する利用者のクチコミが掲載されています。2026年10月上旬の投稿では、「ネットの仮査定と実際の買取額に差がなかった」「終活で電子ピアノを整理した」「遺品のピアノを型番が分からない状態から査定してもらえた」といった高評価が目立ちます。<strong>評価はヒカカク！そのものより、紹介先の業者ごとに分かれる</strong>というのがカテゴリ欄から読み取れる傾向です。
+            公式の楽器カテゴリ・ピアノカテゴリのページには、紹介先の買取店に対する利用者のクチコミが掲載されています。2026年10月上旬の投稿では、「ネットの仮査定と実際の買取額に差がなかった」「終活で電子ピアノを整理した」「遺品のピアノを型番が分からない状態から査定してもらえた」といった高評価が目立ちました。12月27日に見たときは、楽器カテゴリの最新3件（12月5日〜18日）が星5・星4・星5、ピアノカテゴリの最新3件（12月9日〜21日）が3件とも星5で、出張買取で重い機材やピアノを運ばずに済んだこと、家族が同席して説明を聞けたことが評価されていました。一方で、楽器とレコードなどをまとめて売り、合計額だけが書かれた投稿もあり、楽器1点の値段は分かりません。表示されるのは新しい順の数件だけです。<strong>評価はヒカカク！そのものより、紹介先の業者ごとに分かれる</strong>というのがカテゴリ欄から読み取れる傾向です。
           </p>
           <p className="text-xs text-warm-gray">※ この章の総合評価・星別の件数は公式サイトの表示を転記したものです。投稿本文の引用はしていません。</p>
 
@@ -357,7 +362,7 @@ export default function HikakakuGakkiKuchikomiPage() {
             </table>
           </div>
           <p>
-            <strong>投稿の8割以上（943件）は2020〜2023年のもの</strong>で、2025年以降は36件しかありません。公式ページの見出しは「2026年12月最新」ですが、最新の投稿は2026年3月19日で、12月7日時点でもそれ以降の投稿はありません。
+            <strong>投稿の8割以上（943件）は2020〜2023年のもの</strong>で、2025年以降は36件しかありません。公式ページの見出しは「2026年12月最新」ですが、最新の投稿は2026年3月19日で、12月27日時点でもそれ以降の投稿はありません。
           </p>
 
           <h3>運営がじげんに移った2024年10月の前後で比べると</h3>
@@ -398,6 +403,32 @@ export default function HikakakuGakkiKuchikomiPage() {
             楽器を売る人が読み取れるのは3点です。1つ目は、<strong>評価が「楽器に詳しい業者に当たったかどうか」で分かれる</strong>こと。高評価の多くはギター専門店や音楽専門の業者に売れた例で、低評価には「専門性のない業者ばかり」「オークション相場が基準」という声が並びます。届いた査定は、楽器の買取実績を公開している業者から先に見てください（<Link href="/articles/vintage-gakki-kaitori/" className="text-accent underline hover:text-accent-dark">ヴィンテージ楽器の買取</Link>も参照）。2つ目は、<strong>仮査定の上限額と実査定の差</strong>です。ネックや電装の状態は写真では伝わりにくいので、備考に不具合まで書き、宅配なら返送料の負担を先に確認しておくと、減額されたときに断りやすくなります。3つ目は、<strong>エレクトーンや古い電子ピアノは買取にならず、引き取り（処分）になることがある</strong>点です。値段が付くかの目安は<Link href="/articles/electone-shobun/" className="text-accent underline hover:text-accent-dark">エレクトーンの処分方法</Link>や<Link href="/articles/denshi-piano-kaitori/" className="text-accent underline hover:text-accent-dark">電子ピアノの買取</Link>で先に確認できます。
           </p>
           <p className="text-xs text-warm-gray">※ 年別の件数・平均・割合、運営移管前後の比較、楽器に関する投稿の抽出・要約は、公式の一覧（2026年11月27日時点・1,083件）を当サイトが数えたものです。投稿本文の引用はしていません。表は17件のうち内容に具体性がある9件を抜き出したものです。</p>
+
+          <h2 id="satei-rei">同じ楽器でも査定額は業者でどれだけ違う？公式の査定実績で確認</h2>
+          <p>
+            ヒカカク！の楽器カテゴリには、業者が返した査定額を日付・業者名つきで並べた「査定実績一覧」があります。{UPDATED_JA}に1ページ目の40件（12月19日〜26日の査定）を開き、<strong>同じ品に2社以上が額を付けたもの</strong>から7点を抜き出して、最低額と最高額を並べました。
+          </p>
+          <div className="table-wrapper mb-6">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">品名（公式の表示を短縮）</th><th className="px-4 py-3 text-left font-medium">査定した業者</th><th className="px-4 py-3 text-left font-medium">最低の査定額</th><th className="px-4 py-3 text-left font-medium">最高の査定額</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-4 py-3">Epiphone Les Paul Special-II（海賊コラボ）</td><td className="px-4 py-3">6社</td><td className="px-4 py-3">5,000円</td><td className="px-4 py-3">33,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">Bill Lawrence BTIIIM-70P（エレキギター）</td><td className="px-4 py-3">5社</td><td className="px-4 py-3">10,000円</td><td className="px-4 py-3">32,000円</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">Tokai シルバースター（エレキギター）</td><td className="px-4 py-3">5社</td><td className="px-4 py-3">18,000円</td><td className="px-4 py-3">30,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">Guyatone LG-350T（目立つ傷がある）</td><td className="px-4 py-3">5社</td><td className="px-4 py-3">10,000円</td><td className="px-4 py-3">50,000円</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">Antigua スタンダード（テナーサックス）</td><td className="px-4 py-3">4社</td><td className="px-4 py-3">10,000円</td><td className="px-4 py-3">65,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">Gibson J-45 Walnut AG（アコースティックギター）</td><td className="px-4 py-3">2社</td><td className="px-4 py-3">108,000円</td><td className="px-4 py-3">110,000円</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">K.Yairi SMR-1C（アコースティックギター）</td><td className="px-4 py-3">2社</td><td className="px-4 py-3">44,000円</td><td className="px-4 py-3">45,000円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Antigua のテナーサックスは1万円から6万5,000円まで、Epiphone は5,000円から3万3,000円まで開いています。一方、Gibson J-45 と K.Yairi は2社の差が1,000〜2,000円でした。<strong>業者によって何倍も違う楽器と、ほとんど差が出ない楽器がある</strong>ので、最初に届いた1社の額だけで売り先を決めないほうが安全です。最高額を付けた業者は品物ごとに違い、いつも同じ業者が高いわけでもありません。
+          </p>
+          <p>
+            この一覧は<Link href="/souba-ranking/" className="text-accent underline">相場ランキング</Link>と並べて、自分の楽器に近い品がいくらで査定されたかを見る使い方もできます。ただし載っているのは申込時の情報に対する<strong>査定額で、実際に支払われた買取額ではありません</strong>。実物の確認で変わることがある点は注意点4のとおりです。
+          </p>
+          <p className="text-xs text-warm-gray">※ 出典: ヒカカク！「楽器の査定実績・事例」1ページ目（{UPDATED_JA}確認）。状態の表示は、傷ありと書いた1点を除き「中古美品」。新しい査定が入ると一覧は入れ替わります。最低・最高は当サイトが抜き出したものです。</p>
 
           <h2 id="fit">向いている人・向かない人</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4 not-prose">
@@ -454,7 +485,7 @@ export default function HikakakuGakkiKuchikomiPage() {
           <ul className="list-disc pl-6 space-y-1 text-sm">
             <li><a href="https://hikakaku.com/lp/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヒカカク！ サイトの使い方（一括査定の流れ・無料・最大20社・よくある質問）</a></li>
             <li><a href="https://hikakaku.com/hikakaku_reviews/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヒカカク！のクチコミ・評判（総合評価・件数内訳）</a></li>
-            <li><a href="https://hikakaku.com/category/all-category/musical-instruments/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">楽器の買取価格を比較（掲載点数・社数・買取実績・カテゴリ内クチコミ）</a></li>
+            <li><a href="https://hikakaku.com/category/all-category/musical-instruments/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">楽器の買取価格を比較（掲載点数・社数・買取実績・カテゴリ内クチコミ）</a>／<a href="https://hikakaku.com/category/all-category/musical-instruments/assessment_achievements/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">楽器の査定実績・事例</a></li>
             <li><a href="https://hikakaku.com/category/all-category/piano/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ピアノの買取価格を比較（掲載点数・社数・買取実績）</a></li>
             <li><a href="https://hikakaku.com/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e3%81%94%e8%b3%aa%e5%95%8f/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヒカカク！ よくあるご質問（紹介のみ・キャンセル・情報変更・削除・配信停止）</a></li>
             <li><a href="https://hikakaku.com/%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヒカカク！ サイト利用規約（第4〜6条・最終改定2024年10月1日）</a></li>
@@ -465,10 +496,10 @@ export default function HikakakuGakkiKuchikomiPage() {
             <li><a href="https://laws.e-gov.go.jp/law/324AC0000000108" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">古物営業法（第15条 確認等及び申告）e-Gov法令検索</a>／<a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">民法（第4条 成年・第5条 未成年者の法律行為）</a></li>
             <li><a href="https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">消費者庁 特定商取引法ガイド「訪問購入」（クーリング・オフ 8日・引き渡しの拒絶・適用除外）</a>／<a href="https://www.no-trouble.caa.go.jp/pdf/20230421la02_10.pdf" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">施行令第34条で規定する物品の具体例</a></li>
             <li><a href="https://www.gakkikaitori.com/assessment/flow.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">楽器買取Qsic「電話査定・LINE査定・ヒカカク・J-Guitarをご利用のお客様へ」（加盟業者の条件の例）</a></li>
-            <li><a href="https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">消費者庁「消費者ホットライン」188（2026年12月17日確認）</a></li>
+            <li><a href="https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">消費者庁「消費者ホットライン」188（2026年12月27日確認）</a></li>
             <li><a href="https://www2.jpx.co.jp/disc/36790/140120240826576688.pdf" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">株式会社じげん「株式会社ヒカカクの株式取得（連結子会社化）及び吸収合併（簡易合併）に関するお知らせ」（2024年8月26日・適時開示）</a></li>
           </ul>
-          <p className="text-xs text-warm-gray">※ いずれも2026年10月8日に公式サイトの生ページを確認して記載しています（クチコミ一覧の全件・申込フォーム・運営者情報・適時開示は2026年11月27日に再確認。クチコミの総合評価と件数の内訳・カテゴリの掲載数と買取実績・よくあるご質問・利用規約・プライバシーポリシー・業者ごとのクチコミページ・法令・消費者庁の解説・加盟業者の案内は{UPDATED_JA}に確認）。サービス内容・件数は変更されることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。</p>
+          <p className="text-xs text-warm-gray">※ いずれも2026年10月8日に公式サイトの生ページを確認して記載しています（クチコミ一覧の全件は2026年11月27日に再確認。適時開示・法令・訪問購入の解説は2026年12月17日に確認。クチコミの総合評価と件数の内訳・カテゴリの掲載数と買取実績・査定実績・申込フォーム・運営者情報・よくあるご質問・利用規約・プライバシーポリシー・業者ごとのクチコミページ・消費者ホットライン・加盟業者の案内は{UPDATED_JA}に確認）。サービス内容・件数は変更されることがあるため、最新情報は公式サイトでご確認ください。本記事はPRリンクを含みます。</p>
         </section>
 
         <RelatedArticles currentSlug="hikakaku-gakki-kaitori-kuchikomi" relatedSlugs={["gakki-kaitori-osusume", "uriel-gakki-kaitori-kuchikomi", "kaitori-houhou-hikaku", "takaku-uru-kotsu", "mercari-vs-gyosha", "gakki-kaitori-sagi", "ihin-gakki-kaitori", "zubat-piano-kaitori", "hikkoshi-zamurai-piano-kaitori"]} />
