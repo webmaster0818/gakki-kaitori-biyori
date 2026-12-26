@@ -96,7 +96,7 @@ export default function Page() {
 
           <h3>パターン2: 宅配買取で返送時に高額な送料を請求</h3>
           <p>「送料無料」と謳いながら、査定後にキャンセルすると高額な返送料を請求されるケースです。楽器は大きく重いため、返送料が5,000〜10,000円になることもあります。</p>
-          <p><strong>対策:</strong> 申し込み前に「キャンセル時の返送料」を必ずご確認ください。本記事で紹介している3社の公式サイトの表記（2026年10月29日確認）は次のとおりです。ティファナの宅配買取は、返却を希望した場合の送料を同社が負担します（取扱対象外の品物は利用者の送料負担。宅配買取は現在一時停止中）。ウリエルは宅配買取を行っておらず、出張・店頭・催事での買取です。ヒカカク！は一括査定の窓口で、利用は無料ですが、返送料などの条件は実際に依頼する業者ごとに異なります。</p>
+          <p><strong>対策:</strong> 申し込み前に「キャンセル時の返送料」を必ずご確認ください。本記事で紹介している3社の公式サイトの表記（2026年10月29日確認）は次のとおりです。ティファナの宅配買取は、返却を希望した場合の送料を同社が負担します（取扱対象外の品物は利用者の送料負担。宅配買取は受付中）。ウリエルは宅配買取を行っておらず、出張・店頭・催事での買取です。ヒカカク！は一括査定の窓口で、利用は無料ですが、返送料などの条件は実際に依頼する業者ごとに異なります。</p>
 
           <h3>パターン3: 出張買取での強引な買い取り</h3>
           <p>出張査定に来た業者が、査定額に納得していないのに「もう来たので」「今日中に決めてくれれば」などと言って、強引に買取を迫るケースです。</p>
@@ -172,7 +172,7 @@ export default function Page() {
             <tr className="bg-white"><td className="px-4 py-3 font-medium">査定料</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">無料</td></tr>
             <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">出張料</td><td className="px-4 py-3">業者による</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">無料</td></tr>
             <tr className="bg-white"><td className="px-4 py-3 font-medium">キャンセル料</td><td className="px-4 py-3">利用は無料（査定額に納得しなければ買取依頼は不要）</td><td className="px-4 py-3">無料</td><td className="px-4 py-3">無料</td></tr>
-            <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">返送料</td><td className="px-4 py-3">依頼先の業者による</td><td className="px-4 py-3">無料（取扱対象外の品物は自己負担・宅配買取は一時停止中）</td><td className="px-4 py-3">—（宅配買取なし）</td></tr>
+            <tr className="bg-cream/50"><td className="px-4 py-3 font-medium">返送料</td><td className="px-4 py-3">依頼先の業者による</td><td className="px-4 py-3">無料（取扱対象外の品物は自己負担・宅配買取は受付中）</td><td className="px-4 py-3">—（宅配買取なし）</td></tr>
           </tbody></table></div>
 
           <CtaBox />
@@ -197,7 +197,7 @@ export default function Page() {
           <h2>まとめ</h2>
           <ul>
             <li><strong>最高値で売りたい</strong> → ヒカカク！で一括査定</li>
-            <li><strong>手軽に売りたい</strong> → ティファナで宅配/店頭買取（店舗は東京都・埼玉県のみ・宅配は一時停止中）</li>
+            <li><strong>手軽に売りたい</strong> → ティファナで宅配/店頭買取（店舗は東京都・埼玉県のみ）</li>
             <li><strong>自宅で完結したい</strong> → ウリエルで出張買取</li>
           </ul>
           <CtaBox />

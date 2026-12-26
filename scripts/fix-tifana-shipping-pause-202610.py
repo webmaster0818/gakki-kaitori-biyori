@@ -26,6 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ARTICLES = ROOT / "app" / "articles"
+raise SystemExit("2026-12-26 に宅配買取の再開を公式で確認し、注記を外した。このスクリプトは使わない")
 CHECKED = "2026年12月15日"  # 最終確認日（本番の注記と揃える）
 
 NOTE_TEXT = (f"<strong>注意：</strong>ティファナの宅配買取は、公式サイトのお知らせによると「リニューアルのため一時停止」しています"

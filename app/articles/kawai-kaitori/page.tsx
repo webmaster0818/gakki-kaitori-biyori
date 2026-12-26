@@ -179,7 +179,7 @@ export default function Page() {
           <h2>まとめ：KAWAI製品は複数業者の比較で高額買取を実現</h2>
           <ul>
             <li><strong>最高値で売りたい</strong> → ヒカカク！で一括査定</li>
-            <li><strong>手軽に売りたい</strong> → ティファナで宅配/店頭買取（宅配は一時停止中）</li>
+            <li><strong>手軽に売りたい</strong> → ティファナで宅配/店頭買取</li>
             <li><strong>自宅で査定を受けたい</strong> → 出張買取（ウリエルはピアノの対応可否を申し込み時に確認）</li>
           </ul>
           <CtaBox />

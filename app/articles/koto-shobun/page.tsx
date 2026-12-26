@@ -50,7 +50,7 @@ const SHOPS: { name: string; rule: string; href: string }[] = [
   },
   {
     name: "ティファナ",
-    rule: "三味線や琴、横笛、尺八、和太鼓などの和楽器を買取と案内（宅配買取は一時停止中）",
+    rule: "三味線や琴、横笛、尺八、和太鼓などの和楽器を買取と案内（宅配買取は受付中）",
     href: "https://www.tifana.net/music/",
   },
   {

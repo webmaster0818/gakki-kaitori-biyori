@@ -2,6 +2,7 @@
 # 使い方: python3 scripts/update-tifana-pause-date.py . 2026年11月26日 [--apply]  （--apply なしは件数だけ）
 # 文型5つ×（リテラル・JSON-LD の \u エスケープ形）。東京・埼玉54本の「一時停止中（公式のお知らせ・D確認）」も含む。
 # 生成器 scripts/fix-tifana-shipping-pause-202610.py の CHECKED は別に書き換えること。
+raise SystemExit("2026-12-26 に宅配買取の再開を公式で確認し、注記を外した。このスクリプトは使わない")
 import re,sys,pathlib,json,collections
 ROOT=pathlib.Path(sys.argv[1]); NEW=sys.argv[2]; APPLY=len(sys.argv)>3 and sys.argv[3]=='--apply'
 def esc(s): return json.dumps(s,ensure_ascii=True)[1:-1]

@@ -9,7 +9,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   ネットオフ https://www.netoff.co.jp/sell/japanese_style/shamisen.jsp（買取基準：保存状態次第で買取／買取が難しいもの＝破損・ひび割れ・棹の反り・修理跡 等）
 //   ウリエル https://www.uriel-cuore.co.jp/instrument/（和楽器は棹の素材・胴の状態・皮のコンディションが主な評価ポイント）
 //   楽器の買取屋さん https://gakkikaitori.co.jp/purchase/category/?big-cat=wagakki（自社リペアチーム・三味線の公開事例4件）
-//   ティファナ https://www.tifana.net/music/ ・ /shipping/（和楽器の買取・状態が悪い品も相談可・宅配買取は一時停止中）
+//   ティファナ https://www.tifana.net/music/ ・ /shipping/（和楽器の買取・状態が悪い品も相談可・宅配買取は受付中）
 //   島村楽器 https://www.shimamura.co.jp/used/（買取取り扱いのない楽器に「和楽器（琴、三味線、大正琴など）」）
 // 張り替え費用は公式の料金表を確認できなかったため掲載しない。口コミ・順位は載せない。
 
@@ -33,7 +33,7 @@ const SHOPS: { name: string; rule: string; href: string }[] = [
   },
   {
     name: "ティファナ",
-    rule: "三味線を含む和楽器を買取と案内。保管状態が良くない楽器や古い楽器も相談可、査定料・出張料・キャンセル料は無料。宅配買取は一時停止中",
+    rule: "三味線を含む和楽器を買取と案内。保管状態が良くない楽器や古い楽器も相談可、査定料・出張料・キャンセル料は無料。宅配買取は受付中",
     href: "https://www.tifana.net/music/",
   },
   {
@@ -63,7 +63,7 @@ const FAQ = [
   },
   {
     q: "宅配で送っても大丈夫ですか？",
-    a: "ネットオフは宅配専門ですが、破損・ひび割れのある商品を「買取が難しいもの」に挙げています。ティファナの宅配買取は一時停止中です。皮が破れている場合は運搬中にさらに傷むおそれもあるため、出張査定や店頭査定を選ぶ方法があります。",
+    a: "ネットオフは宅配専門ですが、破損・ひび割れのある商品を「買取が難しいもの」に挙げています。ティファナの宅配買取は受付中です。皮が破れている場合は運搬中にさらに傷むおそれもあるため、出張査定や店頭査定を選ぶ方法があります。",
   },
 ];
 
