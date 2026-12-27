@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = ROOT / "data" / "yahoo-medians-gakki.json"
 HISTORY_DIR = ROOT / "data" / "price-history-gakki"
 
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36"
+UA = "Python-urllib/3"  # ブラウザを装わない（2026-12-27）。/closedsearch/closedsearch は robots.txt の Allow 対象
 
 MODEL_QUERIES = {
     "yamaha-u1-kaitori": ("YAMAHA U1", "ヤマハ U1 アップライトピアノ"),
