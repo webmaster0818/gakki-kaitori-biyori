@@ -6,7 +6,7 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/selmer-kaitori/' },
   title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
-  description: "セルマー（Selmer）サックスの買取価格は、アルトのSeries IIが11.3万〜28.5万円、Series IIIが13.0万〜26.0万円、Supremeが38.0万〜55.7万円（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。26モデルの比較表、Mark VIなどの買取実績、おすすめ3社を解説します。",
+  description: "セルマー（Selmer）サックスの買取価格は、アルトのSeries IIが11.3万〜28.5万円、Series IIIが13.0万〜26.0万円、Supremeが38.0万〜55.7万円（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。26モデルの比較表、Mark VIの買取実績、おすすめ3社を解説。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
     description: "Selmerサックスの買取相場とおすすめ3社を比較します。高く売るコツまで解説します。",
