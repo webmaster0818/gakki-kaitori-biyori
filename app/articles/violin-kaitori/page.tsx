@@ -67,10 +67,10 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "バイオリンの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "バイオリンの買取相場はレベルにより大きく異なります。入門用で5,000〜3万円、中級用で3万〜15万円、上級・プロ用で15万〜100万円以上です。オールド楽器や名工の作品は数百万〜数千万円になることもあります。鑑定書の有無も価格に大きく影響します。" } },
-      { "@type": "Question", name: "鑑定書がないバイオリンでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、鑑定書がなくても売却は可能です。ただし、鑑定書がないと製作者や年代の証明が難しくなるため、査定額が大幅に下がる可能性があります。特に高額なオールド楽器の場合、鑑定書の有無で数十万〜数百万円の差がつくことがあります。" } },
-      { "@type": "Question", name: "弓だけでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、弓は単体でも買取可能です。特にフランス製の名弓（Tourte、Peccatte、Sartoryなど）は、楽器本体以上の価値がつくことがあります。ペルナンブーコ材の高級弓は、状態が良ければ10万〜100万円以上の買取価格になることもあります。" } },
-      { "@type": "Question", name: "子供用のバイオリンも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、子供用（分数サイズ）のバイオリンも買取対象です。ただし、1/2や3/4サイズは需要が限られるため、フルサイズ（4/4）と比較すると買取価格は低めになります。Suzukiの分数バイオリンは一定の需要があります。" } },
+      { "@type": "Question", name: "バイオリンの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "島村楽器が掲示するバイオリン386型番では、新品同様のAランクが4,000〜924,000円、中央値は89,000円です。スズキ No.230（4/4）は15,000円、No.540（4/4）は47,000円、カールヘフナー #115Vは73,000円です（2026年12月27日確認）。オールド楽器や製作家の作品は個別の査定になります。" } },
+      { "@type": "Question", name: "鑑定書がないバイオリンでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、鑑定書がなくても売却は可能です。ただし、鑑定書がないと製作者や年代の証明が難しくなるため、査定額が下がる可能性があります。特にオールド楽器は影響が大きくなります。購入時の領収書や店舗の記録があれば、一緒に提出してください。" } },
+      { "@type": "Question", name: "弓だけでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、弓は単体でも買取可能です。高く売れるドットコムの実績では、「E SARTORY A PARIS」と書かれたバイオリン用の弓が20,000円（2026年10月3日・埼玉県）、コントラバス用の弓が2,000〜30,000円でした（2026年12月27日確認）。名工の弓は個別の査定になるため、鑑定書や購入時の記録があれば一緒に出してください。" } },
+      { "@type": "Question", name: "子供用のバイオリンも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、子供用（分数サイズ）のバイオリンも買取対象です。フルサイズ（4/4）より低く、島村楽器の掲示ではスズキ No.230 の4/4が15,000円／12,000円／8,000円、分数サイズが5,000円／2,000円／1,000円（A／B／C・製造5年以内）です（2026年12月27日確認）。" } },
       { "@type": "Question", name: "バイオリン買取にかかる費用はありますか？", acceptedAnswer: { "@type": "Answer", text: "本記事で紹介している3社（ヒカカク！・ティファナ・ウリエル）はすべて査定料・出張料・送料が無料です。買取が成立しなかった場合もキャンセル料はかかりません。" } },
     ],
   };
@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】バイオリン買取おすすめ3社比較｜相場・鑑定書の重要性",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-27",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,8 +110,25 @@ export default function ViolinKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             バイオリンやチェロなどの弦楽器を売りたいものの、適正価格がわからない方へ。本記事では、バイオリン・弦楽器買取の人気3サービスを比較し、初心者用からプロ用・オールド楽器までの買取相場、ビオラ・チェロ・コントラバスの相場、ブランド別の価格目安、そして鑑定書の有無による価格差について詳しく解説します。バイオリンは楽器の中でも特に価格帯が幅広く、適正な査定を受けるためには専門知識を持つ業者選びが極めて重要です。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
+
+          <div className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
+            <p className="font-bold text-sm mb-2">バイオリン・弦楽器の公開されている買取価格</p>
+            <p className="text-sm leading-relaxed mb-3">島村楽器が掲示するバイオリン386型番の買取価格は、<strong>新品同様のAランクで4,000〜924,000円、中央値は89,000円</strong>です。スズキ No.230（4/4）は15,000円、No.540（4/4）は47,000円、カールヘフナー #115Vは73,000円です。分数サイズは低く、中央値は9,000円です。</p>
+            <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">楽器</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示・実績の範囲</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">内容</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">バイオリン</td><td className="px-3 py-2">4,000〜924,000円</td><td className="px-3 py-2">島村楽器のAランク・386型番</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ビオラ</td><td className="px-3 py-2">23,000〜534,000円</td><td className="px-3 py-2">島村楽器のAランク・29型番（中央値207,000円）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">チェロ</td><td className="px-3 py-2">34,000〜1,188,000円</td><td className="px-3 py-2">島村楽器のAランク・231型番（中央値218,000円）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">コントラバス</td><td className="px-3 py-2">3,000〜213,000円</td><td className="px-3 py-2">高く売れるドットコムの買取実績（2026年5〜11月）</td></tr>
+              </tbody>
+            </table>
+          </div>
+            <p className="text-xs text-warm-gray leading-relaxed">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=violin&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>、<a href="https://www.takakuureru.com/gakki/stringed-instrument/kontrabass/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「コントラバス買取」</a>（2026年12月27日確認）。範囲と中央値は当サイトが掲示を集計しました。</p>
+          </div>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -129,75 +146,70 @@ export default function ViolinKaitoriPage() {
         <div className="article-body">
           <h2 id="violin-price">バイオリン買取相場（初心者用〜プロ用・オールド）</h2>
 
-          <p>バイオリンの買取価格は、楽器のランク（入門用・中級・上級・プロ用）、製作者、産地、年代、状態によって大きく異なります。他の楽器と比べて<strong>価格帯が極めて幅広い</strong>のがバイオリンの特徴で、数千円のものから数千万円のものまで存在します。</p>
+          <p>バイオリンの買取価格は、楽器のランク（入門用・中級・上級・プロ用）、製作者、産地、年代、状態によって大きく異なります。他の楽器と比べて<strong>価格帯が極めて幅広い</strong>のがバイオリンの特徴で、島村楽器の掲示だけでも4,000〜924,000円（Aランク）の開きがあります。</p>
 
           <h3>入門用バイオリンの買取相場</h3>
 
-          <p>入門用バイオリンは量産品が中心で、買取価格は低めです。ただし、Suzuki（鈴木バイオリン）の入門モデルは教室での需要が安定しており、状態が良ければそれなりの価格がつきます。</p>
+          <p>入門用バイオリンは量産品が中心で、買取価格は低めです。スズキ（鈴木バイオリン）は、島村楽器が製造5年以内の型番に掲示額を出しています。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ランク・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">中国製量産品（ノーブランド）</td><td className="px-4 py-3 text-gold-dark font-bold">1,000〜5,000円</td><td className="px-4 py-3 text-warm-gray">買取不可の場合も</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Suzuki No.200〜300</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜2万円</td><td className="px-4 py-3 text-warm-gray">教室向けで安定需要</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Suzuki No.500〜540</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜4万円</td><td className="px-4 py-3 text-warm-gray">中上級入門モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA Braviol V5/V7</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜3万円</td><td className="px-4 py-3 text-warm-gray">YAMAHA品質で安心</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Carlo Giordano VS-1/VS-2</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜1万円</td><td className="px-4 py-3 text-warm-gray">入門セット定番</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スズキ No.230 4/4</td><td className="px-3 py-2">¥15,000／¥12,000／¥8,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">スズキ No.230 分数サイズ（1/16〜3/4）</td><td className="px-3 py-2">¥5,000／¥2,000／¥1,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スズキ No.300 4/4</td><td className="px-3 py-2">¥24,000／¥19,000／¥13,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">スズキ No.500 4/4</td><td className="px-3 py-2">¥34,000／¥26,000／¥19,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">イーストマン SVL80セット 4/4</td><td className="px-3 py-2">¥17,000／¥13,000／¥9,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">イーストマン VL100セット 4/4</td><td className="px-3 py-2">¥41,000／¥34,000／¥27,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ Braviol（V5・V7など）</td><td className="px-3 py-2">掲示なし（個別査定）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Carlo Giordano VS-1／VS-2</td><td className="px-3 py-2">掲示なし（個別査定）</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=violin&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月27日確認）。A／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」で、いずれも機能に問題がないものの額です。掲示額は目安で、現物の状態で変わります。スズキの額は製造5年以内のものに限られます。</p>
+
+          <p>製造から5年を超えたものやノーブランドの量産品は、この表に当てはまりません。高く売れるドットコムは、スズキの量産機・ヤマハ・中国製の工房品の目安を「数千円〜3万円前後」としています（<a href="https://www.takakuureru.com/gakki/violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「バイオリン買取」</a>・2026年12月27日確認）。</p>
 
           <h3>中級〜上級バイオリンの買取相場</h3>
 
-          <div className="table-wrapper mb-6">
+          <p>島村楽器の掲示を、メーカー・工房ごとに集計しました（新品同様のAランク）。</p>
+
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ランク・産地</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">メーカー・工房</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示数</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">中央値</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">範囲</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">ドイツ製工房作品（現代）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜30万円</td><td className="px-4 py-3 text-warm-gray">Karl Hofner等</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">イタリア製工房作品（現代）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜80万円</td><td className="px-4 py-3 text-warm-gray">クレモナ製は高評価</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">フランス製工房作品（現代）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜50万円</td><td className="px-4 py-3 text-warm-gray">Mirecourt製など</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">日本人製作家作品</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜60万円</td><td className="px-4 py-3 text-warm-gray">陳昌鉉等は高額</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カールヘフナー</td><td className="px-3 py-2">12型番</td><td className="px-3 py-2">97,500円</td><td className="px-3 py-2">71,000〜475,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ハインリッヒ・ギル</td><td className="px-3 py-2">20型番</td><td className="px-3 py-2">111,500円</td><td className="px-3 py-2">9,000〜356,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ローデリヒ・ペゾルト</td><td className="px-3 py-2">21型番</td><td className="px-3 py-2">72,000円</td><td className="px-3 py-2">23,000〜186,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ピグマリウス</td><td className="px-3 py-2">22型番</td><td className="px-3 py-2">87,000円</td><td className="px-3 py-2">28,000〜401,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">イーストマン</td><td className="px-3 py-2">43型番</td><td className="px-3 py-2">17,000円</td><td className="px-3 py-2">4,000〜198,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">GEWA</td><td className="px-3 py-2">10型番</td><td className="px-3 py-2">53,000円</td><td className="px-3 py-2">28,000〜89,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">グリガ</td><td className="px-3 py-2">9型番</td><td className="px-3 py-2">38,000円</td><td className="px-3 py-2">21,000〜80,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">クレメント</td><td className="px-3 py-2">9型番</td><td className="px-3 py-2">346,000円</td><td className="px-3 py-2">178,000〜924,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">オベール・リューテリエ</td><td className="px-3 py-2">6型番</td><td className="px-3 py-2">329,000円</td><td className="px-3 py-2">167,000〜434,000円</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=violin&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月27日確認）。分数サイズやセット品を含みます。日本人製作家の作品や、表にない工房の作品は個別の査定になります。</p>
 
           <h3>プロ用・オールドバイオリンの買取相場</h3>
 
-          <p>プロ用やオールド（概ね100年以上前に製作されたもの）のバイオリンは、<strong>鑑定書の有無が買取価格を決定的に左右</strong>します。名工の作品は数百万〜数千万円になることもあります。</p>
+          <p>プロ用やオールド（概ね100年以上前に製作されたもの）のバイオリンは、<strong>鑑定書の有無が買取価格を決定的に左右</strong>します。高く売れるドットコムは、グレードごとの目安を次のように公開しています。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">カテゴリ</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">グレード</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取価格の目安</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">オールドイタリアン（一般）</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜500万円</td><td className="px-4 py-3 text-warm-gray">鑑定書必須</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">オールドフレンチ</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜300万円</td><td className="px-4 py-3 text-warm-gray">J.B.Vuillaume等</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">オールドジャーマン</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜150万円</td><td className="px-4 py-3 text-warm-gray">Klotz一族等</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Stradivarius（本物）</td><td className="px-4 py-3 text-gold-dark font-bold">数億〜数十億円</td><td className="px-4 py-3 text-warm-gray">超希少。厳密な鑑定必須</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Guarneri del Gesu（本物）</td><td className="px-4 py-3 text-gold-dark font-bold">数億〜数十億円</td><td className="px-4 py-3 text-warm-gray">現存数約150挺</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">海外の工房・手工モデル（カール・ヘフナー、イーストマンなど）</td><td className="px-3 py-2">3万〜30万円前後</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヨーロッパの工房・モダンの名器（ドイツ・フランス・イタリア）</td><td className="px-3 py-2">30万〜数百万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">オールド・名器級（ストラディバリウス・ガルネリなど）</td><td className="px-3 py-2">数百万円〜（要個別査定）</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「バイオリン買取」</a>（2026年8月時点の目安・2026年12月27日確認）。状態・付属品・弓の有無で変わると書かれています。</p>
 
-          <p><strong>注意：</strong>「Stradivarius」のラベルが貼られたバイオリンの99%以上はコピー品（レプリカ）です。「Antonius Stradivarius Cremonenfis」のラベルがあっても、本物である可能性は極めて低いため、過度な期待は禁物です。ただし、コピー品であっても古い工房作品であれば数十万円の価値がつくこともあります。</p>
+          <p><strong>注意：</strong>「Stradivarius」のラベルが貼られたバイオリンの多くはコピー品（レプリカ）です。「Antonius Stradivarius Cremonenfis」のラベルがあっても、本物である可能性は極めて低いため、過度な期待は禁物です。高く売れるドットコムの実績でも、「Petrus Guarneriu 1695」と書かれた4/4サイズのバイオリンは4,000円でした（2026年10月3日・埼玉県）。一方、「Laberte&amp;Magnie」のフランス製は30,100円です（2026年8月31日・福岡県）。ラベルの名前だけで価格は決まりません。</p>
 
           <CtaBox />
 
@@ -205,68 +217,67 @@ export default function ViolinKaitoriPage() {
 
           <h3>ビオラの買取相場</h3>
 
-          <p>ビオラはバイオリンより一回り大きい弦楽器で、オーケストラや室内楽で重要な役割を担います。バイオリンと比較すると流通量が少ないため、<strong>良い楽器は希少価値が高く、意外な高額がつくことがあります</strong>。</p>
+          <p>ビオラはバイオリンより一回り大きい弦楽器で、オーケストラや室内楽で重要な役割を担います。島村楽器の掲示は29型番で、Aランクの中央値は207,000円です。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ランク</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">入門用（量産品）</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜3万円</td><td className="px-4 py-3 text-warm-gray">中国製が中心</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">中級（ドイツ・日本製工房品）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜30万円</td><td className="px-4 py-3 text-warm-gray">サイズ（体の大きさ）で需要変動</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">上級・プロ用</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜200万円以上</td><td className="px-4 py-3 text-warm-gray">イタリア製現代作家作品など</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">オールド</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜数千万円</td><td className="px-4 py-3 text-warm-gray">鑑定書の有無で大幅変動</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">イーストマン VA80セット</td><td className="px-3 py-2">¥23,000／¥18,000／¥13,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ VA7SG155</td><td className="px-3 py-2">¥38,000／¥29,000／¥21,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">イーストマン VA-501セット（39.5cm）</td><td className="px-3 py-2">¥95,000／¥79,000／¥63,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カールヘフナー HS-205</td><td className="px-3 py-2">¥148,000／¥123,000／¥99,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ハインリッヒ・ギル W2</td><td className="px-3 py-2">¥207,000／¥173,000／¥138,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ハインリッヒ・ギル W7（39.5cm）</td><td className="px-3 py-2">¥462,000／¥385,000／¥308,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">オールド・製作家の作品</td><td className="px-3 py-2">掲示なし（個別査定）</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=viola&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月27日確認）。A／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」で、いずれも機能に問題がないものの額です。掲示額は目安で、現物の状態で変わります。</p>
 
           <h3>チェロの買取相場</h3>
 
-          <p>チェロは大型の弦楽器で、運搬が大変なため出張買取の利用がおすすめです。バイオリンやビオラと比べて新品価格が高い分、買取価格も高くなる傾向があります。</p>
+          <p>チェロは大型の弦楽器で、運搬が大変なため出張買取の利用がおすすめです。島村楽器の掲示は231型番で、Aランクの中央値は218,000円と、バイオリンの2倍以上です。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ランク</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">入門用</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">量産品</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">中級（工房品）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜50万円</td><td className="px-4 py-3 text-warm-gray">ドイツ・日本製</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">上級・プロ用</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜300万円以上</td><td className="px-4 py-3 text-warm-gray">イタリア・フランス製</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">オールド</td><td className="px-4 py-3 text-gold-dark font-bold">100万〜数千万円</td><td className="px-4 py-3 text-warm-gray">鑑定書必須</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スズキ No.72（製造5年以内）</td><td className="px-3 py-2">¥38,000／¥29,000／¥21,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">スズキ No.72f 4/4（製造5年以内）</td><td className="px-3 py-2">¥49,000／¥38,000／¥27,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">グリガ GEMS</td><td className="px-3 py-2">¥63,000／¥49,000／¥35,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">イーストマン VC100 4/4</td><td className="px-3 py-2">¥95,000／¥79,000／¥63,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カールヘフナー #5 4/4</td><td className="px-3 py-2">¥95,000／¥79,000／¥63,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カールヘフナー HS-301</td><td className="px-3 py-2">¥297,000／¥247,000／¥198,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カールヘフナー HS-308</td><td className="px-3 py-2">¥1,128,000／¥940,000／¥752,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">オールド・製作家の作品</td><td className="px-3 py-2">掲示なし（個別査定）</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=cello&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月27日確認）。A／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」で、いずれも機能に問題がないものの額です。掲示額は目安で、現物の状態で変わります。</p>
+
+          <p>古いチェロは額が下がります。高く売れるドットコムの実績では、1977年のスズキ No.72（訳あり）が16,000円でした（2026年9月13日・岡山県、<a href="https://www.takakuureru.com/gakki/violin/suzuki-violin/" target="_blank" rel="nofollow noopener" className="underline">鈴木バイオリン買取</a>・2026年12月27日確認）。</p>
 
           <h3>コントラバスの買取相場</h3>
 
           <p>コントラバスはオーケストラやジャズで使用される最も大型の弦楽器です。運搬が非常に困難なため、<strong>ウリエルなどの出張買取が最も適しています</strong>。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ランク</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">商品</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取額</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">実績の日付・地域</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">入門用（合板）</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">中国製量産品</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">中級（単板）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜30万円</td><td className="px-4 py-3 text-warm-gray">ドイツ・チェコ製</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">上級・プロ用</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜200万円以上</td><td className="px-4 py-3 text-warm-gray">手工品</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HOLZLECHNER Modell 3（3/4）</td><td className="px-3 py-2">213,000円</td><td className="px-3 py-2">2026年5月10日・北海道</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">オリエンテ HO-38</td><td className="px-3 py-2">150,000円</td><td className="px-3 py-2">2026年8月30日・兵庫県</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ SLB200（サイレントベース）</td><td className="px-3 py-2">120,000円</td><td className="px-3 py-2">2026年11月24日・東京都</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">オリエンテ HO-30</td><td className="px-3 py-2">65,000円</td><td className="px-3 py-2">2026年5月23日・千葉県</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">オリエンテ HO-20（2001年製）</td><td className="px-3 py-2">23,000円</td><td className="px-3 py-2">2026年10月31日・千葉県</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">UNIVERSAL SB-80（3/4）</td><td className="px-3 py-2">8,000円</td><td className="px-3 py-2">2026年5月11日・神奈川県</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スズキ No.81（4/4）</td><td className="px-3 py-2">4,500円</td><td className="px-3 py-2">2026年10月27日・岐阜県</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">メーカー不明（スタンド付き）</td><td className="px-3 py-2">3,000円</td><td className="px-3 py-2">2026年10月27日・東京都</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/stringed-instrument/kontrabass/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「コントラバス買取」</a>の買取実績（2026年12月27日確認）。1件ごとの実績で、同じ額で買い取るという意味ではありません。島村楽器・イシバシ楽器の買取価格検索では、コントラバスの掲示を確認できませんでした。</p>
 
           <CtaBox />
 
@@ -299,7 +310,7 @@ export default function ViolinKaitoriPage() {
           <h3>ヒカカク！ ── 一括査定で弦楽器専門業者を比較</h3>
           <ServiceCapture id="hikakaku" />
 
-          <p>ヒカカク！では複数の買取業者に一括で査定依頼ができます。バイオリンは業者の専門知識によって査定額が大きく変わるため、<strong>弦楽器専門の業者を含む複数社を比較できる</strong>点は、非常に大きなメリットです。特にオールド楽器やイタリア製作家の作品は、一般的な買取業者と弦楽器専門業者で数十万円の差がつくこともあります。</p>
+          <p>ヒカカク！では複数の買取業者に一括で査定依頼ができます。バイオリンは業者の専門知識によって査定額が大きく変わるため、<strong>弦楽器専門の業者を含む複数社を比較できる</strong>点は、非常に大きなメリットです。特にオールド楽器やイタリア製作家の作品は、専門業者を含めて比べることをおすすめします。</p>
 
           <h3>ティファナ ── 3つの方法から選べる総合買取</h3>
           <ServiceCapture id="tifana" />
@@ -320,39 +331,51 @@ export default function ViolinKaitoriPage() {
 
           <p>Antonio Stradivari（1644-1737）が製作したバイオリンは、世界で最も価値のある楽器として知られています。現存する約600挺のうち、ほとんどが美術館や財団、著名な演奏家によって所有されており、市場に出ること自体が極めて稀です。</p>
 
-          <p><strong>重要な注意点：</strong>「Stradivarius」のラベルが入ったバイオリンは世界中に数百万本存在しますが、そのほぼ全てがコピー品です。19〜20世紀にかけて、ストラディヴァリウスのラベルをコピーして貼ることが業界の慣例として広く行われていました。お手持ちのバイオリンにストラディヴァリウスのラベルがあっても、本物である可能性は極めて低いことをご理解ください。</p>
+          <p><strong>重要な注意点：</strong>「Stradivarius」のラベルが入ったバイオリンは世界中に数多く存在しますが、そのほとんどがコピー品です。19〜20世紀にかけて、ストラディヴァリウスのラベルをコピーして貼ることが業界の慣例として広く行われていました。お手持ちのバイオリンにストラディヴァリウスのラベルがあっても、本物である可能性は極めて低いことをご理解ください。</p>
 
           <h3>YAMAHA（ヤマハ）のバイオリン買取相場</h3>
 
           <ul>
-            <li><strong>Braviol V25GA（アルティーダ）</strong>: 5万〜12万円</li>
-            <li><strong>Braviol V20G</strong>: 3万〜8万円</li>
-            <li><strong>Braviol V10G</strong>: 1万〜4万円</li>
-            <li><strong>Braviol V7SG</strong>: 1万〜3万円</li>
-            <li><strong>Braviol V5SA</strong>: 5,000〜2万円</li>
+            <li><strong>Braviol（V25GA・V20G・V10G・V7SG・V5SAなど）</strong>: 掲示なし（個別査定）</li>
+            <li><strong>サイレントバイオリン SV250</strong>: ¥50,000／¥42,000／¥34,000</li>
+            <li><strong>サイレントバイオリン SV-200</strong>: ¥20,000／¥16,500／¥13,000</li>
+            <li><strong>サイレントバイオリン SV120</strong>: ¥18,000／¥15,000／¥12,000</li>
+            <li><strong>サイレントバイオリン SV130</strong>: ¥13,000／¥11,800／¥9,800</li>
           </ul>
+
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">サイレントバイオリンの額は<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Silent%20Violin&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>の掲示（美品／良品／並品・2026年12月27日確認）です。Braviolのバイオリンは、島村楽器・イシバシ楽器とも掲示がありませんでした。高く売れるドットコムの実績では、SV-120が18,000円（2026年10月20日・埼玉県）と27,000円（2026年8月25日・東京都）です。</p>
 
           <h3>Suzuki（鈴木バイオリン）の買取相場</h3>
 
           <p>Suzukiは日本最大のバイオリンメーカーで、特に教育用楽器として世界的に知られています。スズキ・メソードの楽器としても有名で、安定した需要があります。</p>
 
           <ul>
-            <li><strong>No.1100〜1200（上級）</strong>: 5万〜15万円</li>
-            <li><strong>No.500〜540</strong>: 1万〜4万円</li>
-            <li><strong>No.300〜330</strong>: 5,000〜2万円</li>
-            <li><strong>No.200〜230（入門）</strong>: 3,000〜1万円</li>
+            <li><strong>No.1100 3/4</strong>: ¥31,000／¥21,000／¥10,000</li>
+            <li><strong>No.540 4/4</strong>: ¥47,000／¥36,000／¥26,000</li>
+            <li><strong>No.500 4/4</strong>: ¥34,000／¥26,000／¥19,000</li>
+            <li><strong>No.300 4/4</strong>: ¥24,000／¥19,000／¥13,000</li>
+            <li><strong>No.246 4/4</strong>: ¥17,000／¥13,000／¥9,000</li>
+            <li><strong>No.230 4/4</strong>: ¥15,000／¥12,000／¥8,000</li>
+            <li><strong>No.230 分数サイズ</strong>: ¥5,000／¥2,000／¥1,000</li>
           </ul>
+
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">金額は<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=violin&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>の掲示（A／B／C・2026年12月27日確認）で、いずれも製造5年以内のものです。古いものは下がり、高く売れるドットコムの実績では1977年の No.360（1/2）が4,500円でした（2026年9月23日・千葉県）。</p>
 
           <h3>Karl Hofner（カール・ヘフナー）の買取相場</h3>
 
           <p>Karl Hofnerはドイツの老舗弦楽器メーカーで、中級者向けの楽器として世界的に評価されています。ドイツ製の工房品は安定した買取価格がつきます。</p>
 
           <ul>
-            <li><strong>#115（マスターメイド）</strong>: 10万〜30万円</li>
-            <li><strong>#75〜#86</strong>: 5万〜15万円</li>
-            <li><strong>#65〜#66</strong>: 3万〜8万円</li>
-            <li><strong>#4/4（入門）</strong>: 1万〜3万円</li>
+            <li><strong>HS-108</strong>: ¥475,000／¥396,000／¥316,000</li>
+            <li><strong>HS-107</strong>: ¥270,000／¥225,000／¥180,000</li>
+            <li><strong>HS-105</strong>: ¥133,000／¥111,000／¥89,000</li>
+            <li><strong>HS-102</strong>: ¥71,000／¥59,000／¥47,000</li>
+            <li><strong>#215V</strong>: ¥118,000／¥99,000／¥79,000</li>
+            <li><strong>#205V</strong>: ¥92,000／¥77,000／¥61,000</li>
+            <li><strong>#115V</strong>: ¥73,000／¥61,000／¥49,000</li>
+            <li><strong>#68V 4/4</strong>: ¥89,000／¥74,000／¥59,000</li>
           </ul>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=violin&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（A／B／C・2026年12月27日確認）。#75〜#86など表にない型番は掲示がなく、個別の査定になります。</p>
 
           <CtaBox />
 
@@ -371,24 +394,7 @@ export default function ViolinKaitoriPage() {
 
           <h3>鑑定書の有無による価格差の目安</h3>
 
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">楽器のランク</th>
-                  <th className="px-4 py-3 text-left font-medium">鑑定書あり</th>
-                  <th className="px-4 py-3 text-left font-medium">鑑定書なし</th>
-                  <th className="px-4 py-3 text-left font-medium">価格差</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">入門用（量産品）</td><td className="px-4 py-3">影響小</td><td className="px-4 py-3">影響小</td><td className="px-4 py-3 text-warm-gray">ほぼなし</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">中級（工房品）</td><td className="px-4 py-3 text-gold-dark font-bold">30万円</td><td className="px-4 py-3">15万〜20万円</td><td className="px-4 py-3 text-gold-dark font-bold">30〜50%減</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">上級（名工作品）</td><td className="px-4 py-3 text-gold-dark font-bold">100万円</td><td className="px-4 py-3">30万〜50万円</td><td className="px-4 py-3 text-gold-dark font-bold">50〜70%減</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">オールド</td><td className="px-4 py-3 text-gold-dark font-bold">500万円</td><td className="px-4 py-3">50万〜100万円</td><td className="px-4 py-3 text-gold-dark font-bold">80〜90%減</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <p>島村楽器・イシバシ楽器・高く売れるドットコムの公開ページには、鑑定書の有無で分けた価格は載っていません（2026年12月27日確認）。高く売れるドットコムは、ラベルと鑑定書の有無を査定の重要な判断材料に挙げています。入門用の量産品では影響が小さく、製作者や年代で評価が決まるオールド楽器ほど影響が大きくなります。</p>
 
           <p>鑑定書は、信頼できる鑑定機関や著名な弦楽器ディーラーが発行したものが有効です。購入時に付属していた鑑定書は、必ず保管しておいてください。<strong>鑑定書を紛失した場合でも、購入時の領収書やお店の記録が残っていれば、査定の参考になります。</strong></p>
 
@@ -402,7 +408,7 @@ export default function ViolinKaitoriPage() {
           <div className="space-y-4 my-6">
             <div className="flex gap-4 items-start bg-white border border-warm-border rounded-xl p-4">
               <span className="bg-gold text-white font-bold text-sm w-8 h-8 rounded-full flex items-center justify-center shrink-0">1</span>
-              <div><h3 className="font-bold text-sm mb-1">楽器の情報を整理</h3><p className="text-sm text-warm-gray">メーカー名（ラベルで確認）、購入先、購入年、鑑定書の有無を整理します。鑑定書があれば査定額が大幅にアップします。</p></div>
+              <div><h3 className="font-bold text-sm mb-1">楽器の情報を整理</h3><p className="text-sm text-warm-gray">メーカー名（ラベルで確認）、購入先、購入年、鑑定書の有無を整理します。鑑定書があれば、製作者や年代の確認に使えます。</p></div>
             </div>
             <div className="flex gap-4 items-start bg-white border border-warm-border rounded-xl p-4">
               <span className="bg-gold text-white font-bold text-sm w-8 h-8 rounded-full flex items-center justify-center shrink-0">2</span>
@@ -429,7 +435,7 @@ export default function ViolinKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                バイオリンの買取相場はレベルにより大きく異なります。入門用で5,000〜3万円、中級用で3万〜15万円、上級・プロ用で15万〜100万円以上です。オールド楽器や名工の作品は数百万〜数千万円になることもあります。鑑定書の有無も価格に大きく影響するため、お持ちの方は必ず一緒に査定に出してください。
+                島村楽器が掲示するバイオリン386型番では、新品同様のAランクが4,000〜924,000円、中央値は89,000円です。スズキ No.230（4/4）は15,000円、No.540（4/4）は47,000円、カールヘフナー #115Vは73,000円です（2026年12月27日確認）。オールド楽器や製作家の作品は個別の査定になります。
               </div>
             </details>
 
@@ -439,7 +445,7 @@ export default function ViolinKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                はい、鑑定書がなくても売却は可能です。ただし、鑑定書がないと製作者や年代の証明が難しくなるため、査定額が下がる可能性があります。特に高額なオールド楽器の場合は、鑑定書の有無で数十万〜数百万円の差がつくことも。購入時の領収書や店舗の記録があれば参考になるため、一緒に提出してください。
+                はい、鑑定書がなくても売却は可能です。ただし、鑑定書がないと製作者や年代の証明が難しくなるため、査定額が下がる可能性があります。特にオールド楽器は影響が大きくなります。購入時の領収書や店舗の記録があれば、一緒に提出してください。
               </div>
             </details>
 
@@ -449,7 +455,7 @@ export default function ViolinKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                はい、弓は単体でも買取可能です。特にフランス製の名弓（Tourte、Peccatte、Sartoryなど）は楽器本体以上の価値がつくことがあります。ペルナンブーコ材の高級弓は状態が良ければ10万〜100万円以上の買取価格に。カーボン弓やブラジルウッド弓も数千〜数万円で買取可能です。
+                はい、弓は単体でも買取可能です。高く売れるドットコムの実績では、「E SARTORY A PARIS」と書かれたバイオリン用の弓が20,000円（2026年10月3日・埼玉県）、コントラバス用の弓が2,000〜30,000円でした（2026年12月27日確認）。名工の弓は個別の査定になるため、鑑定書や購入時の記録があれば一緒に出してください。
               </div>
             </details>
 
@@ -459,7 +465,7 @@ export default function ViolinKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                はい、子供用（分数サイズ）のバイオリンも買取対象です。1/16から3/4サイズまで対応している業者がほとんどです。ただし、フルサイズ（4/4）と比較すると需要が限られるため買取価格は低めです。Suzukiの分数バイオリンはバイオリン教室での需要が安定しているため、比較的良い価格がつく傾向があります。
+                はい、子供用（分数サイズ）のバイオリンも買取対象です。フルサイズ（4/4）より低く、島村楽器の掲示ではスズキ No.230 の4/4が15,000円／12,000円／8,000円、分数サイズが5,000円／2,000円／1,000円（A／B／C・製造5年以内）です（2026年12月27日確認）。
               </div>
             </details>
 

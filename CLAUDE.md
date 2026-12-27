@@ -1383,3 +1383,4 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - denshi-piano・marshall・epiphone・squier・fender-jazzmaster・fender-deluxe-reverb・kougaku-satei-ranking の出典なしの相場を、島村楽器・イシバシ楽器の買取価格検索とピアノワンの電子ピアノ参考表の値に置き換えた。fender-precisionbass はイシバシの「確認できず」3行を埋め、ibanez は GIO の行だけ訂正。
 - kawai-rx2 は掲載の消えた2006年製67万円とリンク切れを外し、zubat は一覧の表示社数を21→18社に、shield-cable は買取実績の表、denshi-piano-hakobu は27機種の重さの表を追加。
 - 掲示の無い型番は金額を書かず「掲示なし（個別査定）」とした。title・h1・共通部品は変更なし。marshall の「状態別の査定額目安」表は判断待ちのため残した。
+- 同日の続き：violin-kaitori の出典なしの相場を、島村楽器の掲示（バイオリン386・ビオラ29・チェロ231型番）と高く売れるドットコムの目安・実績に置き換えた。ibanez-kaitori は JEM・RG Standard・S・RGA・Prestige・SR の範囲を島村・イシバシの掲示の最低〜最高に訂正。suzuki-violin・viola の2頁には出典なしの相場が残っている。
