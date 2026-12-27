@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-21",
-  "count": 49,
+  "updated": "2026-12-28",
+  "count": 48,
   "models": [
     {
       "slug": "bach-42-trombone-kaitori",
       "name": "Bach 42 Trombone",
       "category": "管楽器",
       "median": 151000,
-      "sample_n": 78,
+      "sample_n": 76,
       "change_1w": 0.0,
-      "change_2w": -2.6
+      "change_2w": 0.0
     },
     {
       "slug": "bach-stradivarius-kaitori",
       "name": "Bach Stradivarius",
       "category": "管楽器",
-      "median": 152000,
-      "sample_n": 137,
-      "change_1w": -4.0,
-      "change_2w": -5.6
+      "median": 151350,
+      "sample_n": 140,
+      "change_1w": -0.4,
+      "change_2w": -4.5
     },
     {
       "slug": "boss-bd2-kaitori",
       "name": "BOSS BD-2",
       "category": "エフェクター",
-      "median": 8349,
-      "sample_n": 130,
-      "change_1w": -0.2,
-      "change_2w": -1.8
+      "median": 8200,
+      "sample_n": 131,
+      "change_1w": -1.8,
+      "change_2w": -2.0
     },
     {
       "slug": "boss-ds1-kaitori",
@@ -35,53 +35,53 @@
       "category": "エフェクター",
       "median": 6250,
       "sample_n": 134,
-      "change_1w": 3.3,
-      "change_2w": 4.2
+      "change_1w": 0.0,
+      "change_2w": 3.3
     },
     {
       "slug": "buffet-r13-kaitori",
       "name": "Buffet Crampon R13",
       "category": "楽器",
-      "median": 110950,
-      "sample_n": 124,
-      "change_1w": -0.1,
-      "change_2w": 0.0
+      "median": 111050,
+      "sample_n": 122,
+      "change_1w": 0.1,
+      "change_2w": -0.0
     },
     {
       "slug": "ehx-bigmuff-kaitori",
       "name": "Electro-Harmonix Big Muff",
       "category": "楽器",
       "median": 9800,
-      "sample_n": 84,
+      "sample_n": 83,
       "change_1w": 0.0,
-      "change_2w": -0.9
+      "change_2w": 0.0
     },
     {
       "slug": "esp-horizon-kaitori",
       "name": "ESP Horizon",
       "category": "楽器",
-      "median": 180950,
+      "median": 180378,
       "sample_n": 22,
-      "change_1w": -3.5,
-      "change_2w": 3.0
+      "change_1w": -0.3,
+      "change_2w": -3.8
     },
     {
       "slug": "fender-deluxereverb-kaitori",
       "name": "Fender Deluxe Reverb",
       "category": "アンプ",
-      "median": 110000,
-      "sample_n": 37,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "median": 102000,
+      "sample_n": 41,
+      "change_1w": -7.3,
+      "change_2w": -7.3
     },
     {
       "slug": "fender-jazzbass-kaitori",
       "name": "Fender Jazz Bass",
       "category": "ベース",
-      "median": 140549,
-      "sample_n": 144,
-      "change_1w": -8.6,
-      "change_2w": -8.6
+      "median": 142001,
+      "sample_n": 145,
+      "change_1w": 1.0,
+      "change_2w": -7.7
     },
     {
       "slug": "fender-jazzmaster-kaitori",
@@ -90,7 +90,7 @@
       "median": 159600,
       "sample_n": 17,
       "change_1w": 0.0,
-      "change_2w": -0.1
+      "change_2w": 0.0
     },
     {
       "slug": "fender-mustang-kaitori",
@@ -99,52 +99,52 @@
       "median": 139700,
       "sample_n": 15,
       "change_1w": 0.0,
-      "change_2w": -1.6
+      "change_2w": 0.0
     },
     {
       "slug": "fender-precisionbass-kaitori",
       "name": "Fender Precision Bass",
       "category": "ベース",
-      "median": 171575,
-      "sample_n": 84,
-      "change_1w": -2.6,
-      "change_2w": 0.0
+      "median": 169350,
+      "sample_n": 89,
+      "change_1w": -1.3,
+      "change_2w": -3.8
     },
     {
       "slug": "fender-stratocaster-kaitori",
       "name": "Fender Stratocaster",
       "category": "エレキギター",
-      "median": 127000,
-      "sample_n": 143,
-      "change_1w": -3.9,
-      "change_2w": -4.7
+      "median": 125400,
+      "sample_n": 145,
+      "change_1w": -1.3,
+      "change_2w": -5.1
     },
     {
       "slug": "fender-telecaster-kaitori",
       "name": "Fender Telecaster",
       "category": "エレキギター",
-      "median": 129000,
-      "sample_n": 145,
-      "change_1w": 0.2,
-      "change_2w": -0.6
+      "median": 128302,
+      "sample_n": 146,
+      "change_1w": -0.5,
+      "change_2w": -0.3
     },
     {
       "slug": "fender-twinreverb-kaitori",
       "name": "Fender Twin Reverb",
       "category": "アンプ",
-      "median": 77440,
-      "sample_n": 106,
-      "change_1w": -0.8,
-      "change_2w": -0.8
+      "median": 78100,
+      "sample_n": 105,
+      "change_1w": 0.9,
+      "change_2w": 0.0
     },
     {
       "slug": "gibson-es335-kaitori",
       "name": "Gibson ES-335",
       "category": "楽器",
-      "median": 261800,
+      "median": 252000,
       "sample_n": 15,
-      "change_1w": 1.1,
-      "change_2w": 2.1
+      "change_1w": -3.7,
+      "change_2w": -2.7
     },
     {
       "slug": "gibson-firebird-kaitori",
@@ -153,97 +153,97 @@
       "median": 254600,
       "sample_n": 8,
       "change_1w": 0.0,
-      "change_2w": 1.1
+      "change_2w": 0.0
     },
     {
       "slug": "gibson-flyingv-kaitori",
       "name": "Gibson Flying V",
       "category": "楽器",
-      "median": 138250,
-      "sample_n": 22,
-      "change_1w": 6.0,
-      "change_2w": 13.5
+      "median": 121788,
+      "sample_n": 20,
+      "change_1w": -11.9,
+      "change_2w": -6.6
     },
     {
       "slug": "gibson-j45-kaitori",
       "name": "Gibson J-45",
       "category": "アコギ",
-      "median": 196100,
-      "sample_n": 133,
-      "change_1w": 0.4,
-      "change_2w": 0.4
+      "median": 196406,
+      "sample_n": 135,
+      "change_1w": 0.2,
+      "change_2w": 0.6
     },
     {
       "slug": "gibson-lespaul-custom-kaitori",
       "name": "Gibson Les Paul Custom",
       "category": "エレキギター",
-      "median": 351000,
-      "sample_n": 19,
-      "change_1w": 0.0,
-      "change_2w": 2.6
+      "median": 339558,
+      "sample_n": 18,
+      "change_1w": -3.3,
+      "change_2w": -3.3
     },
     {
       "slug": "gibson-lespaul-standard-kaitori",
       "name": "Gibson Les Paul Standard",
       "category": "エレキギター",
-      "median": 218000,
-      "sample_n": 41,
-      "change_1w": 0.2,
-      "change_2w": 0.0
+      "median": 220000,
+      "sample_n": 46,
+      "change_1w": 0.9,
+      "change_2w": 1.1
     },
     {
       "slug": "gibson-sg-kaitori",
       "name": "Gibson SG",
       "category": "エレキギター",
-      "median": 144305,
-      "sample_n": 18,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "median": 146611,
+      "sample_n": 17,
+      "change_1w": 1.6,
+      "change_2w": 1.6
     },
     {
       "slug": "gretsch-6120-kaitori",
       "name": "Gretsch 6120",
       "category": "楽器",
-      "median": 158400,
-      "sample_n": 39,
-      "change_1w": 0.0,
-      "change_2w": 0.5
+      "median": 158741,
+      "sample_n": 38,
+      "change_1w": 0.2,
+      "change_2w": 0.2
     },
     {
       "slug": "ibanez-jem-kaitori",
       "name": "Ibanez JEM",
       "category": "楽器",
-      "median": 173400,
-      "sample_n": 12,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "median": 158000,
+      "sample_n": 14,
+      "change_1w": -8.9,
+      "change_2w": -8.9
     },
     {
       "slug": "ibanez-ts808-kaitori",
       "name": "Ibanez TS808",
       "category": "エフェクター",
-      "median": 13875,
-      "sample_n": 22,
-      "change_1w": 0.0,
-      "change_2w": 1.3
+      "median": 13750,
+      "sample_n": 23,
+      "change_1w": -0.9,
+      "change_2w": -0.9
     },
     {
       "slug": "ibanez-ts9-kaitori",
       "name": "Ibanez TS9 Tube Screamer",
       "category": "エフェクター",
       "median": 9010,
-      "sample_n": 68,
+      "sample_n": 66,
       "change_1w": 0.0,
-      "change_2w": -0.1
+      "change_2w": 0.0
     },
     {
       "slug": "korg-minilogue-kaitori",
       "name": "KORG minilogue",
       "category": "シンセ/キーボード",
-      "median": 45650,
-      "sample_n": 31,
-      "change_1w": 1.2,
-      "change_2w": 0.0
+      "median": 47575,
+      "sample_n": 30,
+      "change_1w": 4.2,
+      "change_2w": 5.5
     },
     {
       "slug": "ludwig-supraphonic-kaitori",
@@ -251,98 +251,98 @@
       "category": "ドラム",
       "median": 75000,
       "sample_n": 18,
-      "change_1w": 8.2,
+      "change_1w": 0.0,
       "change_2w": 8.2
     },
     {
       "slug": "marshall-jcm800-kaitori",
       "name": "Marshall JCM800",
       "category": "アンプ",
-      "median": 100588,
-      "sample_n": 32,
-      "change_1w": -3.7,
-      "change_2w": -0.5
+      "median": 91800,
+      "sample_n": 31,
+      "change_1w": -8.7,
+      "change_2w": -12.1
     },
     {
       "slug": "martin-000-kaitori",
       "name": "Martin 000-28",
       "category": "アコギ",
       "median": 286000,
-      "sample_n": 42,
+      "sample_n": 41,
       "change_1w": 0.0,
-      "change_2w": 0.4
+      "change_2w": 0.0
     },
     {
       "slug": "martin-d28-kaitori",
       "name": "Martin D-28",
       "category": "アコギ",
-      "median": 217444,
-      "sample_n": 100,
-      "change_1w": 0.0,
-      "change_2w": -0.2
+      "median": 217888,
+      "sample_n": 101,
+      "change_1w": 0.2,
+      "change_2w": 0.2
     },
     {
       "slug": "martin-d45-kaitori",
       "name": "Martin D-45",
       "category": "アコギ",
-      "median": 808500,
-      "sample_n": 15,
-      "change_1w": 0.3,
-      "change_2w": 1.1
+      "median": 804100,
+      "sample_n": 13,
+      "change_1w": -0.5,
+      "change_2w": -0.3
     },
     {
       "slug": "muramatsu-flute-kaitori",
       "name": "Muramatsu Flute",
       "category": "管楽器",
-      "median": 42598,
-      "sample_n": 136,
-      "change_1w": -15.4,
-      "change_2w": -8.9
+      "median": 33000,
+      "sample_n": 132,
+      "change_1w": -22.5,
+      "change_2w": -34.4
     },
     {
       "slug": "musicman-stingray-kaitori",
       "name": "Music Man StingRay",
       "category": "ベース",
-      "median": 126100,
-      "sample_n": 85,
-      "change_1w": -2.9,
-      "change_2w": 0.0
+      "median": 126300,
+      "sample_n": 88,
+      "change_1w": 0.2,
+      "change_2w": -2.7
     },
     {
       "slug": "nord-stage-kaitori",
       "name": "Nord Stage",
       "category": "シンセ/キーボード",
-      "median": 243350,
+      "median": 226350,
       "sample_n": 12,
-      "change_1w": 0.0,
-      "change_2w": -9.9
+      "change_1w": -7.0,
+      "change_2w": -7.0
     },
     {
       "slug": "pearl-masters-kaitori",
       "name": "Pearl Masters",
       "category": "楽器",
-      "median": 88000,
-      "sample_n": 11,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "median": 92950,
+      "sample_n": 12,
+      "change_1w": 5.6,
+      "change_2w": 5.6
     },
     {
       "slug": "prs-custom24-kaitori",
       "name": "PRS Custom 24",
       "category": "エレキギター",
-      "median": 70950,
-      "sample_n": 125,
-      "change_1w": 2.3,
-      "change_2w": 2.3
+      "median": 72490,
+      "sample_n": 128,
+      "change_1w": 2.2,
+      "change_2w": 4.5
     },
     {
       "slug": "prs-se-kaitori",
       "name": "PRS SE",
       "category": "エレキギター",
-      "median": 61611,
+      "median": 61600,
       "sample_n": 143,
-      "change_1w": 0.8,
-      "change_2w": 2.2
+      "change_1w": -0.0,
+      "change_2w": 0.8
     },
     {
       "slug": "rickenbacker-330-kaitori",
@@ -350,62 +350,53 @@
       "category": "エレキギター",
       "median": 173800,
       "sample_n": 12,
-      "change_1w": -1.3,
-      "change_2w": 0.0
+      "change_1w": 0.0,
+      "change_2w": -1.3
     },
     {
       "slug": "rickenbacker-4003-kaitori",
       "name": "Rickenbacker 4003",
       "category": "エレキギター",
-      "median": 217404,
-      "sample_n": 29,
-      "change_1w": 0.6,
-      "change_2w": -1.1
+      "median": 216752,
+      "sample_n": 28,
+      "change_1w": -0.3,
+      "change_2w": 0.3
     },
     {
       "slug": "roland-jc120-kaitori",
       "name": "Roland JC-120",
       "category": "楽器",
-      "median": 34100,
-      "sample_n": 22,
-      "change_1w": -2.4,
-      "change_2w": -1.6
+      "median": 33000,
+      "sample_n": 19,
+      "change_1w": -3.2,
+      "change_2w": -5.5
     },
     {
       "slug": "roland-juno-kaitori",
       "name": "Roland Juno",
       "category": "シンセ/キーボード",
-      "median": 56100,
+      "median": 52015,
       "sample_n": 142,
-      "change_1w": -0.8,
-      "change_2w": -0.8
+      "change_1w": -7.3,
+      "change_2w": -8.0
     },
     {
       "slug": "selmer-markvi-kaitori",
       "name": "Selmer Mark VI",
       "category": "楽器",
-      "median": 579850,
-      "sample_n": 70,
-      "change_1w": 0.0,
-      "change_2w": 1.9
+      "median": 574393,
+      "sample_n": 68,
+      "change_1w": -0.9,
+      "change_2w": -0.9
     },
     {
       "slug": "selmer-series2-kaitori",
       "name": "Selmer Series II",
       "category": "楽器",
-      "median": 360772,
-      "sample_n": 52,
-      "change_1w": -0.3,
-      "change_2w": -0.0
-    },
-    {
-      "slug": "taylor-814ce-kaitori",
-      "name": "Taylor 814ce",
-      "category": "アコギ",
-      "median": 295350,
-      "sample_n": 8,
-      "change_1w": 0.0,
-      "change_2w": 0.0
+      "median": 358528,
+      "sample_n": 50,
+      "change_1w": -0.6,
+      "change_2w": -0.9
     },
     {
       "slug": "vox-ac30-kaitori",
@@ -413,8 +404,8 @@
       "category": "アンプ",
       "median": 51000,
       "sample_n": 22,
-      "change_1w": 13.5,
-      "change_2w": 10.9
+      "change_1w": 0.0,
+      "change_2w": 13.5
     },
     {
       "slug": "warwick-thumb-kaitori",
@@ -429,19 +420,19 @@
       "slug": "yamaha-yas62-kaitori",
       "name": "YAMAHA YAS-62",
       "category": "管楽器",
-      "median": 202749,
-      "sample_n": 128,
+      "median": 203099,
+      "sample_n": 127,
       "change_1w": 0.2,
-      "change_2w": -0.9
+      "change_2w": 0.3
     },
     {
       "slug": "yamaha-ytr8335-kaitori",
       "name": "YAMAHA YTR-8335",
       "category": "楽器",
       "median": 167750,
-      "sample_n": 142,
-      "change_1w": 1.0,
-      "change_2w": 1.4
+      "sample_n": 144,
+      "change_1w": 0.0,
+      "change_2w": 1.0
     }
   ]
 }
