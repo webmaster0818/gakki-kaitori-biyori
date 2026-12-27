@@ -343,7 +343,7 @@ def median_for_query(query: str, slug: str | None = None) -> dict:
     for page in range(1, MAX_PAGES + 1):
         b = 1 + (page - 1) * 50
         q = urllib.parse.quote(query)
-        url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}&b={b}&n=50"
+        url = f"https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}&b={b}"  # n= は robots.txt の拒否指定なので付けない（既定50件・2026-12-28）
         try:
             html = fetch(url)
         except Exception as e:
