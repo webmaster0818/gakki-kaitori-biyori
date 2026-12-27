@@ -5,10 +5,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/trumpet-kaitori/' },
   title: "【2026年最新】トランペット買取相場ガイド｜メーカー別査定額・高く売るコツ・おすすめ業者3選",
-  description: "トランペット（Trumpet）の買取相場、メーカー別の査定額目安、状態別の評価、高く売る5つのコツ、おすすめ買取業者3社を解説します。管楽器の売却時に確認すべき点もまとめています。",
+  description: "トランペットの買取価格は、バック180ML37（銀メッキ）が10.0万〜15.7万円、ヤマハYTR-8335が5.6万〜13.5万円、入門のYTR-2330が1.7万〜2.9万円（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。メーカー別の比較表と高く売るコツ、おすすめ3社を解説します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】トランペット買取相場ガイド｜メーカー別査定額・高く売るコツ・おすすめ業者3選",
-    description: "トランペット（Trumpet）の買取相場、メーカー別の査定額目安、状態別の評価、高く売る5つのコツ、おすすめ買取業者3社を解説します。管楽器の売却時に確認すべき点もまとめています。",
+    description: "トランペットの買取価格は、バック180ML37（銀メッキ）が10.0万〜15.7万円、ヤマハYTR-8335が5.6万〜13.5万円、入門のYTR-2330が1.7万〜2.9万円（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。メーカー別の比較表と高く売るコツ、おすすめ3社を解説します。",
   },
 };
 
@@ -43,7 +43,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u306f\u53e4\u304f\u3066\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u3082\u9700\u8981\u304c\u3042\u308b\u305f\u3081\u3001\u30e1\u30fc\u30ab\u30fc\u30fb\u72b6\u614b\u30fb\u5e74\u5f0f\u306b\u3088\u3063\u3066\u306f10\u5e74\u4ee5\u4e0a\u524d\u306e\u30e2\u30c7\u30eb\u3067\u3082\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u3002\u7279\u306b\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u3068\u3057\u3066\u8a55\u4fa1\u3055\u308c\u308b\u500b\u4f53\u306f\u3001\u65b0\u54c1\u3088\u308a\u3082\u9ad8\u5024\u306b\u306a\u308b\u30b1\u30fc\u30b9\u304c\u3042\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u3092\u9ad8\u304f\u58f2\u308b\u30bf\u30a4\u30df\u30f3\u30b0\u306f\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u65b0\u751f\u6d3b\u524d\uff081\u301c3\u6708\uff09\u3001\u6587\u5316\u796d\u30b7\u30fc\u30ba\u30f3\uff089\u301c10\u6708\uff09\u306f\u4e2d\u53e4\u9700\u8981\u304c\u9ad8\u307e\u308b\u6642\u671f\u3067\u3059\u3002\u307e\u305f\u3001\u30e1\u30fc\u30ab\u30fc\u304c\u65b0\u6a5f\u7a2e\u3092\u767a\u8868\u3059\u308b\u76f4\u524d\u306f\u65e7\u30e2\u30c7\u30eb\u306e\u76f8\u5834\u304c\u843d\u3061\u7740\u304f\u305f\u3081\u3001\u65e9\u3081\u306e\u58f2\u5374\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u3044\u5834\u5408\u3001\u8cb7\u53d6\u3067\u304d\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u8cb7\u53d6\u306f\u53ef\u80fd\u3067\u3059\u304c\u3001\u30b1\u30fc\u30b9\u30fb\u4fdd\u8a3c\u66f8\u30fb\u53d6\u6271\u8aac\u660e\u66f8\u30fb\u8cfc\u5165\u6642\u306e\u9818\u53ce\u66f8\u306a\u3069\u304c\u63c3\u3063\u3066\u3044\u308b\u3068\u67fb\u5b9a\u984d\u304c10\u301c30%\u30a2\u30c3\u30d7\u3057\u307e\u3059\u3002\u53ef\u80fd\u306a\u9650\u308a\u4ed8\u5c5e\u54c1\u3092\u63c3\u3048\u3066\u51fa\u3057\u3066\u304f\u3060\u3055\u3044\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u304c\u58ca\u308c\u3066\u3044\u3066\u3082\u8cb7\u53d6\u3067\u304d\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u7834\u640d\u306e\u7a0b\u5ea6\u306b\u3088\u308a\u307e\u3059\u3002\u52d5\u4f5c\u3059\u308b\u72b6\u614b\u3067\u3042\u308c\u3070\u8cb7\u53d6\u53ef\u80fd\u3001\u660e\u3089\u304b\u306a\u6545\u969c\u304c\u3042\u3063\u3066\u3082\u90e8\u54c1\u53d6\u308a\u76ee\u7684\u3067\u8cb7\u53d6\u3067\u304d\u308b\u696d\u8005\u3082\u3042\u308a\u307e\u3059\u3002\u307e\u305a\u306f\u7121\u6599\u67fb\u5b9a\u3067\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30102026\u5e74\u6700\u65b0\u3011\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u8cb7\u53d6\u76f8\u5834\u30ac\u30a4\u30c9\uff5c\u30e1\u30fc\u30ab\u30fc\u5225\u67fb\u5b9a\u984d\u30fb\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30fb\u304a\u3059\u3059\u3081\u696d\u80053\u9078\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-05-17\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30102026\u5e74\u6700\u65b0\u3011\u30c8\u30e9\u30f3\u30da\u30c3\u30c8\u8cb7\u53d6\u76f8\u5834\u30ac\u30a4\u30c9\uff5c\u30e1\u30fc\u30ab\u30fc\u5225\u67fb\u5b9a\u984d\u30fb\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30fb\u304a\u3059\u3059\u3081\u696d\u80053\u9078\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-27\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"トランペットの買取相場と高く売るガイド\", \"item\": \"https://gakkikaitori-biyori.com/articles/trumpet-kaitori/\"}]}" }} />
     </>
   );
@@ -62,7 +62,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">トランペットの買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">トランペット（Trumpet）は金管楽器の代表格。ジャズ・クラシック・吹奏楽で需要が高い。本記事では、メーカー別の買取相場、状態別の査定額、高く売る5つのコツ、おすすめ買取業者3社を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026-05-17</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -81,18 +81,34 @@ export default function Page() {
         <div className="article-body">
         <h2 id="summary">1. トランペットの特徴と市場概況</h2>
         <p>トランペットは金管楽器の代表格。ジャズ・クラシック・吹奏楽で需要が高い。管楽器カテゴリの中でも特に中古市場での需要が安定している楽器の一つです。</p>
-        <p>2026年12月現在、トランペットの買取相場は、入門モデルで5,000円〜、中級モデルで約80,000円前後、プロ仕様の上位モデルは600,000円までと幅広い価格帯になります。</p>
+        <p>店の掲示額（2026年12月27日確認）で見ると、ヤマハの入門モデル YTR-2330 が17,000円〜29,000円、Xeno の YTR-8335 が56,000円〜135,000円、バック 180ML37（銀メッキ）が100,000円〜157,000円、シルキー B5 が145,000円〜220,000円です。</p>
         <p>買取額を最大化するには、<strong>メーカー・モデル・状態・付属品</strong>の4要素が鍵となります。本記事では、それぞれの観点からトランペットの買取相場を整理します。</p>
 
         <h2 id="brand-souba">2. メーカー別の買取相場</h2>
-        <p>トランペットは、メーカー・モデルによって買取相場が大きく異なります。代表的なブランドの相場目安は以下の通りです。</p>
-        <div className="table-wrapper">
-          <table>
-            <thead><tr><th>メーカー・モデル</th><th>買取相場</th></tr></thead>
-            <tbody><tr><td>ヤマハ（YTR-2330〜9300）</td><td>20,000〜350,000円</td></tr><tr><td>バック（Stradivarius）</td><td>200,000〜600,000円</td></tr><tr><td>シルキー</td><td>180,000〜500,000円</td></tr><tr><td>ゲッツェン</td><td>100,000〜300,000円</td></tr><tr><td>カリキオ</td><td>150,000〜400,000円</td></tr><tr><td>シャーガル/中国製</td><td>5,000〜30,000円</td></tr></tbody>
-          </table>
-        </div>
-        <p>※相場は2026年12月時点の参考値。状態・付属品・買取業者により上下します。</p>
+        <p><strong>トランペットの買取価格は、バック 180ML37（銀メッキ）が10.0万〜15.7万円、ヤマハ YTR-8335 が5.6万〜13.5万円、入門の YTR-2330 が1.7万〜2.9万円</strong>です（島村楽器・イシバシ楽器の掲示。状態の悪い側から良い側まで）。YTR-8335 は2社の上限が7万円と13万5千円で、2倍近く違います。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">メーカー</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">バック</td><td className="px-3 py-2">180ML37（銀メッキ）</td><td className="px-3 py-2">¥157,000／¥128,000／¥100,000</td><td className="px-3 py-2">¥157,000／¥134,000／¥110,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">バック</td><td className="px-3 py-2">180ML37（GL）</td><td className="px-3 py-2">¥170,000／¥139,000／¥108,000</td><td className="px-3 py-2">¥132,000／¥108,000／¥86,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">バック</td><td className="px-3 py-2">190ML37（銀メッキ）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥250,000／¥225,000／¥190,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ</td><td className="px-3 py-2">YTR-9335NYS（2019年〜）</td><td className="px-3 py-2">¥140,000／¥126,000／¥112,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ</td><td className="px-3 py-2">YTR-8335（2013年〜）</td><td className="px-3 py-2">¥70,000／¥63,000／¥56,000</td><td className="px-3 py-2">¥135,000／¥118,000／¥99,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ</td><td className="px-3 py-2">YTR-8335S（2013年〜）</td><td className="px-3 py-2">¥75,000／¥67,000／¥60,000</td><td className="px-3 py-2">¥150,000／¥130,000／¥110,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ</td><td className="px-3 py-2">YTR-3335S</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥45,000／¥38,000／¥30,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ</td><td className="px-3 py-2">YTR-2330（2011年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥29,000／¥23,000／¥17,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">シルキー</td><td className="px-3 py-2">B5（銀メッキ）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥220,000／¥181,000／¥145,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">シルキー</td><td className="px-3 py-2">S32（銀メッキ）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥187,000／¥160,000／¥135,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">コーン</td><td className="px-3 py-2">1B ヴィンテージワン（銀メッキ）</td><td className="px-3 py-2">¥91,000／¥74,000／¥58,000</td><td className="px-3 py-2">¥74,000／¥64,000／¥54,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">コーン</td><td className="px-3 py-2">52B コンステレーション（銀メッキ）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥47,500／¥42,500／¥37,500</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ゲッツェン</td><td className="px-3 py-2">1200M1（GL）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥39,000／¥32,000／¥24,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：島村楽器の買取価格検索（<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=180ML&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">バック 180ML</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=YTR-&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">ヤマハ YTR</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=8&amp;inst=&amp;brand=860&amp;model=&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">コーン</a>）・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=TRUMPET&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+          <h3>コーン（C.G.Conn）のトランペット</h3>
+          <p>コーンのヴィンテージワンは、1B・1BR・1BS（スターリングシルバーベル）で掲示額が違い、島村楽器の Aランクは90,000円〜111,000円です。ほかの管楽器も含めた一覧は<a href="/articles/conn-kaitori/" className="text-accent-dark underline">コーン（C.G.Conn）の買取価格</a>で確認できます。バックの型番別は<a href="/articles/bach-stradivarius-kaitori/" className="text-accent-dark underline">バック ストラディバリウスの買取相場</a>、ヤマハは<a href="/articles/yamaha-trumpet-kaitori/" className="text-accent-dark underline">ヤマハ トランペットの買取相場</a>へ。</p>
 
         <h2 id="state-price">3. 状態別の査定額目安</h2>
         <p>同じモデルでも、状態によって査定額は大きく変わります。トランペットの状態別査定の目安は以下の通りです。</p>

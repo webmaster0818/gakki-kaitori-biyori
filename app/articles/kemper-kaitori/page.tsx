@@ -21,13 +21,28 @@ const MODELS: { model: string; a: number; b: number; c: number }[] = [
   { model: "Profiler Rack", a: 74000, b: 56000, c: 31000 },
 ];
 
+// 2026-12-27 追加：イシバシ楽器の買取価格検索（reuse.ishibashi.co.jp）。美品／良品／並品・正規輸入品の行
+const ASOF_IS = "2026年12月27日";
+const SRC_IS = "https://reuse.ishibashi.co.jp/ja/search?search_text=KEMPER&sort=desc";
+const ISHIBASHI: { model: string; a: number; b: number; c: number }[] = [
+  { model: "Profiler Stage", a: 80000, b: 68000, c: 56000 },
+  { model: "Profiler Player", a: 55000, b: 46000, c: 40000 },
+  { model: "Profiler Power Head", a: 80000, b: 68000, c: 56000 },
+  { model: "Profiler Power Rack", a: 80000, b: 68000, c: 56000 },
+  { model: "Profiler Head", a: 65000, b: 55000, c: 45000 },
+  { model: "Profiler Rack", a: 55000, b: 47000, c: 40000 },
+  { model: "Profiler Remote", a: 27000, b: 23000, c: 19000 },
+  { model: "Kabinet", a: 25000, b: 22000, c: 18000 },
+  { model: "Power Kabinet", a: 40000, b: 33000, c: 27000 },
+];
+
 const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
 const pct = (x: number, y: number) => `${Math.round((x / y) * 100)}%`;
 
 const FAQ = [
   {
     q: "Kemper（ケンパー）の買取価格はいくらですか？",
-    a: `島村楽器が掲示している買取価格（${ASOF}確認）では、パワーアンプ内蔵の Profiler Power Head／Power Rack がAランク95,000円、Profiler Head／Rack がAランク74,000円です。最終的な価格は現物確認のうえで決まります。`,
+    a: `島村楽器が掲示している買取価格（${ASOF}確認）では、パワーアンプ内蔵の Profiler Power Head／Power Rack がAランク95,000円、Profiler Head／Rack がAランク74,000円です。イシバシ楽器（${ASOF_IS}確認）では、Profiler Stage が56,000〜80,000円、Profiler Player が40,000〜55,000円で掲示されています。最終的な価格は現物確認のうえで決まります。`,
   },
   {
     q: "傷があるとどのくらい下がりますか？",
@@ -35,7 +50,7 @@ const FAQ = [
   },
   {
     q: "Profiler Stage や Player も同じ価格ですか？",
-    a: "島村楽器の買取価格検索には Stage・Player・MK 2 シリーズの行がありません（型番 PROFILER の検索結果4件）。掲示がない型番は、LINE査定や店頭での個別査定で確認します。",
+    a: `いいえ。イシバシ楽器の掲示（${ASOF_IS}確認）では、Stage が美品80,000円・良品68,000円・並品56,000円、Player が美品55,000円・良品46,000円・並品40,000円です。島村楽器には Stage・Player の掲示がありません。MK 2 シリーズは2社とも掲示がなく、個別査定になります。`,
   },
   {
     q: "売る前にしておくことはありますか？",
@@ -73,7 +88,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kemper-kaitori/" },
   title: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格とランク別の下がり幅【2026年12月】",
   description:
-    "KEMPER Profiler の買取価格を島村楽器の掲示で確認。Power Head/Power Rack はAランク95,000円、Head/Rack は74,000円。B・Cランクの下がり幅がギターより大きい点と、掲示のない Stage・Player・MK 2 の扱い。",
+    "KEMPER Profiler の買取価格を2社の掲示で比較。島村楽器はPower Head/Power Rackが95,000円、Head/Rackが74,000円（Aランク）、イシバシ楽器はStageが80,000円、Playerが55,000円（美品）。状態で有利な店が入れ替わる点と、掲示のないMK 2の扱いも解説します。",
   openGraph: {
     images: ["/og-image.png"],
     title: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格【2026年12月】",
@@ -89,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格とランク別の下がり幅",
         datePublished: "2026-12-10",
-        dateModified: "2026-12-10",
+        dateModified: "2026-12-27",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kemper-kaitori/",
       },
@@ -122,7 +137,7 @@ export default function Page() {
           Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格とランク別の下がり幅
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に島村楽器の「買取価格検索」と KEMPER の公式サイトを確認して記載しています。
+          {ASOF}に島村楽器の「買取価格検索」と KEMPER の公式サイト、{ASOF_IS}にイシバシ楽器の買取価格検索を確認して記載しています。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -131,7 +146,7 @@ export default function Page() {
             島村楽器は KEMPER の Profiler を4型番掲示しています。パワーアンプ内蔵の<strong>Power Head／Power Rack はAランク95,000円</strong>、<strong>Head／Rack は74,000円</strong>です。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            傷や使用感による下がり幅はギターより大きく、Cランクは<strong>Aランクの約4割</strong>になります。現行の MK 2 シリーズや Stage・Player は掲示がなく、個別の査定になります。
+            傷や使用感による下がり幅はギターより大きく、Cランクは<strong>Aランクの約4割</strong>になります。Stage と Player は島村楽器に掲示がありませんが、イシバシ楽器では<strong>Stage が美品80,000円、Player が美品55,000円</strong>です（{ASOF_IS}確認）。
           </p>
         </div>
 
@@ -174,7 +189,39 @@ export default function Page() {
           Kemper は外装の傷や使用感で価格が下がりやすいため、ケースやカバーに入れて保管してきた個体は、その状態を写真で伝えると査定が進めやすくなります。
         </p>
 
-        <h2 id="mk2" className="text-xl font-bold mt-12 mb-4">掲示がない型番：Stage・Player・MK 2 シリーズ</h2>
+        <h2 id="ishibashi" className="text-xl font-bold mt-12 mb-4">
+          イシバシ楽器の掲示額：Stage・Player・Remote も確認できる
+        </h2>
+        <div className="table-wrapper mb-3">
+          <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+            <thead className="bg-accent-dark text-white">
+              <tr>
+                <th className="px-3 py-2 text-left font-medium">型番（正規輸入品）</th>
+                <th className="px-3 py-2 text-left font-medium">美品</th>
+                <th className="px-3 py-2 text-left font-medium">良品</th>
+                <th className="px-3 py-2 text-left font-medium">並品</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-warm-border">
+              {ISHIBASHI.map((m) => (
+                <tr key={m.model} className="bg-white">
+                  <td className="px-3 py-2 font-medium">{m.model}</td>
+                  <td className="px-3 py-2">{yen(m.a)}</td>
+                  <td className="px-3 py-2">{yen(m.b)}</td>
+                  <td className="px-3 py-2">{yen(m.c)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray leading-relaxed mb-6">
+          出典：<a href={SRC_IS} target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（{ASOF_IS}確認）。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          状態の良い Power Head／Power Rack は島村楽器（95,000円）のほうが15,000円高く、使用感のある個体では逆にイシバシ楽器（並品56,000円、島村楽器のCランクは39,000円）のほうが高くなります。傷の程度で有利な店が入れ替わるため、両方に見積もりを頼んでください。
+        </p>
+
+        <h2 id="mk2" className="text-xl font-bold mt-12 mb-4">島村楽器に掲示がない型番：Stage・Player・MK 2 シリーズ</h2>
         <p className="text-sm leading-relaxed mb-4">
           KEMPER の公式サイトは、現在の製品として PROFILER MK 2 シリーズ（新しい Head・Rack・Stage・Remote）、PROFILER Player、ソフトウェア版の PROFILER Native を案内しています。
           島村楽器の買取価格検索で型番「PROFILER」を検索した結果は上の4件だけで、Stage・Player・MK 2 の行はありませんでした（型番「KEMPER」では0件）。

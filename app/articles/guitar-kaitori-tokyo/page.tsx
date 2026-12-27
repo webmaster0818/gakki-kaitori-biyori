@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 function Schema() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"東京でギターの出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。ウリエルは東京23区・多摩地域への出張買取に対応しており、ティファナも東京エリアで出張・店頭買取を行っています。出張料・査定料は無料の業者がほとんどで、アンプ・エフェクターとのまとめ売りも可能です。\"}}, {\"@type\": \"Question\", \"name\": \"弦が切れている・ネックが反っているギターでも東京で売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で査定対象になります。状態に応じた減額はありますが、Gibson・Fenderなど人気ブランドはジャンク扱いでも値が付くことがあります。修理費が買取額の上昇分を上回ることが多いため、修理せずそのまま無料査定に出すのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"東京のギター買取相場はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、東京だけ特別に高い・安いということは基本的にありません。買取店の提示額は中央値の概ね50〜70%が目安です。\"}}, {\"@type\": \"Question\", \"name\": \"ギター1本だけでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"1本から買取可能です。店頭持ち込みならその場で現金化でき、宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"東京のギター買取おすすめ3社を比較【2026年12月】高く売るコツと相場\", \"datePublished\": \"2026-07-04\", \"dateModified\": \"2026-07-04\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"東京でギターの出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。ウリエルは東京23区・多摩地域への出張買取に対応しており、ティファナも東京エリアで出張・店頭買取を行っています。出張料・査定料は無料の業者がほとんどで、アンプ・エフェクターとのまとめ売りも可能です。\"}}, {\"@type\": \"Question\", \"name\": \"弦が切れている・ネックが反っているギターでも東京で売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で査定対象になります。状態に応じた減額はありますが、Gibson・Fenderなど人気ブランドはジャンク扱いでも値が付くことがあります。修理費が買取額の上昇分を上回ることが多いため、修理せずそのまま無料査定に出すのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"東京のギター買取相場はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、東京だけ特別に高い・安いということは基本的にありません。店が掲示している買取価格では、フェンダー アメリカン・プロフェッショナルII ストラトキャスターが79,000〜140,000円、マーティン D-28 スタンダードが119,000〜215,000円です（2026年12月27日確認）。\"}}, {\"@type\": \"Question\", \"name\": \"ギター1本だけでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"1本から買取可能です。店頭持ち込みならその場で現金化でき、宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"東京のギター買取おすすめ3社を比較【2026年12月】高く売るコツと相場\", \"datePublished\": \"2026-07-04\", \"dateModified\": \"2026-12-27\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"ギター買取\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"ギター買取 東京\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori-tokyo/\"}]}" }} />
     </>
   );
@@ -72,7 +72,7 @@ export default function Page() {
           <p className="text-warm-gray text-sm leading-relaxed">
             東京（東京都）でギターの買取を検討している方へ。本記事では、東京で利用できるギター買取おすすめ3社の比較、Gibson・Fenderなど主要モデルの週次実勢相場（ヤフオク!落札データを毎週独自集計）、店頭・出張・宅配それぞれの売り方、高く売るコツまで解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -132,6 +132,25 @@ export default function Page() {
 
           <p>中古ギターの相場は全国のオンライン市場（ヤフオク!・フリマ・楽器店EC）で形成されるため、<strong>東京と他地域の間で、買取価格の地域差は基本的にありません</strong>。当サイトが毎週集計している主要モデルの実勢相場を基準にすれば、東京で受けた査定額が妥当かどうかを判断できます。</p>
 
+          <h3>店が掲示している買取価格（2026年12月27日確認）</h3>
+          <p><strong>東京に店舗がある島村楽器・イシバシ楽器の掲示では、フェンダー アメリカン・プロフェッショナルII ストラトキャスターが79,000〜140,000円、ギブソン レスポール・スタンダード 50s が155,000〜190,000円、マーティン D-28 スタンダードが119,000〜215,000円</strong>です。店によって上限が違うので、持ち込む前に2社とも検索しておくと比べやすくなります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">レスポール・スタンダード 50s</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥190,000／¥175,000／¥155,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SG スタンダード（2018年）</td><td className="px-3 py-2">¥73,000／¥59,000／¥41,000</td><td className="px-3 py-2">¥88,000／¥80,000／¥70,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">アメプロII ストラトキャスター</td><td className="px-3 py-2">¥140,000／¥113,000／¥79,000</td><td className="px-3 py-2">¥130,000／¥118,000／¥105,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アメプロII テレキャスター</td><td className="px-3 py-2">¥130,000／¥106,000／¥73,000</td><td className="px-3 py-2">¥130,000／¥118,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">PRS SE カスタム24</td><td className="px-3 py-2">¥62,000／¥50,000／¥35,000</td><td className="px-3 py-2">¥50,000／¥45,000／¥40,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">マーティン D-28 スタンダード</td><td className="px-3 py-2">¥211,000／¥172,000／¥119,000</td><td className="px-3 py-2">¥215,000／¥195,000／¥170,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">テイラー 314ce</td><td className="px-3 py-2">¥153,000／¥125,000／¥86,000</td><td className="px-3 py-2">¥130,000／¥120,000／¥110,000（V-Class）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は同じ型番の掲示を確認していないものです。</p>
+
+          <h3>週次の落札相場（ヤフオク!）</h3>
           <GuitarSpotPrices />
 
           <p>Martin・Taylorなどアコースティックギターの相場や、ブランド別の詳しい買取情報は<Link href="/articles/acoustic-guitar-kaitori/">アコースティックギター買取ガイド</Link>・<Link href="/articles/guitar-kaitori/">ギター買取総合ガイド</Link>をご覧ください。</p>
@@ -158,7 +177,7 @@ export default function Page() {
           <h2 id="tips">ギターを高く売る4つのコツ</h2>
 
           <h3>コツ1: 複数業者で相見積もりを取る</h3>
-          <p>ギターは査定士の在庫状況・販路によって査定額が変わりやすい楽器です。<strong>一括査定で相場を把握してから、店頭査定と比較する</strong>のが最も確実に高値を引き出す方法です。上の週次相場表の中央値に対して50〜70%が買取額の目安になります。</p>
+          <p>ギターは査定士の在庫状況・販路によって査定額が変わりやすい楽器です。<strong>一括査定で相場を把握してから、店頭査定と比較する</strong>のが最も確実に高値を引き出す方法です。週次相場表は落札額なので、店に売る金額は上の買取価格表を基準にしてください。</p>
 
           <h3>コツ2: 型番・シリアルナンバーを控えて査定に出す</h3>
           <p>ヘッド裏やネックプレートのシリアル、モデル名がわかると査定がスムーズで、年式による上乗せ評価も受けやすくなります。事前のオンライン査定でも正確な金額が出やすくなります。</p>
@@ -198,7 +217,7 @@ export default function Page() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、東京だけ特別に高い・安いということは基本的にありません。買取店の提示額は中央値の概ね50〜70%が目安です。
+                本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、東京だけ特別に高い・安いということは基本的にありません。店が掲示している買取価格では、フェンダー アメリカン・プロフェッショナルII ストラトキャスターが79,000〜140,000円、マーティン D-28 スタンダードが119,000〜215,000円です（2026年12月27日確認）。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">

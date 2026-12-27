@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/pearl-kaitori/' },
   title: "【2026年12月 週次相場更新】Pearl買取おすすめ3社比較｜ドラムセット・スネアの相場",
   description:
-    "Pearl（パール）のドラムを売るならどこがいい？Pearl製ドラムセット・スネアドラム・シンバルスタンドの買取相場とおすすめ3社を比較します。Masterworks・Reference・Exportなどシリーズ別の相場、高く売るコツまで解説します。",
+    "Pearl（パール）の買取価格は、ドラムセットの公開実績が25,000〜150,000円（中間40,000円）、スネアはリファレンスRF1450S/Cが17,000〜34,000円、センシトーンSTA1450Sが6,000〜13,000円（2026年12月27日確認）。型番別の表とおすすめ3社を解説します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年12月 週次相場更新】Pearl買取おすすめ3社比較｜ドラムセット・スネアの相場",
     description: "Pearl製ドラムの買取相場とおすすめ3社を比較します。高く売るコツまで解説します。",
@@ -58,8 +58,8 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "Pearlのドラムセットの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Pearlのドラムセットの買取相場はシリーズや状態によって異なります。Exportシリーズで2万〜5万円、Sessionシリーズで3万〜8万円、Reference Pureで8万〜18万円、Masterworks（特注）で10万〜25万円程度が目安です。" } },
-      { "@type": "Question", name: "Pearlのスネアドラム単体でも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、スネアドラム単体でも買取可能です。Sensitoneで5,000〜1.5万円、Masters Maple Completeで1万〜3万円、Free Floating Systemで1万〜2.5万円、Philharmonicで2万〜5万円程度が目安です。" } },
+      { "@type": "Question", name: "Pearlのドラムセットの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "店が型番ごとに出している掲示はなく、公開されている実績が目安です。楽器の買取屋さんのパールのドラムセットは21件で25,000〜150,000円、中間が40,000円でした（2026年12月27日確認）。イケベ楽器の実績では、Export EXX785/C が30,000円、ROADSHOW が25,000円です。" } },
+      { "@type": "Question", name: "Pearlのスネアドラム単体でも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい。島村楽器の掲示（Aランク・2026年12月27日確認）では、センシトーンの STE1465BRN が23,000円、STA1450S が13,000円、リファレンスの RF1450S/C が34,000円、マスターズ・メイプルの MCT1455S/C が15,000円です。使用感のある Cランクは、Aランクのおよそ半額です。" } },
       { "@type": "Question", name: "ドラムセットの出張買取はできますか？", acceptedAnswer: { "@type": "Answer", text: "はい、ウリエルの出張買取ならドラムセット一式を自宅で査定・買取できます。大型で運搬が大変なドラムセットは出張買取が最も便利です。査定料・出張料は無料です。" } },
       { "@type": "Question", name: "Pearlドラムを高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "複数業者に査定を依頼する、ヘッド（打面）を新品に張り替える、ハードウェア・ケースを揃える、チューニングキーや付属品を揃える、の4つが重要です。バラ売りよりセット売りの方が高くなる傾向があります。" } },
       { "@type": "Question", name: "古いPearlドラムでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、古いPearlドラムでも買取可能です。1970〜80年代のヴィンテージPearlは、状態が良ければコレクター需要があり、高額査定が期待できることもあります。まずは査定に出してください。" } },
@@ -70,7 +70,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年12月 週次相場更新】Pearl買取おすすめ3社比較｜ドラムセット・スネアの相場",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-27",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -100,7 +100,7 @@ export default function PearlKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             Pearl（パール）のドラムを売りたい方へ。本記事では、Pearl製ドラムセット・スネアドラム・ハードウェアの買取に強い3社を比較し、シリーズ別の買取相場や高く売るコツを詳しく解説します。Pearlは1946年創業の日本を代表するドラムメーカーで、中古市場でも安定した人気があります。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -133,66 +133,71 @@ export default function PearlKaitoriPage() {
 
           <p>Pearlの強みは<strong>コストパフォーマンスの高さと品質の安定性</strong>です。エントリーモデルのExportシリーズから、プロ仕様のMasterworksやReference Pureまで、幅広い価格帯で高品質なドラムを提供しています。</p>
 
-          <p>中古市場では、Pearlのドラムは<strong>初心者からプロまで幅広い層に需要がある</strong>ため、安定した買取価格がつきます。特にReference PureやMasterworksの上位モデルは高額買取が期待できます。</p>
+          <p>中古市場では、Pearlのドラムは<strong>初心者からプロまで幅広い層に需要がある</strong>ため、安定した買取価格がつきます。ただし上位モデルのセットは買取額を公開している店が少なく、個別の査定になります。</p>
 
           <CtaBox />
 
-          <h2 id="drum-set">Pearlドラムセットの買取相場</h2>
+          <h2 id="drum-set">Pearlドラムセットの買取相場（公開されている実績）</h2>
 
-          <div className="table-wrapper mb-6">
+          <p><strong>パールのドラムセットは、公開されている買取実績で25,000〜150,000円、中間が40,000円です</strong>（楽器の買取屋さん・21件）。島村楽器とイシバシ楽器には、セットの掲示価格がありませんでした。</p>
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">シリーズ</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">セット</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取額・目安</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">出典</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Export（エントリー）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜5万円</td><td className="px-4 py-3 text-warm-gray">初心者定番。流通量多い</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Decade Maple</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜7万円</td><td className="px-4 py-3 text-warm-gray">メイプルシェルの中級機</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Session Studio Select</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">バーチ/メイプル。プロ入門</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Masters Maple Complete</td><td className="px-4 py-3 text-gold-dark font-bold">6万〜15万円</td><td className="px-4 py-3 text-warm-gray">メイプル単板。上級者向け</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Reference Pure</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td><td className="px-4 py-3 text-warm-gray">20プライ。重厚なサウンド</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Masterworks（特注）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">カスタムオーダー品</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">パールのドラムセット全体（21件）</td><td className="px-3 py-2">25,000〜150,000円（中間 40,000円）</td><td className="px-3 py-2"><a href="https://gakkikaitori.co.jp/purchase/category/?maker=pearl" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さん</a></td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Export EXX785/C（状態 S）</td><td className="px-3 py-2">¥30,000</td><td className="px-3 py-2"><a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=05_dru" target="_blank" rel="nofollow noopener" className="underline">イケベ楽器の買取実績</a></td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ROADSHOW RS525SCWN/CN（状態 A）</td><td className="px-3 py-2">¥25,000</td><td className="px-3 py-2"><a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=05_dru" target="_blank" rel="nofollow noopener" className="underline">イケベ楽器の買取実績</a></td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Reference バスドラム 18×14（単品・状態 A）</td><td className="px-3 py-2">¥30,000</td><td className="px-3 py-2"><a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=05_dru" target="_blank" rel="nofollow noopener" className="underline">イケベ楽器の買取実績</a></td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Export EXX725S/C</td><td className="px-3 py-2">目安 美品4万〜6万円・中古2万〜3.5万円</td><td className="px-3 py-2"><a href="https://www.gakki-takakuureru.com/articles/783/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム</a></td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ブルースパークルのヴィンテージ3点セット</td><td className="px-3 py-2">¥15,000（2026年11月3日・埼玉県）</td><td className="px-3 py-2"><a href="https://www.gakki-takakuureru.com/articles/783/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム</a></td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">楽器の買取屋さん・高く売れるドットコムは2026年12月27日、イケベ楽器は2026年12月25日に確認。実績は1点ごとの状態で決まった金額です。</p>
+          <p>Masters Maple・Reference Pure・Masterworks のセットは、金額を公開している店を見つけられませんでした。シェルの材、点数、口径を伝えて個別に査定を受けてください。Masters の単品は<Link href="/articles/pearl-masters-kaitori/" className="text-accent-dark underline">パール マスターズの買取相場</Link>にもまとめています。</p>
 
-          <p>ドラムセットの買取価格は、<strong>シェルの素材（メイプル、バーチ、ポプラ等）とセットの構成（何点セットか）</strong>が大きく影響します。また、フィニッシュ（塗装）の状態やエッジの精度も査定ポイントです。</p>
+          <h2 id="snare">Pearlスネアドラムの買取価格</h2>
 
-          <h2 id="snare">Pearlスネアドラムの買取相場</h2>
-
-          <div className="table-wrapper mb-6">
+          <p>島村楽器には、パールのスネアドラムが544型番掲示されています。Aランク（新品同様）の中央値は18,500円です。</p>
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Sensitone（スチール/ブラス）</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜1.5万円</td><td className="px-4 py-3 text-warm-gray">エントリー向け。コスパ良好</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Masters Maple Complete</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜3万円</td><td className="px-4 py-3 text-warm-gray">メイプル。明るい音色</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Free Floating System</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜2.5万円</td><td className="px-4 py-3 text-warm-gray">シェル交換可能な独自システム</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Philharmonic</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜5万円</td><td className="px-4 py-3 text-warm-gray">コンサートスネア</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">アーティストモデル</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">Dennis Chambers等。限定品は高額</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">センシトーン STE1465BRN（ブラス・黒ニッケル）</td><td className="px-3 py-2">¥23,000／¥18,000／¥11,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">センシトーン STE1450BR（ブラス）</td><td className="px-3 py-2">¥14,000／¥11,000／¥7,000</td><td className="px-3 py-2">¥6,800／¥5,200／¥3,600</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">センシトーン STA1450S（スチール）</td><td className="px-3 py-2">¥13,000／¥10,000／¥6,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">マスターズ・メイプル MCT1455S/C</td><td className="px-3 py-2">¥15,000／¥11,000／¥7,000</td><td className="px-3 py-2">¥9,000／¥7,500／¥6,100</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">リファレンス RF1450S/C</td><td className="px-3 py-2">¥34,000／¥27,000／¥17,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">リファレンス・ピュア RFP1450S/C</td><td className="px-3 py-2">¥27,000／¥21,000／¥13,000</td><td className="px-3 py-2">¥30,000／¥25,000／¥20,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">フリーフローティング FTSS1435（スチール）</td><td className="px-3 py-2">¥25,000／¥19,000／¥12,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">フリーフローティング FTBR1450（ブラス）</td><td className="px-3 py-2">¥19,000／¥15,000／¥9,000</td><td className="px-3 py-2">—</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=12&amp;inst=&amp;brand=898&amp;model=&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索（パール・ドラム用品）</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=PEARL&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+          <p>同じ型番でも店の差が大きく、センシトーン STE1450BR の上限は島村楽器が14,000円、イシバシ楽器が6,800円です。型番はシェル内側のラベルやバッジで確かめられます。</p>
 
-          <h2 id="hardware">ハードウェア・スタンドの買取</h2>
+          <h2 id="hardware">ペダル・スタンドの買取価格</h2>
 
-          <p>Pearlのハードウェア（スタンド類）も買取対象です。ハイハットスタンド、シンバルスタンド、スネアスタンド、バスドラムペダルなどが対象で、<strong>セットでまとめて売る方が単品より高い査定額になる傾向</strong>があります。</p>
-
-          <ul>
-            <li><strong>ハイハットスタンド</strong>: 2,000〜8,000円（Eliminatorシリーズは高め）</li>
-            <li><strong>バスドラムペダル（シングル）</strong>: 3,000〜1.5万円（Eliminatorシリーズは高額）</li>
-            <li><strong>バスドラムペダル（ツイン）</strong>: 5,000〜2.5万円</li>
-            <li><strong>シンバルスタンド</strong>: 1,000〜5,000円</li>
-            <li><strong>ハードウェアパック一式</strong>: 1万〜3万円</li>
-          </ul>
+          <p>ペダルやスタンドなどのハードウェアは307型番の掲示があり、Aランクの中央値は7,000円です。金額がつきやすいのはペダルで、シンバルスタンドやスネアスタンドは数千円です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ツインペダル P-3002C（デーモンチェーン）</td><td className="px-3 py-2">¥41,000／¥34,000／¥23,000</td><td className="px-3 py-2">¥20,000／¥16,000／¥12,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ツインペダル P-3002D（デーモンドライブ）</td><td className="px-3 py-2">¥41,000／¥34,000／¥23,000</td><td className="px-3 py-2">¥25,000／¥21,000／¥16,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ツインペダル P-2052C（エリミネーター）</td><td className="px-3 py-2">¥33,000／¥27,000／¥19,000</td><td className="px-3 py-2">¥22,000／¥18,500／¥15,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ツインペダル P-932</td><td className="px-3 py-2">¥18,000／¥14,000／¥10,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">シングルペダル P-2050C（エリミネーター）</td><td className="px-3 py-2">¥13,000／¥11,000／¥7,000</td><td className="px-3 py-2">¥8,000／¥6,800／¥5,500</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ハイハットスタンド H-2000</td><td className="px-3 py-2">¥9,000／¥7,000／¥4,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ハイハットスタンド H-930</td><td className="px-3 py-2">¥7,000／¥6,000／¥3,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">シンバルスタンド BC-930S</td><td className="px-3 py-2">¥5,000／¥4,000／¥2,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スネアスタンド S-930</td><td className="px-3 py-2">¥4,000／¥3,000／¥2,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：同じ2社の買取価格検索（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。</p>
+          <p>スタンドは1本ずつ送ると送料のほうが高くなりやすいため、ドラムセットやペダルと一緒に査定へ出してください。</p>
 
           <CtaBox />
 
@@ -243,11 +248,11 @@ export default function PearlKaitoriPage() {
           <div className="space-y-4 mt-6">
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Pearlのドラムセットの買取相場はいくらですか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">Exportシリーズで2万〜5万円、Sessionシリーズで3万〜8万円、Reference Pureで8万〜18万円、Masterworksで10万〜25万円程度が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">店が型番ごとに出している掲示はなく、公開されている実績が目安です。楽器の買取屋さんのパールのドラムセットは21件で25,000〜150,000円、中間が40,000円でした（2026年12月27日確認）。イケベ楽器の実績では、Export EXX785/C が30,000円、ROADSHOW が25,000円です。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Pearlのスネアドラム単体でも買い取ってもらえますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、スネアドラム単体でも買取可能です。Sensitoneで5,000〜1.5万円、Masters Maple Completeで1万〜3万円程度が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい。島村楽器の掲示（Aランク・2026年12月27日確認）では、センシトーンの STE1465BRN が23,000円、STA1450S が13,000円、リファレンスの RF1450S/C が34,000円、マスターズ・メイプルの MCT1455S/C が15,000円です。使用感のある Cランクは、Aランクのおよそ半額です。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">ドラムセットの出張買取はできますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

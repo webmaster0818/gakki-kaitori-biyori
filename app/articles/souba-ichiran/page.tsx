@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/souba-ichiran/' },
   title: "【2026年最新】楽器買取相場一覧｜ギター・ピアノ・管楽器・ドラムの相場まとめ",
   description:
-    "楽器の買取相場を楽器カテゴリ別に完全掲載しています。ギター・ベース・ピアノ・電子ピアノ・管楽器・弦楽器・ドラム・キーボードの代表的なブランド・モデルと買取価格レンジを一覧で解説します。相場を左右する5つの要因も紹介します。",
+    "楽器の買取相場を種類別の表で一覧にしました。フェンダー アメプロIIストラトは79,000〜140,000円、ヤマハYAS-62は96,000〜155,000円、ヤマハC3（1994〜1999年）は55万〜65万円（店の掲示額・2026年12月27日確認）。ギター・ピアノ・管楽器・ドラム・シンセの型番別の目安がわかります。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】楽器買取相場一覧｜全カテゴリの相場まとめ",
     description: "楽器の買取相場を全カテゴリ別に一覧で解説します。ギターからドラムまで、代表的なブランド・モデルの買取価格レンジを完全掲載しています。",
@@ -76,7 +76,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】楽器買取相場一覧｜全カテゴリの相場まとめ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-27",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -106,8 +106,31 @@ export default function SoubaIchiranPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             楽器を売りたいものの、自分の楽器がいくらで売れるのかわからない方へ。本記事では、ギター・ベース・ピアノ・電子ピアノ・管楽器（サックス・トランペット等）・弦楽器（バイオリン・チェロ等）・ドラム・キーボード/シンセサイザーの全カテゴリについて、代表的なブランド・モデルの買取価格レンジを一覧でまとめました。相場を左右する5つの要因も解説しているので、売却前の参考にしてください。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">楽器の買取相場 早見表（2026年12月27日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3"><strong>楽器の買取価格は、種類とモデルで数千円から100万円以上まで開きます。</strong>代表的な型番の掲示額をまとめました。お持ちの楽器に近い行から、下の詳しい表へ進んでください。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">楽器</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">代表的なモデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額・公開額</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="/articles/guitar-kaitori/" className="text-accent-dark underline">エレキギター</a></td><td className="px-3 py-2">フェンダー アメプロII ストラト</td><td className="px-3 py-2">79,000〜140,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="/articles/guitar-kaitori/" className="text-accent-dark underline">アコースティックギター</a></td><td className="px-3 py-2">マーティン D-28 スタンダード</td><td className="px-3 py-2">119,000〜215,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="/articles/bass-kaitori/" className="text-accent-dark underline">ベース</a></td><td className="px-3 py-2">ミュージックマン StingRay 4</td><td className="px-3 py-2">72,000〜140,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="/articles/piano-kaitori/" className="text-accent-dark underline">グランドピアノ</a></td><td className="px-3 py-2">ヤマハ C3（1994〜1999年）</td><td className="px-3 py-2">55万〜65万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="/articles/denshi-piano-kaitori/" className="text-accent-dark underline">電子ピアノ</a></td><td className="px-3 py-2">ローランド FP-30X</td><td className="px-3 py-2">20,000〜30,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="/articles/saxophone-kaitori/" className="text-accent-dark underline">サックス</a></td><td className="px-3 py-2">ヤマハ YAS-62（2002〜2013年）</td><td className="px-3 py-2">96,000〜155,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="/articles/trumpet-kaitori/" className="text-accent-dark underline">トランペット</a></td><td className="px-3 py-2">バック 180ML37（銀メッキ）</td><td className="px-3 py-2">100,000〜157,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="/articles/violin-kaitori/" className="text-accent-dark underline">バイオリン</a></td><td className="px-3 py-2">スズキ No.500</td><td className="px-3 py-2">34,000円（新品同様）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium"><a href="/articles/drum-kaitori/" className="text-accent-dark underline">電子ドラム</a></td><td className="px-3 py-2">ローランド TD-17KVX2-S</td><td className="px-3 py-2">36,000〜85,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium"><a href="/articles/keyboard-kaitori/" className="text-accent-dark underline">シンセサイザー</a></td><td className="px-3 py-2">ヤマハ MONTAGE 6</td><td className="px-3 py-2">100,000〜161,000円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器</a>の買取価格検索、ピアノは<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン</a>の参考表（2026年12月27日確認）。幅は状態の悪い側から良い側までで、2社に掲示があるものは合わせた幅です。下の各表も、注記のないものは同じ2社の掲示です。掲示額は目安で、実際の査定額は現物で決まります。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -132,25 +155,21 @@ export default function SoubaIchiranPage() {
 
           <p>ギターは楽器買取市場で最も取引量が多いカテゴリです。エレキギターとアコースティックギターに大別され、ブランドやモデルによって買取価格は数千円から数百万円まで幅広く変動します。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ブランド・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（状態の悪い側〜良い側）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Gibson Les Paul Standard</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜30万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Gibson SG Standard</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Fender Stratocaster (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜20万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Fender Telecaster (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">PRS Custom 24</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜25万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Martin D-28</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Martin D-45</td><td className="px-4 py-3 text-gold-dark font-bold">25万〜60万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Gibson J-45</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA Lシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜10万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Ibanez Prestige</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ギブソン Les Paul Standard 50s（2019年〜）</td><td className="px-3 py-2">155,000〜190,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ギブソン SG Standard（2018年）</td><td className="px-3 py-2">41,000〜88,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ギブソン ES-335（VEB／2020年〜）</td><td className="px-3 py-2">119,000〜211,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">フェンダー American Professional II Stratocaster</td><td className="px-3 py-2">79,000〜140,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">フェンダー American Professional II Telecaster</td><td className="px-3 py-2">73,000〜130,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">PRS Custom 24</td><td className="px-3 py-2">172,000〜306,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">マーティン D-28 Standard</td><td className="px-3 py-2">119,000〜215,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">マーティン D-45 Standard</td><td className="px-3 py-2">457,000〜813,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ギブソン J-45 Standard（2016年〜）</td><td className="px-3 py-2">150,000〜190,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ LL16 ARE</td><td className="px-3 py-2">31,000〜56,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ FG800</td><td className="px-3 py-2">7,000〜11,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
               </tbody>
             </table>
           </div>
@@ -162,22 +181,18 @@ export default function SoubaIchiranPage() {
 
           <p>ベースはギターと比較すると流通量がやや少ないですが、Fender Jazz Bass、Musicman StingRayなどの定番モデルは安定した需要があります。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ブランド・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（状態の悪い側〜良い側）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Fender Jazz Bass (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Fender Precision Bass (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜16万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Musicman StingRay</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Rickenbacker 4003</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Gibson Thunderbird</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Warwick Thumb/Streamer</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA BBシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">フェンダー American Professional II Jazz Bass</td><td className="px-3 py-2">100,000〜130,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ミュージックマン StingRay 4</td><td className="px-3 py-2">72,000〜140,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">リッケンバッカー 4003（ファイアグロー）</td><td className="px-3 py-2">160,000〜200,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ギブソン Thunderbird IV（1994〜2014年）</td><td className="px-3 py-2">120,000〜140,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ワーウィック Thumb ボルトオン 4弦（ドイツ製）</td><td className="px-3 py-2">100,000〜135,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ BB2024</td><td className="px-3 py-2">80,000〜143,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ BB734A</td><td className="px-3 py-2">27,000〜49,000円</td><td className="px-3 py-2">島村楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ BB234</td><td className="px-3 py-2">13,000〜23,000円</td><td className="px-3 py-2">島村楽器</td></tr>
               </tbody>
             </table>
           </div>
@@ -189,24 +204,23 @@ export default function SoubaIchiranPage() {
 
           <p>アコースティックピアノ（グランドピアノ・アップライトピアノ）は、メーカー・モデル・年式・状態に加え、運搬費用も買取価格に影響します。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">種類・ブランド</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取額</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">種類</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA グランドピアノ（C3等）</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜100万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">KAWAI グランドピアノ</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜80万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA アップライト（U3等）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜25万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">KAWAI アップライト</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜15万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Steinway & Sons</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜500万円以上</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Bosendorfer</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜400万円以上</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ C3（1979〜1985年）</td><td className="px-3 py-2">18万〜26万円</td><td className="px-3 py-2">参考表</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ C3（1994〜1999年）</td><td className="px-3 py-2">55万〜65万円</td><td className="px-3 py-2">参考表</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ C3X</td><td className="px-3 py-2">165万〜180万円</td><td className="px-3 py-2">参考表</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カワイ RX-2</td><td className="px-3 py-2">50万〜65万円</td><td className="px-3 py-2">参考表</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ベーゼンドルファー 225</td><td className="px-3 py-2">270万〜300万円</td><td className="px-3 py-2">参考表</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ U3H（アップライト）</td><td className="px-3 py-2">2万〜7万円</td><td className="px-3 py-2">買取実績</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ U3A（アップライト）</td><td className="px-3 py-2">15万〜17万円</td><td className="px-3 py-2">買取実績</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ YU3（アップライト）</td><td className="px-3 py-2">29万〜31万円</td><td className="px-3 py-2">買取実績</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カワイ K300（アップライト）</td><td className="px-3 py-2">28万円</td><td className="px-3 py-2">買取実績</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：ピアノワンの<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランドピアノ</a>・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトピアノ</a>の公開額（2026年12月27日確認。グランドの参考表は2026年7月更新）。スタインウェイは<a href="/articles/steinway-kaitori/" className="text-accent-dark underline">スタインウェイの買取相場</a>で型・年式別に確認できます。搬出の条件（階数・クレーンの要否）で変わります。</p>
 
           <p className="text-sm"><Link href="/articles/piano-kaitori/" className="text-accent hover:underline font-medium">→ ピアノ買取の詳細記事を読む</Link></p>
 
@@ -215,24 +229,19 @@ export default function SoubaIchiranPage() {
 
           <p>電子ピアノは型落ちモデルの価格下落が早いため、売却を考えているなら早めの行動がおすすめです。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ブランド・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（状態の悪い側〜良い側）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA CLP（Clavinova上位）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜12万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA ARIUS（YDP系）</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Roland HP/LXシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland FP（ポータブル）</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜4万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">KAWAI CA/CNシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CASIO Privia PXシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜3万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ローランド FP-30X</td><td className="px-3 py-2">20,000〜30,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ローランド FP-10</td><td className="px-3 py-2">15,000〜20,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カシオ PX-S1100</td><td className="px-3 py-2">16,000〜23,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カシオ PX-S3100</td><td className="px-3 py-2">18,000〜28,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カシオ PX-S7000</td><td className="px-3 py-2">78,000〜110,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
               </tbody>
             </table>
           </div>
+          <p>ヤマハのクラビノーバ（CLP）やアリウス（YDP）、カワイの CA・CN など据え置き型は、型番別の買取額を<a href="/articles/denshi-piano-kaitori/" className="text-accent-dark underline">電子ピアノの買取相場</a>にまとめています。</p>
 
           <p className="text-sm"><Link href="/articles/denshi-piano-kaitori/" className="text-accent hover:underline font-medium">→ 電子ピアノ買取の詳細記事を読む</Link></p>
 
@@ -243,52 +252,43 @@ export default function SoubaIchiranPage() {
 
           <p>管楽器はメンテナンス状態が査定額に大きく影響するカテゴリです。タンポの状態やキーの動作が重要な査定ポイントとなります。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">種類・ブランド・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（状態の悪い側〜良い側）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Selmer Mark VI（アルトサックス・ヴィンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">40万〜120万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Selmer Series III（アルトサックス）</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜50万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA YAS-62（アルトサックス）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜10万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Yanagisawa A-WO1（アルトサックス）</td><td className="px-4 py-3 text-gold-dark font-bold">12万〜25万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Bach Stradivarius（トランペット）</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA YTR-8335（トランペット）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Muramatsu DS/SR（フルート）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜40万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Buffet Crampon R13（クラリネット）</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Bach 42BO（トロンボーン）</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">セルマー Series III アルト（彫刻入り GL）</td><td className="px-3 py-2">130,000〜260,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">セルマー Series II アルト（彫刻入り GL）</td><td className="px-3 py-2">113,000〜285,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">セルマー Mark VI（ヴィンテージ）</td><td className="px-3 py-2">掲示なし（個別査定）</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ YAS-62 アルト（2002〜2013年）</td><td className="px-3 py-2">96,000〜155,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤナギサワ A-WO1 アルト</td><td className="px-3 py-2">108,000〜156,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">バック 180ML37 トランペット（銀メッキ）</td><td className="px-3 py-2">100,000〜157,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ YTR-8335 トランペット（2013年〜）</td><td className="px-3 py-2">56,000〜135,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">バック 42BO トロンボーン（GL）</td><td className="px-3 py-2">120,000〜202,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">コーン 88HR トロンボーン</td><td className="px-3 py-2">94,000〜190,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アレキサンダー 103MBL ホルン</td><td className="px-3 py-2">450,000〜879,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ムラマツ DS フルート（C足部管）</td><td className="px-3 py-2">183,000〜380,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ビュッフェ・クランポン R13 クラリネット（GL・1994年〜）</td><td className="px-3 py-2">113,000〜162,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
               </tbody>
             </table>
           </div>
+          <p>詳しい型番別の表は、<a href="/articles/selmer-kaitori/" className="text-accent-dark underline">セルマー</a>・<a href="/articles/trumpet-kaitori/" className="text-accent-dark underline">トランペット</a>・<a href="/articles/trombone-kaitori/" className="text-accent-dark underline">トロンボーン</a>・<a href="/articles/horn-kaitori/" className="text-accent-dark underline">ホルン</a>・<a href="/articles/conn-kaitori/" className="text-accent-dark underline">コーン（C.G.Conn）</a>の各ページにあります。</p>
 
           <p className="text-sm"><Link href="/articles/saxophone-kaitori/" className="text-accent hover:underline font-medium">→ サックス・管楽器買取の詳細記事を読む</Link></p>
 
           {/* 弦楽器 */}
           <h2 id="strings">弦楽器買取相場</h2>
 
-          <p>バイオリンを中心とする弦楽器は、鑑定書の有無が買取価格を決定的に左右します。オールド楽器は数百万〜数千万円の価値がつくこともあります。</p>
+          <p>弦楽器は同じ種類でも、型番や工房で掲示額が大きく開きます。古い手工品は店の掲示がなく、鑑定書やラベルを見ながらの個別査定になります。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">種類・ランク</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">種類・型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（Aランク＝新品同様）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">バイオリン（入門用）</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜3万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">バイオリン（中級・ドイツ製工房品）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜30万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">バイオリン（上級・イタリア製）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜80万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">バイオリン（オールド）</td><td className="px-4 py-3 text-gold-dark font-bold">50万〜数千万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">ビオラ（中級）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜30万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">チェロ（中級）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜50万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">コントラバス（中級）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜30万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Suzuki No.500〜540（バイオリン）</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜4万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">バイオリン（386型番）</td><td className="px-3 py-2">4,000〜924,000円（中央値 89,000円）</td><td className="px-3 py-2">島村楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">スズキ バイオリン No.500</td><td className="px-3 py-2">34,000円</td><td className="px-3 py-2">島村楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スズキ バイオリン No.540</td><td className="px-3 py-2">47,000円</td><td className="px-3 py-2">島村楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ビオラ（29型番）</td><td className="px-3 py-2">23,000〜534,000円（中央値 207,000円）</td><td className="px-3 py-2">島村楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">チェロ（231型番）</td><td className="px-3 py-2">34,000〜1,188,000円（中央値 218,000円）</td><td className="px-3 py-2">島村楽器</td></tr>
               </tbody>
             </table>
           </div>
@@ -302,52 +302,41 @@ export default function SoubaIchiranPage() {
 
           <p>ドラムはセット・単品ともに買取可能です。大型で運搬が困難なため、出張買取の利用がおすすめです。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ブランド・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（状態の悪い側〜良い側）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">DW Collector&apos;s Series（シェルキット）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜30万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">TAMA Starclassic（シェルキット）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Pearl Masters Maple（シェルキット）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Pearl Export Series（シェルキット）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜5万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA Recording Custom（シェルキット）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland TD-50K2（電子ドラム）</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜20万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Roland TD-17KVX2（電子ドラム）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜6万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Zildjian K Custom（シンバル1枚）</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜4万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Ludwig Supraphonic（スネア）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜6万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ローランド TD-50K2（MDS-GND2・KD-10 セット）</td><td className="px-3 py-2">110,000〜160,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ローランド TD-17KVX2-S</td><td className="px-3 py-2">36,000〜85,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">パール ドラムセット（21件の実績）</td><td className="px-3 py-2">25,000〜150,000円（中間 40,000円）</td><td className="px-3 py-2">楽器の買取屋さん</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">DW Collector’s Birch 6点セット（実績）</td><td className="px-3 py-2">345,000円</td><td className="px-3 py-2">イケベ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ Absolute Hybrid Maple（実績）</td><td className="px-3 py-2">154,000円</td><td className="px-3 py-2">イケベ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">パール リファレンス スネア RF1450S/C</td><td className="px-3 py-2">17,000〜34,000円</td><td className="px-3 py-2">島村楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ラディック LM400 スープラフォニック スネア</td><td className="px-3 py-2">25,000〜35,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ジルジャン K Custom Hybrid 14インチ ハイハット（ペア）</td><td className="px-3 py-2">15,000〜23,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">実績の出典：<a href="https://gakkikaitori.co.jp/purchase/category/?maker=pearl" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さん</a>（2026年12月27日確認）、<a href="https://www.ikebe-gakki.com/Form/PurchaseResult/PurchaseResultList.aspx?cat=05_dru" target="_blank" rel="nofollow noopener" className="underline">イケベ楽器の買取実績</a>（2026年12月25日確認）。実績は1点ごとの状態で決まった金額です。</p>
 
           <p className="text-sm"><Link href="/articles/drum-kaitori/" className="text-accent hover:underline font-medium">→ ドラム買取の詳細記事を読む</Link></p>
 
           {/* キーボード */}
           <h2 id="keyboard">キーボード・シンセサイザー買取相場</h2>
 
-          <p>キーボード・シンセサイザーは、現行デジタル機材からビンテージアナログシンセまで幅広い価格帯が存在します。ビンテージシンセは年々価値が上昇しています。</p>
+          <p>キーボード・シンセサイザーは、現行デジタル機材からビンテージアナログシンセまで幅広い価格帯が存在します。ビンテージ機は状態の差がそのまま金額に出やすく、JUPITER-8 は美品60万円・並品10万円と6倍の開きがあります。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">ブランド・モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示額（状態の悪い側〜良い側）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">確認した店</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Nord Stage 4（ステージピアノ）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜30万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">KORG KRONOS2（ワークステーション）</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA MONTAGE（ワークステーション）</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland FANTOM（ワークステーション）</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Moog Subsequent 37（アナログシンセ）</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Moog Minimoog Model D（ビンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜100万円以上</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Roland Jupiter-8（ビンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜80万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Sequential Prophet-5（ビンテージ）</td><td className="px-4 py-3 text-gold-dark font-bold">25万〜70万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ノード Nord Stage 4 88</td><td className="px-3 py-2">270,000〜418,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">コルグ KRONOS2 61</td><td className="px-3 py-2">56,000〜140,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ MONTAGE 6</td><td className="px-3 py-2">100,000〜161,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ローランド FANTOM-6</td><td className="px-3 py-2">90,000〜185,000円</td><td className="px-3 py-2">島村楽器・イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">モーグ Minimoog Model D 復刻（2022年）</td><td className="px-3 py-2">262,000〜380,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ローランド JUPITER-8（ビンテージ）</td><td className="px-3 py-2">100,000〜600,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">シーケンシャル Prophet-5 REV.2（ビンテージ）</td><td className="px-3 py-2">300,000〜500,000円</td><td className="px-3 py-2">イシバシ楽器</td></tr>
               </tbody>
             </table>
           </div>
@@ -363,7 +352,7 @@ export default function SoubaIchiranPage() {
 
           <h3>要因1: ブランド・モデル（最も重要）</h3>
 
-          <p>楽器の買取価格を最も大きく左右するのが、ブランドとモデルです。Gibson、Fender、YAMAHA、Selmer、Steinwayなどの有名ブランドは中古市場での需要が安定しており、<strong>同じ状態でもノーブランド品の数倍〜数十倍の買取価格</strong>がつきます。</p>
+          <p>楽器の買取価格を最も大きく左右するのが、ブランドとモデルです。Gibson、Fender、YAMAHA、Selmer、Steinwayなどの有名ブランドは中古市場での需要が安定しており、<strong>店が型番ごとの買取価格を掲示しているのも、こうしたブランドが中心</strong>です。</p>
 
           <p>特に以下のブランドは「リセールバリュー（再販価値）」が高いことで知られています。</p>
 
@@ -388,7 +377,7 @@ export default function SoubaIchiranPage() {
             <li><strong>メンテナンス履歴</strong>: 定期的にメンテナンスされていた楽器は高評価</li>
           </ul>
 
-          <p>一般的に、<strong>美品（ほぼ新品同様）の買取価格を100%とすると、使用感ありの良品で70〜80%、傷や不具合ありで40〜60%、ジャンク品で10〜30%</strong>程度になります。</p>
+          <p>当サイトがイシバシ楽器の掲示（美品1万円以上の35,087件・2026年12月27日取得）を集計したところ、<strong>良品は美品の約88%、並品は約73%</strong>でした（いずれも中央値）。故障しているものはこの掲示の対象外で、個別の査定になります。</p>
 
           <h3>要因3: 付属品の有無</h3>
 

@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kalimba-kaitori/' },
   title: "【2026年最新】カリンバ買取おすすめ3社比較｜相場とブランド別の価値",
-  description: "カリンバ買取の相場とおすすめ業者3社を比較します。GECKO・Hugh Tracey・KIMI などブランド別の価値、キー数や材による査定差を解説します。",
+  description: "カリンバの買取は、島村楽器・イシバシ楽器に掲示がなく個別査定です。ヤフオクの落札額は17キーで中央値 約1,800円、Hugh Traceyで6,787円（2026年12月27日確認）。ブランド・キー数別の落札額と、少額の楽器を損せず手放す方法、おすすめ3社を解説します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "カリンバの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "量産入門で数百〜2,000円、Hugh Tracey等の本格機で3,000〜1万円が目安です。" } },
-      { "@type": "Question", name: "入門カリンバでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "低額ですが状態次第で値がつきます。" } },
-      { "@type": "Question", name: "本格ブランドは高いですか？", acceptedAnswer: { "@type": "Answer", text: "Hugh Tracey等は需要があり高めです。" } },
-      { "@type": "Question", name: "まとめ売りは有利ですか？", acceptedAnswer: { "@type": "Answer", text: "複数あれば総額が伸びます。" } },
+      { "@type": "Question", name: "カリンバの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "島村楽器とイシバシ楽器にはカリンバの買取価格の掲示がなく、個別査定です。参考として、ヤフオクで落札された17キーのカリンバは中央値が約1,800円でした（70件、2026年10月〜12月。店の買取額ではありません）。" } },
+      { "@type": "Question", name: "入門カリンバでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "店によって扱いが分かれるため、先に買取できるかを問い合わせてください。落札額でも数百円から2千円台が多く、1台だけだと送料のほうが高くなることがあります。" } },
+      { "@type": "Question", name: "本格ブランドは高いですか？", acceptedAnswer: { "@type": "Answer", text: "落札額では、Hugh Tracey が6,787円（1件・2026年8月）、Seeds の41キー（未開封）が1万円前後と、入門用の17キーより高めでした。店の買取額は個別査定です。" } },
+      { "@type": "Question", name: "まとめ売りは有利ですか？", acceptedAnswer: { "@type": "Answer", text: "送料や出張の手間を1回にまとめられます。1台では金額がつきにくい場合も、ほかの楽器と一緒に査定に出すと話が進めやすくなります。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】カリンバ買取おすすめ3社比較｜相場とブランド別の価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】カリンバ買取おすすめ3社比較｜相場とブランド別の価値", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,19 +71,33 @@ export default function KalimbaKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】カリンバ買取おすすめ3社比較｜相場とブランド別の価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">カリンバ（親指ピアノ）を売りたい方へ。GECKO・Hugh Tracey などブランド別の価値、17キー/21キー等のキー数、板/箱型の違い、状態による査定差を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <div className="article-body">
 
-          <h2 id="souba">買取相場の目安</h2>
-          <p>カリンバの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、量産入門で数百〜2,000円、Hugh Tracey等の本格機で3,000〜1万円が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <h2 id="souba">カリンバの買取相場（店の掲示と落札額・2026年12月27日確認）</h2>
+          <p><strong>島村楽器とイシバシ楽器の買取価格検索には、カリンバの掲示がありませんでした。</strong>店の買取額は個別の査定になります。目安として使えるのは中古の落札額で、ヤフオクで売れた17キーのカリンバは中央値が約1,800円です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">種類</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">落札額</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">内容</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">17キー（一般的な木製・アクリル）</td><td className="px-3 py-2">中央値 約1,800円／半数は約1,400円〜2,200円</td><td className="px-3 py-2">70件（2026年10月10日〜12月27日。まとめ売り・部品・教本だけの出品は除く）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Hugh Tracey（ヒュー・トレイシー）</td><td className="px-3 py-2">¥6,787</td><td className="px-3 py-2">1件（2026年8月17日）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Seeds 41キー（未開封）</td><td className="px-3 py-2">¥10,000・¥10,500</td><td className="px-3 py-2">2件（2026年10月20日・11月14日）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Seeds 34キー</td><td className="px-3 py-2">¥7,000・¥7,750</td><td className="px-3 py-2">2件（2026年11月14日・15日）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ONETONE OTKLS-01（単板・17キー）</td><td className="px-3 py-2">¥3,400・¥5,982</td><td className="px-3 py-2">2件（2026年10月18日・11月7日）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">GECKO（17キーなど）</td><td className="px-3 py-2">¥500〜¥1,000</td><td className="px-3 py-2">3件（2026年10月18日〜11月16日）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%AB%E3%83%AA%E3%83%B3%E3%83%90" target="_blank" rel="nofollow noopener" className="underline">Yahoo!オークションの落札相場（カリンバ）</a>（2026年12月27日確認・当サイト集計）。落札額は個人や業者が買った値段で、店の買取額ではありません。店は手間と販売の利益を見込むため、買取額はこれより低くなるのが普通です。</p>
+          <p>入門用の17キーは、送料や振込の手間を考えると、1台だけの宅配買取では手元に残る額が小さくなりがちです。ほかの楽器と一緒に査定に出すか、フリマアプリやオークションで直接売る方法も比べてください。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>カリンバを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
           <ul>
-            <li>ブランド（Hugh Tracey等の本格機は高評価）</li>
+            <li>ブランドと型番（本体の焼き印・ラベルで確認）</li>
             <li>キー数（17/21キー等）・板型/箱型</li>
             <li>材（無垢/合板）と状態</li>
             <li>チューニングの安定・キーの状態</li>
@@ -103,7 +117,7 @@ export default function KalimbaKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 同じ楽器でも店によって査定額に差が出ます。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -119,28 +133,28 @@ export default function KalimbaKaitoriPage() {
                 <span className="pr-4">カリンバの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">量産入門で数百〜2,000円、Hugh Tracey等の本格機で3,000〜1万円が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器とイシバシ楽器にはカリンバの買取価格の掲示がなく、個別査定です。参考として、ヤフオクで落札された17キーのカリンバは中央値が約1,800円でした（70件、2026年10月〜12月。店の買取額ではありません）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">入門カリンバでも売れますか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">低額ですが状態次第で値がつきます。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">店によって扱いが分かれるため、先に買取できるかを問い合わせてください。落札額でも数百円から2千円台が多く、1台だけだと送料のほうが高くなることがあります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">本格ブランドは高いですか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">Hugh Tracey等は需要があり高めです。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">落札額では、Hugh Tracey が6,787円（1件・2026年8月）、Seeds の41キー（未開封）が1万円前後と、入門用の17キーより高めでした。店の買取額は個別査定です。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">まとめ売りは有利ですか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">複数あれば総額が伸びます。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">送料や出張の手間を1回にまとめられます。1台では金額がつきにくい場合も、ほかの楽器と一緒に査定に出すと話が進めやすくなります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

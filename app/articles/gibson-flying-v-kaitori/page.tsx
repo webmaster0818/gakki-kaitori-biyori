@@ -28,7 +28,7 @@ function FaqSchema() {
       { "@type": "Question", name: "エッジの打痕が多くても買取できますか？", acceptedAnswer: { "@type": "Answer", text: "可能です。V字のエッジは打痕が出やすい箇所で、軽度なら大きな減額にはなりにくいですが、割れは減額要因です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社は査定・出張・送料・キャンセルすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "Gibson Flying V（ギブソン フライングV）の買取価格｜買取実績3万〜11万円・Custom Shop 15万〜20.5万円【2026年】", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "Gibson Flying V（ギブソン フライングV）の買取価格｜買取実績3万〜11万円・Custom Shop 15万〜20.5万円【2026年】", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -70,7 +70,7 @@ export default function GibsonFlyingVKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">Gibson Flying V（ギブソン フライングV）の買取価格｜買取実績3万〜11万円・Custom Shop 15万〜20.5万円【2026年】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Gibson Flying V（フライングV）を売りたい方へ。1958年に登場した先鋭的なV字シェイプで、ハードロック／メタルで定番の人気機種です。本記事では年代・仕様別の価値、希少な初期個体の評価、現行・Custom Shopの相場、状態が査定に与える影響を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -94,9 +94,32 @@ export default function GibsonFlyingVKaitoriPage() {
 
         <div className="article-body">
 
-          <h2 id="souba">買取相場の目安</h2>
-          <p>ギブソン フライングVの買取価格は、年式・仕様・状態によって大きく変わります。上の公開実績では、Custom Shop以外の一般中古が 30,000〜110,000円、Custom Shop が 150,000〜205,000円でした。1975年製でも一般中古で 70,000円の例があり、年代が古いだけで高くなるとは限りません。正確な査定額は楽器の状態や付属品、時期によって変動するため、複数の店の無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <h2 id="souba">店が掲示しているフライングVの買取価格（2026年12月27日確認）</h2>
+          <p>これから売る方の目安になるのは、店が型番ごとに出している掲示額です。<strong>現行の 70s Flying V は8.5万〜15.0万円、1989〜2002年を中心とする Flying V 67 は3.7万〜15.0万円、Epiphone の Flying V は1.9万〜3.5万円</strong>です（島村楽器・イシバシ楽器。状態の悪い側から良い側まで）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">70s Flying V（現行）</td><td className="px-3 py-2">¥150,000／¥122,000／¥85,000</td><td className="px-3 py-2">¥130,000／¥120,000／¥110,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">80s Flying V（現行）</td><td className="px-3 py-2">¥150,000／¥122,000／¥85,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Flying V（2019年モデル）</td><td className="px-3 py-2">¥85,000／¥69,000／¥47,000</td><td className="px-3 py-2">¥105,000／¥95,000／¥85,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Flying V（2018年モデル）</td><td className="px-3 py-2">¥73,000／¥59,000／¥41,000</td><td className="px-3 py-2">¥105,000／¥95,000／¥85,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Flying V 67</td><td className="px-3 py-2">¥66,000／¥53,000／¥37,000</td><td className="px-3 py-2">¥150,000／¥136,000／¥120,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Flying V Faded（3ピックアップ）</td><td className="px-3 py-2">¥47,000／¥38,000／¥26,000</td><td className="px-3 py-2">¥165,000／¥150,000／¥130,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Flying V Gothic</td><td className="px-3 py-2">¥67,000／¥55,000／¥38,000</td><td className="px-3 py-2">¥98,000／¥88,000／¥78,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Flying V B-2（2019年）</td><td className="px-3 py-2">¥70,000／¥56,000／¥39,000</td><td className="px-3 py-2">¥60,000／¥54,000／¥48,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Flying V 98（ゴールドハードウェア）</td><td className="px-3 py-2">¥80,000／¥65,000／¥44,000</td><td className="px-3 py-2">¥165,000／¥150,000／¥130,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Flying V2（1979〜1982年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥180,000／¥169,000／¥152,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Custom Shop 1959 Flying V マホガニー VOS（2019年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥220,000／¥210,000／¥195,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Custom Shop 1967 Flying V（1997〜2007年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥295,000／¥250,000／¥200,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Flying V Custom</td><td className="px-3 py-2">¥215,000／¥175,000／¥121,000</td><td className="px-3 py-2">¥320,000／¥290,000／¥260,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Orville by Gibson FV-58</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥80,000／¥72,000／¥63,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Epiphone Flying V</td><td className="px-3 py-2">¥35,000／¥28,000／¥19,000</td><td className="px-3 py-2">¥30,000／¥27,000／¥23,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Flying+V&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索（Flying V）</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=FLYING%20V&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+          <p>Flying V 67 は、上限が島村楽器66,000円、イシバシ楽器150,000円と2倍以上違います。上の買取実績でも、1975年製の一般中古が70,000円の例があり、古いだけで高くなるとは限りません。年式と型番を伝えて、2社以上の査定を比べてください。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>ギブソン フライングVを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>

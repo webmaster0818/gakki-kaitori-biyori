@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/guitar-kaitori/' },
   title: "【2026年最新】ギター買取おすすめ3社比較｜相場・高く売るコツ",
   description:
-    "ギター買取のおすすめ業者3社を比較します。エレキギター・アコースティックギターの買取相場、Gibson・Fender・YAMAHAなどブランド別の相場目安、高く売るコツまで解説します。無料査定で最高値がわかります。",
+    "ギターの買取価格は、ギブソン レスポール・スタンダード50sが155,000〜190,000円、フェンダー アメプロIIストラトが79,000〜140,000円、マーティンD-28スタンダードが119,000〜215,000円（店の掲示額・2026年12月27日確認）。エレキ・アコギの型番別比較表とおすすめ3社を解説します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】ギター買取おすすめ3社比較｜相場・高く売るコツ",
     description: "ギター買取のおすすめ業者3社を比較します。エレキ・アコギの買取相場からブランド別相場、高く売るコツまで解説します。",
@@ -69,7 +69,7 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "ギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "ギターの買取相場はブランド・モデル・状態により大きく異なります。エレキギターではGibson Les Paul Standardが10万〜30万円、Fender Stratocasterが5万〜20万円が目安です。アコースティックギターではMartin D-28が10万〜25万円、Gibson J-45が8万〜20万円程度です。" } },
+      { "@type": "Question", name: "ギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "島村楽器とイシバシ楽器の掲示（2026年12月27日確認）では、ギブソン レスポール・スタンダード 50s が155,000〜190,000円、フェンダー アメリカン・プロフェッショナルII ストラトキャスターが79,000〜140,000円、PRS カスタム24 が172,000〜306,000円、マーティン D-28 スタンダードが119,000〜215,000円、ヤマハ FG800 が7,000〜11,000円です。状態で金額が変わります。" } },
       { "@type": "Question", name: "壊れたギターでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、多くの買取業者は壊れたギターでも査定可能です。特にGibsonやFenderなどの有名ブランドは、修理可能な状態であれば値段がつくことがあります。ネック折れやボディ割れがあっても、まずは査定に出してみることをおすすめします。" } },
       { "@type": "Question", name: "ギターを高く売るコツはありますか？", acceptedAnswer: { "@type": "Answer", text: "ギターを高く売るには、(1)複数業者に査定依頼する、(2)純正ケース・保証書など付属品を揃える、(3)弦を張り替えボディをクリーニングする、(4)需要が高い時期（新学期前の2〜3月）に売る、(5)改造パーツを元に戻す、の5つがポイントです。" } },
       { "@type": "Question", name: "ギターの出張買取と宅配買取、どちらがおすすめ？", acceptedAnswer: { "@type": "Answer", text: "高額ギター（10万円以上が期待できるもの）は対面で交渉できる出張買取がおすすめです。一般的なギターは手軽な宅配買取でも問題ありません。複数本まとめて売る場合は出張買取が便利です。" } },
@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ギター買取おすすめ3社比較｜相場・高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-27",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -112,7 +112,7 @@ export default function GuitarKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             ギターを売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、ギター買取の人気3サービスを比較し、エレキギター・アコースティックギターの買取相場、ブランド別の相場目安、そして少しでも高く売るためのコツを詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         {/* Table of Contents */}
@@ -143,7 +143,7 @@ export default function GuitarKaitoriPage() {
 
           <h2 id="market-price">ギター買取相場（エレキギター・アコースティックギター別）</h2>
 
-          <p>ギターの買取価格は、メーカー・モデル・年式・状態によって大きく変わります。ここでは、2026年現在の一般的な買取相場をエレキギターとアコースティックギターに分けてご紹介します。</p>
+          <p><strong>ギターの買取価格は、ギブソン レスポール・スタンダード 50s が155,000〜190,000円、フェンダー アメリカン・プロフェッショナルII ストラトキャスターが79,000〜140,000円、マーティン D-28 スタンダードが119,000〜215,000円</strong>です（島村楽器・イシバシ楽器の掲示、2026年12月27日確認。状態の悪い側から良い側まで）。入門モデルのヤマハ FG800 は7,000〜11,000円で、同じギターでもモデルで大きく変わります。</p>
 
           <h3>エレキギターの買取相場</h3>
 
@@ -151,22 +151,19 @@ export default function GuitarKaitoriPage() {
 
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Gibson Les Paul Standard</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜30万円</td><td className="px-4 py-3 text-warm-gray">年式により大幅変動。ヴィンテージは100万円超も</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Gibson SG Standard</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">軽量で人気。状態良好なら高額</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Fender Stratocaster (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜20万円</td><td className="px-4 py-3 text-warm-gray">Custom Shopモデルは30万円以上</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Fender Telecaster (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜18万円</td><td className="px-4 py-3 text-warm-gray">シンプルで根強い人気</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">PRS Custom 24</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜25万円</td><td className="px-4 py-3 text-warm-gray">美しいトップ材は高評価</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Ibanez RGシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜8万円</td><td className="px-4 py-3 text-warm-gray">Prestigeラインは高額</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA Pacifica</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜3万円</td><td className="px-4 py-3 text-warm-gray">初心者モデルは低め</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Epiphone各種</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜3万円</td><td className="px-4 py-3 text-warm-gray">Gibson傘下ブランド</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ギブソン レスポール・スタンダード 50s（2019年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥190,000／¥175,000／¥155,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ギブソン SG スタンダード（2018年）</td><td className="px-3 py-2">¥73,000／¥59,000／¥41,000</td><td className="px-3 py-2">¥88,000／¥80,000／¥70,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ギブソン ES-335</td><td className="px-3 py-2">¥211,000／¥172,000／¥119,000（VEB）</td><td className="px-3 py-2">¥210,000／¥190,000／¥170,000（2020年〜）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">フェンダー アメリカン・プロフェッショナルII ストラトキャスター</td><td className="px-3 py-2">¥140,000／¥113,000／¥79,000</td><td className="px-3 py-2">¥130,000／¥118,000／¥105,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">フェンダー アメリカン・プロフェッショナルII テレキャスター</td><td className="px-3 py-2">¥130,000／¥106,000／¥73,000</td><td className="px-3 py-2">¥130,000／¥118,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">フェンダー プレイヤーII ストラトキャスター（メキシコ製）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥58,000／¥53,000／¥47,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">PRS カスタム24</td><td className="px-3 py-2">¥306,000／¥248,000／¥172,000</td><td className="px-3 py-2">¥280,000／¥260,000／¥240,000（2020年〜）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">PRS SE カスタム24</td><td className="px-3 py-2">¥62,000／¥50,000／¥35,000</td><td className="px-3 py-2">¥50,000／¥45,000／¥40,000（2021年〜）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">エピフォン カジノ（中国製）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥40,000／¥36,000／¥31,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アイバニーズ RG370AHMZ</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥33,000／¥29,000／¥25,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ パシフィカ PAC112V／PAC112</td><td className="px-3 py-2">¥18,000／¥14,000／¥10,000（112V）</td><td className="px-3 py-2">¥6,000／¥5,000／¥4,000（112）</td></tr>
               </tbody>
             </table>
           </div>
@@ -179,24 +176,21 @@ export default function GuitarKaitoriPage() {
 
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Martin D-28</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">アコギの定番中の定番</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Martin D-45</td><td className="px-4 py-3 text-gold-dark font-bold">25万〜60万円</td><td className="px-4 py-3 text-warm-gray">Martinの最高峰モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Gibson J-45</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">ストローク向き名機</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Gibson Hummingbird</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜25万円</td><td className="px-4 py-3 text-warm-gray">ピックガードのデザインが特徴</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Taylor 314ce</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">エレアコとしても人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA FG/FSシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜3万円</td><td className="px-4 py-3 text-warm-gray">LL系は5万円前後も</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Morris各種</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜5万円</td><td className="px-4 py-3 text-warm-gray">国産ブランド。Sシリーズは高め</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">マーティン D-28 スタンダード</td><td className="px-3 py-2">¥211,000／¥172,000／¥119,000</td><td className="px-3 py-2">¥215,000／¥195,000／¥170,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">マーティン D-18 スタンダード</td><td className="px-3 py-2">¥235,000／¥191,000／¥132,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">マーティン D-45 スタンダード</td><td className="px-3 py-2">¥813,000／¥661,000／¥457,000</td><td className="px-3 py-2">¥700,000／¥620,000／¥540,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ギブソン J-45 スタンダード（2016年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥190,000／¥170,000／¥150,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ギブソン 50s J-45 オリジナル（エボニー）</td><td className="px-3 py-2">¥228,000／¥190,000／¥139,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ギブソン ハミングバード オリジナル（2019年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥260,000／¥235,000／¥210,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">テイラー 314ce</td><td className="px-3 py-2">¥153,000／¥125,000／¥86,000</td><td className="px-3 py-2">¥130,000／¥120,000／¥110,000（V-Class 2018年〜）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ LL16 ARE</td><td className="px-3 py-2">¥56,000／¥45,000／¥31,000</td><td className="px-3 py-2">¥45,000／¥41,000／¥36,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ FG800</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥11,000／¥9,000／¥7,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は同じ型番の掲示を確認していないものです。</p>
 
           <p>アコースティックギターは保管環境も査定に影響します。直射日光や高温多湿を避け、適切な湿度（45〜55%）で保管されていたギターは、ネックの反りやボディの変形が少なく、高額査定につながります。</p>
 
@@ -360,12 +354,12 @@ export default function GuitarKaitoriPage() {
           <p>Gibsonは世界で最も有名なギターブランドの一つです。特にLes Paul、SG、ES-335などの定番モデルは中古市場でも非常に人気が高く、安定した買取価格がつきます。</p>
 
           <ul>
-            <li><strong>Les Paul Standard（2015年以降）</strong>: 10万〜25万円</li>
-            <li><strong>Les Paul Custom</strong>: 12万〜30万円</li>
-            <li><strong>SG Standard</strong>: 5万〜15万円</li>
-            <li><strong>ES-335</strong>: 10万〜25万円</li>
-            <li><strong>Flying V / Explorer</strong>: 5万〜15万円</li>
-            <li><strong>1950〜1960年代ヴィンテージ</strong>: 50万〜数百万円（状態による）</li>
+            <li><strong>Les Paul Standard 50s（2019年〜）</strong>: 155,000〜190,000円（イシバシ楽器）</li>
+            <li><strong>Les Paul Custom（2019年〜）</strong>: 320,000〜400,000円（イシバシ楽器）</li>
+            <li><strong>SG Standard（2018年）</strong>: 41,000〜88,000円</li>
+            <li><strong>ES-335（VEB／2020年〜）</strong>: 119,000〜211,000円</li>
+            <li><strong>Flying V・Explorer</strong>: 型番で差が大きいため、<a href="/articles/gibson-flying-v-kaitori/" className="text-accent-dark underline">フライングV</a>・<a href="/articles/gibson-explorer-kaitori/" className="text-accent-dark underline">エクスプローラー</a>の各ページへ</li>
+            <li><strong>1950〜1960年代のヴィンテージ</strong>: 1本ごとの個別査定です</li>
           </ul>
 
           <p>Gibsonギターを売る際のポイントは、<strong>シリアルナンバーの確認</strong>です。製造年や工場の特定ができるため、査定額に直結します。</p>
@@ -375,12 +369,12 @@ export default function GuitarKaitoriPage() {
           <p>Fenderはストラトキャスターとテレキャスターで知られるアメリカの老舗ブランドです。特にUSA製（American Professionalシリーズなど）は安定した人気を誇ります。</p>
 
           <ul>
-            <li><strong>American Professional II Stratocaster</strong>: 7万〜14万円</li>
-            <li><strong>American Professional II Telecaster</strong>: 7万〜14万円</li>
-            <li><strong>American Ultra Stratocaster</strong>: 8万〜16万円</li>
-            <li><strong>Player Stratocaster（メキシコ製）</strong>: 3万〜6万円</li>
-            <li><strong>Custom Shop製品</strong>: 15万〜50万円以上</li>
-            <li><strong>Japan製（旧Fender Japan）</strong>: 2万〜8万円</li>
+            <li><strong>American Professional II Stratocaster</strong>: 79,000〜140,000円</li>
+            <li><strong>American Professional II Telecaster</strong>: 73,000〜130,000円</li>
+            <li><strong>American Ultra Stratocaster</strong>: 136,000〜167,000円（イシバシ楽器）</li>
+            <li><strong>Player II Stratocaster（メキシコ製）</strong>: 47,000〜58,000円（イシバシ楽器）</li>
+            <li><strong>Custom Shop製品</strong>: 年代と仕様で分かれ、1960 ストラトキャスター（1990〜1998年）は218,000〜270,000円（イシバシ楽器）</li>
+            <li><strong>日本製（Traditional II 60s ストラトキャスター・2020年）</strong>: 40,000〜50,000円（イシバシ楽器）</li>
           </ul>
 
           <p>Fenderギターは、USA製・メキシコ製・日本製でランクが明確に分かれるため、製造国を確認してから査定に出してください。ヘッドのロゴやシリアルナンバーで判別できます。</p>
@@ -390,13 +384,13 @@ export default function GuitarKaitoriPage() {
           <p>YAMAHAは日本を代表する楽器メーカーで、アコースティックギターからエレキギターまで幅広いラインナップがあります。エントリーモデルは買取価格が低めですが、上位モデルは安定した需要があります。</p>
 
           <ul>
-            <li><strong>Lシリーズ（L6/L16/L26等）</strong>: 2万〜10万円</li>
-            <li><strong>LLシリーズ</strong>: 3万〜12万円</li>
-            <li><strong>FGシリーズ</strong>: 3,000〜2万円</li>
-            <li><strong>APXシリーズ（エレアコ）</strong>: 1万〜5万円</li>
-            <li><strong>Pacificaシリーズ（エレキ）</strong>: 5,000〜3万円</li>
-            <li><strong>SG/SAシリーズ（エレキ）</strong>: 1万〜5万円</li>
-            <li><strong>REVSTARシリーズ</strong>: 2万〜6万円</li>
+            <li><strong>LL16 ARE</strong>: 31,000〜56,000円</li>
+            <li><strong>LL26 ARE</strong>: 100,000〜130,000円（イシバシ楽器）</li>
+            <li><strong>FG800・FG830</strong>: 7,000〜12,000円（イシバシ楽器）</li>
+            <li><strong>APX1000（エレアコ）</strong>: 25,000〜32,000円（イシバシ楽器）</li>
+            <li><strong>Pacifica PAC112V</strong>: 10,000〜18,000円（島村楽器）</li>
+            <li><strong>SG1000（1976〜2010年）</strong>: 62,000〜82,000円（イシバシ楽器）</li>
+            <li><strong>REVSTAR RSS20</strong>: 30,000〜40,000円（イシバシ楽器）</li>
           </ul>
 
           <p>YAMAHAギターは信頼性が高く、特にアコースティックギターのLシリーズは海外でも評価が高いため、状態が良ければ思った以上の金額がつくことがあります。</p>
@@ -406,14 +400,15 @@ export default function GuitarKaitoriPage() {
           <p>PRSは美しいルックスと高い演奏性で人気のアメリカンブランドです。特にCore（USAメイド）ラインは高額買取が期待できます。</p>
 
           <ul>
-            <li><strong>Custom 24 (Core)</strong>: 10万〜25万円</li>
-            <li><strong>Custom 22 (Core)</strong>: 8万〜20万円</li>
-            <li><strong>McCarty 594</strong>: 10万〜22万円</li>
-            <li><strong>Silver Sky</strong>: 8万〜15万円</li>
-            <li><strong>SE Custom 24</strong>: 2万〜5万円</li>
-            <li><strong>S2シリーズ</strong>: 5万〜12万円</li>
-            <li><strong>Private Stock</strong>: 30万〜100万円以上</li>
+            <li><strong>Custom 24（Core）</strong>: 172,000〜306,000円</li>
+            <li><strong>Custom 22 Bird（2013年〜）</strong>: 185,000〜230,000円（イシバシ楽器）</li>
+            <li><strong>McCarty 594</strong>: 176,000〜313,000円</li>
+            <li><strong>Silver Sky（2018年〜）</strong>: 160,000〜200,000円（イシバシ楽器）</li>
+            <li><strong>SE Custom 24</strong>: 35,000〜62,000円</li>
+            <li><strong>S2 Custom 24（2020年〜）</strong>: 120,000〜140,000円（イシバシ楽器）</li>
+            <li><strong>Private Stock</strong>: 1本ごとに仕様が違い、個別査定が基本です</li>
           </ul>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は同じ型番の掲示を確認していないものです。店名のない行は、2社の掲示額を合わせた幅です。</p>
 
           <p>PRSギターはトップ材の杢目（フレイムメイプルやキルテッドメイプル）の美しさも査定に影響します。10トップなどの美しい杢目は、通常モデルより高く評価されます。</p>
 
@@ -448,7 +443,7 @@ export default function GuitarKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                ギターの買取相場はブランド・モデル・状態により大きく異なります。エレキギターではGibson Les Paul Standardが10万〜30万円、Fender Stratocasterが5万〜20万円が目安です。アコースティックギターではMartin D-28が10万〜25万円、Gibson J-45が8万〜20万円程度です。正確な買取価格は複数業者に査定依頼して比較してください。
+                島村楽器とイシバシ楽器の掲示（2026年12月27日確認）では、ギブソン レスポール・スタンダード 50s が155,000〜190,000円、フェンダー アメリカン・プロフェッショナルII ストラトキャスターが79,000〜140,000円、PRS カスタム24 が172,000〜306,000円、マーティン D-28 スタンダードが119,000〜215,000円、ヤマハ FG800 が7,000〜11,000円です。状態で金額が変わります。正確な買取価格は複数業者に査定依頼して比較してください。
               </div>
             </details>
 

@@ -29,7 +29,7 @@ function FaqSchema() {
       { "@type": "Question", name: "Bessonは高いですか？", acceptedAnswer: { "@type": "Answer", text: "モデルによります。島村楽器の掲示（Aランク）は、PRESTIGE の銀メッキが244,000円、SOVEREIGN の銀メッキが149,000円、入門機の PRODIGE BE120 は41,000〜47,000円です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-24", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,7 +71,7 @@ export default function CornetKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">コルネットを売りたい方へ。島村楽器が買取価格を掲示しているコルネット35型番を、ベッソン・ヤマハ・バックなどメーカー別に整理しました。状態ランクによる差と、売り方の選び方もまとめています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月24日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <div className="article-body">
@@ -109,6 +109,7 @@ export default function CornetKaitoriPage() {
           <ul>
             <li><strong>状態による差</strong>：35件の中央値で、BランクはAランクの約82%、Cランクは約64%です。</li>
             <li><strong>末尾の記号まで確認</strong>：YCR-8335は77,000円、YCR-8335-03は142,000円（どちらもAランク）と、末尾の「-03」の有無で掲示額が大きく変わります。査定に出すときは、刻印や保証書の型番を末尾まで伝えてください。</li>
+            <li><strong>コーンのコルネット・フリューゲルホルン</strong>：イシバシ楽器ではコルネット 85A（GL）が美品40,000円・良品33,000円・並品25,000円、島村楽器ではフリューゲルホルン 1FR が113,000円（Aランク）で掲示されています。ほかの管楽器は<Link href="/articles/conn-kaitori/" className="text-accent-dark underline">コーン（C.G.Conn）の買取価格</Link>にまとめています（2026年12月27日確認）。</li>
             <li><strong>E♭ソプラノコルネット</strong>：ベッソン FB536/2/0 が94,000円、シルキー Eb-SP が283,000円（Aランク）で掲示されています。</li>
           </ul>
 

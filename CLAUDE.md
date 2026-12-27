@@ -1384,3 +1384,8 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - kawai-rx2 は掲載の消えた2006年製67万円とリンク切れを外し、zubat は一覧の表示社数を21→18社に、shield-cable は買取実績の表、denshi-piano-hakobu は27機種の重さの表を追加。
 - 掲示の無い型番は金額を書かず「掲示なし（個別査定）」とした。title・h1・共通部品は変更なし。marshall の「状態別の査定額目安」表は判断待ちのため残した。
 - 同日の続き：violin-kaitori の出典なしの相場を、島村楽器の掲示（バイオリン386・ビオラ29・チェロ231型番）と高く売れるドットコムの目安・実績に置き換えた。ibanez-kaitori は JEM・RG Standard・S・RGA・Prestige・SR の範囲を島村・イシバシの掲示の最低〜最高に訂正。suzuki-violin・viola の2頁も同日の3回目で島村の掲示（スズキ13・ビオラ29型番）と高く売れるドットコムの実績に置き換え済み。特製品・オールド・分数ビオラは掲示なし。
+
+## 12-27 16:00 成長（遅れ挽回）：相場を店の掲示額に置き換え（17頁）
+- conn・trombone・trumpet・horn・selmer・saxophone・cornet・gibson-explorer・gibson-flying-v・gretsch-6120・esp・kalimba・kemper・pearl・guitar-kaitori・souba-ichiran・guitar-kaitori-tokyo。出典なしの相場を島村楽器・イシバシ楽器の掲示額（ピアノはピアノワン、ドラムは楽器の買取屋さんとイケベの実績、カリンバはヤフオクの落札額）に置き換え、FAQ の表示と JSON-LD をそろえた。title・h1・共通部品は変更なし。
+- 「島村楽器にコーンの管楽器の掲示がない」は誤りだった（ブランド検索で32型番）。掲示の有無は型番の語句だけでなくブランド検索でも確かめる。
+- 未対応：BrandSpotPrices・GuitarSpotPrices の「中央値の概ね50〜70%」（出典なし・24頁に表示）と、trombone・trumpet の状態別比率表は判断待ち。
