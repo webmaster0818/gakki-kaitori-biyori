@@ -51,7 +51,7 @@ const FAQ = [
   },
   {
     q: "シールドは楽器店で買い取ってもらえますか？",
-    a: "島村楽器は、買取取り扱いのない品目に「ケーブル、スタンド類等の周辺アクセサリー類」を挙げています。シールド単体では値段が付かないことを前提に、使える状態なら知人に譲る、フリマアプリに出すなどの方法も比べてください。",
+    a: "島村楽器は、買取取り扱いのない品目に「ケーブル、スタンド類等の周辺アクセサリー類」を挙げています。一方、高く売れるドットコムはギター用ケーブルの買取実績を公開しており、中古1本で200〜1,000円、未使用のBOSS BIC-10は3本セットで1,650円でした（2026年12月27日確認）。単体の額は小さいため、エフェクターやギターとまとめて査定に出す方法が現実的です。",
   },
   {
     q: "プラグ（端子）は外してから捨てますか？",
@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "シールド（ギターケーブル）の捨て方｜4自治体の分別区分を比較",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-27",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shield-cable-sutekata/",
       },
@@ -152,7 +152,7 @@ export default function Page() {
             <strong>燃やすごみ（横浜市）・不燃ごみ（広島市）・小型家電の回収（中央区・堺市）</strong>と3通りに分かれました。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            4市区とも、コード類を粗大ごみ（有料）の品目にはしていません。楽器用のシールドを名指しした分別表はなかったため、お住まいの自治体の「コード」の欄で区分を確認してください。
+            4市区とも、コード類を粗大ごみ（有料）の品目にはしていません。楽器用のシールドを名指しした分別表はなかったため、お住まいの自治体の「コード」の欄で区分を確認してください。使える状態なら売る方法もあり、中古1本の買取実績は200〜1,000円です（<a href="#sell" className="underline">実績の一覧</a>）。
           </p>
         </div>
 
@@ -204,11 +204,29 @@ export default function Page() {
 
         <h2 id="sell" className="text-xl font-bold mt-12 mb-4">シールドは売れるか</h2>
         <p className="text-sm leading-relaxed mb-4">
-          島村楽器は、買取取り扱いのない品目として「ケーブル、スタンド類等の周辺アクセサリー類」を挙げています。楽器店の買取では、シールド単体に値段が付くことは期待しにくいと考えてください。
-          使える状態のものは、バンド仲間や知人に譲る、フリマアプリに出すといった方法があります。
+          島村楽器は、買取取り扱いのない品目として「ケーブル、スタンド類等の周辺アクセサリー類」を挙げています。楽器店によっては、シールド単体では受け付けてもらえません。
+          一方、出張買取の高く売れるドットコムは、ギター用ケーブルの買取実績を公開しています。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50"><tr><th className="text-left px-4 py-3 font-medium">品物</th><th className="text-left px-4 py-3 font-medium">状態</th><th className="text-right px-4 py-3 font-medium">買取額</th><th className="text-left px-4 py-3 font-medium">実績の日付・地域</th></tr></thead>
+            <tbody>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">Monster Cable Prolink Monster Rock 約6m・1本</td><td className="px-4 py-3">中古</td><td className="px-4 py-3 text-right tabular-nums">200円</td><td className="px-4 py-3">2026年2月14日・埼玉県</td></tr>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">Providence P203 パッチケーブル 3本</td><td className="px-4 py-3">中古</td><td className="px-4 py-3 text-right tabular-nums">500円</td><td className="px-4 py-3">2026年5月28日・東京都</td></tr>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">Takamine TGC-1 3.3m・1本</td><td className="px-4 py-3">程度良好</td><td className="px-4 py-3 text-right tabular-nums">500円</td><td className="px-4 py-3">2024年6月7日・兵庫県</td></tr>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">Jimmy Wallace シールドケーブル</td><td className="px-4 py-3">中古</td><td className="px-4 py-3 text-right tabular-nums">1,000円</td><td className="px-4 py-3">2025年4月7日・東京都</td></tr>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">BOSS BIC-10 3m 3本セット</td><td className="px-4 py-3">未使用</td><td className="px-4 py-3 text-right tabular-nums">1,650円</td><td className="px-4 py-3">2025年3月27日・東京都</td></tr>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">Providence P203 14本セット</td><td className="px-4 py-3">ジャンク</td><td className="px-4 py-3 text-right tabular-nums">3,000円</td><td className="px-4 py-3">2025年11月30日・千葉県</td></tr>
+              <tr className="border-t border-warm-200"><td className="px-4 py-3">BOSS BIC-10A 6点セット</td><td className="px-4 py-3">未使用</td><td className="px-4 py-3 text-right tabular-nums">3,850円</td><td className="px-4 py-3">2025年11月30日・東京都</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">出典：<a href="https://www.takakuureru.com/keyword/%E3%82%AE%E3%82%BF%E3%83%BC%E3%80%80%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB/" target="_blank" rel="nofollow noopener" className="underline hover:text-accent">高く売れるドットコム「ギター ケーブル」の買取実績</a>（2026年12月27日確認）。1件ごとの実績で、同じ額で買い取るという意味ではありません。</p>
+        <p className="text-sm leading-relaxed mb-4">
+          中古1本の実績は200〜1,000円です。高い額が付いているのは、未使用品や本数をまとめた例です。1本だけ手放す場合は、バンド仲間や知人に譲る、フリマアプリに出すといった方法も比べてください。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          一方、一緒に使っていたエフェクターやアンプは買取の対象です。機材をまとめて手放す場合は、
+          一緒に使っていたエフェクターやアンプは買取の対象です。機材をまとめて手放す場合は、
           <Link href="/articles/effector-kaitori/" className="text-accent underline">エフェクターの買取</Link>や
           <Link href="/articles/guitar-amp-shobun/" className="text-accent underline">ギターアンプの処分方法</Link>も確認してください。
           ギター本体は<Link href="/articles/guitar-sutekata/" className="text-accent underline">ギターの捨て方</Link>、楽器全般は

@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 // 一括査定サービス単体の型（hikakaku-gakki-kaitori-kuchikomi と同じ）。口コミ・担当者名は載せない。
 // ⚠️ 事実の出典（2026-12-07 取得・Cookie を受け付けると表示されるページ）：
 //   トップ https://www.zba.jp/piano-kaitori/（最大5社・無料・流れ・参加32社〔2024年4月1日現在〕・査定前の確認項目・© WebCrew Inc.）
-//   参加会社一覧 https://www.zba.jp/piano-kaitori/com/（一覧に表示されているのは21社＝当サイトが数えた）
+//   参加会社一覧 https://www.zba.jp/piano-kaitori/com/（一覧に表示されているのは18社＝当サイトが数えた）
 //   使い方 https://www.zba.jp/piano-kaitori/howto/／Q&A https://www.zba.jp/piano-kaitori/faq/（faqd_2・4・6・7・8・9・10・15・23）
 //   比較：引越し侍 https://hikkoshizamurai.jp/piano-kaitori/・ヒカカク（当サイト hikakaku-gakki-kaitori-kuchikomi の 12/7 確認値）
 const ASOF = "2026年12月7日";
@@ -18,7 +18,7 @@ const FAQ = [
   },
   {
     q: "何社に査定を頼めますか？",
-    a: "地域と条件に合わせて、参加買取会社の中から最大5社に一括で依頼できます。参加は32社（2024年4月1日現在）と書かれていますが、参加会社一覧のページに表示されているのは21社でした（2026年12月7日に当サイトが確認）。"
+    a: "地域と条件に合わせて、参加買取会社の中から最大5社に一括で依頼できます。参加は32社（2024年4月1日現在）と書かれていますが、参加会社一覧のページに表示されているのは18社でした（2026年12月27日に当サイトが確認）。"
   },
   {
     q: "電子ピアノも査定してもらえますか？",
@@ -83,7 +83,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ズバット ピアノ買取比較とは？最大5社の一括査定の流れ・参加会社・電話を止める方法",
         datePublished: "2026-12-07",
-        dateModified: "2026-12-07",
+        dateModified: "2026-12-27",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/zubat-piano-kaitori/",
       },
@@ -122,7 +122,7 @@ export default function Page() {
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">ズバット ピアノ買取比較は、株式会社ウェブクルーが運営する<strong>ピアノ買取の一括査定サービス</strong>です。メーカー・製造番号・設置場所などを入力すると、地域と条件に合う<strong>最大5社</strong>に査定を依頼できます。利用は無料で、参加買取会社の協力で運営していると<a href={ZBA} target="_blank" rel="noopener noreferrer" className="text-accent underline">公式ページ</a>に書かれています。</p>
-          <p className="text-sm leading-relaxed mb-0">参加会社は「32社（2024年4月1日現在）」と書かれていますが、参加会社一覧に表示されていたのは21社でした。電子ピアノは一部地域のみの対応です。</p>
+          <p className="text-sm leading-relaxed mb-0">参加会社は「32社（2024年4月1日現在）」と書かれていますが、参加会社一覧に表示されていたのは18社でした（2026年12月27日確認）。電子ピアノは一部地域のみの対応です。</p>
         </div>
 
         <h2 id="flow" className="text-xl font-bold mt-12 mb-4">申込みから引き取りまでの流れ</h2>
@@ -135,7 +135,7 @@ export default function Page() {
         <p className="text-sm leading-relaxed mb-10">公式ページは、査定の前にモデル名（型番）・製造番号・メーカー・ペダルの本数を確認するよう案内しています。型番と製造番号は、ピアノのふた（屋根）を開けた内部に書かれています。ヤマハの場合は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から製造年を調べる方法</Link>もご覧ください。</p>
 
         <h2 id="members" className="text-xl font-bold mt-12 mb-4">参加している買取会社</h2>
-        <p className="text-sm leading-relaxed mb-4"><a href="https://www.zba.jp/piano-kaitori/com/" target="_blank" rel="noopener noreferrer" className="text-accent underline">参加会社一覧</a>に表示されている21社のうち、当サイトに記事がある会社・屋号は次のとおりです。</p>
+        <p className="text-sm leading-relaxed mb-4"><a href="https://www.zba.jp/piano-kaitori/com/" target="_blank" rel="noopener noreferrer" className="text-accent underline">参加会社一覧</a>に表示されている18社（2026年12月27日確認）のうち、当サイトに記事がある会社・屋号は次のとおりです。</p>
         <ul className="list-disc pl-6 text-sm leading-relaxed mb-4 space-y-1">
           <li><Link href="/articles/piano-plaza-kaitori/" className="text-accent underline">株式会社ピアノプラザ</Link></li>
           <li><Link href="/articles/epco-piano-kaitori/" className="text-accent underline">エプコ</Link></li>

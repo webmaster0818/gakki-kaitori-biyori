@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "エピフォンの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "現行量産で5,000〜2万円、人気モデルで1万〜4万円、日本製Elitistは3万〜10万円以上が目安です。" } },
-      { "@type": "Question", name: "Casinoは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "人気モデルで安定需要があります。日本製は特に高評価です。" } },
-      { "@type": "Question", name: "入門モデルでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "売却可能です。状態が良ければ値がつきます。" } },
+      { "@type": "Question", name: "エピフォンの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "島村楽器が掲示するエピフォンのエレキギター548型番では、新品同様のAランクが11,000円〜199,000円、中央値は34,000円です。Casinoは41,000円、Elite／Elitistは33型番の中央値が59,000円です（2026年12月27日確認）。" } },
+      { "@type": "Question", name: "Casinoは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "島村楽器の掲示はCasinoが41,000円／33,000円／23,000円（A／B／C）、日本製のElitist 1965 Casinoが97,000円／79,000円／54,000円です。同じCasinoでも、製造国とラインで掲示額が2倍以上違います。" } },
+      { "@type": "Question", name: "入門モデルでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "機種によります。イシバシ楽器の掲示では、入門機のSG Special-Iが美品4,000円、並品2,500円です。単体の額が小さいため、ケースやほかの機材と合わせて査定に出す方法もあります。" } },
       { "@type": "Question", name: "Gibson系との違いは査定に影響しますか？", acceptedAnswer: { "@type": "Answer", text: "ブランドの位置づけ上、Gibsonより評価は低めですがEpiphone内では上位機が高評価です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】エピフォン（Epiphone）買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】エピフォン（Epiphone）買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,14 +71,33 @@ export default function EpiphoneKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】エピフォン（Epiphone）買取おすすめ3社比較｜相場と価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">エピフォン（Epiphone）を売りたい方へ。Les Paul・Casino・Sheraton などモデル別、Inspired by Gibson・日本製Elitist など製造国による価値の違い、状態による査定差を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <div className="article-body">
 
-          <h2 id="souba">買取相場の目安</h2>
-          <p>エピフォンの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、現行量産で5,000〜2万円、人気モデルで1万〜4万円、日本製Elitistは3万〜10万円以上が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <h2 id="souba">エピフォンの買取価格（島村楽器・イシバシ楽器の掲示）</h2>
+          <p><strong>島村楽器が掲示するエピフォンのエレキギターは548型番あり、新品同様のAランクは11,000円〜199,000円、中央値は34,000円です。</strong>代表機のCasinoは41,000円、名称にElite／Elitistを含む日本製の上位ラインは33型番の中央値が59,000円（19,000円〜105,000円）です（2026年12月27日確認）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Casino</td><td className="px-3 py-2">¥41,000／¥33,000／¥23,000</td><td className="px-3 py-2">¥40,000／¥36,000／¥31,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Elitist 1965 Casino（日本製）</td><td className="px-3 py-2">¥97,000／¥79,000／¥54,000</td><td className="px-3 py-2">¥155,000／¥140,000／¥125,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Casino ベージュラベル（日本製・〜1987年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥130,000／¥115,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Sheraton</td><td className="px-3 py-2">¥51,000／¥41,000／¥29,000</td><td className="px-3 py-2">¥40,000／¥36,000／¥31,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Sheraton II</td><td className="px-3 py-2">¥33,000／¥27,000／¥19,000</td><td className="px-3 py-2">¥38,000／¥32,000／¥26,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Standard 50s</td><td className="px-3 py-2">¥37,000／¥30,000／¥21,000</td><td className="px-3 py-2">¥33,000／¥30,000／¥26,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Studio</td><td className="px-3 py-2">¥29,000／¥24,000／¥17,000</td><td className="px-3 py-2">¥22,000／¥20,000／¥17,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SG Standard</td><td className="px-3 py-2">¥27,000／¥21,000／¥15,000</td><td className="px-3 py-2">¥27,000／¥24,000／¥21,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">G-400</td><td className="px-3 py-2">¥17,000／¥13,000／¥9,000</td><td className="px-3 py-2">¥23,000／¥21,000／¥18,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Dot</td><td className="px-3 py-2">¥22,000／¥18,000／¥12,000</td><td className="px-3 py-2">¥25,000／¥23,000／¥20,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">SG Special-I（入門機）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥4,000／¥3,200／¥2,500</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Casino&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Epiphone%20Casino&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。イシバシ楽器の値は、Casinoが2005〜2022年の中国製、Sheratonが2023年以降、Les Paul Standard 50s・SG StandardがInspired by Gibson Collection（2020年〜）、Les Paul Studioが2004〜2019年の掲示額です。中央値と範囲は、当サイトが島村楽器の掲示を集計しました。</p>
+          <p>同じCasinoでも、イシバシ楽器の掲示は中国製の美品が40,000円、Elite／Elitistの日本製が155,000円と大きく開きます。ヘッド裏やラベルの製造国表記を確かめてから査定に出してください。レスポール型は<Link href="/articles/epiphone-lespaul-kaitori/" className="text-accent underline">エピフォン レスポールの買取価格</Link>に型番別でまとめています。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>エピフォンを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -119,21 +138,21 @@ export default function EpiphoneKaitoriPage() {
                 <span className="pr-4">エピフォンの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">現行量産で5,000〜2万円、人気モデルで1万〜4万円、日本製Elitistは3万〜10万円以上が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器が掲示するエピフォンのエレキギター548型番では、新品同様のAランクが11,000円〜199,000円、中央値は34,000円です。Casinoは41,000円、Elite／Elitistは33型番の中央値が59,000円です（2026年12月27日確認）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">Casinoは高く売れますか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">人気モデルで安定需要があります。日本製は特に高評価です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器の掲示はCasinoが41,000円／33,000円／23,000円（A／B／C）、日本製のElitist 1965 Casinoが97,000円／79,000円／54,000円です。同じCasinoでも、製造国とラインで掲示額が2倍以上違います。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">入門モデルでも売れますか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">売却可能です。状態が良ければ値がつきます。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">機種によります。イシバシ楽器の掲示では、入門機のSG Special-Iが美品4,000円、並品2,500円です。単体の額が小さいため、ケースやほかの機材と合わせて査定に出す方法もあります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

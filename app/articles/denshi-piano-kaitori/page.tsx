@@ -58,11 +58,11 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "電子ピアノの買取相場はメーカー・モデル・年式によって異なります。YAMAHA Clavinova CLP-700シリーズで5万〜15万円、Roland HP700シリーズで5万〜12万円、KAWAI CAシリーズで5万〜18万円が目安です。製造5年以内のモデルが高く売れる傾向にあります。" } },
-      { "@type": "Question", name: "古い電子ピアノでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "製造10年以内であれば多くの業者で買取可能です。ただし、10年以上経過したモデルは技術的に古くなるため、買取価格がつかないこともあります。上位モデル（YAMAHA CVP、Roland LX等）であれば古くても値段がつくことがあります。" } },
+      { "@type": "Question", name: "電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "メーカー・モデル・年式によって異なります。ピアノワンの買取価格参考表では、ヤマハ CLP-735が30,000円、ローランド HP704が30,000円、カワイ CA79が53,000円、CA49が20,000〜23,000円です（2026年10月更新・2026年12月27日確認）。" } },
+      { "@type": "Question", name: "古い電子ピアノでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "店によって年数の条件が違います。島村楽器の出張買取は製造から8年以上経過したものを買取不可とし、高く売れるドットコムは製造から5年ほどを目安としています。ピアノワンの参考表では、ヤマハ CLP-320が3,000円、CLP-340が4,000円と、古い機種にも額が掲載されています。" } },
       { "@type": "Question", name: "電子ピアノの搬出は大変ですか？", acceptedAnswer: { "@type": "Answer", text: "多くの電子ピアノは組み立て式のため、分解して搬出できます。出張買取を利用すれば、業者が分解・搬出まで行ってくれるので安心です。据え置き型の大型モデルでも、プロのスタッフが対応してくれます。" } },
       { "@type": "Question", name: "電子ピアノは宅配買取できますか？", acceptedAnswer: { "@type": "Answer", text: "ポータブルタイプ（YAMAHA P-125等）は宅配買取が可能です。ただし、据え置き型は重量があるため、出張買取の方が適しています。宅配の場合、梱包材の準備が必要になるため、出張買取の方が手軽です。" } },
-      { "@type": "Question", name: "木製鍵盤と樹脂鍵盤で買取価格は変わりますか？", acceptedAnswer: { "@type": "Answer", text: "はい、木製鍵盤モデルの方が高く売れる傾向にあります。木製鍵盤はアコースティックピアノに近いタッチ感があり、中古市場でも人気が高いためです。例えばYAMAHA CLPの木製鍵盤モデルは、樹脂鍵盤モデルと比べて2〜5万円高い査定になることがあります。" } },
+      { "@type": "Question", name: "木製鍵盤と樹脂鍵盤で買取価格は変わりますか？", acceptedAnswer: { "@type": "Answer", text: "鍵盤の素材だけでは決まりません。ピアノワンの参考表では、樹脂鍵盤のヤマハ CLP-735と、上位機種だった旧世代のCLP-675が同じ30,000円です。素材より、機種の新しさとグレードを合わせて見てください。" } },
     ],
   };
   const articleData = {
@@ -70,7 +70,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年12月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-27",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -100,8 +100,25 @@ export default function DenshiPianoKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             使わなくなった電子ピアノ、そのまま眠らせていませんか？電子ピアノは技術の進化が早く、年数が経つほど価値が下がります。本記事では、YAMAHA・Roland・KAWAIの3大メーカー別に買取相場を解説し、年式による価格差や高く売るためのポイントをお伝えします。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
+
+          <div className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
+            <p className="font-bold text-sm mb-2">買取店が公開している電子ピアノの価格</p>
+            <p className="text-sm leading-relaxed mb-3">据え置き型は<strong>ヤマハ CLP-735とローランド HP704が30,000円、カワイ CA79が53,000円</strong>（ピアノワンの参考表・2026年10月更新）、ポータブル型は<strong>ローランド FP-90Xの美品が70,000円、ヤマハ P-225の美品が23,000円</strong>（イシバシ楽器の掲示）です。CLP-320〜340のような古い機種は2,000〜4,000円まで下がります。</p>
+            <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">メーカー</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">据え置き型（ピアノワンの参考表）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">ポータブル型（イシバシ楽器の美品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ</td><td className="px-3 py-2">CLP-735 30,000円／CLP-675 30,000円／CLP-645 23,000円／YDP-165 12,000円</td><td className="px-3 py-2">P-225 23,000円／P-125 20,000円／P-145 10,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ローランド</td><td className="px-3 py-2">LX708 66,000円／LX706 34,000円／HP704 30,000円／HP702 28,000円／RP701 10,000円</td><td className="px-3 py-2">FP-90X 70,000円／FP-30X 30,000円／FP-10 20,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カワイ</td><td className="px-3 py-2">CA79 53,000円／CA49 20,000円〜23,000円／CN201 11,000円〜14,000円</td><td className="px-3 py-2">ES120 Filo 24,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カシオ</td><td className="px-3 py-2">GP-1000 68,000円／GP-310 50,000円〜55,000円／GP-500 14,000円</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+            <p className="text-xs text-warm-gray leading-relaxed">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>、<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=FP-30X&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。状態と搬出の条件で上下します。「—」は掲示を確認していないものです。</p>
+          </div>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -136,28 +153,27 @@ export default function DenshiPianoKaitoriPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">CLP-785</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜18万円</td><td className="px-4 py-3 text-warm-gray">木製鍵盤・旧世代（CLP-700シリーズ）の最上位</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CLP-775</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜14万円</td><td className="px-4 py-3 text-warm-gray">木製鍵盤・旧世代（CLP-700シリーズ）の人気モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">CLP-745</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜10万円</td><td className="px-4 py-3 text-warm-gray">木製鍵盤・旧世代（CLP-700シリーズ）のスタンダード</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CLP-735</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜7万円</td><td className="px-4 py-3 text-warm-gray">樹脂鍵盤・旧世代（CLP-700シリーズ）のエントリー</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">CLP-685</td><td className="px-4 py-3">2017</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜10万円</td><td className="px-4 py-3 text-warm-gray">CLP-600シリーズ（旧世代）の最上位</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CLP-675</td><td className="px-4 py-3">2017</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜7万円</td><td className="px-4 py-3 text-warm-gray">CLP-600シリーズ（旧世代）の人気モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">CLP-635</td><td className="px-4 py-3">2017</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜4万円</td><td className="px-4 py-3 text-warm-gray">CLP-600シリーズ（旧世代）のエントリー</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CLP-785</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">木製鍵盤・旧世代（CLP-700シリーズ）の最上位</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">CLP-775</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">木製鍵盤・旧世代（CLP-700シリーズ）の人気モデル</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CLP-745</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">木製鍵盤・旧世代（CLP-700シリーズ）のスタンダード</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">CLP-735</td><td className="px-4 py-3">2021</td><td className="px-4 py-3 text-gold-dark font-bold">30,000円</td><td className="px-4 py-3 text-warm-gray">樹脂鍵盤・旧世代（CLP-700シリーズ）のエントリー</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CLP-685</td><td className="px-4 py-3">2017</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">CLP-600シリーズ（旧世代）の最上位</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">CLP-675</td><td className="px-4 py-3">2017</td><td className="px-4 py-3 text-gold-dark font-bold">30,000円</td><td className="px-4 py-3 text-warm-gray">CLP-600シリーズ（旧世代）の人気モデル</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CLP-635</td><td className="px-4 py-3">2017</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">CLP-600シリーズ（旧世代）のエントリー</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray -mt-4 mb-6">表のモデルはすべて旧世代です。現行のCLPはCLP-800シリーズ（CLP-825/835/845/875/885等）で、ヤマハのClavinova製品一覧にCLP-700・CLP-600シリーズの掲載はありません（2026年10月31日確認）。買取相場の金額は従来の掲載値のままです。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">表のモデルはすべて旧世代です。現行のCLPはCLP-800シリーズ（CLP-825/835/845/875/885等）で、ヤマハのClavinova製品一覧にCLP-700・CLP-600シリーズの掲載はありません（2026年10月31日確認）。買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。参考表にはこのほか、CLP-645が23,000円、CLP-585が20,000円、CLP-545が13,000円、CLP-370が8,000円、CLP-340が4,000円と掲載されています。</p>
 
           <h3>Clavinova CVPシリーズ</h3>
 
           <p>CVPシリーズは多機能モデルで、伴奏機能やレッスン機能が充実しています。中古市場でも根強い人気があります。</p>
 
           <ul>
-            <li><strong>CVP-809</strong>: 15万〜25万円（旧世代のCVP-800シリーズのフラッグシップ）</li>
-            <li><strong>CVP-805</strong>: 10万〜18万円（旧世代）</li>
-            <li><strong>CVP-709</strong>: 5万〜12万円（さらに前のCVP-700シリーズ。旧世代でも高額）</li>
-            <li><strong>CVP-705</strong>: 3万〜8万円（旧世代）</li>
+            <li><strong>CVP-809／CVP-805</strong>: 旧世代のCVP-800シリーズ</li>
+            <li><strong>CVP-709／CVP-705</strong>: さらに前のCVP-700シリーズ</li>
           </ul>
+          <p>CVPシリーズは、<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>とイシバシ楽器の買取価格検索のどちらにも掲示がなく（2026年12月27日確認）、個別の査定になります。型番と製造年を伝えて、複数の店に見積もりを依頼してください。</p>
           <p className="text-xs text-warm-gray">現行のCVPはCVP-905/CVP-909です（ヤマハのClavinova製品一覧（2026年10月31日確認））。</p>
 
           <h3>YAMAHA Pシリーズ（ポータブル）</h3>
@@ -165,12 +181,14 @@ export default function DenshiPianoKaitoriPage() {
           <p>Pシリーズはポータブルタイプの電子ピアノで、スタンドなしのコンパクトな設計が特徴です。買取価格はやや低めですが、宅配買取に対応しやすいメリットがあります。</p>
 
           <ul>
-            <li><strong>P-515</strong>: 2万〜5万円（木製鍵盤ポータブル・旧モデル）</li>
-            <li><strong>P-225</strong>: 1万〜3万円（現行モデル）</li>
-            <li><strong>P-145</strong>: 5,000〜1.5万円（現行モデル）</li>
-            <li><strong>P-125（旧モデル）</strong>: 8,000〜2万円</li>
+            <li><strong>P-225（現行）</strong>: ¥23,000／¥19,500／¥16,000</li>
+            <li><strong>P-145（現行）</strong>: ¥10,000／¥8,000／¥6,000</li>
+            <li><strong>P-125（旧モデル・2018年〜）</strong>: ¥20,000／¥17,000／¥14,000</li>
+            <li><strong>P-125a（旧モデル・2022年〜）</strong>: ¥15,000／¥13,000／¥11,000</li>
+            <li><strong>P-45（旧モデル・2015年〜）</strong>: ¥10,000／¥8,000／¥6,000</li>
+            <li><strong>P-515（旧モデル）</strong>: 掲示なし（個別査定）</li>
           </ul>
-          <p className="text-xs text-warm-gray">ヤマハのPシリーズ製品一覧に載っている現行モデルはP-525/P-225/P-145で、P-515・P-125は掲載がありません（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray">金額は<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=P-225&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>の掲示額（美品／良品／並品・2026年12月27日確認）です。ヤマハのPシリーズ製品一覧に載っている現行モデルはP-525/P-225/P-145で、P-515・P-125は掲載がありません（2026年10月31日確認）。</p>
 
           <CtaBox />
 
@@ -194,36 +212,41 @@ export default function DenshiPianoKaitoriPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">HP704</td><td className="px-4 py-3">2019</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜10万円</td><td className="px-4 py-3 text-warm-gray">PHA-50鍵盤搭載・現行モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">HP702</td><td className="px-4 py-3">2019</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜7万円</td><td className="px-4 py-3 text-warm-gray">スタンダードモデル・現行モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">HP605</td><td className="px-4 py-3">2016</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜6万円</td><td className="px-4 py-3 text-warm-gray">旧世代上位（販売完了）</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">HP603</td><td className="px-4 py-3">2016</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜4万円</td><td className="px-4 py-3 text-warm-gray">旧世代スタンダード（販売完了）</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">HP704</td><td className="px-4 py-3">2019</td><td className="px-4 py-3 text-gold-dark font-bold">30,000円</td><td className="px-4 py-3 text-warm-gray">PHA-50鍵盤搭載・現行モデル</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">HP702</td><td className="px-4 py-3">2019</td><td className="px-4 py-3 text-gold-dark font-bold">28,000円</td><td className="px-4 py-3 text-warm-gray">スタンダードモデル・現行モデル</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">HP605</td><td className="px-4 py-3">2016</td><td className="px-4 py-3 text-gold-dark font-bold">19,000〜20,000円</td><td className="px-4 py-3 text-warm-gray">旧世代上位（販売完了）</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">HP603</td><td className="px-4 py-3">2016</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">旧世代スタンダード（販売完了）</td></tr>
               </tbody>
             </table>
           </div>
+
+          <p className="text-xs text-warm-gray -mt-4 mb-6">買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。古いHPシリーズは、HP506が13,000円、HP505が12,000円、HP305が6,000円と掲載されています。</p>
 
           <h3>LXシリーズ（最上位ライン）</h3>
 
           <p>LXシリーズはRolandの電子ピアノ最上位ラインで、ハイブリッド・グランド鍵盤を搭載。アコースティックピアノに最も近い弾き心地を実現しています。中古でも高額です。</p>
 
           <ul>
-            <li><strong>LX708</strong>: 12万〜22万円（旧世代のフラッグシップ・販売完了）</li>
-            <li><strong>LX706</strong>: 8万〜15万円（旧世代・販売完了）</li>
-            <li><strong>LX705</strong>: 5万〜10万円（旧世代・販売完了）</li>
-            <li><strong>LX-17（旧モデル）</strong>: 8万〜15万円</li>
+            <li><strong>LX708</strong>: 66,000円（旧世代のフラッグシップ・販売完了）</li>
+            <li><strong>LX706</strong>: 34,000円（旧世代・販売完了）</li>
+            <li><strong>LX705</strong>: 19,000〜30,000円（色で異なる。旧世代・販売完了）</li>
+            <li><strong>LX-17（旧モデル）</strong>: 掲示なし（個別査定）</li>
           </ul>
-          <p className="text-xs text-warm-gray">現行のLXシリーズはLX-9/LX-6/LX-5です。LX708/LX706/LX705/LX-17はローランドの製品ページに「販売完了」と表示されています（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray">金額はピアノワンの参考表（2026年10月更新・2026年12月27日確認）の額です。現行のLXシリーズはLX-9/LX-6/LX-5です。LX708/LX706/LX705/LX-17はローランドの製品ページに「販売完了」と表示されています（2026年10月31日確認）。</p>
 
           <h3>RPシリーズ / FPシリーズ</h3>
 
           <ul>
-            <li><strong>RP701</strong>: 2万〜5万円（エントリーモデル・現行）</li>
-            <li><strong>RP501R</strong>: 1万〜3万円（旧世代エントリー・販売完了）</li>
-            <li><strong>FP-90X</strong>: 3万〜7万円（ポータブル最上位・現行）</li>
-            <li><strong>FP-60X</strong>: 2万〜5万円</li>
-            <li><strong>FP-30X</strong>: 1万〜2.5万円</li>
+            <li><strong>RP701</strong>: 10,000円（エントリーモデル・現行）</li>
+            <li><strong>RP501R</strong>: 6,000円（旧世代エントリー・販売完了）</li>
+            <li><strong>RP401R</strong>: 3,000円（旧世代）</li>
+            <li><strong>FP-90X（現行）</strong>: ¥70,000／¥60,000／¥50,000</li>
+            <li><strong>FP-60X（現行）</strong>: 掲示なし（個別査定）</li>
+            <li><strong>FP-60（旧モデル・2017年〜）</strong>: ¥30,000／¥24,000／¥18,000</li>
+            <li><strong>FP-30X（現行）</strong>: ¥30,000／¥25,000／¥20,000</li>
+            <li><strong>FP-10</strong>: ¥20,000／¥18,000／¥15,000</li>
           </ul>
-          <p className="text-xs text-warm-gray">FP-90X/FP-60X/FP-30XとRP701はローランドの現行製品一覧に掲載されています（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray">RPシリーズはピアノワンの参考表、FPシリーズは<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=FP-30X&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>の掲示額（美品／良品／並品）です（2026年12月27日確認）。FP-90X/FP-60X/FP-30XとRP701はローランドの現行製品一覧に掲載されています（2026年10月31日確認）。</p>
 
           <CtaBox />
 
@@ -244,33 +267,33 @@ export default function DenshiPianoKaitoriPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">CA901</td><td className="px-4 py-3">2023</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜18万円</td><td className="px-4 py-3 text-warm-gray">最上位・SK-EX音源・現行モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CA701</td><td className="px-4 py-3">2023</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜13万円</td><td className="px-4 py-3 text-warm-gray">木製鍵盤グランドフィール・現行モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">CA501</td><td className="px-4 py-3">2023</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜9万円</td><td className="px-4 py-3 text-warm-gray">木製鍵盤エントリー・現行モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CA99/CA79</td><td className="px-4 py-3">2020</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">旧世代上位</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">CA49</td><td className="px-4 py-3">2020</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜6万円</td><td className="px-4 py-3 text-warm-gray">旧世代スタンダード</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CA901</td><td className="px-4 py-3">2023</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">最上位・SK-EX音源・現行モデル</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">CA701</td><td className="px-4 py-3">2023</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">木製鍵盤グランドフィール・現行モデル</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CA501</td><td className="px-4 py-3">2023</td><td className="px-4 py-3 text-gold-dark font-bold">掲示なし（個別査定）</td><td className="px-4 py-3 text-warm-gray">木製鍵盤エントリー・現行モデル</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3">CA99/CA79</td><td className="px-4 py-3">2020</td><td className="px-4 py-3 text-gold-dark font-bold">CA79 53,000円</td><td className="px-4 py-3 text-warm-gray">旧世代上位</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3">CA49</td><td className="px-4 py-3">2020</td><td className="px-4 py-3 text-gold-dark font-bold">20,000〜23,000円</td><td className="px-4 py-3 text-warm-gray">旧世代スタンダード</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray -mt-4 mb-6">現行のCAシリーズはCA401/CA501/CA701/CA901で、CA99/CA79/CA49は河合楽器製作所の現行製品一覧に掲載がありません（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。古い機種は、CA48が15,000〜17,000円、CA67が10,000円、CA97が7,000円、CA15が2,000円と掲載されています。現行のCAシリーズはCA401/CA501/CA701/CA901で、CA99/CA79/CA49は河合楽器製作所の現行製品一覧に掲載がありません（2026年10月31日確認）。</p>
 
           <h3>CNシリーズ</h3>
 
           <ul>
-            <li><strong>CN301</strong>: 3万〜6万円（公式で生産終了と表示）</li>
-            <li><strong>CN201</strong>: 2万〜4万円（公式で生産終了と表示）</li>
-            <li><strong>CN39</strong>: 2万〜4万円（旧世代）</li>
-            <li><strong>CN29</strong>: 1万〜2.5万円（旧世代エントリー）</li>
+            <li><strong>CN301</strong>: 掲示なし（個別査定）。公式で生産終了と表示</li>
+            <li><strong>CN201</strong>: 11,000〜14,000円（色で異なる。公式で生産終了と表示）</li>
+            <li><strong>CN39</strong>: 掲示なし（個別査定）。旧世代</li>
+            <li><strong>CN29</strong>: 2,000〜4,000円（旧世代エントリー）</li>
           </ul>
 
           <h3>ESシリーズ（ポータブル）</h3>
 
           <ul>
-            <li><strong>ES920</strong>: 2万〜5万円（現行モデル）</li>
-            <li><strong>ES520</strong>: 1万〜3万円（旧モデル）</li>
-            <li><strong>ES110</strong>: 5,000〜1.5万円（旧モデル）</li>
+            <li><strong>ES120 Filo（現行）</strong>: ¥24,000／¥20,000／¥16,000</li>
+            <li><strong>ES920（現行）</strong>: 掲示なし（個別査定）</li>
+            <li><strong>ES520・ES110（旧モデル）</strong>: 掲示なし（個別査定）</li>
           </ul>
-          <p className="text-xs text-warm-gray">河合楽器製作所のESシリーズ製品一覧に載っている現行モデルはES920/ES120 Filo/ES60で、ES520・ES110は掲載がありません。CNシリーズはCN301/CN201とも一覧で「生産終了」と表示されています（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray">CNシリーズはピアノワンの参考表、ES120 Filoは<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=ES120&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>の掲示額（美品／良品／並品）です（2026年12月27日確認）。河合楽器製作所のESシリーズ製品一覧に載っている現行モデルはES920/ES120 Filo/ES60で、ES520・ES110は掲載がありません。CNシリーズはCN301/CN201とも一覧で「生産終了」と表示されています（2026年10月31日確認）。</p>
 
           <CtaBox />
 
@@ -335,33 +358,31 @@ export default function DenshiPianoKaitoriPage() {
 
           <p>電子ピアノの買取価格は、年式によって大きく変動します。これはアコースティックピアノとの最大の違いです。アコースティックピアノは50年前のモデルでも価値がありますが、電子ピアノは技術の進化により旧モデルの価値が急速に下がります。</p>
 
-          <h3>年式別の価値減少率の目安</h3>
+          <h3>同じシリーズでの世代ごとの価格差</h3>
 
-          <div className="table-wrapper mb-6">
+          <p>ピアノワンの参考表で、ヤマハのクラビノーバ（CLP）の同じ中位・入門クラスを世代順に並べると、新しい機種ほど額が高くなっています。</p>
+
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">経過年数</th>
-                  <th className="px-4 py-3 text-left font-medium">残存価値の目安</th>
-                  <th className="px-4 py-3 text-left font-medium">コメント</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">機種</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">参考表の額</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">1〜2年</td><td className="px-4 py-3 text-gold-dark font-bold">定価の40〜60%</td><td className="px-4 py-3 text-warm-gray">最も高く売れるタイミング</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">3〜4年</td><td className="px-4 py-3 text-gold-dark font-bold">定価の25〜40%</td><td className="px-4 py-3 text-warm-gray">十分な価値が残っている場合があります</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">5〜7年</td><td className="px-4 py-3 text-gold-dark font-bold">定価の10〜25%</td><td className="px-4 py-3 text-warm-gray">早めの売却が吉</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">8〜10年</td><td className="px-4 py-3 text-gold-dark font-bold">定価の5〜15%</td><td className="px-4 py-3 text-warm-gray">上位モデルのみ値段がつく</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">10年以上</td><td className="px-4 py-3 text-gold-dark font-bold">0〜5%</td><td className="px-4 py-3 text-warm-gray">買取不可の場合も</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">CLP-735</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">CLP-645</td><td className="px-3 py-2">23,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">CLP-545</td><td className="px-3 py-2">13,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">CLP-340</td><td className="px-3 py-2">4,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">CLP-330</td><td className="px-3 py-2">2,000円</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）</p>
 
-          <p>例えば、定価25万円のYAMAHA CLP-745（2021年発売）の場合:</p>
+          <h3>製造からの年数で受付が変わる</h3>
+
           <ul>
-            <li>2023年に売却: 10万〜15万円（発売2年後）</li>
-            <li>2025年に売却: 6万〜10万円（発売4年後）</li>
-            <li>2028年に売却: 2.5万〜6万円（発売7年後）</li>
+            <li><strong>島村楽器（出張買取）</strong>: 製造から8年以上経過しているものは買取不可</li>
+            <li><strong>高く売れるドットコム</strong>: 製造から5年ほどが目安。人気シリーズは年数が経っていても値段が付く場合がある</li>
           </ul>
+          <p className="text-xs text-warm-gray mb-6">出典：<a href="https://www.shimamura.co.jp/used/gakki/digital-piano/" target="_blank" rel="nofollow noopener" className="underline">島村楽器</a>・<a href="https://www.takakuureru.com/gakki/denshi-piano/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム</a>（2026年12月27日確認）。製造年がわかる買取実績は<Link href="/articles/furui-denshi-piano-kaitori/" className="text-accent underline">古い電子ピアノの買取</Link>にまとめています。</p>
 
           <p><strong>使わなくなった電子ピアノは、1日でも早く売却することが最も高く売るコツです。</strong>迷っている間にも価値は下がり続けます。</p>
 
@@ -371,11 +392,11 @@ export default function DenshiPianoKaitoriPage() {
 
           <div className="space-y-4 mt-6">
             {[
-              { q: "電子ピアノの買取相場はいくらですか？", a: "メーカー・モデル・年式によって異なります。YAMAHA CLP-700シリーズで5万〜15万円、Roland HP700シリーズで5万〜12万円、KAWAI CAシリーズで5万〜18万円が目安です。製造5年以内のモデルが高く売れます。" },
-              { q: "古い電子ピアノでも売れますか？", a: "製造10年以内であれば多くの業者で買取可能です。10年以上のモデルは技術的に古くなるため値段がつかないこともあります。上位モデル（YAMAHA CVP、Roland LX等）は古くても値段がつくことがあります。" },
+              { q: "電子ピアノの買取相場はいくらですか？", a: "メーカー・モデル・年式によって異なります。ピアノワンの買取価格参考表では、ヤマハ CLP-735が30,000円、ローランド HP704が30,000円、カワイ CA79が53,000円、CA49が20,000〜23,000円です（2026年10月更新・2026年12月27日確認）。" },
+              { q: "古い電子ピアノでも売れますか？", a: "店によって年数の条件が違います。島村楽器の出張買取は製造から8年以上経過したものを買取不可とし、高く売れるドットコムは製造から5年ほどを目安としています。ピアノワンの参考表では、ヤマハ CLP-320が3,000円、CLP-340が4,000円と、古い機種にも額が掲載されています。" },
               { q: "電子ピアノの搬出は大変ですか？", a: "多くの電子ピアノは組み立て式のため分解して搬出できます。出張買取ならスタッフが分解・搬出まで対応してくれるので安心です。" },
               { q: "電子ピアノは宅配買取できますか？", a: "ポータブルタイプ（YAMAHA Pシリーズ等）は宅配買取可能です。据え置き型は重量があるため出張買取の方が適しています。" },
-              { q: "木製鍵盤と樹脂鍵盤で買取価格は変わりますか？", a: "はい、木製鍵盤モデルの方が高く売れます。アコースティックピアノに近いタッチ感があり中古市場でも人気が高いため、樹脂鍵盤モデルと比べて2〜5万円高い査定になることがあります。" },
+              { q: "木製鍵盤と樹脂鍵盤で買取価格は変わりますか？", a: "鍵盤の素材だけでは決まりません。ピアノワンの参考表では、樹脂鍵盤のヤマハ CLP-735と、上位機種だった旧世代のCLP-675が同じ30,000円です。素材より、機種の新しさとグレードを合わせて見てください。" },
             ].map((faq) => (
               <details key={faq.q} className="bg-white rounded-xl border border-warm-border overflow-hidden">
                 <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

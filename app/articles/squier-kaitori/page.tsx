@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "スクワイヤーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "現行入門で3,000〜1万円、Classic Vibeで1万〜3万円、JV/SQ等の初期日本製は5万〜十数万円以上になることもあります。" } },
-      { "@type": "Question", name: "JVシリアルは高いですか？", acceptedAnswer: { "@type": "Answer", text: "はい。1982〜84年頃のJVシリアルはコレクター人気が高く高額です。" } },
+      { "@type": "Question", name: "スクワイヤーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "島村楽器が掲示するエレキギター298型番では、新品同様のAランクが12,000円〜35,000円、中央値は20,000円です。シリーズ別の中央値はClassic Vibeが28,000円、Affinityが16,000円、Bulletが12,000円です（2026年12月27日確認）。" } },
+      { "@type": "Question", name: "JVシリアルは高いですか？", acceptedAnswer: { "@type": "Answer", text: "型番によります。イシバシ楽器の掲示では、JVシリアルのSST-314H-55（1983〜1984年）が美品40,000円／良品34,000円／並品28,000円です（2026年12月27日確認）。ほかの型番は掲示を確認できていないため、個別の査定になります。" } },
       { "@type": "Question", name: "入門セットでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "売却可能ですが評価は低めです。" } },
       { "@type": "Question", name: "改造품でも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "可能ですが純正からの変更は評価が下がる場合があります。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】スクワイヤー（Squier）買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】スクワイヤー（Squier）買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,14 +71,48 @@ export default function SquierKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】スクワイヤー（Squier）買取おすすめ3社比較｜相場と価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">スクワイヤー（Squier）を売りたい方へ。現行のClassic Vibe・Contemporary から、コレクター人気の日本製JV/SQシリアルまで、シリーズ・年代による価値の違い、状態による査定差を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <div className="article-body">
 
-          <h2 id="souba">買取相場の目安</h2>
-          <p>スクワイヤーの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、現行入門で3,000〜1万円、Classic Vibeで1万〜3万円、JV/SQ初期日本製は5万〜十数万円以上のこともとされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <h2 id="souba">スクワイヤーの買取価格（島村楽器・イシバシ楽器の掲示）</h2>
+          <p><strong>島村楽器が掲示するスクワイヤーのエレキギターは298型番あり、新品同様のAランクは12,000円〜35,000円、中央値は20,000円です。</strong>ベースは104型番で中央値24,000円です（2026年12月27日確認）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Classic Vibe 50s Stratocaster</td><td className="px-3 py-2">¥24,000／¥19,000／¥13,000</td><td className="px-3 py-2">¥23,000／¥21,000／¥18,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Classic Vibe 60s Stratocaster</td><td className="px-3 py-2">¥28,000／¥23,000／¥15,000</td><td className="px-3 py-2">¥26,000／¥24,000／¥21,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Classic Vibe 50s Telecaster</td><td className="px-3 py-2">¥28,000／¥23,000／¥15,000</td><td className="px-3 py-2">¥28,000／¥25,000／¥22,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Affinity Stratocaster（ローレル指板）</td><td className="px-3 py-2">¥14,000／¥11,000／¥8,000</td><td className="px-3 py-2">¥11,000／¥9,000／¥7,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Bullet Stratocaster</td><td className="px-3 py-2">¥12,000／¥9,000／¥6,000</td><td className="px-3 py-2">¥12,000／¥10,000／¥8,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Sonic Stratocaster</td><td className="px-3 py-2">¥15,000／¥12,000／¥8,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">SST-30（1983年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥53,000／¥47,500／¥42,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SST-314H-55（JVシリアル・1983〜1984年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥40,000／¥34,000／¥28,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Vista Series Super Sonic SS-63（1997年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥80,000／¥70,000／¥60,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Classic%20Vibe&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Squier%20Classic%20Vibe&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月27日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。Classic Vibe 60s Stratocasterのイシバシ楽器の値は2019年以降、Bullet Stratocasterは2010〜2020年の掲示額です。</p>
+          <h3>シリーズ別の掲示額（島村楽器・エレキギター・Aランク）</h3>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">シリーズ</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">掲示数</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">中央値</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">範囲</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Classic Vibe</td><td className="px-3 py-2">50型番</td><td className="px-3 py-2">28,000円</td><td className="px-3 py-2">16,000円〜35,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">40th Anniversary</td><td className="px-3 py-2">7型番</td><td className="px-3 py-2">35,000円</td><td className="px-3 py-2">35,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Paranormal</td><td className="px-3 py-2">16型番</td><td className="px-3 py-2">28,500円</td><td className="px-3 py-2">17,000円〜34,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Contemporary</td><td className="px-3 py-2">23型番</td><td className="px-3 py-2">25,000円</td><td className="px-3 py-2">19,000円〜34,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Vintage Modified</td><td className="px-3 py-2">44型番</td><td className="px-3 py-2">19,000円</td><td className="px-3 py-2">12,000円〜28,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Affinity</td><td className="px-3 py-2">53型番</td><td className="px-3 py-2">16,000円</td><td className="px-3 py-2">14,000円〜32,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Sonic</td><td className="px-3 py-2">19型番</td><td className="px-3 py-2">15,000円</td><td className="px-3 py-2">15,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Bullet</td><td className="px-3 py-2">11型番</td><td className="px-3 py-2">12,000円</td><td className="px-3 py-2">12,000円〜17,000円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Classic%20Vibe&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月27日確認）。型番の名称で当サイトが分類して集計しました。</p>
+          <p>1980年代の日本製は、イシバシ楽器にSST-30（1983年〜）53,000円、JVシリアルのSST-314H-55が40,000円（いずれも美品）の掲示があります。ほかのJV・SQシリアルの型番は両店の掲示を確認できていないため、個別の査定になります。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>スクワイヤーを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -119,14 +153,14 @@ export default function SquierKaitoriPage() {
                 <span className="pr-4">スクワイヤーの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">現行入門で3,000〜1万円、Classic Vibeで1万〜3万円、JV/SQ等の初期日本製は5万〜十数万円以上になることもあります。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器が掲示するエレキギター298型番では、新品同様のAランクが12,000円〜35,000円、中央値は20,000円です。シリーズ別の中央値はClassic Vibeが28,000円、Affinityが16,000円、Bulletが12,000円です（2026年12月27日確認）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">JVシリアルは高いですか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい。1982〜84年頃のJVシリアルはコレクター人気が高く高額です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">型番によります。イシバシ楽器の掲示では、JVシリアルのSST-314H-55（1983〜1984年）が美品40,000円／良品34,000円／並品28,000円です（2026年12月27日確認）。ほかの型番は掲示を確認できていないため、個別の査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
