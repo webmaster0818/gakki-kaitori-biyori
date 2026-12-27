@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "鈴木バイオリンの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "No.200〜300で5,000〜2万円、No.500〜540で1万〜4万円、特製品はさらに高めが目安です。" } },
-      { "@type": "Question", name: "分数サイズも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい。教室需要があり買取可能です。" } },
-      { "@type": "Question", name: "古い鈴木でも売れますか？", acceptedAnswer: { "@type": "Answer", text: "状態次第で需要があります。" } },
+      { "@type": "Question", name: "鈴木バイオリンの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "島村楽器の掲示では、製造5年以内の4/4サイズがNo.230で15,000円、No.300で24,000円、No.500で34,000円、No.540で47,000円です（新品同様のAランク）。特製品や古い型番は掲示がなく、個別の査定になります（2026年12月27日確認）。" } },
+      { "@type": "Question", name: "分数サイズも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい。島村楽器の掲示では、No.230の分数サイズ（1/16〜3/4）が5,000円／2,000円／1,000円（A／B／C・製造5年以内）です（2026年12月27日確認）。" } },
+      { "@type": "Question", name: "古い鈴木でも売れますか？", acceptedAnswer: { "@type": "Answer", text: "売れますが、新しいものより低くなることがあります。高く売れるドットコムの実績では、1977年のNo.360（1/2）が4,500円でした（2026年9月23日・千葉県、2026年12月27日確認）。" } },
       { "@type": "Question", name: "弓だけでも対象ですか？", acceptedAnswer: { "@type": "Answer", text: "セットの方が有利ですが弓も査定されます。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】鈴木バイオリン買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】鈴木バイオリン買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,14 +71,44 @@ export default function SuzukiViolinKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】鈴木バイオリン買取おすすめ3社比較｜相場と価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">鈴木バイオリン（Suzuki Violin）を売りたい方へ。No.200〜540 などの量産モデルから特製品まで、教室需要による査定の安定性、状態による査定差を解説します。国産バイオリンの定番で分数サイズも需要があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
         </header>
 
         <div className="article-body">
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>スズキバイオリンの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、No.200〜300で5,000〜2万円、No.500〜540で1万〜4万円、特製品はさらに高めが目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>島村楽器は、製造5年以内のスズキのバイオリンに買取価格を掲示しています。4/4サイズの新品同様（Aランク）は、No.230が15,000円、No.300が24,000円、No.500が34,000円、No.540が47,000円です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">No.230 4/4</td><td className="px-3 py-2">¥15,000／¥12,000／¥8,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">No.230 分数サイズ（1/16〜3/4）</td><td className="px-3 py-2">¥5,000／¥2,000／¥1,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">No.246 4/4</td><td className="px-3 py-2">¥17,000／¥13,000／¥9,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">No.300 4/4</td><td className="px-3 py-2">¥24,000／¥19,000／¥13,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">No.500 4/4</td><td className="px-3 py-2">¥34,000／¥26,000／¥19,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">No.540 4/4</td><td className="px-3 py-2">¥47,000／¥36,000／¥26,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">No.1100 3/4</td><td className="px-3 py-2">¥31,000／¥21,000／¥10,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">AR500 4/4</td><td className="px-3 py-2">¥27,000／¥22,000／¥15,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">チェロ No.72</td><td className="px-3 py-2">¥38,000／¥29,000／¥21,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">特製品・古い型番</td><td className="px-3 py-2">掲示なし（個別査定）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=violin&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索（バイオリン）</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=cello&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">同（チェロ）</a>（2026年12月27日確認）。A／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」で、いずれも機能に問題がないものの額です。掲示額は目安で、現物の状態で変わります。表の額は製造5年以内のものに限られます。</p>
+          <p>製造から5年を超えたものは、この表より低くなることがあります。高く売れるドットコムは鈴木バイオリンの相場を3,000円〜60,000円程度と案内しており、次の買取実績を公開しています。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">商品</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取額</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">実績の日付・地域</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">No.360 1/2（1977年・弓とケース付属）</td><td className="px-3 py-2">4,500円</td><td className="px-3 py-2">2026年9月23日・千葉県</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">No.280 4/4（一般中古）</td><td className="px-3 py-2">500円</td><td className="px-3 py-2">2026年1月18日・東京都</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">チェロ No.72（1977年・訳あり）</td><td className="px-3 py-2">16,000円</td><td className="px-3 py-2">2026年9月13日・岡山県</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/violin/suzuki-violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「鈴木バイオリン買取」</a>（2026年12月27日確認）。</p>
+          <p>ほかのメーカーの掲示額は<Link href="/articles/violin-kaitori/" className="underline">バイオリン買取の記事</Link>にまとめています。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>スズキバイオリンを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -103,7 +133,7 @@ export default function SuzukiViolinKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は変わります。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -119,21 +149,21 @@ export default function SuzukiViolinKaitoriPage() {
                 <span className="pr-4">鈴木バイオリンの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">No.200〜300で5,000〜2万円、No.500〜540で1万〜4万円、特製品はさらに高めが目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器の掲示では、製造5年以内の4/4サイズがNo.230で15,000円、No.300で24,000円、No.500で34,000円、No.540で47,000円です（新品同様のAランク）。特製品や古い型番は掲示がなく、個別の査定になります（2026年12月27日確認）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">分数サイズも売れますか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい。教室需要があり買取可能です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい。島村楽器の掲示では、No.230の分数サイズ（1/16〜3/4）が5,000円／2,000円／1,000円（A／B／C・製造5年以内）です（2026年12月27日確認）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
                 <span className="pr-4">古い鈴木でも売れますか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">状態次第で需要があります。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">売れますが、新しいものより低くなることがあります。高く売れるドットコムの実績では、1977年のNo.360（1/2）が4,500円でした（2026年9月23日・千葉県、2026年12月27日確認）。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">
