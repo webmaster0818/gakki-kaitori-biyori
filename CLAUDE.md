@@ -1389,3 +1389,7 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - conn・trombone・trumpet・horn・selmer・saxophone・cornet・gibson-explorer・gibson-flying-v・gretsch-6120・esp・kalimba・kemper・pearl・guitar-kaitori・souba-ichiran・guitar-kaitori-tokyo。出典なしの相場を島村楽器・イシバシ楽器の掲示額（ピアノはピアノワン、ドラムは楽器の買取屋さんとイケベの実績、カリンバはヤフオクの落札額）に置き換え、FAQ の表示と JSON-LD をそろえた。title・h1・共通部品は変更なし。
 - 「島村楽器にコーンの管楽器の掲示がない」は誤りだった（ブランド検索で32型番）。掲示の有無は型番の語句だけでなくブランド検索でも確かめる。
 - 未対応：BrandSpotPrices・GuitarSpotPrices の「中央値の概ね50〜70%」（出典なし・24頁に表示）と、trombone・trumpet の状態別比率表は判断待ち。
+
+### 2026-12-28 朝ルーチン: dtm-kizai・fagott の取り直し
+- dtm-kizai: 島村 cat=18 509→516行（インターフェース287・コントローラー196・その他33）。Apollo x16 Gen2 Ultimate 445,000→358,000円、Push 3 Standalone 107,000円→¥0表示。コントローラーに¥0表示が19行あり、中央値・ブランド別は値段のついた177行で集計（B/C 比率は行ごとの比率の中央値に変更）。イシバシ・島村の条件、楽器の買取屋さん 10件は一致。title/h1/metadata も516行
+- fagott: ヤフオク「ファゴット」全569件（終了日 7/1〜12/27・`?p=ファゴット&b=1,51,…`・n= なし）→ 本体60件（中央値241,550円）・ボーカル単体21件。前回（11/20）の210件は一部のページだけだったため件数・中央値の差は相場の変動ではない。「ヤマハ ファゴット」42件はすべて569件に含まれる。島村30行・買取屋5件・ヤマハは一致。title/h1/metadata も60件

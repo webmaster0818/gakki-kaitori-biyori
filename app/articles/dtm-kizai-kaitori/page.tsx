@@ -3,16 +3,16 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-20 深夜04時の回）「DTM機材 買取」。
-// 一次データ: 島村楽器 買取価格検索 カテゴリー「音楽制作・配信機器」（cat=18）全509行（2026-11-20 取得）
-//   ＝インターフェース284行・キーボードコントローラー192行・その他音楽制作・配信機器33行。A ランクの中央値・ブランド別・価格帯を当サイトで集計。
+// 一次データ: 島村楽器 買取価格検索 カテゴリー「音楽制作・配信機器」（cat=18）全516行（2026-12-28 再取得・11/20 は509行）
+//   ＝インターフェース287行・キーボードコントローラー196行（うち19行は0円表示）・その他音楽制作・配信機器33行。A ランクの中央値・ブランド別・価格帯を当サイトで集計。
 //   型番欄の「トランスファー処理必要」「トランスファーID必要」の行数も数えた。
-// 業者の条件は各社公式（2026-11-20 取得・HTMLコメントと script 除外）:
+// 業者の条件は各社公式（2026-12-28 再確認・一致・HTMLコメントと script 除外）:
 //   イシバシ楽器 https://www.ishibashi.co.jp/kaitori/tentou/（コンピュータミュージック用ソフトは対象外・MIDI鍵盤/コントローラーは買取・ACアダプター欠品）
 //   島村楽器 https://www.shimamura.co.jp/used/（PSE取得の無いデジタル機器・ケーブル/スタンド類は対象外、取り扱いに「DTM関連機材」）
 //   楽器の買取屋さん https://gakkikaitori.co.jp/purchase/category/?big-cat=recording-equipment&small-cat=interface（事例10件）
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月20日";
+const ASOF = "2026年12月28日";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=18&inst=&brand=&model=&num=100&pg=1";
 const SHIMA_USED = "https://www.shimamura.co.jp/used/";
 const ISHIBASHI = "https://www.ishibashi.co.jp/kaitori/tentou/";
@@ -21,15 +21,15 @@ const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=recordi
 const KINDS: { kind: string; rows: string; median: string; bands: string }[] = [
   {
     kind: "インターフェース（オーディオインターフェース）",
-    rows: "284行",
-    median: "22,000円",
-    bands: "1万円未満67・1万〜3万円100・3万〜10万円71・10万円以上46",
+    rows: "287行",
+    median: "23,000円",
+    bands: "1万円未満63・1万〜3万円105・3万〜10万円78・10万円以上41",
   },
   {
     kind: "キーボードコントローラー（MIDIキーボード・パッド）",
-    rows: "192行",
-    median: "11,000円",
-    bands: "1万円未満84・1万〜3万円83・3万〜10万円22・10万円以上3",
+    rows: "196行",
+    median: "12,000円（値段のついた177行）",
+    bands: "1万円未満69・1万〜3万円88・3万〜10万円20・0円の表示19",
   },
   {
     kind: "その他音楽制作・配信機器",
@@ -40,33 +40,33 @@ const KINDS: { kind: string; rows: string; median: string; bands: string }[] = [
 ];
 
 const IFACE_BRANDS: { brand: string; n: number; median: string; range: string }[] = [
-  { brand: "Universal Audio", n: 60, median: "79,000円", range: "13,000〜445,000円" },
-  { brand: "MOTU", n: 13, median: "70,000円", range: "19,000〜166,000円" },
+  { brand: "Universal Audio", n: 60, median: "80,000円", range: "11,000〜358,000円" },
+  { brand: "MOTU", n: 13, median: "46,000円", range: "10,000〜126,000円" },
   { brand: "Solid State Logic", n: 10, median: "32,000円", range: "7,000〜172,000円" },
-  { brand: "ヤマハ", n: 12, median: "30,000円", range: "9,000〜66,000円" },
-  { brand: "Apogee", n: 15, median: "25,000円", range: "4,000〜150,000円" },
-  { brand: "Focusrite", n: 41, median: "22,000円", range: "5,000〜208,000円" },
-  { brand: "audient", n: 14, median: "18,500円", range: "6,000〜191,000円" },
-  { brand: "Arturia", n: 11, median: "16,000円", range: "5,000〜62,000円" },
-  { brand: "PreSonus", n: 15, median: "12,000円", range: "5,000〜42,000円" },
-  { brand: "Steinberg", n: 15, median: "8,000円", range: "5,000〜22,000円" },
+  { brand: "Apogee", n: 15, median: "22,000円", range: "6,000〜100,000円" },
+  { brand: "Focusrite", n: 41, median: "20,000円", range: "6,000〜196,000円" },
+  { brand: "audient", n: 17, median: "20,000円", range: "6,000〜162,000円" },
+  { brand: "Arturia", n: 11, median: "19,000円", range: "6,000〜74,000円" },
+  { brand: "ヤマハ", n: 12, median: "17,500円", range: "5,000〜38,000円" },
+  { brand: "PreSonus", n: 15, median: "16,000円", range: "5,000〜59,000円" },
+  { brand: "Steinberg", n: 15, median: "13,000円", range: "5,000〜31,000円" },
 ];
 
 const CTRL_BRANDS: { brand: string; n: number; median: string; range: string }[] = [
-  { brand: "Studiologic", n: 7, median: "36,000円", range: "19,000〜65,000円" },
-  { brand: "ROLI", n: 5, median: "29,000円", range: "21,000〜105,000円" },
-  { brand: "Arturia", n: 41, median: "16,000円", range: "5,000〜91,000円" },
+  { brand: "Studiologic", n: 7, median: "36,000円", range: "23,000〜65,000円" },
+  { brand: "Arturia", n: 41, median: "13,000円", range: "5,000〜74,000円" },
+  { brand: "AKAI", n: 17, median: "12,000円", range: "6,000〜25,000円" },
   { brand: "Novation", n: 34, median: "11,000円", range: "5,000〜38,000円" },
-  { brand: "nektar", n: 9, median: "10,000円", range: "5,000〜24,000円" },
-  { brand: "AKAI", n: 21, median: "9,000円", range: "4,000〜25,000円" },
+  { brand: "nektar", n: 13, median: "10,000円", range: "6,000〜24,000円" },
+  { brand: "Native Instruments", n: 15, median: "9,000円", range: "4,000〜67,000円" },
+  { brand: "PreSonus", n: 5, median: "9,000円", range: "6,000〜39,000円" },
   { brand: "KORG", n: 12, median: "6,000円", range: "5,000〜31,000円" },
-  { brand: "Native Instruments", n: 15, median: "4,000円", range: "2,000〜37,000円" },
 ];
 
 const FAQ = [
   {
     q: "DTM機材はまとめて楽器店に売れますか？",
-    a: `オーディオインターフェースや MIDI キーボードは、島村楽器が「音楽制作・配信機器」として509行の買取価格を掲示しており（${ASOF}確認）、イシバシ楽器も MIDI 鍵盤・コントローラー・アウトボードエフェクターの買取を行うと案内しています。ただし DTM ソフトやソフトシンセは、イシバシ楽器が対象外としています。`,
+    a: `オーディオインターフェースや MIDI キーボードは、島村楽器が「音楽制作・配信機器」として516行の買取価格を掲示しており（${ASOF}確認）、イシバシ楽器も MIDI 鍵盤・コントローラー・アウトボードエフェクターの買取を行うと案内しています。ただし DTM ソフトやソフトシンセは、イシバシ楽器が対象外としています。`,
   },
   {
     q: "DAW ソフトやプラグインは売れますか？",
@@ -137,13 +137,13 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/dtm-kizai-kaitori/" },
-  title: "DTM機材の買取相場｜島村楽器の掲示509行をインターフェース・MIDIキーボード別に集計【2026年12月】",
+  title: "DTM機材の買取相場｜島村楽器の掲示516行をインターフェース・MIDIキーボード別に集計【2026年12月】",
   description:
-    "DTM機材の買取相場を、島村楽器の買取価格検索「音楽制作・配信機器」509行から、オーディオインターフェース・キーボードコントローラーのブランド別・価格帯別に集計しました。ソフトウェアやライセンス移行の扱い、付属品の条件も公式情報で確認しています。",
+    "DTM機材の買取相場を、島村楽器の買取価格検索「音楽制作・配信機器」516行から、オーディオインターフェース・キーボードコントローラーのブランド別・価格帯別に集計しました。ソフトウェアやライセンス移行の扱い、付属品の条件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
     title: "DTM機材の買取相場｜インターフェース・MIDIキーボードのブランド別【2026年12月】",
-    description: "島村楽器の掲示509行の集計と、DTMソフト・ライセンス移行・付属品の扱い。",
+    description: "島村楽器の掲示516行の集計と、DTMソフト・ライセンス移行・付属品の扱い。",
   },
 };
 
@@ -153,9 +153,9 @@ export default function Page() {
     "@graph": [
       {
         "@type": "Article",
-        headline: "DTM機材の買取相場｜島村楽器の掲示509行をインターフェース・MIDIキーボード別に集計",
+        headline: "DTM機材の買取相場｜島村楽器の掲示516行をインターフェース・MIDIキーボード別に集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-28",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/dtm-kizai-kaitori/",
       },
@@ -185,7 +185,7 @@ export default function Page() {
 
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
-          DTM機材の買取相場｜島村楽器の掲示509行をインターフェース・MIDIキーボード別に集計
+          DTM機材の買取相場｜島村楽器の掲示516行をインターフェース・MIDIキーボード別に集計
         </h1>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}に取得した島村楽器の買取価格検索を当サイトで集計し、業者の条件は各社の公式サイトで確認しています。当サイトは口コミ・評価の掲載を行っていません。
@@ -194,8 +194,8 @@ export default function Page() {
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
-            島村楽器の「音楽制作・配信機器」の掲示509行では、<strong>オーディオインターフェースの A ランク中央値が22,000円、キーボードコントローラーは11,000円</strong>でした。
-            インターフェースは Universal Audio（60行・中央値79,000円）が突出し、コントローラーは半数近く（84行）が1万円未満です。
+            島村楽器の「音楽制作・配信機器」の掲示516行では、<strong>オーディオインターフェースの A ランク中央値が23,000円、キーボードコントローラーは値段のついた177行で12,000円</strong>でした。
+            インターフェースは Universal Audio（60行・中央値80,000円）が突出し、コントローラーは177行のうち69行が1万円未満です。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             一方で<strong>DAW ソフトやプラグインは楽器店では売れない</strong>と考えておくのが確実です。イシバシ楽器は音楽制作ソフトを取り扱わず、島村楽器の検索でもソフトウェア20行は0円でした。
@@ -227,30 +227,32 @@ export default function Page() {
           </table>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          B ランクは A の中央値で約8割（インターフェース83%・コントローラー82%）、C ランクは6割強（64%・62%）でした。
-          掲示の最高額はインターフェースが Universal Audio Apollo x16 Gen2 Ultimate の445,000円、コントローラーが Ableton Push 3 Standalone の107,000円です。
+          行ごとに A ランクとの比率を計算すると、B ランクの中央値は83%（インターフェース・コントローラーとも）、C ランクの中央値は66%（同）でした。0円の行は除いて計算しています。
+          掲示の最高額はインターフェースが Universal Audio Apollo x16 Gen2 Ultimate の358,000円、コントローラーが Expressive E Osmose CE 61 の85,000円です。
+          11月20日の確認時と比べると、Apollo x16 Gen2 Ultimate は445,000円から358,000円に下がり、107,000円だった Ableton Push 3 Standalone は0円の表示に変わっていました。掲示額は1か月余りでも変わるため、売る直前に検索し直すことをおすすめします。
         </p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
           <a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（音楽制作・配信機器）</a>
-          （{ASOF}に全509行を取得）。同じ型番の色違いも1行として数えています。島村楽器は、正式な買取価格は楽器を預かって現物で決めると案内しています。
+          （{ASOF}に全516行を取得）。同じ型番の色違いも1行として数えています。島村楽器は、正式な買取価格は楽器を預かって現物で決めると案内しています。
         </p>
 
         <h2 id="interface" className="text-xl font-bold mt-12 mb-4">オーディオインターフェースのブランド別（掲示10行以上）</h2>
         <BrandTable rows={IFACE_BRANDS} />
         <p className="text-sm leading-relaxed mb-4">
-          同じブランドでも世代で差があり、Focusrite Scarlett 2i2 は Gen3 が5,000円、Gen4 が16,000円でした。Steinberg UR22C は7,000〜8,000円です。
+          同じブランドでも世代で差があり、Focusrite Scarlett 2i2 は Gen3 が6,000円、Gen4 が13,000円でした。Steinberg UR22C は色によって10,000〜13,000円です。
           オーディオインターフェースの売り方は<Link href="/articles/audio-interface-kaitori/" className="text-accent underline">オーディオインターフェース買取ガイド</Link>でも整理しています。
         </p>
-        <p className="text-xs text-warm-gray mb-10">集計方法：上と同じデータの「インターフェース」284行をブランド別に集計（{ASOF}取得）。</p>
+        <p className="text-xs text-warm-gray mb-10">集計方法：上と同じデータの「インターフェース」287行をブランド別に集計（{ASOF}取得）。</p>
 
-        <h2 id="controller" className="text-xl font-bold mt-12 mb-4">キーボードコントローラーのブランド別（掲示5行以上）</h2>
+        <h2 id="controller" className="text-xl font-bold mt-12 mb-4">キーボードコントローラーのブランド別（値段のついた掲示5行以上）</h2>
         <BrandTable rows={CTRL_BRANDS} />
         <p className="text-sm leading-relaxed mb-4">
-          Native Instruments は15行すべてに「トランスファーID必要」と書き添えられ、MASCHINE MK2・KOMPLETE KONTROL S49 MK2 などは A ランクでも2,000〜5,000円でした。値段がついているのは MASCHINE+（37,000円）・MASCHINE MK3（11,000円）など一部です。
+          Native Instruments は15行すべてに「トランスファーID必要」と書き添えられ、A ランクは MASCHINE MK2 が8,000〜9,000円、KOMPLETE KONTROL S49 MK2 が11,000円、MASCHINE MK3 が23,000円、MASCHINE+ が67,000円でした。
+          AKAI の MPC STUDIO・MPC TOUCH など4行、ROLI の SEABOARD 2 など4行は0円の表示で、上の表の集計からは除いています。
           MIDI キーボードの選び方・売り方は<Link href="/articles/midi-keyboard-kaitori/" className="text-accent underline">MIDIキーボード買取ガイド</Link>にまとめています。
         </p>
-        <p className="text-xs text-warm-gray mb-10">集計方法：上と同じデータの「キーボードコントローラー」192行をブランド別に集計（{ASOF}取得）。</p>
+        <p className="text-xs text-warm-gray mb-10">集計方法：上と同じデータの「キーボードコントローラー」196行のうち、0円の表示の19行を除く177行をブランド別に集計（{ASOF}取得）。</p>
 
         <h2 id="conditions" className="text-xl font-bold mt-12 mb-4">ソフト・ライセンス・付属品の扱い</h2>
         <div className="overflow-x-auto mb-4">
@@ -298,7 +300,7 @@ export default function Page() {
 
         <h2 id="howto" className="text-xl font-bold mt-12 mb-4">売る前に確認しておくこと</h2>
         <ul className="list-disc pl-6 text-sm leading-relaxed space-y-2 mb-4">
-          <li><strong>型番と世代</strong>：Scarlett 2i2 の Gen3 と Gen4 で掲示が3倍違うように、世代表記（Gen・MK）まで確認します。</li>
+          <li><strong>型番と世代</strong>：Scarlett 2i2 の Gen3 と Gen4 で掲示が2倍以上違うように、世代表記（Gen・MK）まで確認します。</li>
           <li><strong>ライセンス</strong>：付属ソフトやプラグインのライセンスを移行できるか、メーカーのアカウントで確認しておきます。ソフト単体は楽器店では値段がつかないと考えておきます。</li>
           <li><strong>付属品</strong>：専用の電源アダプター・USB ケーブル・元箱をそろえます。ケーブル類だけでは買い取られません。</li>
           <li><strong>まとめて売る場合</strong>：インターフェース・コントローラー・モニタースピーカーなどを1回で査定に出すと、出張や宅配の手間を1回で済ませられます。</li>
