@@ -1399,3 +1399,7 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - miseinen-baikyaku: 「メルカリは18歳以上のみ」は誤り→包括的同意があれば未成年も可（規約）。Yahoo!オークションの出品は満18歳以上。この頁の FAQ は JSON-LD だけで画面には無い（従来どおり）
 - 期限つき: gakki-line-satei のイシバシ年末年始は 1/2 以降、takemoto-piano の年末年始休業（12/29〜1/3）は 1/4 以降に外す
 - 判断待ち: 「状態ランク別」「状態別の査定額目安」の比率表と、共通部品の「50〜70%」（どちらも出典なし・未変更）
+### 2026-12-28 12:24 成長・2回目: 商品20頁に答え表を新設し、横断5頁をそろえた
+- 20頁（yas875・yus5・bosendorfer・wadaiko・midi-keyboard・vox-ac30・vox・takamine・sennheiser・recorder・sabian・awo10・native-instruments・oboe・harp・selmer-series2・contrabass・ts9・u1・minilogue）: h1直下に id="kakaku" の表。値は島村・イシバシ・ピアノワンの掲示額（12/28 確認）。掲示の無いもの（和太鼓・リコーダー・ハープ・コントラバス・YUS5）は「掲示なし（個別査定）」
+- 横断: korg・guitar-amp・grand-piano・kodomo-piano-yameta・selmer は該当の行だけ訂正。同じ表の他の行（Kross/Volca・Fender/Marshall のヴィンテージ・ディアパソン等）は出典なしのまま残っている
+- 走査の注意: 「2026年12月時点の参考目安」の注記だけの頁を出典ありと数えない。店名・URL・確認日のどれかが近くにあるかで見る

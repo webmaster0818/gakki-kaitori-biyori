@@ -42,7 +42,7 @@ function FaqSchema() {
       { "@type": "Question", name: "タンポが劣化していても買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、タンポの劣化は査定で減額対象になりますが、Selmerクラスのサックスはタンポ交換前提で査定されるため、十分な買取価格がつきます。" } },
       { "@type": "Question", name: "Selmerのクラリネットも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、島村楽器の買取価格検索にSelmerのクラリネット（Recital、Privilege、Signature）の掲示があります。B♭クラリネットは3機種とも Cランク21.6万〜Aランク34.0万円です（2026年12月27日確認）。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}]}" }} /></>);
 }
@@ -60,7 +60,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Selmer（セルマー/セルマーパリ）のサックスを売りたい方へ。本記事では、Selmer製サックスの買取に強い3社を比較し、Series III・Reference・Super Action 80 IIなどモデル別の買取相場、ヴィンテージSelmerの価値、高く売るコツまで詳しく解説します。Selmerは1885年創業のフランスの管楽器メーカーで、サックスの世界で「最高峰」の地位を確立しています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
 
         <div className="article-body">
@@ -74,7 +74,7 @@ export default function Page() {
               <tbody className="divide-y divide-warm-border">
                 <tr className="bg-white"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series II（SA80 II・彫刻入り GL）</td><td className="px-3 py-2">¥164,000／¥139,000／¥113,000</td><td className="px-3 py-2">¥285,000／¥240,000／¥190,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series II Jubilee（GL）</td><td className="px-3 py-2">¥343,000／¥290,000／¥237,000</td><td className="px-3 py-2">¥320,000／¥274,000／¥230,000</td></tr>
-                <tr className="bg-white"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series II（彫刻無し）</td><td className="px-3 py-2">¥130,000／¥110,000／¥90,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series II（彫刻無し）</td><td className="px-3 py-2">¥130,000／¥110,000／¥90,000</td><td className="px-3 py-2">¥255,000／¥219,000／¥184,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series III（彫刻入り GL）</td><td className="px-3 py-2">¥188,000／¥159,000／¥130,000</td><td className="px-3 py-2">¥260,000／¥247,000／¥222,000</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series III Jubilee（GL）</td><td className="px-3 py-2">¥241,000／¥203,000／¥166,000</td><td className="px-3 py-2">¥300,000／¥270,000／¥230,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アルト</td><td className="px-3 py-2">Series III（彫刻無し）</td><td className="px-3 py-2">¥163,000／¥137,000／¥112,000</td><td className="px-3 py-2">—</td></tr>
