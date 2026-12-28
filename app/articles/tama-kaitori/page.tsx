@@ -5,15 +5,15 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/tama-kaitori/' },
   title: "【2026年最新】TAMA買取相場ガイド｜全モデル査定額・高く売るコツ",
-  description: "TAMA（タマ）のドラムセット、シンバルスタンド、ハードウェア買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。",
-  openGraph: { images: ["/og-image.png"], title: "【2026年最新】TAMA買取相場ガイド｜全モデル査定額・高く売るコツ", description: "TAMA（タマ）のドラムセット、シンバルスタンド、ハードウェア買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
+  description: "TAMA（タマ）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。HP900PSWN（Iron Cobra ツイン）は島村で10,000〜18,000円、HP900RWN（Iron Cobra ツイン）は島村で14,000〜25,000円。査定のポイントも紹介します。",
+  openGraph: { images: ["/og-image.png"], title: "【2026年最新】TAMA買取相場ガイド｜全モデル査定額・高く売るコツ", description: "TAMA（タマ）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。HP900PSWN（Iron Cobra ツイン）は島村で10,000〜18,000円、HP900RWN（Iron Cobra ツイン）は島村で14,000〜25,000円。査定のポイントも紹介します。" },
 };
 
 function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"TAMA\u306e\u53e4\u3044\u30e2\u30c7\u30eb\u3067\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001TAMA\uff08\u30bf\u30de\uff09\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u9700\u8981\u304c\u3042\u308b\u30d6\u30e9\u30f3\u30c9\u3067\u3059\u3002\u88fd\u9020\u5f8c10\u5e74\u301c\u6570\u5341\u5e74\u7d4c\u904e\u3057\u305f\u30e2\u30c7\u30eb\u3067\u3082\u3001\u72b6\u614b\u6b21\u7b2c\u3067\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u3002\u7279\u306b\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u4fa1\u5024\u304c\u3042\u308b\u30e2\u30c7\u30eb\u306f\u65b0\u54c1\u3088\u308a\u9ad8\u5024\u306b\u306a\u308b\u3053\u3068\u3082\u3042\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"TAMA\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u3044\u3068\u8cb7\u53d6\u3067\u304d\u307e\u305b\u3093\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u304c\u3001\u7d14\u6b63\u30b1\u30fc\u30b9\u30fb\u53d6\u6271\u8aac\u660e\u66f8\u30fb\u4fdd\u8a3c\u66f8\u306a\u3069\u304c\u3042\u308c\u3070\u4e00\u7dd2\u306b\u51fa\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u4ed8\u5c5e\u54c1\u306e\u6271\u3044\u306f\u5e97\u306b\u3088\u3063\u3066\u9055\u3046\u306e\u3067\u3001\u7533\u3057\u8fbc\u3080\u3068\u304d\u306b\u6b20\u54c1\u3092\u4f1d\u3048\u308b\u3068\u3001\u5f8c\u306e\u6e1b\u984d\u3092\u907f\u3051\u3084\u3059\u304f\u306a\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"TAMA\u3092\u9ad8\u304f\u58f2\u308b\u30bf\u30a4\u30df\u30f3\u30b0\u306f\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u65b0\u751f\u6d3b\u524d\uff081\u301c3\u6708\uff09\u3001\u6587\u5316\u796d\u30b7\u30fc\u30ba\u30f3\uff089\u301c10\u6708\uff09\u304c\u4e2d\u53e4\u9700\u8981\u306e\u30d4\u30fc\u30af\u3002\u307e\u305f\u3001\u65b0\u6a5f\u7a2e\u767a\u8868\u524d\u306f\u65e7\u30e2\u30c7\u30eb\u4fa1\u683c\u304c\u4e0b\u304c\u308b\u524d\u306b\u58f2\u5374\u3059\u308b\u306e\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u6545\u969c\u3057\u3066\u3044\u308bTAMA\u3067\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u72b6\u614b\u306b\u3088\u308a\u307e\u3059\u3002\u52d5\u4f5c\u3059\u308b\u72b6\u614b\u306a\u3089\u8cb7\u53d6\u53ef\u80fd\u3001\u660e\u3089\u304b\u306a\u6545\u969c\u3067\u3082\u4fee\u7406\u5de5\u623f\u3092\u6301\u3064\u8cb7\u53d6\u696d\u8005\u306a\u3089\u90e8\u54c1\u53d6\u308a\u76ee\u7684\u3067\u8cb7\u53d6\u3057\u3066\u304f\u308c\u308b\u3053\u3068\u304c\u3042\u308a\u307e\u3059\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"TAMA\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-05-17\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"TAMA\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"TAMA買取相場と高く売るガイド\", \"item\": \"https://gakkikaitori-biyori.com/articles/tama-kaitori/\"}]}" }} />
     </>
   );
@@ -37,8 +37,28 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">TAMA買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">TAMA（タマ）はドラムカテゴリで世界的に高い評価を持つメーカーです。ドラムセット、シンバルスタンド、ハードウェアなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではTAMA（タマ）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026-05-17</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">TAMA（タマ）の掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。掲示があるのは、主に Iron Cobra のペダルとスネアです。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HP900PSWN（Iron Cobra ツイン）</td><td className="px-3 py-2">¥18,000／¥14,000／¥10,000</td><td className="px-3 py-2">¥8,000／¥6,500／¥5,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">HP900RWN（Iron Cobra ツイン）</td><td className="px-3 py-2">¥25,000／¥20,000／¥14,000</td><td className="px-3 py-2">¥12,000／¥10,000／¥8,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HP900PTW</td><td className="px-3 py-2">¥14,000／¥12,000／¥8,000</td><td className="px-3 py-2">¥8,000／¥6,500／¥4,500</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">HP900RSW</td><td className="px-3 py-2">¥15,000／¥12,000／¥8,000</td><td className="px-3 py-2">¥5,200／¥3,700／¥2,300</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HH805（ハイハットスタンド）</td><td className="px-3 py-2">¥7,000／¥6,000／¥4,000</td><td className="px-3 py-2">¥1,900／¥1,300／¥800</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SMS-455T（Starclassic Maple スネア）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥8,300／¥6,400／¥4,100</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">LGB146-NQB（S.L.P. スネア）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥20,000／¥16,000／¥12,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=HP900&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=TAMA&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+        </section>
 
         <div className="article-body">
 
@@ -57,13 +77,22 @@ export default function Page() {
         <p>中古市場でのTAMAは、入門モデルから最上位プロモデルまで価格帯が広く、ヴィンテージ価値のあるモデルは新品以上の値段がつくことも珍しくありません。</p>
 
         <h2>2. TAMAの人気モデル別買取相場</h2>
-        <div className="table-wrapper">
-          <table>
-            <thead><tr><th>モデル</th><th>買取相場</th></tr></thead>
-            <tbody><tr><td>Star Custom（最高峰）</td><td>300,000〜800,000円</td></tr><tr><td>Starclassic シリーズ</td><td>150,000〜400,000円</td></tr><tr><td>Superstar / Imperialstar</td><td>50,000〜150,000円</td></tr><tr><td>Iron Cobra（ペダル）</td><td>10,000〜40,000円</td></tr></tbody>
-          </table>
-        </div>
-        <p>※相場は2026年12月時点の参考値。状態・付属品・買取業者により上下します。</p>
+        <p>ページ上部の表に無いモデルの掲示額です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HP900FTW</td><td className="px-3 py-2">¥14,000／¥12,000／¥8,000</td><td className="px-3 py-2">¥5,000／¥3,600／¥2,200</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">HP910LWN（Speed Cobra ツイン）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥14,000／¥11,500／¥9,500</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HP600DTWG（ツイン・2022年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥12,000／¥10,000／¥8,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SBS-455T（Starclassic Birch スネア）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥6,600／¥5,000／¥3,400</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">LSG1465（スネア）</td><td className="px-3 py-2">¥23,000／¥18,000／¥13,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">SMS455F（スネア）</td><td className="px-3 py-2">¥21,000／¥17,000／¥12,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=HP900&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=TAMA&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+          <p>Star・Starclassic・Superstar などのドラムセットは、2社の検索で掲示を確認できませんでした。個別査定になるので、構成とシェルの状態を伝えて確認してください。</p>
 
         <h2>3. 状態別の査定額目安</h2>
         <div className="table-wrapper">

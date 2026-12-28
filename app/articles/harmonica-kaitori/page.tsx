@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/harmonica-kaitori/' },
   title: "【2026年最新】ハーモニカ買取おすすめ3社比較｜相場とメーカー別の価値",
-  description: "ハーモニカ買取の相場とおすすめ業者3社を比較します。Hohner・TOMBO・SUZUKI などメーカー別、ブルースハープ/クロマチック/複音の違い、まとめ売りのコツを解説します。",
+  description: "ハーモニカの落札額を集計しました。中央値はHOHNER Super Chromonica 270が3,000円、16穴の64が10,051円（Yahoo!オークション・2026年12月28日確認）。店の買取額は個別査定です。まとめ売りの例と査定のポイントも紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "ハーモニカの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "単体では数百〜数千円が中心ですが、クロマチックの高級機やセットまとめ売りで数千〜数万円になります。" } },
+      { "@type": "Question", name: "ハーモニカの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "店の買取額の掲示は確認できず、個別査定になります。参考として、Yahoo!オークションの落札額の中央値は HOHNER Super Chromonica 270 が3,000円、16穴の64が10,051円でした（2026年12月28日確認）。落札額は買取額ではありません。" } },
       { "@type": "Question", name: "使用済みでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "衛生面から未使用・新品同様が好まれます。使用済みは評価が下がるか買取不可の場合があります。" } },
       { "@type": "Question", name: "まとめ売りは有利ですか？", acceptedAnswer: { "@type": "Answer", text: "はい。複数本まとめると総額が大きくなり、買取に応じてもらいやすくなります。" } },
       { "@type": "Question", name: "クロマチックハーモニカは高いですか？", acceptedAnswer: { "@type": "Answer", text: "Hohner等の高級クロマチックは比較的高値がつきます。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ハーモニカ買取おすすめ3社比較｜相場とメーカー別の価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ハーモニカ買取おすすめ3社比較｜相場とメーカー別の価値", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,14 +71,30 @@ export default function HarmonicaKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】ハーモニカ買取おすすめ3社比較｜相場とメーカー別の価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ハーモニカを売りたい方へ。Hohner・TOMBO・SUZUKI などメーカー別の価値、ブルースハープ/クロマチック/複音ハーモニカの違い、衛生面の扱い、まとめ売りのコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">ハーモニカの落札額（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">ハーモニカは、島村楽器とイシバシ楽器の検索で買取額の掲示を確認できませんでした。参考に、Yahoo!オークションで実際に落札された HOHNER のクロマチックハーモニカの額を載せます。買取額ではありません。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">機種</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">件数</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">落札額の範囲</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">中央値</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HOHNER Super Chromonica 270</td><td className="px-3 py-2">25件</td><td className="px-3 py-2">561〜5,800円</td><td className="px-3 py-2">3,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">HOHNER Chrometta</td><td className="px-3 py-2">14件</td><td className="px-3 py-2">1,000〜18,827円</td><td className="px-3 py-2">3,005円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">HOHNER 64（16穴）</td><td className="px-3 py-2">33件</td><td className="px-3 py-2">2,740〜51,300円</td><td className="px-3 py-2">10,051円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%AF%E3%83%AD%E3%83%9E%E3%83%81%E3%83%83%E3%82%AF%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%82%AB%20HOHNER" target="_blank" rel="nofollow noopener" className="underline">Yahoo!オークションの落札相場（クロマチックハーモニカ HOHNER）</a>（新しい順に100件・2026年8月19日〜12月28日の落札分を2026年12月28日に確認）。題名からセット・まとめ売りを除いて集計しました。</p>
+        </section>
 
         <div className="article-body">
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>ハーモニカの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、単体は数百〜数千円中心、クロマチック高級機やまとめ売りで数千〜数万円が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>落札額は買い手が払った額で、買取額ではありません。店の買取額は、販売にかかる費用や利益を引いた額になります。</p>
+          <p>まとめ売りの例では、複音ハーモニカなど15本で15,200円、11本で3,400円の落札がありました（いずれも2026年12月）。1本ずつの額が小さいので、送料や手数料のほうが高くならないかを先に確かめてください。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>ハーモニカを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -103,7 +119,7 @@ export default function HarmonicaKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 1本ずつの額が小さいので、送料がかからない査定方法を選んでください。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -119,7 +135,7 @@ export default function HarmonicaKaitoriPage() {
                 <span className="pr-4">ハーモニカの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">単体では数百〜数千円が中心ですが、クロマチックの高級機やセットまとめ売りで数千〜数万円になります。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">店の買取額の掲示は確認できず、個別査定になります。参考として、Yahoo!オークションの落札額の中央値は HOHNER Super Chromonica 270 が3,000円、16穴の64が10,051円でした（2026年12月28日確認）。落札額は買取額ではありません。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

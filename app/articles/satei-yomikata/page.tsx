@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 function Schema() {
   return (
-    <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u697d\u5668\u67fb\u5b9a\u66f8\u306e\u8aad\u307f\u65b9\u30ac\u30a4\u30c9\uff5c\u6e1b\u984d\u7406\u7531\u30fb\u9805\u76ee\u30fb\u30c1\u30a7\u30c3\u30af\u30dd\u30a4\u30f3\u30c8\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-05-17\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+    <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u697d\u5668\u67fb\u5b9a\u66f8\u306e\u8aad\u307f\u65b9\u30ac\u30a4\u30c9\uff5c\u6e1b\u984d\u7406\u7531\u30fb\u9805\u76ee\u30fb\u30c1\u30a7\u30c3\u30af\u30dd\u30a4\u30f3\u30c8\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"楽器査定書の読み方ガイド｜減額理由・項目・チェックポイント\", \"item\": \"https://gakkikaitori-biyori.com/articles/satei-yomikata/\"}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"楽器査定書はどう読めばよいですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"①ブランド・モデル名、②シリアル番号、③本体査定額、④減額項目（傷・汚れ・付属品欠品など）、⑤付属品ボーナス、⑥最終買取金額、の順で記載されているのが一般的です。\"}}, {\"@type\": \"Question\", \"name\": \"査定書に減額理由が書かれていない場合は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"業者に必ず内訳を確認してください。「打痕：-5,000円」「ピックアップ動作不良：-10,000円」など項目別の減額理由を提示しない業者は信用度が低いため避けてください。\"}}, {\"@type\": \"Question\", \"name\": \"査定額の交渉はできますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能です。他社の査定書を提示すると「では合わせます」と再査定してくれるケースが多くあります。複数社で相見積もりを取り、最高値を提示する業者で売るのが基本戦略です。\"}}, {\"@type\": \"Question\", \"name\": \"査定額に有効期限はありますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で7〜14日の有効期限があります。中古市場の価格変動を反映するためで、期限を過ぎると再査定が必要になります。\"}}, {\"@type\": \"Question\", \"name\": \"査定書をもらえない業者は怪しいですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"正規業者であれば必ず査定明細を発行します。明細を渋る・口頭のみで進める業者は古物営業法違反の可能性があり、利用は避けるのが安全です。\"}}]}" }} />
     </>
@@ -39,11 +39,23 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">楽器査定書の読み方ガイド｜減額理由・項目・チェックポイント</h1>
           <p className="text-warm-gray text-sm leading-relaxed">「査定書を渡されたものの、何を見ればよいかわからない」——査定書の読み方を理解すれば、適正価格か判断でき、複数業者の比較も容易になります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026-05-17</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
 
         <div className="article-body">
-        <div className="table-wrapper"><table><thead><tr><th>減額理由</th><th>減額率</th><th>対策</th></tr></thead><tbody><tr><td>経年劣化</td><td>10〜30%</td><td>防げないが、清掃で印象UP</td></tr><tr><td>付属品欠品</td><td>5〜20%</td><td>ケース・保証書を揃える</td></tr><tr><td>塗装の傷・色あせ</td><td>5〜15%</td><td>事前の軽い清掃</td></tr><tr><td>金属パーツの錆</td><td>10〜30%</td><td>軽い磨き（深い磨きは逆効果）</td></tr><tr><td>弦・パッドの劣化</td><td>5〜10%</td><td>交換は業者に任せる</td></tr><tr><td>シリアル不鮮明</td><td>10〜30%</td><td>対応不可（ヴィンテージは特に）</td></tr><tr><td>改造・カスタム</td><td>0〜30%</td><td>オリジナル状態が高評価</td></tr></tbody></table></div>
+        <h2 id="kakaku">減額の理由と、公式に確かめられること（2026年12月28日確認）</h2>
+        <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">減額理由</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">公式に確かめられること</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">対策</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">傷・汚れ・使用感</td><td className="px-3 py-2">島村楽器はA・B・Cの3段階で掲示。Ibanez RG5120M はA 115,000円／C 64,000円、Nord Stage 3 88 はA 184,000円／C 107,000円</td><td className="px-3 py-2">事前に軽く清掃する。深い磨きはしない</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">付属品の欠品</td><td className="px-3 py-2">クロサワ楽器は「欠品している場合はその分査定が減額」と案内（<a href="https://www.kurosawagakki.com/kaikuro/" target="_blank" rel="nofollow noopener" className="underline">楽器買取ページ</a>）</td><td className="px-3 py-2">ケース・保証書・説明書をそろえる</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">音が出ない・修理が必要</td><td className="px-3 py-2">島村楽器は店舗買取ができない。状態によっては買取できる場合もある（<a href="https://www.shimamura.co.jp/used/flow/shop/" target="_blank" rel="nofollow noopener" className="underline">店舗買取の流れ</a>）</td><td className="px-3 py-2">不具合を先に伝えて、受付の可否を聞く</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">錆・弦やパッドの劣化・改造・シリアル不鮮明</td><td className="px-3 py-2">割合を公表している店は確認できず（個別査定）</td><td className="px-3 py-2">減額した項目と金額を査定書に書いてもらう</td></tr>
+              </tbody>
+            </table>
+          </div>
+        <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=RG5120M&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>ほか、表の中のリンク（2026年12月28日確認）。減額の割合を一律に公表している店は、確認できませんでした。</p>
 
           <p className="leading-relaxed mt-6 mb-4">査定書を受け取ったら、まず<strong>「①査定額の総額」「②減額項目とその理由」「③査定の有効期限」</strong>の3点をご確認ください。上表のように、減額は「経年劣化・付属品欠品・傷・錆・改造」など項目ごとに積み上げられます。理由が明記されていれば、納得して売るか、別業者と比較するかを判断できます。</p>
 
@@ -54,7 +66,7 @@ export default function Page() {
             <li><strong>有効期限を確認</strong>：相場は変動するため、査定額には期限が付くのが一般的です。</li>
           </ul>
           <p className="leading-relaxed mb-4">減額を抑えるコツは <Link href="/articles/takaku-uru-kotsu" className="text-accent underline">高く売るコツ</Link>、相場の見方は <Link href="/articles/souba-ichiran" className="text-accent underline">相場一覧</Link> も参考にしてください。</p>
-          <p className="text-xs text-warm-gray mb-2">※ 減額率は一般的な目安です。実際の評価は楽器・状態・業者により異なります。</p>
+          <p className="text-xs text-warm-gray mb-2">※ 減額の幅は、店と楽器の状態で変わります。実際の評価は楽器・状態・業者により異なります。</p>
 
           <div className="bg-cream border border-warm-border rounded-2xl p-6 my-8">
             <p className="font-bold text-base mb-4 text-center text-accent-dark">まずは無料査定で買取価格をチェック</p>

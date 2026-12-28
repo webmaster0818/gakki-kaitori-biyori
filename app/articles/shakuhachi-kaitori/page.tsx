@@ -5,10 +5,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/shakuhachi-kaitori/' },
   title: "【2026年最新】尺八買取相場ガイド｜メーカー別査定額・高く売るコツ・おすすめ業者3選",
-  description: "尺八（Shakuhachi）の買取相場、メーカー別の査定額目安、状態別の評価、高く売る5つのコツ、おすすめ買取業者3社を解説します。和楽器の売却時に確認すべき点もまとめています。",
+  description: "尺八の買取事例を、楽器の買取屋さんの公開分3件（2026年12月28日確認）でまとめました。買取額は30,000〜201,960円。島村楽器は和楽器の買取を扱っていません。査定のポイント、高く売る5つのコツ、おすすめ業者3社も紹介します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】尺八買取相場ガイド｜メーカー別査定額・高く売るコツ・おすすめ業者3選",
-    description: "尺八（Shakuhachi）の買取相場、メーカー別の査定額目安、状態別の評価、高く売る5つのコツ、おすすめ買取業者3社を解説します。和楽器の売却時に確認すべき点もまとめています。",
+    description: "尺八の買取事例を、楽器の買取屋さんの公開分3件（2026年12月28日確認）でまとめました。買取額は30,000〜201,960円。島村楽器は和楽器の買取を扱っていません。査定のポイント、高く売る5つのコツ、おすすめ業者3社も紹介します。",
   },
 };
 
@@ -43,7 +43,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"\u5c3a\u516b\u306f\u53e4\u304f\u3066\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001\u5c3a\u516b\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u3082\u9700\u8981\u304c\u3042\u308b\u305f\u3081\u3001\u30e1\u30fc\u30ab\u30fc\u30fb\u72b6\u614b\u30fb\u5e74\u5f0f\u306b\u3088\u3063\u3066\u306f10\u5e74\u4ee5\u4e0a\u524d\u306e\u30e2\u30c7\u30eb\u3067\u3082\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u3002\u7279\u306b\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u3068\u3057\u3066\u8a55\u4fa1\u3055\u308c\u308b\u500b\u4f53\u306f\u3001\u65b0\u54c1\u3088\u308a\u3082\u9ad8\u5024\u306b\u306a\u308b\u30b1\u30fc\u30b9\u304c\u3042\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u5c3a\u516b\u3092\u9ad8\u304f\u58f2\u308b\u30bf\u30a4\u30df\u30f3\u30b0\u306f\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u65b0\u751f\u6d3b\u524d\uff081\u301c3\u6708\uff09\u3001\u6587\u5316\u796d\u30b7\u30fc\u30ba\u30f3\uff089\u301c10\u6708\uff09\u306f\u4e2d\u53e4\u9700\u8981\u304c\u9ad8\u307e\u308b\u6642\u671f\u3067\u3059\u3002\u307e\u305f\u3001\u30e1\u30fc\u30ab\u30fc\u304c\u65b0\u6a5f\u7a2e\u3092\u767a\u8868\u3059\u308b\u76f4\u524d\u306f\u65e7\u30e2\u30c7\u30eb\u306e\u76f8\u5834\u304c\u843d\u3061\u7740\u304f\u305f\u3081\u3001\u65e9\u3081\u306e\u58f2\u5374\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u5c3a\u516b\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u3044\u5834\u5408\u3001\u8cb7\u53d6\u3067\u304d\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u8cb7\u53d6\u306f\u53ef\u80fd\u3067\u3059\u304c\u3001\u30b1\u30fc\u30b9\u30fb\u4fdd\u8a3c\u66f8\u30fb\u53d6\u6271\u8aac\u660e\u66f8\u30fb\u8cfc\u5165\u6642\u306e\u9818\u53ce\u66f8\u306a\u3069\u304c\u3042\u308c\u3070\u4e00\u7dd2\u306b\u51fa\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u4ed8\u5c5e\u54c1\u306e\u6271\u3044\u306f\u5e97\u306b\u3088\u3063\u3066\u9055\u3046\u306e\u3067\u3001\u7533\u3057\u8fbc\u3080\u3068\u304d\u306b\u6b20\u54c1\u3092\u4f1d\u3048\u308b\u3068\u3001\u5f8c\u306e\u6e1b\u984d\u3092\u907f\u3051\u3084\u3059\u304f\u306a\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u5c3a\u516b\u304c\u58ca\u308c\u3066\u3044\u3066\u3082\u8cb7\u53d6\u3067\u304d\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u7834\u640d\u306e\u7a0b\u5ea6\u306b\u3088\u308a\u307e\u3059\u3002\u52d5\u4f5c\u3059\u308b\u72b6\u614b\u3067\u3042\u308c\u3070\u8cb7\u53d6\u53ef\u80fd\u3001\u660e\u3089\u304b\u306a\u6545\u969c\u304c\u3042\u3063\u3066\u3082\u90e8\u54c1\u53d6\u308a\u76ee\u7684\u3067\u8cb7\u53d6\u3067\u304d\u308b\u696d\u8005\u3082\u3042\u308a\u307e\u3059\u3002\u307e\u305a\u306f\u7121\u6599\u67fb\u5b9a\u3067\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30102026\u5e74\u6700\u65b0\u3011\u5c3a\u516b\u8cb7\u53d6\u76f8\u5834\u30ac\u30a4\u30c9\uff5c\u30e1\u30fc\u30ab\u30fc\u5225\u67fb\u5b9a\u984d\u30fb\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30fb\u304a\u3059\u3059\u3081\u696d\u80053\u9078\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-05-17\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30102026\u5e74\u6700\u65b0\u3011\u5c3a\u516b\u8cb7\u53d6\u76f8\u5834\u30ac\u30a4\u30c9\uff5c\u30e1\u30fc\u30ab\u30fc\u5225\u67fb\u5b9a\u984d\u30fb\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30fb\u304a\u3059\u3059\u3081\u696d\u80053\u9078\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"尺八の買取相場と高く売るガイド\", \"item\": \"https://gakkikaitori-biyori.com/articles/shakuhachi-kaitori/\"}]}" }} />
     </>
   );
@@ -61,9 +61,25 @@ export default function Page() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">尺八の買取相場と高く売るガイド</h1>
-          <p className="text-warm-gray text-sm leading-relaxed">尺八（Shakuhachi）は竹材・節の数・地塗りの有無で価格が大きく変動。銘入り・名工製は数十万円台。本記事では、メーカー別の買取相場、状態別の査定額、高く売る5つのコツ、おすすめ買取業者3社を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026-05-17</p>
+          <p className="text-warm-gray text-sm leading-relaxed">尺八（Shakuhachi）は竹材・節の数・地塗りの有無で価格が大きく変わり、銘の有無も査定に影響します。本記事では、メーカー別の買取相場、状態別の査定額、高く売る5つのコツ、おすすめ買取業者3社を解説します。</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">尺八の買取事例（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">楽器の買取屋さんが公開している尺八の買取事例は3件で、30,000〜201,960円です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取日</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">尺八の内容</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取金額</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">地域</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">2019年6月3日</td><td className="px-3 py-2">尺八</td><td className="px-3 py-2">45,000円</td><td className="px-3 py-2">佐賀県</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">2019年3月9日</td><td className="px-3 py-2">尺八（10本セット・在銘 容山6本ほか・琴古流）</td><td className="px-3 py-2">201,960円</td><td className="px-3 py-2">秋田県</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">2018年2月17日</td><td className="px-3 py-2">尺八</td><td className="px-3 py-2">30,000円</td><td className="px-3 py-2">滋賀県</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://gakkikaitori.co.jp/purchase/category/?big-cat=wagakki" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さんの和楽器の買取事例</a>（2026年12月28日確認）。2018〜2019年の事例で、いまの買取額を約束するものではありません。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -80,19 +96,13 @@ export default function Page() {
 
         <div className="article-body">
         <h2 id="summary">1. 尺八の特徴と市場概況</h2>
-        <p>尺八は竹材・節の数・地塗りの有無で価格が大きく変動。銘入り・名工製は数十万円台。和楽器カテゴリの中でも特に中古市場での需要が安定している楽器の一つです。</p>
-        <p>2026年12月現在、尺八の買取相場は、入門モデルで1,000円〜、中級モデルで約80,000円前後、プロ仕様の上位モデルは3,000,000円までと幅広い価格帯になります。</p>
+        <p>尺八は竹材・節の数・地塗りの有無で価格が大きく変わり、銘の有無も査定に影響します。和楽器カテゴリの中でも特に中古市場での需要が安定している楽器の一つです。</p>
+        <p>公開されている買取事例では、尺八は30,000〜201,960円、真ん中の額は45,000円です（楽器の買取屋さん・3件・2026年12月28日確認）。2018〜2019年の事例なので、いまの額は現物の査定で確認してください。</p>
         <p>買取額を最大化するには、<strong>メーカー・モデル・状態・付属品</strong>の4要素が鍵となります。本記事では、それぞれの観点から尺八の買取相場を整理します。</p>
 
         <h2 id="brand-souba">2. メーカー別の買取相場</h2>
-        <p>尺八は、メーカー・モデルによって買取相場が大きく異なります。代表的なブランドの相場目安は以下の通りです。</p>
-        <div className="table-wrapper">
-          <table>
-            <thead><tr><th>メーカー・モデル</th><th>買取相場</th></tr></thead>
-            <tbody><tr><td>名工銘入り（人間国宝級）</td><td>300,000〜3,000,000円</td></tr><tr><td>地塗り高級品</td><td>100,000〜500,000円</td></tr><tr><td>中級品</td><td>30,000〜150,000円</td></tr><tr><td>入門品（漆塗り）</td><td>5,000〜30,000円</td></tr><tr><td>プラスチック製</td><td>1,000〜10,000円</td></tr></tbody>
-          </table>
-        </div>
-        <p>※相場は2026年12月時点の参考値。状態・付属品・買取業者により上下します。</p>
+        <p>作り手や材質ごとの買取額を公開している店は、確認できませんでした。金額は個別査定です。銘（製管師の焼印）と流派、割れの有無を伝えてください。</p>
+        <p>島村楽器は和楽器（琴、三味線、大正琴など）を「買取取り扱いのない楽器」、イシバシ楽器は和琴・大正琴を「買取の難しい楽器」の例としています（<a href="https://www.shimamura.co.jp/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取案内</a>・<a href="https://www.ishibashi.co.jp/kaitori/" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取案内</a>。2026年12月28日確認）。和楽器を受け付ける店に確認してください。業者ごとの対応は<a href="/articles/wagakki-kaitori/" className="text-accent-dark underline">和楽器の買取</a>にまとめています。</p>
 
         <h2 id="state-price">3. 状態別の査定額目安</h2>
         <p>同じモデルでも、状態によって査定額は大きく変わります。尺八の状態別査定の目安は以下の通りです。</p>

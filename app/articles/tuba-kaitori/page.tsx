@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/tuba-kaitori/' },
   title: "【2026年最新】チューバ買取おすすめ3社比較｜相場とメーカー別の価値",
-  description: "チューバ買取の相場とおすすめ業者3社を比較します。YAMAHA・Miraphone・B&S・Bessonなどメーカー別、B♭/C/F管の違い、大型ゆえの搬出注意点を解説します。",
+  description: "チューバの買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。ヤマハ YBB-321IIは島村で128,000〜202,000円、ヤマハ YBB-621は島村で206,000〜323,000円。査定のポイントとおすすめ業者3社も紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "チューバの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "学生用で3万〜10万円、Miraphone等のプロ用は15万〜50万円以上が目安です。" } },
+      { "@type": "Question", name: "チューバの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "モデルで変わります。2026年12月28日時点の掲示額は、ヤマハ YBB-321II が島村楽器で128,000〜202,000円（C〜Aランク）、イシバシ楽器で124,000〜190,000円（並品〜美品）、ヤマハ YBB-621 が島村楽器で206,000〜323,000円、イシバシ楽器で160,000〜225,000円です。掲示が無いモデルは個別査定になります。" } },
       { "@type": "Question", name: "大型ですが出張で売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい。出張買取が便利です。搬出経路を伝えてください。" } },
       { "@type": "Question", name: "凹みがあっても売れますか？", acceptedAnswer: { "@type": "Answer", text: "軽度なら可能ですが減額されます。" } },
       { "@type": "Question", name: "ロータリー式は高いですか？", acceptedAnswer: { "@type": "Answer", text: "プロ用ロータリー機は高評価です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】チューバ買取おすすめ3社比較｜相場とメーカー別の価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】チューバ買取おすすめ3社比較｜相場とメーカー別の価値", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,14 +71,47 @@ export default function TubaKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】チューバ買取おすすめ3社比較｜相場とメーカー別の価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">チューバを売りたい方へ。YAMAHA・Miraphone・B&S などメーカー別の価値、B♭/C/E♭/F管の違い、大型楽器ゆえの搬出・出張買取の活用、状態による査定差を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">チューバの掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。メーカーと型番、B♭管か C管かで大きく変わります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ YBB-105</td><td className="px-3 py-2">¥127,000／¥104,000／¥81,000</td><td className="px-3 py-2">¥120,000／¥100,000／¥80,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ YBB-201II</td><td className="px-3 py-2">¥157,000／¥128,000／¥100,000</td><td className="px-3 py-2">¥132,000／¥108,000／¥86,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ YBB-321II</td><td className="px-3 py-2">¥202,000／¥166,000／¥128,000</td><td className="px-3 py-2">¥190,000／¥156,000／¥124,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ YBB-641II</td><td className="px-3 py-2">¥296,000／¥237,000／¥178,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ YBB-621</td><td className="px-3 py-2">¥323,000／¥265,000／¥206,000</td><td className="px-3 py-2">¥225,000／¥190,000／¥160,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">B&amp;S 3098（C管）</td><td className="px-3 py-2">¥924,000／¥756,000／¥588,000</td><td className="px-3 py-2">¥250,000／¥205,000／¥156,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ベッソン BE994-2-0（ソヴリン）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥300,000／¥248,000／¥190,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=YBB&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=TUBA&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+        </section>
 
         <div className="article-body">
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>チューバの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、学生用で3万〜10万円、Miraphone等のプロ用は15万〜50万円以上が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>ページ上部の表に無いモデルの掲示額です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ YBB-631S</td><td className="px-3 py-2">¥239,000／¥191,000／¥143,000</td><td className="px-3 py-2">¥240,000／¥196,000／¥160,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ YCB-623S（C管）</td><td className="px-3 py-2">¥340,000／¥272,000／¥204,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">B&amp;S 3101（B♭）</td><td className="px-3 py-2">¥449,000／¥367,000／¥286,000</td><td className="px-3 py-2">¥180,000／¥148,000／¥115,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">B&amp;S 3198（C管）</td><td className="px-3 py-2">¥982,000／¥803,000／¥625,000</td><td className="px-3 py-2">¥270,000／¥220,000／¥166,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ベッソン BE993/2/0</td><td className="px-3 py-2">¥412,000／¥337,000／¥262,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=YBB&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=TUBA&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+          <p>同じ型番でも、2社の額が2倍以上違うものがあります（B&amp;S 3098 など）。どちらか1社の額だけで決めず、状態を伝えて両方に確認してください。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>チューバを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -103,7 +136,7 @@ export default function TubaKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … たとえば ヤマハ YBB-105 は、島村楽器のAランクが127,000円、イシバシ楽器の美品が120,000円と、掲示額が7,000円違います（2026年12月28日確認）。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -119,7 +152,7 @@ export default function TubaKaitoriPage() {
                 <span className="pr-4">チューバの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">学生用で3万〜10万円、Miraphone等のプロ用は15万〜50万円以上が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">モデルで変わります。2026年12月28日時点の掲示額は、ヤマハ YBB-321II が島村楽器で128,000〜202,000円（C〜Aランク）、イシバシ楽器で124,000〜190,000円（並品〜美品）、ヤマハ YBB-621 が島村楽器で206,000〜323,000円、イシバシ楽器で160,000〜225,000円です。掲示が無いモデルは個別査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

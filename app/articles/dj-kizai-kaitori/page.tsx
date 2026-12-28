@@ -5,10 +5,10 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/dj-kizai-kaitori/' },
   title: "【2026年最新】DJ機材買取相場ガイド｜メーカー別査定額・高く売るコツ・おすすめ業者3選",
-  description: "DJ機材（DJ Equipment）の買取相場、メーカー別の査定額目安、状態別の評価、高く売る5つのコツ、おすすめ買取業者3社を解説します。DJ/DTMの売却時に確認すべき点もまとめています。",
+  description: "DJ機材の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。Pioneer DJ CDJ-3000（2020年〜）は島村で127,000〜196,000円、Pioneer DJ DJM-900NXS2は島村で79,000〜119,000円。査定のポイントも紹介します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】DJ機材買取相場ガイド｜メーカー別査定額・高く売るコツ・おすすめ業者3選",
-    description: "DJ機材（DJ Equipment）の買取相場、メーカー別の査定額目安、状態別の評価、高く売る5つのコツ、おすすめ買取業者3社を解説します。DJ/DTMの売却時に確認すべき点もまとめています。",
+    description: "DJ機材の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。Pioneer DJ CDJ-3000（2020年〜）は島村で127,000〜196,000円、Pioneer DJ DJM-900NXS2は島村で79,000〜119,000円。査定のポイントも紹介します。",
   },
 };
 
@@ -43,7 +43,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"DJ\u6a5f\u6750\u306f\u53e4\u304f\u3066\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001DJ\u6a5f\u6750\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u3082\u9700\u8981\u304c\u3042\u308b\u305f\u3081\u3001\u30e1\u30fc\u30ab\u30fc\u30fb\u72b6\u614b\u30fb\u5e74\u5f0f\u306b\u3088\u3063\u3066\u306f10\u5e74\u4ee5\u4e0a\u524d\u306e\u30e2\u30c7\u30eb\u3067\u3082\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u3002\u7279\u306b\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u3068\u3057\u3066\u8a55\u4fa1\u3055\u308c\u308b\u500b\u4f53\u306f\u3001\u65b0\u54c1\u3088\u308a\u3082\u9ad8\u5024\u306b\u306a\u308b\u30b1\u30fc\u30b9\u304c\u3042\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"DJ\u6a5f\u6750\u3092\u9ad8\u304f\u58f2\u308b\u30bf\u30a4\u30df\u30f3\u30b0\u306f\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u65b0\u751f\u6d3b\u524d\uff081\u301c3\u6708\uff09\u3001\u6587\u5316\u796d\u30b7\u30fc\u30ba\u30f3\uff089\u301c10\u6708\uff09\u306f\u4e2d\u53e4\u9700\u8981\u304c\u9ad8\u307e\u308b\u6642\u671f\u3067\u3059\u3002\u307e\u305f\u3001\u30e1\u30fc\u30ab\u30fc\u304c\u65b0\u6a5f\u7a2e\u3092\u767a\u8868\u3059\u308b\u76f4\u524d\u306f\u65e7\u30e2\u30c7\u30eb\u306e\u76f8\u5834\u304c\u843d\u3061\u7740\u304f\u305f\u3081\u3001\u65e9\u3081\u306e\u58f2\u5374\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"DJ\u6a5f\u6750\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u3044\u5834\u5408\u3001\u8cb7\u53d6\u3067\u304d\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u8cb7\u53d6\u306f\u53ef\u80fd\u3067\u3059\u304c\u3001\u30b1\u30fc\u30b9\u30fb\u4fdd\u8a3c\u66f8\u30fb\u53d6\u6271\u8aac\u660e\u66f8\u30fb\u8cfc\u5165\u6642\u306e\u9818\u53ce\u66f8\u306a\u3069\u304c\u3042\u308c\u3070\u4e00\u7dd2\u306b\u51fa\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u4ed8\u5c5e\u54c1\u306e\u6271\u3044\u306f\u5e97\u306b\u3088\u3063\u3066\u9055\u3046\u306e\u3067\u3001\u7533\u3057\u8fbc\u3080\u3068\u304d\u306b\u6b20\u54c1\u3092\u4f1d\u3048\u308b\u3068\u3001\u5f8c\u306e\u6e1b\u984d\u3092\u907f\u3051\u3084\u3059\u304f\u306a\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"DJ\u6a5f\u6750\u304c\u58ca\u308c\u3066\u3044\u3066\u3082\u8cb7\u53d6\u3067\u304d\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u7834\u640d\u306e\u7a0b\u5ea6\u306b\u3088\u308a\u307e\u3059\u3002\u52d5\u4f5c\u3059\u308b\u72b6\u614b\u3067\u3042\u308c\u3070\u8cb7\u53d6\u53ef\u80fd\u3001\u660e\u3089\u304b\u306a\u6545\u969c\u304c\u3042\u3063\u3066\u3082\u90e8\u54c1\u53d6\u308a\u76ee\u7684\u3067\u8cb7\u53d6\u3067\u304d\u308b\u696d\u8005\u3082\u3042\u308a\u307e\u3059\u3002\u307e\u305a\u306f\u7121\u6599\u67fb\u5b9a\u3067\u3054\u78ba\u8a8d\u304f\u3060\u3055\u3044\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30102026\u5e74\u6700\u65b0\u3011DJ\u6a5f\u6750\u8cb7\u53d6\u76f8\u5834\u30ac\u30a4\u30c9\uff5c\u30e1\u30fc\u30ab\u30fc\u5225\u67fb\u5b9a\u984d\u30fb\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30fb\u304a\u3059\u3059\u3081\u696d\u80053\u9078\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-05-17\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30102026\u5e74\u6700\u65b0\u3011DJ\u6a5f\u6750\u8cb7\u53d6\u76f8\u5834\u30ac\u30a4\u30c9\uff5c\u30e1\u30fc\u30ab\u30fc\u5225\u67fb\u5b9a\u984d\u30fb\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30fb\u304a\u3059\u3059\u3081\u696d\u80053\u9078\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"DJ機材の買取相場と高く売るガイド\", \"item\": \"https://gakkikaitori-biyori.com/articles/dj-kizai-kaitori/\"}]}" }} />
     </>
   );
@@ -62,8 +62,29 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">DJ機材の買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">DJ機材（DJ Equipment）はDJ機材はターンテーブル・CDJ・DJコントローラー・ミキサーが主流。Pioneer DJ・Technicsが二大ブランド。本記事では、メーカー別の買取相場、状態別の査定額、高く売る5つのコツ、おすすめ買取業者3社を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026-05-17</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">DJ機材の掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。プレーヤー・ミキサー・コントローラーの種類と世代で大きく変わります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pioneer DJ CDJ-3000（2020年〜）</td><td className="px-3 py-2">¥196,000／¥150,000／¥127,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Pioneer DJ CDJ-2000NXS2（2016年〜）</td><td className="px-3 py-2">¥129,000／¥116,000／¥103,000</td><td className="px-3 py-2">¥110,000／¥93,000／¥77,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pioneer DJ DJM-A9</td><td className="px-3 py-2">¥202,000／¥175,000／¥148,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Pioneer DJ DJM-900NXS2</td><td className="px-3 py-2">¥119,000／¥99,000／¥79,000</td><td className="px-3 py-2">¥110,000／¥93,000／¥77,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pioneer DJ XDJ-RX3（2021年〜）</td><td className="px-3 py-2">¥177,000／¥135,000／¥114,000</td><td className="px-3 py-2">¥115,000／¥100,000／¥80,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Pioneer DJ DDJ-FLX10</td><td className="px-3 py-2">¥137,000／¥105,000／¥89,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Technics SL-1200MK7（ブラック）</td><td className="px-3 py-2">¥51,000／¥43,000／¥35,000</td><td className="px-3 py-2">¥45,000／¥38,000／¥32,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Numark MIXTRACK PRO FX</td><td className="px-3 py-2">¥10,000／¥8,000／¥7,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=CDJ&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=PIONEER&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -81,18 +102,27 @@ export default function Page() {
         <div className="article-body">
         <h2 id="summary">1. DJ機材の特徴と市場概況</h2>
         <p>DJ機材はDJ機材はターンテーブル・CDJ・DJコントローラー・ミキサーが主流。Pioneer DJ・Technicsが二大ブランド。DJ/DTMカテゴリの中でも特に中古市場での需要が安定している楽器の一つです。</p>
-        <p>2026年12月現在、DJ機材の買取相場は、入門モデルで5,000円〜、中級モデルで約80,000円前後、プロ仕様の上位モデルは250,000円までと幅広い価格帯になります。</p>
+        <p>モデルで大きく変わります。2026年12月28日時点の掲示額は、Pioneer DJ CDJ-3000（2020年〜）が島村楽器で127,000〜196,000円（C〜Aランク）、イシバシ楽器で100,000〜140,000円（並品〜美品）、Pioneer DJ DJM-900NXS2 が島村楽器で79,000〜119,000円、イシバシ楽器で77,000〜110,000円です。掲示が無いモデルは個別査定になります。</p>
         <p>買取額を最大化するには、<strong>メーカー・モデル・状態・付属品</strong>の4要素が鍵となります。本記事では、それぞれの観点からDJ機材の買取相場を整理します。</p>
 
         <h2 id="brand-souba">2. メーカー別の買取相場</h2>
-        <p>DJ機材は、メーカー・モデルによって買取相場が大きく異なります。代表的なブランドの相場目安は以下の通りです。</p>
-        <div className="table-wrapper">
-          <table>
-            <thead><tr><th>メーカー・モデル</th><th>買取相場</th></tr></thead>
-            <tbody><tr><td>Pioneer DJ CDJ-3000</td><td>180,000〜250,000円</td></tr><tr><td>Pioneer DJ DJM-A9</td><td>150,000〜250,000円</td></tr><tr><td>Technics SL-1200MK7</td><td>80,000〜120,000円</td></tr><tr><td>Pioneer DJ DDJ-FLX10/FLX6</td><td>50,000〜180,000円</td></tr><tr><td>Numark / Reloop コントローラー</td><td>10,000〜80,000円</td></tr><tr><td>Native Instruments TRAKTOR</td><td>20,000〜100,000円</td></tr></tbody>
-          </table>
-        </div>
-        <p>※相場は2026年12月時点の参考値。状態・付属品・買取業者により上下します。</p>
+        <p>ページ上部の表に無いモデルの掲示額です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pioneer DJ CDJ-900NXS（2013年〜）</td><td className="px-3 py-2">¥76,000／¥64,000／¥52,000</td><td className="px-3 py-2">¥65,000／¥55,000／¥45,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Pioneer DJ DJM-450（2016年〜）</td><td className="px-3 py-2">¥48,000／¥40,000／¥34,000</td><td className="px-3 py-2">¥40,000／¥34,000／¥28,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pioneer DJ DJM-S9</td><td className="px-3 py-2">¥71,000／¥59,000／¥47,000</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Pioneer DJ DDJ-FLX6-GT</td><td className="px-3 py-2">¥42,000／¥35,000／¥29,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pioneer DJ DDJ-FLX4</td><td className="px-3 py-2">¥30,000／¥23,000／¥19,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Numark MIXSTREAM PRO+</td><td className="px-3 py-2">¥36,000／¥29,000／¥23,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Native Instruments TRAKTOR KONTROL S2 MK3</td><td className="px-3 py-2">¥9,000／¥6,000／¥4,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=CDJ&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=PIONEER&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
+          <p>Technics のほかの世代は<a href="/articles/turntable-kaitori/" className="text-accent-dark underline">ターンテーブル</a>、Pioneer DJ のほかの型番は<a href="/articles/pioneer-dj-kaitori/" className="text-accent-dark underline">Pioneer DJ</a>のページで確認できます。</p>
 
         <h2 id="state-price">3. 状態別の査定額目安</h2>
         <p>同じモデルでも、状態によって査定額は大きく変わります。DJ機材の状態別査定の目安は以下の通りです。</p>

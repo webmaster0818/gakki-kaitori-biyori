@@ -28,12 +28,12 @@ function Breadcrumb() {
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
       { "@type": "Question", name: "付属品がないと売れませんか？", acceptedAnswer: { "@type": "Answer", text: "売却は可能ですが、純正ケースや保証書があると査定額が上がる傾向があります。" } },
-      { "@type": "Question", name: "純正ケースは査定にどれくらい影響しますか？", acceptedAnswer: { "@type": "Answer", text: "高級機ほど影響が大きく、専用ケースの有無で数千〜数万円差が出ることがあります。" } },
+      { "@type": "Question", name: "純正ケースは査定にどれくらい影響しますか？", acceptedAnswer: { "@type": "Answer", text: "金額や割合を公表している店は確認できませんでした。クロサワ楽器は「付属品が欠品している場合はその分査定が減額」と案内しています（2026年12月28日確認）。残っているケースは一緒に出してください。" } },
       { "@type": "Question", name: "保証書は必要ですか？", acceptedAnswer: { "@type": "Answer", text: "真贋や年代の裏付けになり、特に高額楽器で評価が安定します。" } },
       { "@type": "Question", name: "改造した楽器でも売れますか？", acceptedAnswer: { "@type": "Answer", text: "可能ですが、外した純正パーツがあれば一緒に出すと有利です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】楽器の付属品で査定額はどう変わる？｜ケース・保証書・純正パーツ", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】楽器の付属品で査定額はどう変わる？｜ケース・保証書・純正パーツ", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -75,8 +75,25 @@ export default function GakkiFuzokuhinKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】楽器の付属品で査定額はどう変わる？｜ケース・保証書・純正パーツ</h1>
           <p className="text-warm-gray text-sm leading-relaxed">楽器の売却前に確認すべき付属品の重要性を解説します。純正ケース・保証書・取扱説明書・純正パーツの有無で査定額がどう変わるか、付属品がなくても高く売る方法を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">付属品と査定額：店の公式の案内（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">付属品が欠けていても売れますが、そろっているほうが有利です。何%変わるかを公表している店は、確認できませんでした。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">付属品についての案内</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">クロサワ楽器</td><td className="px-3 py-2">最低限の動作に必要な物がそろっていれば買取できる。付属品が欠品している場合は、その分査定が減額（<a href="https://www.kurosawagakki.com/kaikuro/" target="_blank" rel="nofollow noopener" className="underline">楽器買取ページ</a>）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">島村楽器</td><td className="px-3 py-2">保証書・楽器製造証明書・認定書・取扱説明書などを残す。購入時の箱も残しておくと査定価格アップ（<a href="https://www.shimamura.co.jp/used/" target="_blank" rel="nofollow noopener" className="underline">買取案内</a>）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">イシバシ楽器</td><td className="px-3 py-2">ケース・説明書・ACアダプター・仕様書／認定書などの付属品類は、欠品時に減額となる場合がある（<a href="https://www.ishibashi.co.jp/kaitori/" target="_blank" rel="nofollow noopener" className="underline">買取案内</a>）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">島村楽器（購入品）</td><td className="px-3 py-2">島村楽器で買った商品は査定額5%UP。保証書やレシートが必要（<a href="https://www.shimamura.co.jp/used/" target="_blank" rel="nofollow noopener" className="underline">買取案内</a>）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">いずれも2026年12月28日に各社の公式ページで確認しました。</p>
+        </section>
 
         <div className="article-body">
 
@@ -103,7 +120,7 @@ export default function GakkiFuzokuhinKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 付属品の扱いは店によって違うので、欠品を伝えて見積もりを比べてください。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -126,7 +143,7 @@ export default function GakkiFuzokuhinKaitoriPage() {
                 <span className="pr-4">純正ケースは査定にどれくらい影響しますか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">高級機ほど影響が大きく、専用ケースの有無で数千〜数万円差が出ることがあります。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">金額や割合を公表している店は確認できませんでした。クロサワ楽器は「付属品が欠品している場合はその分査定が減額」と案内しています（2026年12月28日確認）。残っているケースは一緒に出してください。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

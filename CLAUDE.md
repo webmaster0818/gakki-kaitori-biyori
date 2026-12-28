@@ -1408,4 +1408,5 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 新しく id="kakaku" の表: martin-d28・jc120・taylor-814ce・lespaul-standard/custom・telecaster・stratocaster・jcm800・clarinet・ds1・ts808・k300・mandolin・orange・starclassic・u3 と、prs・custom24・gretsch・rickenbacker・pioneer-dj・technics・nord・moog・sequential・mesaboogie・taylor・zildjian・jackson。値は島村・イシバシ・ピアノワン（12/28確認）
 - 島村楽器はブランド名の検索だけでは全型番が返らない。「—」と書く前に型番でも検索する（今回 約40行がこれで埋まった）。Prophet・OB-6 はブランド名が「DaveSmithInstruments」（空白なし）
 - 出典の無い「付属品で10〜30%アップ」は21頁から外した。「難あり 10〜30%」の状態ランク別の表は判断待ちのまま
-- 出典なしの相場が残る頁: ukulele・tuba・turntable・schecter・roland-td・musicman・nord-stage3・ibanez-rg・dw・mapex・jupiter・classic-guitar・acoustic-guitar・electone・banjo・accordion・cajon・klon-centaur・harmonica・buffet・shure・boss・ludwig・tama・casio・synthesizer・flute・effector・dj-kizai・koto・shakuhachi・shamisen・pearl-masters・gakki-fuzokuhin・yanagisawa・bach
+- 続き（同日2回目）: 残っていた36頁と gakki-kaitori-vs-kojin-baibai・satei-yomikata も置き換え済み。掲示の無いもの（Klon Centaur・エレクトーン・ハーモニカ・琴）は Yahoo!オークションの落札額を「買取額ではない」と明記して掲載。ドラムセット（DW・Ludwig・TAMA・Mapex・Pearl）・JUPITER・アコースティックのアコーディオンは掲示なし＝個別査定
+- 店の案内: 島村楽器は和楽器とオルガン、イシバシ楽器は和琴・大正琴・エレクトーンを扱わない（難しい）と公式に記載。「KSM-00」は KIWAYA ではなく KoAloha
