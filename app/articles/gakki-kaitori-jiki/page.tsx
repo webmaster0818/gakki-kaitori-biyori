@@ -30,7 +30,7 @@ function FaqSchema() {
       { "@type": "Question", name: "相場はどう調べますか？", acceptedAnswer: { "@type": "Answer", text: "ヒカカク！等の一括査定で現在の相場感を把握できます。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】楽器を売るベストな時期は？｜高く売れるタイミングの見極め方", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】楽器を売るベストな時期は？｜高く売れるタイミングの見極め方", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -72,7 +72,7 @@ export default function GakkiKaitoriJikiPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】楽器を売るベストな時期は？｜高く売れるタイミングの見極め方</h1>
           <p className="text-warm-gray text-sm leading-relaxed">楽器をいつ売るべきか迷っている方へ。新生活・吹奏楽シーズンの需要、新モデル発売前のタイミング、状態が良いうちに売る重要性、相場の見方を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
 
         <div className="article-body">
@@ -105,7 +105,7 @@ export default function GakkiKaitoriJikiPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … たとえば Fender American Ultra Stratocaster の掲示額（Aランク／美品）は、島村楽器が125,000円、イシバシ楽器が167,000円です（2026年12月28日確認）。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>

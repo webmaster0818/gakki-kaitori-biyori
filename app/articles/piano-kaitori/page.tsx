@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/piano-kaitori/' },
   title: "【2026年最新】ピアノ買取おすすめ3社比較｜グランド・アップライト相場",
   description:
-    "ピアノ買取のおすすめ業者3社を比較します。グランドピアノ・アップライトピアノ・電子ピアノの買取相場、YAMAHA・KAWAI・Steinwayなどブランド別の相場目安、高く売るコツまで解説します。",
+    "ピアノ買取のおすすめ業者3社を比較します。公開されている参考額（2026年12月28日確認）はヤマハ U3Aが150,000円、C3（1994〜99年）が550,000〜650,000円。グランド・アップライト・電子の型番別の額と高く売るコツも紹介します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】ピアノ買取おすすめ3社比較｜グランド・アップライト相場",
     description: "ピアノ買取のおすすめ業者3社を比較します。グランド・アップライトの買取相場からブランド別相場、高く売るコツまで解説します。",
@@ -68,7 +68,7 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "ピアノの買取相場はタイプ・ブランド・年式・状態によって大きく異なります。YAMAHA アップライトピアノで3万〜15万円、KAWAI アップライトで2万〜12万円、YAMAHA グランドピアノで15万〜80万円が目安です。Steinwayなど海外高級ブランドは100万円以上になることもあります。" } },
+      { "@type": "Question", name: "ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "型番と年式で大きく変わります。ピアノワンが公開している参考額（2026年12月28日確認）では、アップライトがヤマハ U1H 7,000円・U3A 150,000円・カワイ K500 350,000円、グランドがヤマハ C3（1994〜1999年）550,000〜650,000円、電子ピアノがヤマハ CLP735 30,000円です。状態と搬出の状況で上下します。" } },
       { "@type": "Question", name: "古いピアノでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、30年以上前のピアノでも買取に対応する業者は多くあります。特にYAMAHAやKAWAIのピアノは耐久性が高く、古いモデルでも需要があります。ただし、40年以上経過したピアノは状態次第で値段がつかないこともあるため、まずは無料査定で確認することをおすすめします。" } },
       { "@type": "Question", name: "ピアノの搬出・運搬費用は誰が負担しますか？", acceptedAnswer: { "@type": "Answer", text: "多くの買取業者では、搬出・運搬費用は業者負担（無料）です。ただし、2階以上でエレベーターがない場合やクレーン搬出が必要な場合は、別途費用がかかることがあります。事前に搬出環境を伝えて見積もりを取ってください。" } },
       { "@type": "Question", name: "電子ピアノとアコースティックピアノ、どちらが高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "一般的にはアコースティックピアノ（グランド・アップライト）の方が高く売れます。電子ピアノは技術の進化が早いため、古いモデルの価値が下がりやすい傾向があります。ただし、Roland・YAMAHAの上位モデル（CLP-700シリーズ等）は高額買取が期待できます。" } },
@@ -80,7 +80,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ピアノ買取おすすめ3社比較｜グランド・アップライト相場",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-28",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,8 +110,30 @@ export default function PianoKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             ピアノを売りたいものの、大きくて運べない、相場がわからない、どこに頼めばよいかわからない。そんな悩みを解決します。本記事では、ピアノ買取の人気3サービスを比較し、グランドピアノ・アップライトピアノ・電子ピアノそれぞれの買取相場から高く売るコツまで解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">ピアノの買取価格の目安（公開されている参考額）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格の参考表を公開しているピアノワンの額です。同じ型番でも、年式で大きく変わります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">種類</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番・年式</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">参考額</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">アップライト</td><td className="px-3 py-2">ヤマハ U1H</td><td className="px-3 py-2">7,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アップライト</td><td className="px-3 py-2">ヤマハ U3A</td><td className="px-3 py-2">150,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">アップライト</td><td className="px-3 py-2">ヤマハ YU1</td><td className="px-3 py-2">185,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">アップライト</td><td className="px-3 py-2">カワイ K500</td><td className="px-3 py-2">350,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">グランド</td><td className="px-3 py-2">ヤマハ C3（1979〜1985年）</td><td className="px-3 py-2">180,000〜260,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">グランド</td><td className="px-3 py-2">ヤマハ C3（1994〜1999年）</td><td className="px-3 py-2">550,000〜650,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">グランド</td><td className="px-3 py-2">カワイ RX-2</td><td className="px-3 py-2">500,000〜650,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">電子</td><td className="px-3 py-2">ヤマハ CLP735</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">電子</td><td className="px-3 py-2">ローランド HP704</td><td className="px-3 py-2">30,000円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト・2026年1月更新</a>／<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2026年7月更新</a>／<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">電子・2026年10月更新</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -134,81 +156,81 @@ export default function PianoKaitoriPage() {
 
           <p>アップライトピアノは日本の家庭で最も普及しているタイプです。YAMAHAとKAWAIが圧倒的なシェアを持ち、中古市場でも安定した需要があります。特にYAMAHA Uシリーズは海外への輸出需要も高く、古いモデルでも値段がつきやすいのが特徴です。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">参考額</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA U1</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">最も流通量の多い定番モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA U3</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">U1より高さがあり音質に優れる</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA YUS/YUシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜30万円</td><td className="px-4 py-3 text-warm-gray">上位モデル。状態次第で高額</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA bシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">インドネシア製エントリーモデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">KAWAI Kシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜12万円</td><td className="px-4 py-3 text-warm-gray">木製アクション搭載で好評</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">KAWAI KSシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜8万円</td><td className="px-4 py-3 text-warm-gray">スタンダードモデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">APOLLO/ATLAS/DIAPASON</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">国産その他ブランド</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ U1H</td><td className="px-3 py-2">7,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ U1A</td><td className="px-3 py-2">40,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ U3H</td><td className="px-3 py-2">60,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ U3A</td><td className="px-3 py-2">150,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ YU1</td><td className="px-3 py-2">185,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ UX3</td><td className="px-3 py-2">180,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ UX30A</td><td className="px-3 py-2">300,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ b113</td><td className="px-3 py-2">130,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カワイ K500</td><td className="px-3 py-2">350,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カワイ K400</td><td className="px-3 py-2">380,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カワイ US7X</td><td className="px-3 py-2">115,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カワイ US5X</td><td className="px-3 py-2">70,000円</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <p><strong>注意点:</strong> アップライトピアノの買取価格には、搬出環境が影響します。1階でトラック横付け可能な場合と、2階以上でクレーン搬出が必要な場合では、運搬コストの差が買取価格に反映されることがあります。</p>
 
           <h3>グランドピアノの買取相場</h3>
 
-          <p>グランドピアノはアップライトと比べて買取価格が高くなる傾向があります。特にYAMAHA CシリーズやKAWAI RX/SKシリーズは中古市場での人気が高く、状態が良ければ数十万円の買取価格が期待できます。</p>
+          <p>グランドピアノはアップライトと比べて買取価格が高くなる傾向があります。ただし年式の差が大きく、同じヤマハ C3 でも1967〜1970年は10,000〜40,000円、2007〜2012年は1,000,000〜1,200,000円です（下の参考表と同じ出典）。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">年式</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">参考額</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA C1/C2</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜40万円</td><td className="px-4 py-3 text-warm-gray">コンパクトグランドの定番</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA C3</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜60万円</td><td className="px-4 py-3 text-warm-gray">最も人気のサイズ（186cm）</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA C5/C6/C7</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜100万円</td><td className="px-4 py-3 text-warm-gray">プロ向け大型モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA CFX</td><td className="px-4 py-3 text-gold-dark font-bold">200万〜500万円</td><td className="px-4 py-3 text-warm-gray">コンサートグランド最高峰</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">KAWAI RXシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜50万円</td><td className="px-4 py-3 text-warm-gray">カーボンアクション搭載</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">KAWAI SKシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">40万〜120万円</td><td className="px-4 py-3 text-warm-gray">Shigeru Kawaiブランド</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Steinway Model B/D</td><td className="px-4 py-3 text-gold-dark font-bold">100万〜500万円</td><td className="px-4 py-3 text-warm-gray">世界最高峰ブランド</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Bosendorfer</td><td className="px-4 py-3 text-gold-dark font-bold">80万〜400万円</td><td className="px-4 py-3 text-warm-gray">ウィーンの名門</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ C1</td><td className="px-3 py-2">1999〜2007年</td><td className="px-3 py-2">450,000〜550,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ C2</td><td className="px-3 py-2">1994〜1999年</td><td className="px-3 py-2">550,000〜650,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ C3</td><td className="px-3 py-2">1979〜1985年</td><td className="px-3 py-2">180,000〜260,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ C3</td><td className="px-3 py-2">1994〜1999年</td><td className="px-3 py-2">550,000〜650,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ C3</td><td className="px-3 py-2">2007〜2012年</td><td className="px-3 py-2">1,000,000〜1,200,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ C5</td><td className="px-3 py-2">1994〜1999年</td><td className="px-3 py-2">550,000〜680,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ C7</td><td className="px-3 py-2">1994〜1999年</td><td className="px-3 py-2">800,000〜1,000,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ C3X</td><td className="px-3 py-2">—</td><td className="px-3 py-2">1,650,000〜1,800,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ CF</td><td className="px-3 py-2">—</td><td className="px-3 py-2">500,000〜1,000,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カワイ RX-2</td><td className="px-3 py-2">—</td><td className="px-3 py-2">500,000〜650,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カワイ SK-2</td><td className="px-3 py-2">—</td><td className="px-3 py-2">1,800,000〜2,000,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">スタインウェイ B</td><td className="px-3 py-2">1989年製</td><td className="px-3 py-2">5,000,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">スタインウェイ D</td><td className="px-3 py-2">1969年製</td><td className="px-3 py-2">2,500,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ベーゼンドルファー Model 200</td><td className="px-3 py-2">2002年製</td><td className="px-3 py-2">3,750,000円</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年7月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。1954〜1967年のヤマハ G2A のように、参考額がマイナス（引き取りに費用がかかる）の型番もあります。</p>
 
           <p>グランドピアノは<strong>サイズ（奥行き）が大きいほど買取価格が高い</strong>傾向にあります。これは音域の広さや音量が大きさに比例するためです。ただし、搬出が困難な場合は費用が差し引かれることもあります。</p>
 
           <h3>電子ピアノの買取相場</h3>
 
-          <p>電子ピアノは技術の進化が早いため、アコースティックピアノに比べて中古価値の下落が早い傾向があります。ただし、YAMAHA CLPシリーズやRoland HPシリーズなどの上位モデルは、比較的安定した買取価格がつきます。</p>
+          <p>電子ピアノは技術の進化が早いため、アコースティックピアノに比べて中古価値の下落が早い傾向があります。ピアノワンの参考表でも、ヤマハ CLP735 が30,000円、2世代前の CLP545 が13,000円です。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">参考額</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA CLP-700シリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">Clavinovaフラッグシップ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA CLP-600シリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td><td className="px-4 py-3 text-warm-gray">1世代前でも人気</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Roland HP700シリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">SuperNATURAL音源搭載</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland LXシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜20万円</td><td className="px-4 py-3 text-warm-gray">最上位ライン</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">KAWAI CN/CAシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td><td className="px-4 py-3 text-warm-gray">木製鍵盤モデルが人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">CASIO Priviaシリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜3万円</td><td className="px-4 py-3 text-warm-gray">コスパモデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">KORG/その他</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜2万円</td><td className="px-4 py-3 text-warm-gray">ブランドにより大幅変動</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ CLP735</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ CLP675</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ CLP645R</td><td className="px-3 py-2">23,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ YDP165</td><td className="px-3 py-2">12,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ローランド HP704</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ローランド LX705GP</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ローランド LX708GP</td><td className="px-3 py-2">66,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カワイ CA79A</td><td className="px-3 py-2">53,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カワイ CN201</td><td className="px-3 py-2">11,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カシオ GP310BK</td><td className="px-3 py-2">50,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">カシオ GP1000</td><td className="px-3 py-2">68,000円</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年10月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <p>電子ピアノは<strong>製造から5年以内</strong>のモデルが最も高く売れます。5年を超えると大幅に価値が下がる傾向があるため、使わなくなったら早めに売却することをおすすめします。詳しくは<Link href="/articles/denshi-piano-kaitori/" className="text-accent hover:underline">電子ピアノ買取ガイド</Link>をご覧ください。</p>
 
@@ -247,7 +269,7 @@ export default function PianoKaitoriPage() {
 
           <p>ヒカカク！では、ピアノ専門の買取業者を含む複数社に一括で査定依頼が可能です。ピアノのメーカー・型番・年式・状態を入力するだけで、各業者から見積もりが届きます。</p>
 
-          <p><strong>ピアノ買取で最も重要なのは「相見積もり」です。</strong>同じYAMAHA U3でも、業者によって5万円以上の差がつくことがあります。これは各業者の販売ルート（国内中古市場・海外輸出）や在庫状況が異なるためです。まずはヒカカク！で相場をご確認ください。</p>
+          <p><strong>ピアノ買取で最も重要なのは「相見積もり」です。</strong>同じ型番でも業者で額が変わります。これは各業者の販売ルート（国内中古市場・海外輸出）や在庫状況が異なるためです。まずはヒカカク！で相場をご確認ください。</p>
 
           <h3>ティファナ ── 首都圏ならピアノも出張買取</h3>
           <ServiceCapture id="tifana" />
@@ -341,7 +363,7 @@ export default function PianoKaitoriPage() {
           <h2 id="tips">ピアノを高く売るための5つのコツ</h2>
 
           <h3>コツ1: 複数業者に査定を依頼する</h3>
-          <p>ピアノの買取価格は業者によって大きく異なります。ヒカカク！で一括査定を行い、最低3社以上の見積もりを比較してください。同じYAMAHA U1でも、5万〜15万円と3倍もの差がつくことがあります。</p>
+          <p>ピアノの買取価格は業者によって大きく異なります。ヒカカク！で一括査定を行い、最低3社以上の見積もりを比較してください。同じヤマハのU1系でも、参考額は U1H が7,000円、U1A が40,000円と型番で変わるので、型番を正確に伝えて比べてください。</p>
 
           <h3>コツ2: メーカー・型番・製造年を正確に把握する</h3>
           <p>ピアノの天板を開けると、フレーム（金色の部分）にメーカー名と型番が刻印されています。製造年はシリアルナンバーから調べられます。YAMAHAの場合はYAMAHA公式サイトでシリアルナンバーから製造年を確認できます。</p>
@@ -386,7 +408,7 @@ export default function PianoKaitoriPage() {
 
           <div className="space-y-4 mt-6">
             {[
-              { q: "ピアノの買取相場はいくらですか？", a: "ピアノの買取相場はタイプ・ブランド・年式・状態によって大きく異なります。YAMAHA アップライトピアノで3万〜15万円、KAWAI アップライトで2万〜12万円、YAMAHA グランドピアノで15万〜80万円が目安です。Steinwayなど海外高級ブランドは100万円以上になることもあります。正確な価格は必ず複数業者の査定でご確認ください。" },
+              { q: "ピアノの買取相場はいくらですか？", a: "型番と年式で大きく変わります。ピアノワンが公開している参考額（2026年12月28日確認）では、アップライトがヤマハ U1H 7,000円・U3A 150,000円・カワイ K500 350,000円、グランドがヤマハ C3（1994〜1999年）550,000〜650,000円、電子ピアノがヤマハ CLP735 30,000円です。状態と搬出の状況で上下します。正確な価格は必ず複数業者の査定でご確認ください。" },
               { q: "古いピアノでも買い取ってもらえますか？", a: "はい、30年以上前のピアノでも買取に対応する業者は多くあります。特にYAMAHAやKAWAIのピアノは耐久性が高く、海外需要もあるため古いモデルでも値段がつきます。ただし、響板の割れ、弦の大量の錆び、虫害がある場合は値段がつかないこともあります。まずは無料査定でご確認ください。" },
               { q: "ピアノの搬出・運搬費用は誰が負担しますか？", a: "多くの買取業者では搬出・運搬費用は業者負担（無料）です。ただし、2階以上でエレベーターがない場合やクレーン搬出が必要な場合は別途費用がかかることがあります。ウリエルは出張料・査定料・手数料などお客様が支払う料金はないとしており、ティファナも出張料・査定料・キャンセル料は無料です（各社公式）。特殊な搬出が必要な場合の扱いは申込時にご確認ください。" },
               { q: "電子ピアノとアコースティックピアノ、どちらが高く売れますか？", a: "一般的にアコースティックピアノ（グランド・アップライト）の方が高く売れます。電子ピアノは技術の進化が早く、5年で価値が半減することもあります。ただし、Roland LXシリーズやYAMAHA CLP上位モデルは高額買取が期待できます。" },

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/keyboard-kaitori/' },
   title: "【2026年最新】キーボード・シンセサイザー買取おすすめ3社比較｜相場ガイド",
   description:
-    "キーボード・シンセサイザー買取のおすすめ業者3社を比較します。ステージピアノ・ワークステーション・アナログシンセの買取相場、KORG・Roland・YAMAHA・Nord・Moogなどブランド別の相場目安、ビンテージシンセの価値まで解説します。",
+    "キーボード・シンセサイザー買取のおすすめ業者3社を比較します。島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）はKORG KRONOS2 61鍵がAランク90,000円・美品140,000円。Nord・Roland・YAMAHA・Moogやビンテージの額も紹介します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年最新】キーボード・シンセサイザー買取おすすめ3社比較｜相場ガイド",
     description: "キーボード・シンセサイザー買取のおすすめ業者3社を比較します。種類別・ブランド別の買取相場から高く売るコツまで解説します。",
@@ -68,8 +68,8 @@ function FaqSchema() {
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: "キーボードとデジタルピアノの違いは何ですか？", acceptedAnswer: { "@type": "Answer", text: "キーボードは多種多様な音色を出せる電子楽器で、61鍵や76鍵のモデルが中心です。デジタルピアノ（電子ピアノ）はピアノの音色・タッチに特化した88鍵のモデルです。シンセサイザーは音作りに特化した電子楽器で、キーボードの一種です。買取では別カテゴリとして扱われるのが一般的です。" } },
-      { "@type": "Question", name: "シンセサイザーの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "シンセサイザーの買取相場はタイプにより大幅に異なります。デジタルシンセはKORG KRONOS2で8万〜15万円、Roland FANTOMで5万〜12万円が目安です。アナログシンセは希少性が高く、Moog Minimoogで30万〜100万円以上になることもあります。" } },
-      { "@type": "Question", name: "ビンテージシンセは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、ビンテージシンセ（特にアナログシンセ）は非常に高い需要があります。Moog Minimoog、Roland Jupiter-8、Sequential Prophet-5などの名機は、現行品の数倍の価格で取引されることがあります。状態が良く、全ての機能が動作するものほど高額になります。" } },
+      { "@type": "Question", name: "シンセサイザーの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "機種で変わります。2026年12月28日時点の掲示額（Aランク／美品）は、KORG KRONOS2 61鍵が島村楽器90,000円・イシバシ楽器140,000円、Roland FANTOM-6 が185,000円・150,000円、Moog Subsequent 37 が165,000円・150,000円です。ビンテージの Moog Minimoog は、イシバシ楽器の美品で400,000円です。" } },
+      { "@type": "Question", name: "ビンテージシンセは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "動作と状態しだいで高く売れます。イシバシ楽器の掲示額（美品・2026年12月28日確認）は、Roland Jupiter-8 が600,000円、Sequential Prophet-5 Rev.2 が500,000円、Moog Minimoog が400,000円です。同じ Jupiter-8 でも並品は100,000円なので、全機能が動くかを確認してから査定に出してください。" } },
       { "@type": "Question", name: "キーボードの付属品は査定に影響しますか？", acceptedAnswer: { "@type": "Answer", text: "はい、付属品は査定額に大きく影響します。特に専用ケース（ソフトケース/ハードケース）、電源アダプター、サステインペダル、譜面台は重要です。電源アダプターがないと動作確認ができないため、大幅な減額になることがあります。" } },
       { "@type": "Question", name: "キーボード買取にかかる費用はありますか？", acceptedAnswer: { "@type": "Answer", text: "本記事で紹介している3社（ヒカカク！・ティファナ・ウリエル）はすべて査定料・出張料・送料が無料です。買取が成立しなかった場合もキャンセル料はかかりません。" } },
     ],
@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】キーボード・シンセサイザー買取おすすめ3社比較｜相場ガイド",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-28",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,8 +110,28 @@ export default function KeyboardKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             キーボードやシンセサイザーを売りたいものの、適正価格がわからない方へ。本記事では、キーボード・シンセサイザー買取の人気3サービスを比較し、ステージピアノ・ワークステーション・アナログシンセの買取相場、デジタルピアノとの違い、KORG・Roland・YAMAHA・Nord・Moogなどブランド別の相場目安、そしてビンテージシンセの驚くべき価値について詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">人気機種の掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。機種によって、高い店が入れ替わります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Nord Stage 4 88</td><td className="px-3 py-2">¥418,000／¥362,000／¥279,000</td><td className="px-3 py-2">¥380,000／¥330,000／¥270,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">KORG KRONOS2 61鍵</td><td className="px-3 py-2">¥90,000／¥76,000／¥56,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Roland FANTOM-6</td><td className="px-3 py-2">¥185,000／¥160,000／¥123,000</td><td className="px-3 py-2">¥150,000／¥120,000／¥90,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA MONTAGE6</td><td className="px-3 py-2">¥161,000／¥139,000／¥104,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">YAMAHA CP88</td><td className="px-3 py-2">¥114,000／¥96,000／¥70,000</td><td className="px-3 py-2">¥105,000／¥90,000／¥72,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Moog Subsequent 37</td><td className="px-3 py-2">¥165,000／¥143,000／¥110,000</td><td className="px-3 py-2">¥150,000／¥128,000／¥105,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">KORG minilogue xd</td><td className="px-3 py-2">¥33,000／¥28,000／¥21,000</td><td className="px-3 py-2">¥33,000／¥27,500／¥22,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=KRONOS2&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Nord%20Stage&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。他の機種も同じ検索で型番を入れて確認できます。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -161,71 +181,56 @@ export default function KeyboardKaitoriPage() {
 
           <p>ステージピアノはライブ演奏向けの高品質な鍵盤楽器で、ピアノ音色の質とタッチ感に優れています。特にNord StageシリーズとRoland RDシリーズは高い人気を誇り、安定した買取価格がつきます。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Nord Stage 4</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜30万円</td><td className="px-4 py-3 text-warm-gray">最新フラッグシップ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Nord Stage 3</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜22万円</td><td className="px-4 py-3 text-warm-gray">前世代も高需要</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Nord Piano 5</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td><td className="px-4 py-3 text-warm-gray">ピアノ特化モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland RD-2000</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">RDシリーズの最上位</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA CP88</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">YAMAHAのステージピアノ</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Nord Stage 4 88</td><td className="px-3 py-2">¥418,000／¥362,000／¥279,000</td><td className="px-3 py-2">¥380,000／¥330,000／¥270,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Nord Stage 3 88</td><td className="px-3 py-2">¥184,000／¥154,000／¥107,000</td><td className="px-3 py-2">¥200,000／¥170,000／¥140,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Nord Piano 5 88</td><td className="px-3 py-2">¥307,000／¥271,000／¥217,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Roland RD-2000</td><td className="px-3 py-2">¥44,000／¥33,000／¥16,000</td><td className="px-3 py-2">¥95,000／¥81,000／¥67,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">YAMAHA CP88</td><td className="px-3 py-2">¥114,000／¥96,000／¥70,000</td><td className="px-3 py-2">¥105,000／¥90,000／¥72,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Nord&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Nord%20Stage&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h3>ワークステーション・シンセサイザーの買取相場</h3>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">KORG KRONOS2</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td><td className="px-4 py-3 text-warm-gray">KORGフラッグシップ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">KORG NAUTILUS</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜10万円</td><td className="px-4 py-3 text-warm-gray">KRONOSの後継</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA MONTAGE</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜18万円</td><td className="px-4 py-3 text-warm-gray">YAMAHAフラッグシップ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">YAMAHA MODX</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜8万円</td><td className="px-4 py-3 text-warm-gray">MONTAGEの弟モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Roland FANTOM</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜12万円</td><td className="px-4 py-3 text-warm-gray">Rolandフラッグシップ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland JUNO-DS</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜5万円</td><td className="px-4 py-3 text-warm-gray">軽量で人気</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">KORG minilogue xd</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜4万円</td><td className="px-4 py-3 text-warm-gray">アナログ4ボイス</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland JD-Xi</td><td className="px-4 py-3 text-gold-dark font-bold">1.5万〜3万円</td><td className="px-4 py-3 text-warm-gray">コンパクトクロスオーバー</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">KORG KRONOS2 61鍵</td><td className="px-3 py-2">¥90,000／¥76,000／¥56,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">KORG NAUTILUS-61</td><td className="px-3 py-2">¥104,000／¥89,000／¥67,000</td><td className="px-3 py-2">¥75,000／¥64,000／¥53,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">YAMAHA MONTAGE6</td><td className="px-3 py-2">¥161,000／¥139,000／¥104,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA MODX6</td><td className="px-3 py-2">¥54,000／¥46,000／¥34,000</td><td className="px-3 py-2">¥52,000／¥44,000／¥36,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Roland FANTOM-6</td><td className="px-3 py-2">¥185,000／¥160,000／¥123,000</td><td className="px-3 py-2">¥150,000／¥120,000／¥90,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Roland JUNO-DS61</td><td className="px-3 py-2">¥40,000／¥35,000／¥27,000</td><td className="px-3 py-2">¥40,000／¥34,000／¥28,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">KORG minilogue xd</td><td className="px-3 py-2">¥33,000／¥28,000／¥21,000</td><td className="px-3 py-2">¥33,000／¥27,500／¥22,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Roland JD-Xi</td><td className="px-3 py-2">¥21,000／¥17,000／¥12,000</td><td className="px-3 py-2">¥24,000／¥21,000／¥18,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=KRONOS2&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=MONTAGE&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。現行の MONTAGE M・MODX M・FANTOM-6 EX は別の行で、額が違います。</p>
 
           <h3>アナログシンセサイザーの買取相場</h3>
 
           <p>アナログシンセサイザーは近年のアナログ復興ブームにより、中古市場での価値が急上昇しています。特にMoogやSequentialなどの名門ブランドの製品は高額買取が期待できます。</p>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Moog Subsequent 37</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td><td className="px-4 py-3 text-warm-gray">現行Moogの代表格</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Moog Grandmother</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜8万円</td><td className="px-4 py-3 text-warm-gray">セミモジュラー</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Sequential Prophet-6</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜15万円</td><td className="px-4 py-3 text-warm-gray">Prophet-5の後継</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Sequential Prophet Rev2</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜10万円</td><td className="px-4 py-3 text-warm-gray">16ボイスポリフォニック</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Nord Lead 4</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜7万円</td><td className="px-4 py-3 text-warm-gray">バーチャルアナログ</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Moog Subsequent 37</td><td className="px-3 py-2">¥165,000／¥143,000／¥110,000</td><td className="px-3 py-2">¥150,000／¥128,000／¥105,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Moog Grandmother</td><td className="px-3 py-2">¥89,000／¥75,000／¥54,000</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Sequential Prophet-6</td><td className="px-3 py-2">¥232,000／¥196,000／¥142,000</td><td className="px-3 py-2">¥200,000／¥170,000／¥140,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Sequential Prophet Rev2 16V</td><td className="px-3 py-2">¥196,000／¥166,000／¥120,000</td><td className="px-3 py-2">¥170,000／¥100,000／¥80,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Nord Lead 4</td><td className="px-3 py-2">¥50,000／¥40,000／¥25,000</td><td className="px-3 py-2">¥75,000／¥64,000／¥53,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Prophet&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Prophet&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <CtaBox />
 
@@ -256,7 +261,7 @@ export default function KeyboardKaitoriPage() {
           <h3>ヒカカク！ ── ビンテージシンセの適正価格がわかる</h3>
           <ServiceCapture id="hikakaku" />
 
-          <p>ヒカカク！では複数の買取業者に一括で査定依頼ができます。特にビンテージシンセや高額なワークステーションは、<strong>業者によって10万円以上の査定差がつくことも珍しくない</strong>ため、一括査定の効果が最も大きいカテゴリです。</p>
+          <p>ヒカカク！では複数の買取業者に一括で査定依頼ができます。特にビンテージシンセや高額なワークステーションは、<strong>店によって掲示額が大きく違います</strong>。たとえば KRONOS2 61鍵（Aランク／美品）は、島村楽器が90,000円、イシバシ楽器が140,000円と、50,000円の差があります（2026年12月28日確認）。</p>
 
           <h3>ティファナ ── コンパクトな機材の宅配買取に便利</h3>
           <ServiceCapture id="tifana" />
@@ -277,97 +282,116 @@ export default function KeyboardKaitoriPage() {
 
           <p>KORGは日本を代表するシンセサイザーメーカーで、KRONOSシリーズを筆頭に幅広いラインナップを持ちます。近年はminilogue、prologue、wavestateなどアナログ・新世代シンセも好評です。</p>
 
-          <ul>
-            <li><strong>KRONOS2（88鍵）</strong>: 10万〜18万円</li>
-            <li><strong>KRONOS2（61鍵）</strong>: 8万〜15万円</li>
-            <li><strong>NAUTILUS（88鍵）</strong>: 6万〜12万円</li>
-            <li><strong>prologue</strong>: 3万〜7万円</li>
-            <li><strong>minilogue xd</strong>: 2万〜4万円</li>
-            <li><strong>wavestate</strong>: 2万〜4万円</li>
-            <li><strong>Pa1000（アレンジャー）</strong>: 3万〜7万円</li>
-          </ul>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">KRONOS2 88鍵</td><td className="px-3 py-2">¥108,000／¥91,000／¥67,000</td><td className="px-3 py-2">¥120,000／¥100,000／¥80,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">NAUTILUS-88</td><td className="px-3 py-2">¥139,000／¥119,000／¥89,000</td><td className="px-3 py-2">¥100,000／¥85,000／¥70,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">prologue-16</td><td className="px-3 py-2">¥66,000／¥55,000／¥38,000</td><td className="px-3 py-2">¥85,000／¥73,000／¥60,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">wavestate</td><td className="px-3 py-2">¥25,000／¥21,000／¥15,000</td><td className="px-3 py-2">¥25,000／¥21,000／¥18,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Pa1000（アレンジャー）</td><td className="px-3 py-2">¥114,000／¥96,000／¥70,000</td><td className="px-3 py-2">¥100,000／¥90,000／¥80,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=NAUTILUS&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=NAUTILUS&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h3>Roland（ローランド）の買取相場</h3>
 
           <p>Rolandはシンセサイザーの歴史において最も影響力のあるブランドの一つです。FANTOM、JUNOシリーズなどの現行品から、Jupiter-8、Juno-106などのビンテージまで、幅広い需要があります。</p>
 
-          <ul>
-            <li><strong>FANTOM-8（88鍵）</strong>: 8万〜15万円</li>
-            <li><strong>FANTOM-6（61鍵）</strong>: 5万〜12万円</li>
-            <li><strong>RD-2000</strong>: 5万〜12万円</li>
-            <li><strong>JUNO-DS88</strong>: 3万〜6万円</li>
-            <li><strong>JUNO-DS61</strong>: 2万〜5万円</li>
-            <li><strong>Jupiter-X</strong>: 5万〜10万円</li>
-            <li><strong>System-8</strong>: 4万〜8万円</li>
-          </ul>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">FANTOM-8（88鍵）</td><td className="px-3 py-2">¥217,000／¥188,000／¥144,000</td><td className="px-3 py-2">¥170,000／¥140,000／¥110,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">RD-2000 EX</td><td className="px-3 py-2">¥155,000／¥135,000／¥103,000</td><td className="px-3 py-2">¥115,000／¥98,000／¥82,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">JUNO-DS88</td><td className="px-3 py-2">¥67,000／¥58,000／¥44,000</td><td className="px-3 py-2">¥65,000／¥55,000／¥46,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">JUPITER-X</td><td className="px-3 py-2">¥196,000／¥173,000／¥139,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">SYSTEM-8</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=FANTOM&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=FANTOM&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h3>YAMAHA（ヤマハ）の買取相場</h3>
 
-          <ul>
-            <li><strong>MONTAGE8（88鍵）</strong>: 10万〜20万円</li>
-            <li><strong>MONTAGE6（61鍵）</strong>: 8万〜15万円</li>
-            <li><strong>MODX8</strong>: 5万〜10万円</li>
-            <li><strong>MODX6</strong>: 3万〜7万円</li>
-            <li><strong>CP88</strong>: 5万〜12万円</li>
-            <li><strong>reface シリーズ</strong>: 1.5万〜3万円</li>
-            <li><strong>PSR-SX900（アレンジャー）</strong>: 3万〜7万円</li>
-          </ul>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">MONTAGE8（88鍵）</td><td className="px-3 py-2">¥194,000／¥166,000／¥124,000</td><td className="px-3 py-2">¥160,000／¥140,000／¥120,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">MONTAGE M6（2023年〜）</td><td className="px-3 py-2">¥271,000／¥237,000／¥186,000</td><td className="px-3 py-2">¥215,000／¥180,000／¥150,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">MODX8</td><td className="px-3 py-2">¥79,000／¥67,000／¥50,000</td><td className="px-3 py-2">¥75,000／¥63,000／¥52,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">MODX6+</td><td className="px-3 py-2">¥70,000／¥60,000／¥46,000</td><td className="px-3 py-2">¥65,000／¥55,000／¥46,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">reface CS</td><td className="px-3 py-2">¥23,000／¥20,000／¥17,000</td><td className="px-3 py-2">¥20,000／¥17,000／¥14,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">PSR-SX600（アレンジャー）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥33,000／¥28,000／¥23,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=MONTAGE&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=MONTAGE&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h3>Nord（ノード）の買取相場</h3>
 
           <p>Nordはスウェーデンのメーカーで、赤いボディが特徴的なステージキーボードの最高峰ブランドです。<strong>リセールバリュー（再販価値）が非常に高い</strong>ことで知られ、数年使用しても高額買取が期待できます。</p>
 
-          <ul>
-            <li><strong>Nord Stage 4（88鍵）</strong>: 18万〜32万円</li>
-            <li><strong>Nord Stage 4（73鍵）</strong>: 15万〜28万円</li>
-            <li><strong>Nord Stage 3（88鍵）</strong>: 12万〜22万円</li>
-            <li><strong>Nord Piano 5</strong>: 8万〜15万円</li>
-            <li><strong>Nord Electro 6</strong>: 5万〜10万円</li>
-            <li><strong>Nord Lead 4</strong>: 3万〜7万円</li>
-          </ul>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Nord Stage 4 73</td><td className="px-3 py-2">¥380,000／¥330,000／¥254,000</td><td className="px-3 py-2">¥350,000／¥300,000／¥250,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Nord Stage 3 Compact</td><td className="px-3 py-2">¥165,000／¥137,000／¥96,000</td><td className="px-3 py-2">¥175,000／¥150,000／¥125,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Nord Piano 5 73</td><td className="px-3 py-2">¥298,000／¥263,000／¥210,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Nord Electro 6D 73</td><td className="px-3 py-2">¥185,000／¥160,000／¥123,000</td><td className="px-3 py-2">¥165,000／¥140,000／¥115,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Nord&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Nord&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h3>Moog（モーグ）の買取相場</h3>
 
           <p>Moogはアナログシンセサイザーの代名詞とも言えるアメリカのブランドです。手作りの高品質なアナログ回路は唯一無二のサウンドを生み出し、中古市場でも非常に高い評価を受けています。</p>
 
-          <ul>
-            <li><strong>Moog One（ポリフォニック）</strong>: 30万〜60万円</li>
-            <li><strong>Subsequent 37</strong>: 8万〜15万円</li>
-            <li><strong>Grandmother</strong>: 4万〜8万円</li>
-            <li><strong>Mother-32</strong>: 2万〜4万円</li>
-            <li><strong>Matriarch</strong>: 10万〜18万円</li>
-          </ul>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Moog One 16-voice</td><td className="px-3 py-2">¥1,063,000／¥945,000／¥768,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Matriarch</td><td className="px-3 py-2">¥190,000／¥165,000／¥126,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Subsequent 25</td><td className="px-3 py-2">¥97,000／¥84,000／¥64,000</td><td className="px-3 py-2">¥75,000／¥64,000／¥53,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Mother-32</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥48,000／¥42,000／¥35,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Minimoog Model D Reissue（2022年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥380,000／¥315,000／¥262,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Moog&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Moog&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <CtaBox />
 
           <h2 id="vintage">ビンテージシンセサイザーの価値</h2>
 
-          <p>ビンテージシンセサイザーは、現代のデジタル技術では再現できない独特のサウンドキャラクターを持つことから、<strong>年々価値が上昇している</strong>カテゴリです。特に1970〜80年代のアナログシンセは、音楽プロデューサーやコレクターの間で非常に高い需要があります。</p>
+          <p>ビンテージシンセサイザーは、現代のデジタル技術では再現できない独特のサウンドキャラクターを持つことから、<strong>状態による差がとくに大きい</strong>カテゴリです。イシバシ楽器の Jupiter-8 の掲示額は、美品が600,000円、並品が100,000円です（2026年12月28日確認）。特に1970〜80年代のアナログシンセは、音楽プロデューサーやコレクターの間で非常に高い需要があります。</p>
 
           <h3>高額ビンテージシンセの例</h3>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Moog Minimoog Model D（オリジナル）</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜100万円以上</td><td className="px-4 py-3 text-warm-gray">シンセの王様</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland Jupiter-8</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜80万円</td><td className="px-4 py-3 text-warm-gray">80年代ポリシンセの頂点</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Sequential Prophet-5</td><td className="px-4 py-3 text-gold-dark font-bold">25万〜70万円</td><td className="px-4 py-3 text-warm-gray">初のプログラマブルポリシンセ</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland Juno-106</td><td className="px-4 py-3 text-gold-dark font-bold">5万〜15万円</td><td className="px-4 py-3 text-warm-gray">最も人気のビンテージポリシンセ</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Roland TB-303</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜80万円</td><td className="px-4 py-3 text-warm-gray">アシッドベースの原点</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Roland TR-808</td><td className="px-4 py-3 text-gold-dark font-bold">30万〜80万円</td><td className="px-4 py-3 text-warm-gray">ヒップホップの礎</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">ARP Odyssey（オリジナル）</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜40万円</td><td className="px-4 py-3 text-warm-gray">デュオフォニックの名機</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Oberheim OB-Xa</td><td className="px-4 py-3 text-gold-dark font-bold">20万〜60万円</td><td className="px-4 py-3 text-warm-gray">80年代サウンドの象徴</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">YAMAHA DX7</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜8万円</td><td className="px-4 py-3 text-warm-gray">FM音源の革命。数は多い</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Moog Minimoog 前期型</td><td className="px-3 py-2">¥400,000／¥340,000／¥278,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Roland Jupiter-8</td><td className="px-3 py-2">¥600,000／¥300,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Sequential Prophet-5 Rev.2</td><td className="px-3 py-2">¥500,000／¥400,000／¥300,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Sequential Prophet-5 Rev.3.3（MIDI）</td><td className="px-3 py-2">¥400,000／¥330,000／¥260,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Oberheim OB-8（1983年〜）</td><td className="px-3 py-2">¥400,000／¥330,000／¥250,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Oberheim OB-Xa</td><td className="px-3 py-2">¥90,000／¥40,000／¥18,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Roland TB-303（1982〜1984年）</td><td className="px-3 py-2">¥170,000／¥145,000／¥120,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ARP Odyssey 後期型（Rev.3）</td><td className="px-3 py-2">¥170,000／¥120,000／¥99,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Roland Juno-106（1984年〜）</td><td className="px-3 py-2">¥75,000／¥63,000／¥51,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">YAMAHA DX7（1983年〜）</td><td className="px-3 py-2">¥28,000／¥24,000／¥20,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=VINTAGE&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認。型番ごとに検索）。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。Roland TR-808 は掲示を確認していません。</p>
 
           <p><strong>ビンテージシンセを売る際の注意点：</strong></p>
 
@@ -425,7 +449,7 @@ export default function KeyboardKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                シンセサイザーの買取相場はタイプにより大幅に異なります。デジタルシンセはKORG KRONOS2で8万〜15万円、Roland FANTOMで5万〜12万円が目安です。アナログシンセは希少性が高く、Moog Subsequent 37で8万〜15万円、ビンテージのMoog Minimoogは30万〜100万円以上になることもあります。
+                機種で変わります。2026年12月28日時点の掲示額（Aランク／美品）は、KORG KRONOS2 61鍵が島村楽器90,000円・イシバシ楽器140,000円、Roland FANTOM-6 が185,000円・150,000円、Moog Subsequent 37 が165,000円・150,000円です。ビンテージの Moog Minimoog は、イシバシ楽器の美品で400,000円です。
               </div>
             </details>
 
@@ -435,7 +459,7 @@ export default function KeyboardKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                はい、ビンテージシンセ（特にアナログシンセ）は非常に高い需要があります。Moog Minimoog、Roland Jupiter-8、Sequential Prophet-5などの名機は数十万〜100万円以上で取引されることがあります。動作状態が最も重要で、全機能が正常に動作するものほど高額に。ビンテージに詳しい専門業者への査定がおすすめです。
+                動作と状態しだいで高く売れます。イシバシ楽器の掲示額（美品・2026年12月28日確認）は、Roland Jupiter-8 が600,000円、Sequential Prophet-5 Rev.2 が500,000円、Moog Minimoog が400,000円です。同じ Jupiter-8 でも並品は100,000円なので、全機能が動くかを確認してから査定に出してください。
               </div>
             </details>
 

@@ -6,7 +6,7 @@ import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/yamaha-c3-kaitori/' },
   title: "【2026年最新】ヤマハ C3買取相場｜製造番号・年式別の価値とグランドピアノの査定ポイント",
-  description: "YAMAHA C3グランドピアノの買取相場を年式別に解説します。定番グランドの価値要因、製造番号による年代判定、状態や設置環境の査定差とおすすめ買取3社を比較します。",
+  description: "ヤマハ C3グランドピアノの買取価格を年式別にまとめました。ピアノワンの参考表（2026年7月更新）では1979〜85年が180,000〜260,000円、1994〜99年が550,000〜650,000円、2007〜12年が1,000,000〜1,200,000円。製造番号での年式の調べ方も紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "ヤマハC3の買取相場は？", acceptedAnswer: { "@type": "Answer", text: "年式・状態により幅がありますが、中古買取で10万〜40万円程度が目安です。新しめで状態良好な個体は上限寄りになります。正確な額は無料査定でご確認ください。" } },
+      { "@type": "Question", name: "ヤマハC3の買取相場は？", acceptedAnswer: { "@type": "Answer", text: "年式で大きく変わります。ピアノワンの参考表（2026年7月更新・2026年12月28日確認）では、1979〜1985年の C3 が180,000〜260,000円、1994〜1999年が550,000〜650,000円、2007〜2012年が1,000,000〜1,200,000円、C3X が1,650,000〜1,800,000円です。状態と搬出の状況で上下します。" } },
       { "@type": "Question", name: "製造番号で年式が分かりますか？", acceptedAnswer: { "@type": "Answer", text: "はい。ヤマハの製造番号から製造年式が判定でき、年代が新しいほど高評価になる傾向です。" } },
       { "@type": "Question", name: "グランドピアノは搬出が大変ですが買取できますか？", acceptedAnswer: { "@type": "Answer", text: "可能です。掲載3社のうちウリエル等は出張買取に対応し、専門の運送で搬出します。設置階や経路を事前に伝えるとスムーズです。" } },
       { "@type": "Question", name: "古いC3でも値段がつきますか？", acceptedAnswer: { "@type": "Answer", text: "はい。ヤマハグランドは海外需要もあり、古くても状態次第で買取されます。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社は査定・出張・送料・キャンセルすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ヤマハ C3買取相場｜製造番号・年式別の価値とグランドピアノの査定ポイント", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】ヤマハ C3買取相場｜製造番号・年式別の価値とグランドピアノの査定ポイント", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,16 +71,39 @@ export default function YamahaC3KaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】ヤマハ C3買取相場｜製造番号・年式別の価値とグランドピアノの査定ポイント</h1>
           <p className="text-warm-gray text-sm leading-relaxed">YAMAHA C3（ヤマハC3）を売りたい方へ。奥行き186cmの定番グランドピアノで、家庭・教室・ホールで広く使われる人気機種です。本記事では製造番号による年式判定、年代別の価値、外装・内部（弦・ハンマー・アクション）の状態が査定に与える影響を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">ヤマハ C3の年式別 買取価格（2026年7月更新の参考表）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">ピアノ買取のピアノワンが公開している参考表の額です。同じ C3 でも、年式で1万円台から100万円超まで変わります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">型番・年式</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取価格の参考額</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">C3（1967〜1970年）</td><td className="px-3 py-2">10,000〜40,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">C3B（1971〜1979年）</td><td className="px-3 py-2">100,000〜200,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">C3（1979〜1985年）</td><td className="px-3 py-2">180,000〜260,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">C3A（1985〜1988年）</td><td className="px-3 py-2">400,000〜480,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">C3B（1988〜1990年）</td><td className="px-3 py-2">350,000〜480,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">C3E</td><td className="px-3 py-2">500,000〜650,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">C3（1994〜1999年）</td><td className="px-3 py-2">550,000〜650,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">C3L</td><td className="px-3 py-2">850,000〜970,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">C3（2007〜2012年）</td><td className="px-3 py-2">1,000,000〜1,200,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">C3X</td><td className="px-3 py-2">1,650,000〜1,800,000円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノワンのグランドピアノ買取価格参考表</a>（2026年7月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+        </section>
 
         <ModelSpotPriceCard slug="yamaha-c3-kaitori" modelName="YAMAHA C3" />
 
         <div className="article-body">
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>ヤマハ C3の買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、中古買取で10万〜40万円程度（年式新しめ・状態良好は上限寄り）とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>ピアノワンが公開している買取実績では、1998年の C3 が640,000円、2009年の C3 が1,100,000円、1993年の C3E が570,000〜620,000円です（<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">買取実績</a>・2026年12月28日確認）。一方、1979年の C3B は80,000円と参考表の下限を下回っていて、傷や状態で下がることがあります。</p>
+          <p>年式は製造番号で分かります。<a href="/articles/yamaha-piano-seizou-bangou/" className="text-accent hover:underline">ヤマハピアノの製造番号と製造年</a>で確認してから査定に出すと、参考表のどの行に当たるかが分かります。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>ヤマハ C3を売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -105,7 +128,7 @@ export default function YamahaC3KaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 搬出の条件でも額が変わるので、設置階と搬出経路を伝えて比べてください。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -121,7 +144,7 @@ export default function YamahaC3KaitoriPage() {
                 <span className="pr-4">ヤマハC3の買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">年式・状態により幅がありますが、中古買取で10万〜40万円程度が目安です。新しめで状態良好な個体は上限寄りになります。正確な額は無料査定でご確認ください。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">年式で大きく変わります。ピアノワンの参考表（2026年7月更新・2026年12月28日確認）では、1979〜1985年の C3 が180,000〜260,000円、1994〜1999年が550,000〜650,000円、2007〜2012年が1,000,000〜1,200,000円、C3X が1,650,000〜1,800,000円です。状態と搬出の状況で上下します。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

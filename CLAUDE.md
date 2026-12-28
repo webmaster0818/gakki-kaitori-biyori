@@ -1393,3 +1393,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 ### 2026-12-28 朝ルーチン: dtm-kizai・fagott の取り直し
 - dtm-kizai: 島村 cat=18 509→516行（インターフェース287・コントローラー196・その他33）。Apollo x16 Gen2 Ultimate 445,000→358,000円、Push 3 Standalone 107,000円→¥0表示。コントローラーに¥0表示が19行あり、中央値・ブランド別は値段のついた177行で集計（B/C 比率は行ごとの比率の中央値に変更）。イシバシ・島村の条件、楽器の買取屋さん 10件は一致。title/h1/metadata も516行
 - fagott: ヤフオク「ファゴット」全569件（終了日 7/1〜12/27・`?p=ファゴット&b=1,51,…`・n= なし）→ 本体60件（中央値241,550円）・ボーカル単体21件。前回（11/20）の210件は一部のページだけだったため件数・中央値の差は相場の変動ではない。「ヤマハ ファゴット」42件はすべて569件に含まれる。島村30行・買取屋5件・ヤマハは一致。title/h1/metadata も60件
+
+### 2026-12-28 12:00 成長: 出典なしの相場を2店の掲示額に置き換え（21頁）
+- 対象（fender・gibson-sg・gibson-es335・rickenbacker-330・musicman-stingray・fender-jazzbass・fender-twinreverb・bach-stradivarius・yamaha-yas62・yamaha-c3・yamaha・piano・keyboard・microphone・audio-interface・cello・guitar ほか）: 出典の無い「◯万〜◯万」を、島村（/used/search.html）・イシバシ（reuse.ishibashi.co.jp）・ピアノワン（買取価格参考表）の掲示額に変更。FAQ の JSON-LD も同じ値。次に直すときも3つの出典を取り直し、表・FAQ・答え表・JSON-LD を一緒に替える
+- miseinen-baikyaku: 「メルカリは18歳以上のみ」は誤り→包括的同意があれば未成年も可（規約）。Yahoo!オークションの出品は満18歳以上。この頁の FAQ は JSON-LD だけで画面には無い（従来どおり）
+- 期限つき: gakki-line-satei のイシバシ年末年始は 1/2 以降、takemoto-piano の年末年始休業（12/29〜1/3）は 1/4 以降に外す
+- 判断待ち: 「状態ランク別」「状態別の査定額目安」の比率表と、共通部品の「50〜70%」（どちらも出典なし・未変更）

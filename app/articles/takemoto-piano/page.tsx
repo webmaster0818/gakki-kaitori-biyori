@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "タケモトピアノとは？運営会社・古物商許可・費用・対応エリアを公式情報で確認",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-28",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/takemoto-piano/",
       },
@@ -232,7 +232,7 @@ export default function Page() {
         <ul className="list-disc pl-6 text-sm leading-relaxed space-y-2 mb-4">
           <li>2026年10月21日 22時から買取フォームを一時停止し、10月22日に受付を再開</li>
           <li>2026年3月16日 同社のメールアドレスをかたる迷惑メールへの注意（添付ファイルや本文のリンクを不用意に開かないよう案内）</li>
-          <li>年末年始などの休業は、お知らせで告知されています</li>
+          <li>年末年始の休業は2026年12月29日（火）〜2027年1月3日（日）。12月28日（月）の営業は17時30分まで。休業中に届いたメールには1月4日（月）以降、順次対応するとしています（2026年12月28日確認）</li>
         </ul>
         <p className="text-xs text-warm-gray mb-10">
           出典：

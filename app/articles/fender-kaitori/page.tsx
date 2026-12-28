@@ -8,10 +8,10 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/fender-kaitori/' },
   title: "【2026年12月 週次相場更新】Fender(フェンダー)買取相場・おすすめ業者3選｜高く売るコツ",
   description:
-    "Fender American Vintage II 1957 Stratocasterの掲示買取価格は島村楽器で10.6万〜18.9万円、イシバシ楽器で12万〜14万円（2026年11月18日確認）。USA・メキシコ・日本製の型番別の価格と、おすすめ3社の比較、高く売るコツを解説します。",
+    "Fender American Vintage II 1957 Stratocasterの掲示買取価格は島村楽器で10.6万〜18.9万円、イシバシ楽器で12万〜14万円（2026年12月28日確認）。USA・メキシコ・日本製の型番別の価格と、おすすめ3社の比較、高く売るコツを解説します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年12月 週次相場更新】Fender(フェンダー)買取相場・おすすめ業者3選｜高く売るコツ",
-    description: "Fender American Vintage II 1957 Stratocasterの掲示買取価格は島村楽器で10.6万〜18.9万円、イシバシ楽器で12万〜14万円（2026年11月18日確認）。USA・メキシコ・日本製の型番別の価格と、おすすめ3社の比較、高く売るコツを解説します。",
+    description: "Fender American Vintage II 1957 Stratocasterの掲示買取価格は島村楽器で10.6万〜18.9万円、イシバシ楽器で12万〜14万円（2026年12月28日確認）。USA・メキシコ・日本製の型番別の価格と、おすすめ3社の比較、高く売るコツを解説します。",
   },
 };
 
@@ -69,9 +69,9 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "Fenderギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Fenderギターの買取相場は製造国・モデルにより異なります。USA製American Professional IIが7万〜14万円、Custom Shopが15万〜50万円以上、メキシコ製Playerが3万〜6万円、日本製（旧Fender Japan）が2万〜8万円が目安です。" } },
-      { "@type": "Question", name: "Fender USAとFender Japanの買取価格の違いは？", acceptedAnswer: { "@type": "Answer", text: "Fender USAは7万〜20万円、Fender Japan（現Made in Japan）は2万〜8万円が一般的な相場です。USA製は中古市場で圧倒的に人気が高く、特にAmerican ProfessionalやAmerican Ultraシリーズは安定した高額買取が期待できます。" } },
-      { "@type": "Question", name: "Fender Custom Shopの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "Fender Custom Shop製品は15万〜50万円以上が一般的な買取相場です。マスタービルダー製のモデルは50万〜100万円を超えることもあります。COA（認定証）の有無で査定額が大きく変わるため、必ず揃えて査定に出してください。" } },
+      { "@type": "Question", name: "Fenderギターの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "製造国とモデルで変わります。2026年12月28日時点のイシバシ楽器の掲示額（並品〜美品）は、USA製 American Professional II Stratocaster が105,000〜130,000円、メキシコ製 Player II Stratocaster が47,000〜58,000円、日本製 Hybrid II Stratocaster が55,000〜72,000円です。Custom Shop の Stratocaster は美品の中央値が270,000円です。" } },
+      { "@type": "Question", name: "Fender USAとFender Japanの買取価格の違いは？", acceptedAnswer: { "@type": "Answer", text: "同じ Stratocaster で比べると、イシバシ楽器の掲示額（並品〜美品）は USA製 American Professional II が105,000〜130,000円、日本製 Hybrid II が55,000〜72,000円です（2026年12月28日確認）。旧Fender Japan でも、1990〜91年の ST54-110 EXTRAD は145,000〜180,000円と、USA製より高いものがあります。" } },
+      { "@type": "Question", name: "Fender Custom Shopの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "イシバシ楽器の掲示（美品）では、Stratocaster 279型番が110,000円〜750,000円で中央値270,000円、Telecaster 系273型番の中央値が250,000円です（2026年12月28日確認）。モデルと年式で差が大きいので、COA（認定証）でモデル名を確認し、COAも一緒に査定に出してください。" } },
       { "@type": "Question", name: "Fenderギターの製造国を確認する方法は？", acceptedAnswer: { "@type": "Answer", text: "Fenderギターの製造国は、ヘッドのロゴ下やネックプレートのシリアルナンバーで確認できます。USの場合はUS+数字、MXはメキシコ製、JDやMIJは日本製を示します。製造国により買取相場が異なるため、事前に確認しておくことをおすすめします。" } },
       { "@type": "Question", name: "Fenderを最も高く売るには？", acceptedAnswer: { "@type": "Answer", text: "Fenderを高く売るには、(1)ヒカカク！で複数業者に一括査定する、(2)純正ハードケース・ギグバッグ・保証書を揃える、(3)トレモロアームやレンチなど小物も一緒に出す、(4)弦を張り替えてクリーニングする、の4つが重要です。" } },
     ],
@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年12月 週次相場更新】Fender(フェンダー)買取相場・おすすめ業者3選｜高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-28",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -111,17 +111,17 @@ export default function FenderKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             Fender(フェンダー)のギター・ベースを売りたい方へ。本記事では、Stratocaster・Telecaster・Jazz Bassなどモデル別の買取相場をUSA製・メキシコ製・日本製に分けて解説。Custom Shop製品の査定ポイントや、高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月24日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
-          <h2 className="font-bold text-lg mb-2">Fender主要モデルの掲示買取価格（島村楽器は2026年12月24日確認）</h2>
+          <h2 className="font-bold text-lg mb-2">Fender主要モデルの掲示買取価格（2026年12月28日確認）</h2>
           <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。同じモデルでも店と状態で差があるので、売る前に比べてください。</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Professional II Stratocaster（USA）</td><td className="px-3 py-2">¥134,000／¥109,000／¥76,000 ※</td><td className="px-3 py-2">¥130,000／¥118,000／¥105,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Professional II Stratocaster（USA）</td><td className="px-3 py-2">¥140,000／¥113,000／¥79,000</td><td className="px-3 py-2">¥130,000／¥118,000／¥105,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Vintage II 1957 Stratocaster（USA）</td><td className="px-3 py-2">¥189,000／¥153,000／¥106,000</td><td className="px-3 py-2">¥140,000／¥130,000／¥120,000</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium">Made in Japan Traditional 50s Stratocaster</td><td className="px-3 py-2">¥36,000／¥29,000／¥20,000</td><td className="px-3 py-2">¥45,000／¥40,000／¥36,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Player Telecaster（メキシコ）</td><td className="px-3 py-2">¥49,000／¥40,000／¥28,000</td><td className="px-3 py-2">¥48,000／¥43,000／¥38,000</td></tr>
@@ -132,8 +132,8 @@ export default function FenderKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed">※<a href="https://www.shimamura.co.jp/used/search.html?cat=4&inst=&brand=&model=American%20Professional%20II%20Strat&num=100&pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>は2026年12月24日、<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Fender%20American%20Professional%20II%20Stratocaster&sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>は2026年11月18日に確認（他のモデルも同じ検索で型番を入れて確認）。両社とも目安で、買取価格を保証するものではなく、現物確認で決まり、予告なく変わります。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」です。</p>
-          <p className="text-xs text-warm-gray leading-relaxed mt-2">※ American Professional II Stratocaster の島村楽器の値は、検索に通常品の行がなかったため「Maple Fingerboard Anniversary(2CS)」の掲示額です。Jazz Bass の島村楽器の値は「Maple」、イシバシ楽器の値は「Maple Fingerboard (2018-)」、Player Telecaster のイシバシ楽器の値は「Maple Fingerboard (2018-)」です。</p>
+          <p className="text-xs text-warm-gray leading-relaxed">※<a href="https://www.shimamura.co.jp/used/search.html?cat=4&inst=&brand=&model=American%20Professional%20II%20Strat&num=100&pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Fender%20American%20Professional%20II%20Stratocaster&sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>で2026年12月28日に確認（他のモデルも同じ検索で型番を入れて確認）。両社とも目安で、買取価格を保証するものではなく、現物確認で決まり、予告なく変わります。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」です。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mt-2">※ American Professional II Stratocaster の島村楽器の値は「American ProfessionalⅡ Stratocaster」の行です（Anniversary の2CSは ¥134,000／¥109,000／¥76,000）。Jazz Bass の島村楽器の値は「Maple」、イシバシ楽器の値は「Maple Fingerboard (2018-)」、Player Telecaster のイシバシ楽器の値は「Maple Fingerboard (2018-)」です。</p>
           <p className="text-xs text-warm-gray leading-relaxed mt-2">※ Player II（現行シリーズ）の島村楽器の値は、Maple Fingerboard の Black・Polar White などの行の掲示額です。島村楽器ではカラーで値が分かれ、Transparent Mocha Burst・Aged Cherry Burst などは ¥61,000／¥49,000／¥34,000（Telecaster・Stratocaster）です。イシバシ楽器の値は Maple Fingerboard (2024-) の行です。旧 Player シリーズ（2018年〜）と現行の Player II では掲示額が違うので、ヘッド裏やネックプレートのモデル名を確認してください。</p>
         </section>
 
@@ -174,73 +174,63 @@ export default function FenderKaitoriPage() {
 
           <p>Fender(フェンダー)は世界で最も売れているギターブランドの一つです。買取価格は<strong>製造国（USA・メキシコ・日本）とモデルラインによって明確にランク分け</strong>されます。</p>
 
-          <h3>Fender USA エレキギターの買取相場</h3>
+          <h3>Fender USA エレキギターの掲示買取価格</h3>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">American Professional II Stratocaster</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜14万円</td><td className="px-4 py-3 text-warm-gray">現行USAの主力モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">American Professional II Telecaster</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜14万円</td><td className="px-4 py-3 text-warm-gray">テレキャスUSAの定番</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">American Ultra Stratocaster</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜16万円</td><td className="px-4 py-3 text-warm-gray">モダンスペックの上位機種</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">American Ultra Telecaster</td><td className="px-4 py-3 text-gold-dark font-bold">8万〜16万円</td><td className="px-4 py-3 text-warm-gray">S-1スイッチ搭載</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">American Vintage II シリーズ</td><td className="px-4 py-3 text-gold-dark font-bold">10万〜20万円</td><td className="px-4 py-3 text-warm-gray">ヴィンテージ復刻モデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Custom Shop Stratocaster / Telecaster</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜50万円以上</td><td className="px-4 py-3 text-warm-gray">マスタービルダー品は100万円超も</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Jazzmaster (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">6万〜15万円</td><td className="px-4 py-3 text-warm-gray">オルタナ系で人気復活</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Jaguar (USA)</td><td className="px-4 py-3 text-gold-dark font-bold">6万〜14万円</td><td className="px-4 py-3 text-warm-gray">ショートスケールの個性派</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Professional II Telecaster</td><td className="px-3 py-2">¥130,000／¥106,000／¥73,000</td><td className="px-3 py-2">¥130,000／¥118,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Professional II Jazzmaster</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥130,000／¥115,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Ultra Stratocaster</td><td className="px-3 py-2">¥125,000／¥102,000／¥71,000</td><td className="px-3 py-2">¥167,000／¥152,000／¥136,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Ultra II Stratocaster</td><td className="px-3 py-2">¥135,000／¥104,000／¥62,000</td><td className="px-3 py-2">¥180,000／¥165,000／¥140,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Ultra II Telecaster</td><td className="px-3 py-2">¥135,000／¥104,000／¥62,000</td><td className="px-3 py-2">¥160,000／¥145,000／¥130,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Vintage II 1961 Stratocaster</td><td className="px-3 py-2">¥189,000／¥153,000／¥106,000</td><td className="px-3 py-2">¥180,000／¥165,000／¥150,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Vintage II 1966 Jazzmaster</td><td className="px-3 py-2">¥215,000／¥175,000／¥121,000</td><td className="px-3 py-2">¥200,000／¥180,000／¥160,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Professional Jaguar</td><td className="px-3 py-2">¥97,000／¥79,000／¥55,000</td><td className="px-3 py-2">¥110,000／¥100,000／¥90,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-4">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=American%20Ultra&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=American%20Ultra&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
-          <h3>Fender メキシコ製・日本製の買取相場</h3>
+          <h3>Fender Custom Shopの掲示買取価格</h3>
 
-          <div className="table-wrapper mb-6">
+          <p>イシバシ楽器は、Custom Shopだけで Stratocaster 279型番、Telecaster 系 273型番の買取価格を掲示しています。美品の額は、Stratocaster が110,000円〜750,000円（中央値270,000円）、Telecaster 系が130,000円〜720,000円（中央値250,000円）、Jazz Bass（21型番）が120,000円〜300,000円（中央値240,000円）です（<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Custom%20Shop%20Stratocaster&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>・2026年12月28日に当サイトが集計。ピックアップなどの部品は除く）。</p>
+
+          <h3>Fender メキシコ製・日本製の掲示買取価格</h3>
+
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">Player Stratocaster（メキシコ製）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜6万円</td><td className="px-4 py-3 text-warm-gray">エントリーUSA代替として人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Player Telecaster（メキシコ製）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜6万円</td><td className="px-4 py-3 text-warm-gray">コスパ良好モデル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Player Plus（メキシコ製）</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜8万円</td><td className="px-4 py-3 text-warm-gray">ノイズレスPU搭載</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Vintera II（メキシコ製）</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜9万円</td><td className="px-4 py-3 text-warm-gray">ヴィンテージスタイル</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Made in Japan Traditional</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜7万円</td><td className="px-4 py-3 text-warm-gray">国内で根強い人気</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Made in Japan Hybrid II</td><td className="px-4 py-3 text-gold-dark font-bold">4万〜8万円</td><td className="px-4 py-3 text-warm-gray">モダン×ヴィンテージ</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">旧Fender Japan（80〜90年代）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜8万円</td><td className="px-4 py-3 text-warm-gray">JVシリアルは高額</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Squier by Fender各種</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜2万円</td><td className="px-4 py-3 text-warm-gray">エントリーライン</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Player Stratocaster（メキシコ）</td><td className="px-3 py-2">¥58,000／¥47,000／¥32,000</td><td className="px-3 py-2">¥50,000／¥45,000／¥40,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Player Plus Stratocaster（メキシコ）</td><td className="px-3 py-2">¥76,000／¥62,000／¥43,000</td><td className="px-3 py-2">¥70,000／¥62,000／¥54,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Player Plus Telecaster（メキシコ）</td><td className="px-3 py-2">¥76,000／¥62,000／¥43,000</td><td className="px-3 py-2">¥75,000／¥68,000／¥60,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Vintera II 60s Stratocaster（メキシコ）</td><td className="px-3 py-2">¥89,000／¥73,000／¥50,000</td><td className="px-3 py-2">¥78,000／¥70,000／¥62,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Hybrid II Stratocaster（日本）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥72,000／¥63,000／¥55,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Hybrid II Telecaster（日本）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥70,000／¥63,000／¥55,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ST62ALLBLK（旧Fender Japan）</td><td className="px-3 py-2">¥46,000／¥38,000／¥27,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ST54-110 EXTRAD（旧Fender Japan・1990〜91年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥180,000／¥163,000／¥145,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-4">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Vintera%20II&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Player%20Plus&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。Squier はイシバシ楽器の掲示242型番で、美品の額が2,700円〜80,000円、中央値20,000円です。</p>
 
-          <h3>Fender ベースの買取相場</h3>
+          <h3>Fender ベースの掲示買取価格</h3>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">モデル</th>
-                  <th className="px-4 py-3 text-left font-medium">買取相場</th>
-                  <th className="px-4 py-3 text-left font-medium">備考</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">American Professional II Jazz Bass</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜14万円</td><td className="px-4 py-3 text-warm-gray">ジャズベUSAの定番</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">American Professional II Precision Bass</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜14万円</td><td className="px-4 py-3 text-warm-gray">プレベUSAの定番</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">Custom Shop Jazz Bass</td><td className="px-4 py-3 text-gold-dark font-bold">15万〜40万円</td><td className="px-4 py-3 text-warm-gray">ハイエンドモデル</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">Player Jazz Bass（メキシコ製）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜6万円</td><td className="px-4 py-3 text-warm-gray">エントリーモデル</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Professional II Jazz Bass</td><td className="px-3 py-2">¥147,000／¥119,000／¥83,000</td><td className="px-3 py-2">¥130,000／¥115,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Professional II Precision Bass</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥120,000／¥110,000／¥100,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">American Ultra II Jazz Bass</td><td className="px-3 py-2">¥190,000／¥154,000／¥107,000</td><td className="px-3 py-2">¥170,000／¥155,000／¥140,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">American Vintage II 1966 Jazz Bass</td><td className="px-3 py-2">¥189,000／¥154,000／¥106,000</td><td className="px-3 py-2">¥195,000／¥170,000／¥150,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Vintera II 60s Jazz Bass（メキシコ・BLK）</td><td className="px-3 py-2">¥98,000／¥79,000／¥55,000</td><td className="px-3 py-2">¥82,000／¥74,000／¥65,000</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Jazz%20Bass&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Fender%20Jazz%20Bass&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <CtaBox />
 
@@ -248,22 +238,22 @@ export default function FenderKaitoriPage() {
 
           <p>Fenderギターの買取価格は製造国によって明確な差があります。ここでは各製造国の特徴と、見分け方を解説します。</p>
 
-          <h3>製造国による価格帯の違い</h3>
+          <h3>製造国による掲示額の違い（同じ Stratocaster の例）</h3>
 
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white">
                 <tr>
                   <th className="px-4 py-3 text-left font-medium">製造国</th>
-                  <th className="px-4 py-3 text-left font-medium">価格帯</th>
+                  <th className="px-4 py-3 text-left font-medium">イシバシ楽器の掲示額（並品〜美品）</th>
                   <th className="px-4 py-3 text-left font-medium">シリアルの頭文字</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3 font-bold">USA（コロナ工場）</td><td className="px-4 py-3 text-gold-dark font-bold">7万〜50万円以上</td><td className="px-4 py-3 text-warm-gray">US + 数字</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3 font-bold">メキシコ（エンセナダ工場）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜9万円</td><td className="px-4 py-3 text-warm-gray">MX + 数字</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3 font-bold">日本（ダイナ楽器等）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜8万円</td><td className="px-4 py-3 text-warm-gray">JD, MIJ, CIJ等</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3 font-bold">中国/インドネシア（Squier）</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜2万円</td><td className="px-4 py-3 text-warm-gray">CGS, IC等</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-bold">USA（コロナ工場）</td><td className="px-4 py-3 text-gold-dark font-bold">American Professional II 105,000〜130,000円</td><td className="px-4 py-3 text-warm-gray">US + 数字</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3 font-bold">メキシコ（エンセナダ工場）</td><td className="px-4 py-3 text-gold-dark font-bold">Player II 47,000〜58,000円</td><td className="px-4 py-3 text-warm-gray">MX + 数字</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-bold">日本（ダイナ楽器等）</td><td className="px-4 py-3 text-gold-dark font-bold">Hybrid II 55,000〜72,000円</td><td className="px-4 py-3 text-warm-gray">JD, MIJ, CIJ等</td></tr>
+                <tr className="bg-cream/50"><td className="px-4 py-3 font-bold">中国/インドネシア（Squier）</td><td className="px-4 py-3 text-gold-dark font-bold">242型番の美品の中央値 20,000円</td><td className="px-4 py-3 text-warm-gray">CGS, IC等</td></tr>
               </tbody>
             </table>
           </div>
@@ -301,7 +291,7 @@ export default function FenderKaitoriPage() {
           <h3>ヒカカク！ ── Fenderの最高値を見つける</h3>
           <ServiceCapture id="hikakaku" />
 
-          <p>Fenderは流通量が多いため業者によって査定額の差が出やすいブランドです。ヒカカク！なら複数の専門業者の査定額を比較でき、<strong>最高値で売却できる可能性が高まります</strong>。特にUSA製やCustom Shopモデルは業者間で数万円の差がつくことがあります。</p>
+          <p>Fenderは流通量が多いため業者によって査定額の差が出やすいブランドです。ヒカカク！なら複数の専門業者の査定額を比較でき、<strong>最高値で売却できる可能性が高まります</strong>。たとえば American Ultra Stratocaster（Aランク／美品）は、島村楽器が125,000円、イシバシ楽器が167,000円と、掲示額で42,000円違います（2026年12月28日確認）。</p>
 
           <h3>ティファナ ── Squier含む全ライン対応</h3>
           <ServiceCapture id="tifana" />
@@ -323,7 +313,7 @@ export default function FenderKaitoriPage() {
 
           <h3>コツ2: 付属品を漏れなく揃える</h3>
           <ul>
-            <li><strong>純正ハードケース / ギグバッグ</strong>: ケースだけで5,000〜2万円の価値あり</li>
+            <li><strong>純正ハードケース / ギグバッグ</strong>: 購入時に付いていたものを一緒に出す</li>
             <li><strong>トレモロアーム</strong>: Stratocasterには必須の付属品</li>
             <li><strong>保証書・購入証明書</strong>: 正規品の証明</li>
             <li><strong>六角レンチ・ブリッジカバー</strong>: 細かい付属品も忘れずに</li>
@@ -357,7 +347,7 @@ export default function FenderKaitoriPage() {
             </div>
             <div className="flex gap-4 items-start bg-white border border-warm-border rounded-xl p-4">
               <span className="bg-gold text-white font-bold text-sm w-8 h-8 rounded-full flex items-center justify-center shrink-0">2</span>
-              <div><h3 className="font-bold text-sm mb-1">一括査定で相場を把握</h3><p className="text-sm text-warm-gray">ヒカカク！で複数社に一括査定。USA製とMexico製で査定額が2〜3倍違うこともあるため、正確な情報を伝えてください。</p></div>
+              <div><h3 className="font-bold text-sm mb-1">一括査定で相場を把握</h3><p className="text-sm text-warm-gray">ヒカカク！で複数社に一括査定。イシバシ楽器の掲示額（美品）では、USA製の American Professional II が130,000円、メキシコ製の Player II が58,000円（Stratocaster・2026年12月28日確認）と2倍以上の差があるため、正確な情報を伝えてください。</p></div>
             </div>
             <div className="flex gap-4 items-start bg-white border border-warm-border rounded-xl p-4">
               <span className="bg-gold text-white font-bold text-sm w-8 h-8 rounded-full flex items-center justify-center shrink-0">3</span>
@@ -380,7 +370,7 @@ export default function FenderKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                Fenderギターの買取相場は製造国・モデルにより異なります。USA製American Professional IIが7万〜14万円、Custom Shopが15万〜50万円以上、メキシコ製Playerが3万〜6万円、日本製が2万〜8万円が目安です。
+                製造国とモデルで変わります。2026年12月28日時点のイシバシ楽器の掲示額（並品〜美品）は、USA製 American Professional II Stratocaster が105,000〜130,000円、メキシコ製 Player II Stratocaster が47,000〜58,000円、日本製 Hybrid II Stratocaster が55,000〜72,000円です。Custom Shop の Stratocaster は美品の中央値が270,000円です。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
@@ -389,7 +379,7 @@ export default function FenderKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                Fender USAは7万〜20万円、Fender Japan（現Made in Japan）は2万〜8万円が一般的な相場です。USA製は中古市場で圧倒的に人気が高く、特にAmerican ProfessionalやAmerican Ultraシリーズは安定した高額買取が期待できます。
+                同じ Stratocaster で比べると、イシバシ楽器の掲示額（並品〜美品）は USA製 American Professional II が105,000〜130,000円、日本製 Hybrid II が55,000〜72,000円です（2026年12月28日確認）。旧Fender Japan でも、1990〜91年の ST54-110 EXTRAD は145,000〜180,000円と、USA製より高いものがあります。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
@@ -398,7 +388,7 @@ export default function FenderKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                Fender Custom Shop製品は15万〜50万円以上が一般的な買取相場です。マスタービルダー製のモデルは50万〜100万円を超えることもあります。COA（認定証）の有無で査定額が大きく変わるため、必ず揃えて査定に出してください。
+                イシバシ楽器の掲示（美品）では、Stratocaster 279型番が110,000円〜750,000円で中央値270,000円、Telecaster 系273型番の中央値が250,000円です（2026年12月28日確認）。モデルと年式で差が大きいので、COA（認定証）でモデル名を確認し、COAも一緒に査定に出してください。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">

@@ -6,7 +6,7 @@ import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/rickenbacker-330-kaitori/' },
   title: "【2026年最新】リッケンバッカー 330買取相場｜年代・カラー別の価値と査定ポイント",
-  description: "Rickenbacker 330の買取相場を解説します。ジャングリーなサウンドで知られるセミアコの価値要因、Fireglo/Jetglo等カラーの評価、状態の査定差とおすすめ買取3社を比較します。",
+  description: "リッケンバッカー 330の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でカラー別にまとめました。Fireglo・Jetgloはイシバシ楽器で130,000〜165,000円、島村楽器の330は69,000〜121,000円。330/12や査定のポイントも紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "リッケンバッカー330の買取相場は？", acceptedAnswer: { "@type": "Answer", text: "現行モデルで8万〜18万円、1960〜70年代のヴィンテージは20万〜60万円以上が目安です。カラーや状態で変動します。" } },
+      { "@type": "Question", name: "リッケンバッカー330の買取相場は？", acceptedAnswer: { "@type": "Answer", text: "2026年12月28日時点の330の掲示額は、イシバシ楽器の Fireglo・Jetglo が130,000〜165,000円（並品〜美品）、島村楽器が69,000〜121,000円（C〜Aランク）です。イシバシ楽器では Ruby が145,000〜180,000円と高めです。1960〜70年代の個体は掲示が無く、現物査定になります。" } },
       { "@type": "Question", name: "カラーで評価は変わりますか？", acceptedAnswer: { "@type": "Answer", text: "はい。Fireglo（サンバースト系）やJetglo（黒）など人気カラー、特に希少な廃番色はプラス査定につながる傾向があります。" } },
       { "@type": "Question", name: "12弦の360/12も対象ですか？", acceptedAnswer: { "@type": "Answer", text: "はい。12弦モデルも買取対象で、独特の需要があります。型番（330/360、6弦/12弦）をご確認ください。" } },
       { "@type": "Question", name: "配線やトラスロッドが特殊ですが査定に影響しますか？", acceptedAnswer: { "@type": "Answer", text: "リッケンバッカー固有の構造で、不利にはなりません。動作に問題がなければ通常評価です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社は査定・出張・送料・キャンセルすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】リッケンバッカー 330買取相場｜年代・カラー別の価値と査定ポイント", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】リッケンバッカー 330買取相場｜年代・カラー別の価値と査定ポイント", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,16 +71,45 @@ export default function Rickenbacker330KaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】リッケンバッカー 330買取相場｜年代・カラー別の価値と査定ポイント</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Rickenbacker 330（リッケンバッカー330）を売りたい方へ。煌びやかな高音とジャングリーなサウンドで、ビートルズ／パワーポップ系に愛されるセミアコです。本記事ではカラー（Fireglo/Jetglo/Mapleglo）別の価値、年代の評価、独特なトラスロッドや配線の状態が査定に与える影響を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">リッケンバッカー 330の掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。イシバシ楽器はカラー別に掲示しています。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330 Fireglo／Jetglo</td><td className="px-3 py-2">¥121,000／¥98,000／¥69,000</td><td className="px-3 py-2">¥165,000／¥150,000／¥130,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">330 Mapleglo／Midnight Blue</td><td className="px-3 py-2">¥121,000／¥98,000／¥69,000</td><td className="px-3 py-2">¥165,000／¥150,000／¥135,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330 Ruby</td><td className="px-3 py-2">¥121,000／¥98,000／¥69,000</td><td className="px-3 py-2">¥180,000／¥165,000／¥145,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">330 Walnut</td><td className="px-3 py-2">¥112,000／¥91,000／¥64,000</td><td className="px-3 py-2">¥145,000／¥132,000／¥118,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330/12（12弦）</td><td className="px-3 py-2">¥131,000／¥106,000／¥75,000</td><td className="px-3 py-2">¥165,000／¥150,000／¥135,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=330&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=330&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。島村楽器の「330」はカラーの区別がない行です。</p>
+        </section>
 
         <ModelSpotPriceCard slug="rickenbacker-330-kaitori" modelName="Rickenbacker 330" />
 
         <div className="article-body">
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>リッケンバッカー 330の買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、現行で8万〜18万円、1960〜70年代ヴィンテージは20万〜60万円以上とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>島村楽器は派生モデルの掲示もあります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330V63</td><td className="px-3 py-2">¥138,000／¥112,000／¥79,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">330LH（左用）</td><td className="px-3 py-2">¥113,000／¥91,000／¥64,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330VP</td><td className="px-3 py-2">¥113,000／¥91,000／¥64,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=330&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月28日確認）。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。</p>
+          <p>330 Fireglo の掲示額（美品／Aランク）は、イシバシ楽器が165,000円、島村楽器が121,000円で、44,000円の差があります。1960〜70年代の330は2社の検索で掲示を確認できず、現物査定になります。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>リッケンバッカー 330を売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -105,7 +134,7 @@ export default function Rickenbacker330KaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 330 Fireglo の掲示額（美品／Aランク）は、イシバシ楽器と島村楽器で44,000円違います（2026年12月28日確認）。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -121,7 +150,7 @@ export default function Rickenbacker330KaitoriPage() {
                 <span className="pr-4">リッケンバッカー330の買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">現行モデルで8万〜18万円、1960〜70年代のヴィンテージは20万〜60万円以上が目安です。カラーや状態で変動します。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">2026年12月28日時点の330の掲示額は、イシバシ楽器の Fireglo・Jetglo が130,000〜165,000円（並品〜美品）、島村楽器が69,000〜121,000円（C〜Aランク）です。イシバシ楽器では Ruby が145,000〜180,000円と高めです。1960〜70年代の個体は掲示が無く、現物査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

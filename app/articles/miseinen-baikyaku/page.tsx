@@ -14,9 +14,9 @@ export const metadata: Metadata = {
 
 function Schema() {
   return (
-    <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u672a\u6210\u5e74\u3067\u3082\u697d\u5668\u3092\u58f2\u308c\u308b\uff1f\u624b\u7d9a\u304d\u3068\u6ce8\u610f\u70b9\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-05-17\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+    <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u672a\u6210\u5e74\u3067\u3082\u697d\u5668\u3092\u58f2\u308c\u308b\uff1f\u624b\u7d9a\u304d\u3068\u6ce8\u610f\u70b9\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"未成年でも楽器を売れる？手続きと注意点\", \"item\": \"https://gakkikaitori-biyori.com/articles/miseinen-baikyaku/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"未成年でも楽器を売ることはできますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"18歳以上であれば親権者の同意書を用意することで売却可能です。18歳未満（中学生・高校生）は原則として買取不可で、保護者名義での取引が必要になります。\"}}, {\"@type\": \"Question\", \"name\": \"親の同意書はどう書けばよいですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"「○○（買取業者名）における楽器買取に同意します」と本文、本人と親権者の氏名・住所・続柄・日付・押印を記載します。多くの業者がフォーマットを提供しているので事前にダウンロードしてください。\"}}, {\"@type\": \"Question\", \"name\": \"未成年が黙って親の楽器を売るとどうなりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"民法により親権者は契約取消権を行使でき、買取代金を返金して楽器を取り戻すことができます。発覚すると業者からブラックリスト登録され、損害賠償請求されることもあります。\"}}, {\"@type\": \"Question\", \"name\": \"親が立ち会えば未成年でも売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。親権者本人の身分証と立ち会いがあれば、ほとんどの業者で買取可能です。出張買取・店頭買取では親権者の同伴が最もスムーズです。\"}}, {\"@type\": \"Question\", \"name\": \"18歳の誕生日を迎えれば自由に売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"2022年4月の成年年齢引下げにより、18歳から契約は原則自由ですが、買取業者によっては20歳未満に対して親権者同意を求めるケースもあります。事前に確認してください。\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"未成年でも楽器を売ることはできますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"18歳未満は、楽器店の買取では本人だけで売れません。島村楽器の店頭は保護者同伴、楽器の買取屋さんの宅配は保護者の申し込みが必要です。メルカリは親権者などの包括的な同意があれば利用でき、Yahoo!オークションの出品は満18歳以上です（2026年12月28日確認）。\"}}, {\"@type\": \"Question\", \"name\": \"親の同意書はどう書けばよいですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"「○○（買取業者名）における楽器買取に同意します」と本文、本人と親権者の氏名・住所・続柄・日付・押印を記載します。多くの業者がフォーマットを提供しているので事前にダウンロードしてください。\"}}, {\"@type\": \"Question\", \"name\": \"未成年が黙って親の楽器を売るとどうなりますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"民法により親権者は契約取消権を行使でき、買取代金を返金して楽器を取り戻すことができます。発覚すると業者からブラックリスト登録され、損害賠償請求されることもあります。\"}}, {\"@type\": \"Question\", \"name\": \"親が立ち会えば未成年でも売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"店によります。島村楽器の店頭買取は、18歳未満は保護者同伴で、身分証と買取申込書は保護者のものになります。ハードオフも保護者との来店を案内しています（2026年12月28日確認）。\"}}, {\"@type\": \"Question\", \"name\": \"18歳の誕生日を迎えれば自由に売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"2022年4月の成年年齢引下げにより、18歳から親の同意なしで契約できます。ただし楽器の買取屋さんの宅配買取は、高校を卒業した18歳以上が対象です（2026年12月28日確認）。店の決まりを事前に確認してください。\"}}]}" }} />
     </>
   );
 }
@@ -39,16 +39,29 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">未成年でも楽器を売れる？手続きと注意点</h1>
           <p className="text-warm-gray text-sm leading-relaxed">「親に内緒で楽器を売りたい」「学生で時間がないので一人で買取に行きたい」——未成年が楽器を売る場合、原則として親権者の同意が必要です。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026-05-17</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
 
         <div className="article-body">
-        <div className="table-wrapper"><table><thead><tr><th>業者タイプ</th><th>未成年対応</th></tr></thead><tbody><tr><td>大手楽器買取専門店</td><td>親同伴 or 親同意書必須</td></tr><tr><td>リサイクルショップ</td><td>親同伴必須（一人では不可な店も）</td></tr><tr><td>メルカリ等個人売買</td><td>18歳以上のみ利用可（メルカリ規約）</td></tr><tr><td>ヤフオク</td><td>18歳以上のみ利用可</td></tr></tbody></table></div>
+        <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">売り先</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">18歳未満の扱い（公式の記載）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">島村楽器（店頭）</td><td className="px-3 py-2">保護者同伴で来店。身分証と買取申込書は保護者のもの。高校生以下を含む</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">島村楽器（WEB受付）</td><td className="px-3 py-2">18歳未満（高校生以下を含む）は申し込めない</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">楽器の買取屋さん（宅配）</td><td className="px-3 py-2">18歳未満と高校生は受け付けず、親権者・保護者が申し込む</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ハードオフ</td><td className="px-3 py-2">18歳未満からは買い取らない。保護者と来店する</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">メルカリ</td><td className="px-3 py-2">利用できる。事前に親権者など法定代理人の包括的な同意が必要</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Yahoo!オークション（出品）</td><td className="px-3 py-2">満18歳以上だけが出品できる</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/flow/shop/" target="_blank" rel="nofollow noopener" className="underline">島村楽器の店舗買取</a>・<a href="https://gakkikaitori.co.jp/faq/" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さんのよくある質問</a>・<a href="https://www.hardoff.co.jp/faq/" target="_blank" rel="nofollow noopener" className="underline">ハードオフのよくある質問</a>・<a href="https://static.jp.mercari.com/tos" target="_blank" rel="nofollow noopener" className="underline">メルカリ利用規約</a>・<a href="https://auctions.yahoo.co.jp/special/html/guidelines_pc.html" target="_blank" rel="nofollow noopener" className="underline">Yahoo!オークションガイドライン</a>（2026年12月28日確認）。</p>
 
-          <p className="leading-relaxed mt-6 mb-5"><strong>未成年（18歳未満）が楽器を売る場合、原則として親権者の同意が必要</strong>です。上表のとおり、買取専門店は同意書または同伴を求め、メルカリ・ヤフオク等の個人売買は規約上18歳以上しか利用できません。一人だけで売却を完結するのは難しいと考えておいてください。</p>
+          <p className="leading-relaxed mt-6 mb-5"><strong>18歳未満は、楽器店の買取では本人だけで売れず、保護者の同伴か、保護者名義での申し込みが必要</strong>です。メルカリは保護者の同意があれば未成年も利用できますが、Yahoo!オークションに出品できるのは満18歳以上です。</p>
 
           <h2 id="why" className="font-display text-xl font-bold text-foreground mt-8 mb-3">なぜ親の同意が必要なのか</h2>
-          <p className="leading-relaxed mb-4">民法では、未成年が親権者の同意なく行った契約は<strong>あとから取り消せる</strong>とされています（未成年者取消権）。そのため買取業者は、トラブル回避のために未成年単独との取引を断る・同意を求めるのが一般的です。なお2022年の成年年齢引き下げで<strong>18歳・19歳は成人</strong>となり、単独で売却できます（高校生でも18歳以上であれば可能です。学生証等で年齢確認を求められることがあります）。</p>
+          <p className="leading-relaxed mb-4">民法では、未成年が親権者の同意なく行った契約は<strong>あとから取り消せる</strong>とされています（未成年者取消権）。そのため買取業者は、トラブル回避のために未成年単独との取引を断る・同意を求めるのが一般的です。なお2022年の成年年齢引き下げで<strong>18歳・19歳は成人</strong>となり、親の同意なしで契約できます。ただし店の決まりは別で、楽器の買取屋さんの宅配買取は、18歳でも高校生のうちは本人の申し込みを受け付けていません（2026年12月28日確認）。</p>
 
           <h2 id="need" className="font-display text-xl font-bold text-foreground mt-8 mb-3">未成年が売るときに必要なもの</h2>
           <ul className="list-disc pl-5 space-y-1 mb-4 leading-relaxed">
