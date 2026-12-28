@@ -67,8 +67,8 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "壊れた楽器でも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、多くの買取業者は壊れた楽器でも査定可能です。ネック折れ・音が出ない・キズ・サビなどがあっても、修理可能な場合やパーツに価値がある場合は買取してもらえます。特にGibson・Fenderなどの有名ブランドは壊れていても数万円の値段がつくことがあります。" } },
-      { "@type": "Question", name: "壊れた楽器の買取相場はどのくらいですか？", acceptedAnswer: { "@type": "Answer", text: "壊れた楽器の買取相場は、ブランド・モデル・破損の程度によって異なります。Gibsonのネック折れで3万〜10万円、Fenderの電装系不具合で2万〜8万円、一般的なブランドのジャンク品で100〜5,000円が目安です。ヴィンテージモデルは壊れていても高額になることがあります。" } },
+      { "@type": "Question", name: "壊れた楽器でも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、多くの買取業者は壊れた楽器でも査定可能です。ネック折れ・音が出ない・キズ・サビなどがあっても、修理可能な場合やパーツに価値がある場合は買取してもらえます。ネック折れの Gibson Les Paul Classic が50,000円で買い取られた実績があります（高く売れるドットコムの公開実績・2024年10月）。一方、島村楽器の店舗のように、音が出ない楽器を原則受け付けない店もあります。" } },
+      { "@type": "Question", name: "壊れた楽器の買取相場はどのくらいですか？", acceptedAnswer: { "@type": "Answer", text: "ブランドと壊れ方で変わります。高く売れるドットコムが公開しているネック折れギターの買取実績は18件で750〜50,500円です（2026年12月28日確認）。Gibson は12,000〜50,500円、Epiphone の Les Paul Standard は750円でした。電装系の不具合や管楽器の故障品は、まとまった公開実績を確認できず、個別査定になります。" } },
       { "@type": "Question", name: "古い楽器は買取してもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、古い楽器は「ヴィンテージ」として高い価値を持つ場合があります。特に1950〜70年代のギター、管楽器、アコースティックピアノは、古いからこそ高額になる場合が少なくありません。年代物の楽器は、むしろ新品より高く売れることもあります。" } },
       { "@type": "Question", name: "どんな状態の楽器なら買取不可になりますか？", acceptedAnswer: { "@type": "Answer", text: "一般的に買取不可になるケースは、(1)ノーブランドの楽器で修理不能、(2)部品が大幅に欠損している、(3)カビや腐食が激しく衛生面で問題がある、などです。ただし、業者によって基準が異なるため、まずは査定に出してみることをおすすめします。" } },
       { "@type": "Question", name: "壊れた楽器を少しでも高く売るには？", acceptedAnswer: { "@type": "Answer", text: "壊れた楽器を高く売るには、(1)複数業者に査定依頼する（ヒカカク！で一括査定）、(2)壊れている箇所以外はクリーニングする、(3)付属品（ケース・保証書等）があれば揃える、(4)修理せずそのまま査定に出す（自己修理は逆効果の場合も）、の4つがポイントです。" } },
@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】壊れた楽器・古い楽器の買取｜ジャンク品でも売れる？",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-28",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -109,8 +109,25 @@ export default function KowaretaGakkiKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             「壊れているから売れないだろう」と考えている方もいらっしゃいますが、ネック折れ・音が出ない・キズだらけの楽器でも買い取ってもらえるケースは多いのです。本記事では、壊れた楽器・古い楽器・ジャンク品が売れる理由、楽器別の買取相場、おすすめ業者3社を解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">壊れた楽器の買取例と、店ごとの扱い（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">ネック折れの Gibson は、公開されている買取実績で<strong>12,000〜50,500円</strong>です。店によっては、音が出ない楽器を受け付けません。先に店の扱いを確認してください。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">壊れた楽器の扱い（公式の案内）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">島村楽器（店舗）</td><td className="px-3 py-2">音が出ない、修理が必要など、通常の使用に支障がある楽器は店舗買取ができない。状態によっては買取できる場合もある</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">イシバシ楽器</td><td className="px-3 py-2">壊れてしまった楽器も、まずは相談を受け付ける</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">楽器の買取屋さん</td><td className="px-3 py-2">ジャンク楽器も買取。買い取れない物は処分代が必要になる場合がある</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ウリエル</td><td className="px-3 py-2">弦が壊れた楽器や保存状態が悪い楽器の相談を受け付ける</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/flow/shop/" target="_blank" rel="nofollow noopener" className="underline">島村楽器</a>・<a href="https://www.ishibashi.co.jp/kaitori/" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器</a>・<a href="https://gakkikaitori.co.jp/faq/" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さん</a>・<a href="https://www.uriel-cuore.co.jp/instrument/" target="_blank" rel="nofollow noopener" className="underline">ウリエル</a>（2026年12月28日確認）。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
@@ -135,7 +152,7 @@ export default function KowaretaGakkiKaitoriPage() {
           <p>買取業者には提携のリペアショップがあり、<strong>ネック折れやフレットの打ち替え、電装系の修理などを低コストで対応</strong>できます。修理後に中古品として再販することで利益が出るため、壊れた楽器でも買取可能なのです。特にGibsonのヘッド折れは修理技術が確立されており、修理後も十分な価値があります。</p>
 
           <h3>理由2: パーツ単体に価値がある</h3>
-          <p>楽器本体が演奏不可能でも、<strong>ピックアップ、ペグ、ブリッジ、ネック、ボディなどのパーツ単体で需要</strong>があります。特にGibsonの純正PAFピックアップやFenderのヴィンテージパーツは、パーツ単体でも数万円の価値があります。</p>
+          <p>楽器本体が演奏不可能でも、<strong>ピックアップ、ペグ、ブリッジ、ネック、ボディなどのパーツ単体で需要</strong>があります。特にGibsonの純正PAFピックアップやFenderのヴィンテージパーツは、パーツ単体でも探している人がいます。</p>
 
           <h3>理由3: 海外市場での需要</h3>
           <p>日本国内で売れない状態の楽器でも、<strong>海外（特に東南アジア・南米）では需要が高い</strong>ケースがあります。現地では修理して安く販売する市場が成り立っているため、日本の買取業者が海外に輸出する場合もあります。</p>
@@ -144,69 +161,45 @@ export default function KowaretaGakkiKaitoriPage() {
 
           <h2 id="price">壊れた楽器の買取相場（楽器別）</h2>
 
-          <h3>ギター（壊れた状態の買取相場）</h3>
+          <h3>ギター（ネック折れの買取実績）</h3>
 
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">状態</th>
-                  <th className="px-4 py-3 text-left font-medium">有名ブランド</th>
-                  <th className="px-4 py-3 text-left font-medium">一般ブランド</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">楽器・状態</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取額</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取日</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">ネック折れ（修理可能）</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td><td className="px-4 py-3 text-warm-gray">1,000〜5,000円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">フレットの大幅な減り</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜8万円</td><td className="px-4 py-3 text-warm-gray">1,000〜3,000円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">電装系不具合（音出ない）</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜8万円</td><td className="px-4 py-3 text-warm-gray">500〜3,000円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">ボディの割れ・ヒビ</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">100〜2,000円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">塗装の大幅な剥がれ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜10万円</td><td className="px-4 py-3 text-warm-gray">500〜3,000円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">ペグ・ブリッジ等の欠損</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜5万円</td><td className="px-4 py-3 text-warm-gray">100〜1,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Gibson Firebird（ネック折れ・補修済み）</td><td className="px-3 py-2">50,000円</td><td className="px-3 py-2">2026年9月15日</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Gibson Les Paul Standard 1995年（ネック折れ・要修理）</td><td className="px-3 py-2">40,000円</td><td className="px-3 py-2">2026年8月17日</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Ibanez PS120（ネック折れ）</td><td className="px-3 py-2">5,000円</td><td className="px-3 py-2">2026年6月14日</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Gibson Les Paul Standard 1995年（ネック折れ）</td><td className="px-3 py-2">20,000円</td><td className="px-3 py-2">2025年1月18日</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Gibson Les Paul Classic（ネック折れ）</td><td className="px-3 py-2">50,000円</td><td className="px-3 py-2">2024年10月31日</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Gibson ES-335（ネック折れ）</td><td className="px-3 py-2">50,000円</td><td className="px-3 py-2">2024年5月12日</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Martin D-35 1979年（ネック折れ）</td><td className="px-3 py-2">10,000円</td><td className="px-3 py-2">2015年9月24日</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Epiphone Les Paul Standard（ネック折れ）</td><td className="px-3 py-2">750円</td><td className="px-3 py-2">2015年8月27日</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/keyword/%E3%83%8D%E3%83%83%E3%82%AF%E6%8A%98%E3%82%8C%E3%80%80%E3%82%AE%E3%82%BF%E3%83%BC/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコムの買取実績（ネック折れ ギター）</a>（2026年12月28日確認）。同じページの18件は750〜50,500円でした。過去の実績なので、いまの査定額を約束するものではありません。</p>
 
-          <p>※有名ブランド = Gibson, Fender, PRS, Martin, Taylor等<br/>※一般ブランド = エントリーモデル、ノーブランド等</p>
+          <h3>ピアノ（傷みのある個体の買取実績）</h3>
 
-          <h3>ピアノ（壊れた状態の買取相場）</h3>
-
-          <div className="table-wrapper mb-6">
+          <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">状態</th>
-                  <th className="px-4 py-3 text-left font-medium">YAMAHA / KAWAI</th>
-                  <th className="px-4 py-3 text-left font-medium">その他</th>
-                </tr>
-              </thead>
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">ピアノ・状態</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">買取額</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">鍵盤の一部動かない</td><td className="px-4 py-3 text-gold-dark font-bold">1万〜10万円</td><td className="px-4 py-3 text-warm-gray">0〜3万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">調律が大幅に狂っている</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜15万円</td><td className="px-4 py-3 text-warm-gray">0〜5万円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">外装のキズ・汚れ</td><td className="px-4 py-3 text-gold-dark font-bold">3万〜20万円</td><td className="px-4 py-3 text-warm-gray">0〜5万円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">ペダル不具合</td><td className="px-4 py-3 text-gold-dark font-bold">2万〜15万円</td><td className="px-4 py-3 text-warm-gray">0〜3万円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ U100 1994年製（鼠の被害）</td><td className="px-3 py-2">75,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ B113 2010年製（鼠の被害）</td><td className="px-3 py-2">30,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ U3H 1976年製（鼠の被害）</td><td className="px-3 py-2">10,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ヤマハ U1H 1972年製（カビ）</td><td className="px-3 py-2">2,000円</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ヤマハ U1H 1974年製（戻らない鍵盤あり）</td><td className="px-3 py-2">2,000円</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">カワイ AT22 1993年製（消音装置の接触不良）</td><td className="px-3 py-2">2,000円</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：ピアノワンの買取実績（<a href="https://piano1.jp/item/old/" target="_blank" rel="nofollow noopener" className="underline">古いピアノ</a>・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>・<a href="https://piano1.jp/kanagawa/" target="_blank" rel="nofollow noopener" className="underline">神奈川</a>・<a href="https://piano1.jp/aichi/" target="_blank" rel="nofollow noopener" className="underline">愛知</a>。2026年12月28日確認）。古い機種は「有料引取費用」と書かれ、引き取りに費用がかかる場合もあります。</p>
 
-          <h3>管楽器（壊れた状態の買取相場）</h3>
+          <h3>管楽器</h3>
 
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white">
-                <tr>
-                  <th className="px-4 py-3 text-left font-medium">状態</th>
-                  <th className="px-4 py-3 text-left font-medium">YAMAHA / Selmer等</th>
-                  <th className="px-4 py-3 text-left font-medium">その他</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">キーの動作不良</td><td className="px-4 py-3 text-gold-dark font-bold">5,000〜5万円</td><td className="px-4 py-3 text-warm-gray">100〜3,000円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">凹み・キズ</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜3万円</td><td className="px-4 py-3 text-warm-gray">100〜2,000円</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">タンポ（パッド）劣化</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜4万円</td><td className="px-4 py-3 text-warm-gray">100〜2,000円</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">ラッカー剥がれ・変色</td><td className="px-4 py-3 text-gold-dark font-bold">3,000〜3万円</td><td className="px-4 py-3 text-warm-gray">100〜1,000円</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <p>キーの動作不良や凹みがある管楽器の買取額は、公開された実績を確認できませんでした。掲示なし（個別査定）です。型番と不具合の箇所を写真で伝えて、受け付けるかどうかから確認してください。</p>
 
           <CtaBox />
 
@@ -217,12 +210,13 @@ export default function KowaretaGakkiKaitoriPage() {
           <h3>ヴィンテージとして価値が高い楽器</h3>
 
           <ul>
-            <li><strong>1950〜60年代のGibson・Fender</strong>: 数十万〜数百万円の価値。ゴールデンエラと呼ばれる最高品質の時代</li>
-            <li><strong>戦前のMartin・Gibsonアコギ</strong>: コレクターズアイテムとして100万円超えも</li>
-            <li><strong>ヴィンテージのSelmerサックス</strong>: Mark VIなどは50万円以上の買取実績あり</li>
-            <li><strong>古いYAMAHAピアノ（Cシリーズ初期等）</strong>: 状態が良ければ数十万円</li>
-            <li><strong>ヴィンテージシンセサイザー</strong>: Roland、KORG、Moogなどのアナログシンセは高額</li>
+            <li><strong>1950〜60年代のGibson・Fender</strong>: 年代物として扱われる代表例</li>
+            <li><strong>戦前のMartin・Gibsonアコギ</strong>: 収集の対象になる</li>
+            <li><strong>ヴィンテージのSelmerサックス</strong>: Mark VI など</li>
+            <li><strong>ヴィンテージシンセサイザー</strong>: Roland、KORG、Moogなどのアナログシンセ</li>
           </ul>
+
+          <p>年代物の金額は、個体ごとの差が大きいので個別査定で確認してください。</p>
 
           <h3>古くても価値がつきにくい楽器</h3>
 
@@ -233,7 +227,7 @@ export default function KowaretaGakkiKaitoriPage() {
             <li>カビや腐食が激しいもの</li>
           </ul>
 
-          <p>判断に判断に迷う場合は、<strong>まずはヒカカク！で無料査定を依頼</strong>してください。意外な高額査定がつくことがあります。</p>
+          <p>判断に迷う場合は、<strong>まずはヒカカク！で無料査定を依頼</strong>してください。意外な高額査定がつくことがあります。</p>
 
           <CtaBox />
 
@@ -260,7 +254,7 @@ export default function KowaretaGakkiKaitoriPage() {
 
           <h3>ヒカカク！ ── 壊れた楽器こそ複数社比較が重要</h3>
           <ServiceCapture id="hikakaku" />
-          <p>壊れた楽器は業者によって査定基準が大きく異なります。修理して再販できると判断する業者と、パーツ取りとしてしか評価しない業者では、<strong>査定額に数万円の差</strong>が出ることも。ヒカカク！で一括査定し、最も高く評価してくれる業者を見つけてください。</p>
+          <p>壊れた楽器は業者によって査定基準が大きく異なります。修理して再販できると判断する業者と、パーツ取りとしてしか評価しない業者では、<strong>査定額が変わります</strong>。ヒカカク！で一括査定し、最も高く評価してくれる業者を見つけてください。</p>
 
           <h3>ティファナ ── 状態を問わず気軽に査定</h3>
           <ServiceCapture id="tifana" />
@@ -334,7 +328,7 @@ export default function KowaretaGakkiKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                はい、多くの買取業者は壊れた楽器でも査定可能です。修理可能な場合やパーツに価値がある場合は買取してもらえます。特にGibson・Fenderなどの有名ブランドは壊れていても数万円の値段がつくことがあります。
+                はい、多くの買取業者は壊れた楽器でも査定可能です。修理可能な場合やパーツに価値がある場合は買取してもらえます。ネック折れの Gibson Les Paul Classic が50,000円で買い取られた実績があります（高く売れるドットコムの公開実績・2024年10月）。一方、島村楽器の店舗のように、音が出ない楽器を原則受け付けない店もあります。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
@@ -343,7 +337,7 @@ export default function KowaretaGakkiKaitoriPage() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                ブランド・破損の程度によって異なります。Gibsonのネック折れで3万〜10万円、Fenderの電装系不具合で2万〜8万円、一般ブランドのジャンク品で100〜5,000円が目安です。
+                ブランドと壊れ方で変わります。高く売れるドットコムが公開しているネック折れギターの買取実績は18件で750〜50,500円です（2026年12月28日確認）。Gibson は12,000〜50,500円、Epiphone の Les Paul Standard は750円でした。電装系の不具合や管楽器の故障品は、まとまった公開実績を確認できず、個別査定になります。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">

@@ -11,10 +11,12 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   https://www.grandg.com/f/company_profile ・ https://www.grandg.com/ggblog/ggpianokaitori/
 //   https://piano1.jp/aichi/（営業所・対応エリア・FAQ・愛知エリアの買取実績）・https://piano1.jp/company_info/
 //   https://piano-kaitoriyasan.com/lp/（店舗一覧・出張対応エリア）・https://piano.miki.co.jp/purchase/（対象地域に愛知県）
-//   ピアノワンの「愛知エリアの買取実績」27件の集計は当サイトが行ったもの。グランド/アップライトの別は機種名
+//   ピアノワンの「愛知エリアの買取実績」30件の集計は当サイトが行ったもの。グランド/アップライトの別は機種名
 //   （C・G・GL 系＝グランド）で当サイトが分類（公式の表記は U3H〈2026/10/24 西尾市〉も「グランド」）。Google 口コミ・評価は転載しない。
 
 const ASOF = "2026年12月2日";
+// 県内の買取実績の集計だけ 2026-12-28 に取り直した（27件→30件。U3H 西尾市の公式表記は「アップライト」に直っていた）。業者の条件は ASOF の確認のまま。
+const CASES_ASOF = "2026年12月28日";
 const GG_PROFILE = "https://www.grandg.com/f/company_profile";
 const GG_KAITORI = "https://www.grandg.com/ggblog/ggpianokaitori/";
 const P1_AICHI = "https://piano1.jp/aichi/";
@@ -50,9 +52,9 @@ const DEALERS: { name: string; base: string; area: string; cost: string; pay: st
 ];
 
 const SUMMARY: { label: string; n: string; med: string; range: string }[] = [
-  { label: "アップライト全体", n: "20件", med: "50,000円", range: "1,000〜570,000円" },
-  { label: "うちヤマハ", n: "14件", med: "120,000円", range: "2,000〜570,000円" },
-  { label: "うちカワイ", n: "6件", med: "2,000円", range: "1,000〜20,000円" },
+  { label: "アップライト全体", n: "23件", med: "35,000円", range: "1,000〜570,000円" },
+  { label: "うちヤマハ", n: "16件", med: "120,000円", range: "2,000〜570,000円" },
+  { label: "うちカワイ", n: "7件", med: "2,000円", range: "1,000〜20,000円" },
   { label: "グランド（ヤマハ5件・カワイ2件）", n: "7件", med: "650,000円", range: "300,000〜1,100,000円" },
 ];
 
@@ -103,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-aichi/" },
-  title: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績27件の集計【2026年12月】",
+  title: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績30件の集計【2026年12月】",
   description:
-    "愛知県でアップライト・グランドピアノを売る場合に、県内に拠点があるグランドギャラリー（岡崎）・ピアノワン（名古屋）・ピアノの買取屋さんの対象地域・搬出費用・支払い方法を公式情報で比較。ピアノワンが公開する県内の買取実績27件をメーカー別・グランド/アップライト別に集計しました。",
+    "愛知県でアップライト・グランドピアノを売る場合に、県内に拠点があるグランドギャラリー（岡崎）・ピアノワン（名古屋）・ピアノの買取屋さんの対象地域・搬出費用・支払い方法を公式情報で比較。ピアノワンが公開する県内の買取実績30件をメーカー別・グランド/アップライト別に集計しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "愛知でピアノを売るには？県内に拠点がある買取3社と買取実績27件の集計【2026年12月】",
+    title: "愛知でピアノを売るには？県内に拠点がある買取3社と買取実績30件の集計【2026年12月】",
     description: "対象地域・搬出費用・支払い方法と、メーカー別・グランド/アップライト別の買取価格。",
   },
 };
@@ -119,9 +121,9 @@ export default function Page() {
     "@graph": [
       {
         "@type": "Article",
-        headline: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績27件の集計",
+        headline: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績30件の集計",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-02",
+        dateModified: "2026-12-28",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-aichi/",
       },
@@ -151,7 +153,7 @@ export default function Page() {
 
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <h1 className="text-2xl md:text-3xl font-bold leading-relaxed mb-4">
-          愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績27件の集計
+          愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績30件の集計
         </h1>
         <p className="text-xs text-warm-gray mb-8">
           {ASOF}に各社の公式サイトを確認して記載しています。対象はアップライトピアノ・グランドピアノです（ギターなど楽器全般は
@@ -167,8 +169,8 @@ export default function Page() {
             ピアノの買取屋さんも公式サイトの店舗一覧に豊川店・名古屋守山店を載せています。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            ピアノワンが公開する県内の買取実績27件のうち7件はグランドピアノで、300,000〜1,100,000円でした。
-            アップライト20件の中央値は50,000円で、ヤマハ（中央値120,000円）とカワイ（同2,000円）の差が大きく表れています。
+            ピアノワンが公開する県内の買取実績30件のうち7件はグランドピアノで、300,000〜1,100,000円でした。
+            アップライト23件の中央値は35,000円で、ヤマハ（中央値120,000円）とカワイ（同2,000円）の差が大きく表れています。
           </p>
         </div>
 
@@ -216,10 +218,10 @@ export default function Page() {
           グランドギャラリーの見積り条件やキャンセル料は<Link href="/articles/grand-gallery-kaitori/" className="text-accent underline">グランドギャラリーの買取</Link>の記事で整理しています。
         </p>
 
-        <h2 id="cases" className="text-xl font-bold mt-12 mb-4">県内の買取実績27件の集計（ピアノワン公開分）</h2>
+        <h2 id="cases" className="text-xl font-bold mt-12 mb-4">県内の買取実績30件の集計（ピアノワン公開分）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          ピアノワンの愛知・名古屋のピアノ買取ページには、2025年8月〜2026年10月の県内の買取実績が27件掲載されています。
-          当サイトで機種名からグランドとアップライトに分けて集計しました（公式の表記で「グランドピアノ」となっている西尾市の ヤマハ U3H〈1976年製・10,000円〉は、機種名からアップライトとして数えています）。
+          ピアノワンの愛知・名古屋のピアノ買取ページには、2025年8月〜2026年11月の県内の買取実績が30件掲載されています。
+          当サイトでグランドとアップライトに分けて集計しました。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -244,15 +246,15 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          集計元：<a href={P1_AICHI} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 愛知エリアのピアノ買取実績</a>（{ASOF}取得）。公開された事例だけの集計で、相場そのものではありません。
+          集計元：<a href={P1_AICHI} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 愛知エリアのピアノ買取実績</a>（{CASES_ASOF}取得）。公開された事例だけの集計で、相場そのものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           グランド7件の内訳は、ヤマハ G1B（1988年製）300,000円・340,000円、G3A（1987年製）380,000円、C3L（2000年製）830,000円、C1X（2018年製）1,100,000円と、カワイ GL10（2021年製）650,000円の2件です。
           カワイ GL10 の2件は名古屋市で、通常搬出とクレーン搬出で同じ金額でした。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          アップライトでは、製造から日が浅いヤマハ YUS3（2023年製）570,000円・YU11（2014年製）360,000円が上位で、1980年代のヤマハ U3M・U3A・UX10Bl も100,000〜140,000円でした。
-          一方、カワイのアップライト6件（US55・AT22・HA20・BS40・CS14M）は1,000〜20,000円にとどまり、ヤマハでも U1H（1979年製）は2,000円でした。
+          アップライトでは、製造から日が浅いヤマハ YUS3（2023年製）570,000円・YU11（2014年製）360,000円、名古屋市の U300（1994年製）316,000円が上位で、1980年代のヤマハ U3M・U3A・UX10Bl も100,000〜140,000円でした。
+          一方、カワイのアップライト7件（US55・AT22・HA20・BS40・CS14M・KL11WI）は1,000〜20,000円にとどまり、ヤマハでも U1H（1979年製）は2,000円でした。
           ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
         </p>
 

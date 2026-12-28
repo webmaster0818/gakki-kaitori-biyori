@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/moog-kaitori/' },
   title: "【2026年最新】Moog（モーグ）買取おすすめ3社比較｜アナログシンセの相場",
-  description: "Moog（モーグ）買取の相場とおすすめ業者3社を比較します。Minimoog・Subsequent・Mother-32・Matriarch・Voyager などモデル別の価値、ヴィンテージ機の評価を解説します。",
+  description: "Moog（モーグ）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。Subsequent 37は島村で110,000〜165,000円、Grandmotherは島村で54,000〜89,000円。査定のポイントとおすすめ業者3社も紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "Moogの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "小型のMother-32等で3万〜8万円、Subsequent等で10万〜25万円、ヴィンテージMinimoogは数十万〜100万円以上が目安です。" } },
+      { "@type": "Question", name: "Moogの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "モデルで変わります。2026年12月28日時点の掲示額は、Subsequent 37 が島村楽器で110,000〜165,000円（C〜Aランク）、イシバシ楽器で105,000〜150,000円（並品〜美品）、Grandmother が島村楽器で54,000〜89,000円、イシバシ楽器で50,000〜70,000円です。掲示が無いモデルは個別査定になります。" } },
       { "@type": "Question", name: "ヴィンテージMinimoogは高いですか？", acceptedAnswer: { "@type": "Answer", text: "はい。状態の良いオリジナルは非常に高額になります。" } },
       { "@type": "Question", name: "半モジュラー（Mother-32等）でも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい。人気が高く安定需要があります。" } },
       { "@type": "Question", name: "動作不良でも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "減額されますが、ヴィンテージは修理前提でも需要があります。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】Moog（モーグ）買取おすすめ3社比較｜アナログシンセの相場", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】Moog（モーグ）買取おすすめ3社比較｜アナログシンセの相場", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,8 +71,28 @@ export default function MoogKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】Moog（モーグ）買取おすすめ3社比較｜アナログシンセの相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Moog（モーグ）のアナログシンセを売りたい方へ。Minimoog・Subsequent・Mother-32・Matriarch などモデル別の価値、ヴィンテージMinimoogの評価、状態による査定差を解説します。アナログシンセの名門で中古需要が高いブランドです。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">Moog（モーグ）の掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。小型のセミモジュラーから Moog One まで、機種の差が大きいブランドです。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Subsequent 37</td><td className="px-3 py-2">¥165,000／¥143,000／¥110,000</td><td className="px-3 py-2">¥150,000／¥128,000／¥105,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Subsequent 25</td><td className="px-3 py-2">¥97,000／¥84,000／¥64,000</td><td className="px-3 py-2">¥75,000／¥64,000／¥53,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Matriarch</td><td className="px-3 py-2">¥190,000／¥165,000／¥126,000</td><td className="px-3 py-2">¥140,000／¥120,000／¥100,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Grandmother</td><td className="px-3 py-2">¥89,000／¥75,000／¥54,000</td><td className="px-3 py-2">¥70,000／¥60,000／¥50,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">DFAM</td><td className="px-3 py-2">¥34,000／¥29,000／¥21,000</td><td className="px-3 py-2">¥48,000／¥42,000／¥35,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Mother-32（2016年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥48,000／¥42,000／¥35,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Moog One 16-voice</td><td className="px-3 py-2">¥1,063,000／¥945,000／¥768,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Subsequent&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Moog&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。ほかの機種は、島村楽器の検索に機種名を入れて確認できます。</p>
+        </section>
 
         <div className="article-body">
 
@@ -87,8 +107,21 @@ export default function MoogKaitoriPage() {
 
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>Moogの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、小型Mother-32等で3万〜8万円、Subsequent等で10万〜25万円、ヴィンテージMinimoogは数十万〜100万円以上が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>ページ上部の表に無いモデルの掲示額です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Subharmonicon</td><td className="px-3 py-2">¥62,000／¥55,000／¥45,000</td><td className="px-3 py-2">¥48,000／¥42,000／¥35,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Labyrinth（2024年〜）</td><td className="px-3 py-2">¥62,000／¥55,000／¥45,000</td><td className="px-3 py-2">¥50,000／¥43,000／¥36,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Minimoog Model D 復刻（2022年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥380,000／¥315,000／¥262,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Minimoog 後期型（ヴィンテージ）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥400,000／¥340,000／¥280,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Minimoog 前期型（ヴィンテージ）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥400,000／¥340,000／¥278,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Minimoog Voyager Performer Edition（2002〜2015年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥250,000／¥210,000／¥170,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Subsequent&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Moog&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>Moogを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -113,7 +146,7 @@ export default function MoogKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … たとえば Subsequent 37（Aランク／美品）は、島村楽器が165,000円、イシバシ楽器が150,000円と、掲示額が15,000円違います（2026年12月28日確認）。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -129,7 +162,7 @@ export default function MoogKaitoriPage() {
                 <span className="pr-4">Moogの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">小型のMother-32等で3万〜8万円、Subsequent等で10万〜25万円、ヴィンテージMinimoogは数十万〜100万円以上が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">モデルで変わります。2026年12月28日時点の掲示額は、Subsequent 37 が島村楽器で110,000〜165,000円（C〜Aランク）、イシバシ楽器で105,000〜150,000円（並品〜美品）、Grandmother が島村楽器で54,000〜89,000円、イシバシ楽器で50,000〜70,000円です。掲示が無いモデルは個別査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

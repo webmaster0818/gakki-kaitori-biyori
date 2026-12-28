@@ -1403,3 +1403,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 20頁（yas875・yus5・bosendorfer・wadaiko・midi-keyboard・vox-ac30・vox・takamine・sennheiser・recorder・sabian・awo10・native-instruments・oboe・harp・selmer-series2・contrabass・ts9・u1・minilogue）: h1直下に id="kakaku" の表。値は島村・イシバシ・ピアノワンの掲示額（12/28 確認）。掲示の無いもの（和太鼓・リコーダー・ハープ・コントラバス・YUS5）は「掲示なし（個別査定）」
 - 横断: korg・guitar-amp・grand-piano・kodomo-piano-yameta・selmer は該当の行だけ訂正。同じ表の他の行（Kross/Volca・Fender/Marshall のヴィンテージ・ディアパソン等）は出典なしのまま残っている
 - 走査の注意: 「2026年12月時点の参考目安」の注記だけの頁を出典ありと数えない。店名・URL・確認日のどれかが近くにあるかで見る
+
+### 2026-12-28 16:00 成長（遅れ挽回）: 商品の型番21頁・ブランド13頁ほかを掲示額にそろえた
+- 新しく id="kakaku" の表: martin-d28・jc120・taylor-814ce・lespaul-standard/custom・telecaster・stratocaster・jcm800・clarinet・ds1・ts808・k300・mandolin・orange・starclassic・u3 と、prs・custom24・gretsch・rickenbacker・pioneer-dj・technics・nord・moog・sequential・mesaboogie・taylor・zildjian・jackson。値は島村・イシバシ・ピアノワン（12/28確認）
+- 島村楽器はブランド名の検索だけでは全型番が返らない。「—」と書く前に型番でも検索する（今回 約40行がこれで埋まった）。Prophet・OB-6 はブランド名が「DaveSmithInstruments」（空白なし）
+- 出典の無い「付属品で10〜30%アップ」は21頁から外した。「難あり 10〜30%」の状態ランク別の表は判断待ちのまま
+- 出典なしの相場が残る頁: ukulele・tuba・turntable・schecter・roland-td・musicman・nord-stage3・ibanez-rg・dw・mapex・jupiter・classic-guitar・acoustic-guitar・electone・banjo・accordion・cajon・klon-centaur・harmonica・buffet・shure・boss・ludwig・tama・casio・synthesizer・flute・effector・dj-kizai・koto・shakuhachi・shamisen・pearl-masters・gakki-fuzokuhin・yanagisawa・bach

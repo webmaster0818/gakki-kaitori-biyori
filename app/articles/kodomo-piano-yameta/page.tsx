@@ -91,13 +91,13 @@ export default function Page() {
         <h3>方法3: 個人売買（メルカリ・ジモティー）</h3>
         <p>ピアノはサイズが大きく、個人売買では運搬がネックになります。ジモティーで「無料で引き取りに来てくれる人」を募集する方法もあるが、トラブルリスクに注意。</p>
         <h3>方法4: 知人・音楽教室に譲渡</h3>
-        <p>近所の音楽教室や学校、子ども会に譲渡する方法。社会的意義はあるが、運搬コスト（数万円）は譲渡側が負担するケースが多い。</p>
+        <p>近所の音楽教室や学校、子ども会に譲渡する方法。社会的意義はあるが、運搬コストは譲渡側が負担するケースが多い。</p>
         <h3>方法5: 粗大ゴミ・不用品回収業者</h3>
-        <p>ピアノは多くの自治体で粗大ゴミ対象外。不用品回収業者で30,000〜80,000円の処分費が相場。買取がつかない壊れた個体のみこの方法を選ぶべき。</p>
+        <p>ピアノは多くの自治体で粗大ゴミ対象外。不用品回収業者に頼む費用は、業者と搬出の状況で変わるので、見積もりで確認してください。買取がつかない壊れた個体のみこの方法を選ぶべき。</p>
 
         <h2 id="souba">メーカー別・年式別の買取相場</h2>
-        <div className="table-wrapper"><table><thead><tr><th>メーカー</th><th>アップライト相場</th><th>グランド相場</th><th>備考</th></tr></thead><tbody><tr><td>ヤマハ U1〜U3</td><td>U1H 7,000円／U1A 40,000円／U3H 60,000円／U3A 150,000円（※）</td><td>—（アップライトの型番）</td><td>中古市場で最も需要が高い</td></tr><tr><td>カワイ K-3〜K-5</td><td>K-3 80,000〜120,000円／K-5 100,000〜170,000円（※）</td><td>—（アップライトの型番）</td><td>ヤマハに次ぐ人気ブランド</td></tr><tr><td>ヤマハ YU1</td><td>185,000円（※）</td><td>—（アップライトの型番）</td><td>新しめのモデルは高値</td></tr><tr><td>ディアパソン</td><td>10,000〜80,000円</td><td>100,000〜400,000円</td><td>国産で評価される</td></tr><tr><td>海外ブランド（スタインウェイ等）</td><td>100,000〜500,000円〜</td><td>500,000〜5,000,000円〜</td><td>個体次第で大きく変動</td></tr></tbody></table></div>
-        <p className="text-xs text-warm-gray leading-relaxed mb-3">※ ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>・<a href="https://piano1.jp/brand/kawai/" target="_blank" rel="nofollow noopener" className="underline">カワイ</a>・2026年12月28日確認）の額です。状態や搬出の状況で上下します。</p>
+        <div className="table-wrapper"><table><thead><tr><th>メーカー</th><th>アップライト相場</th><th>グランド相場</th><th>備考</th></tr></thead><tbody><tr><td>ヤマハ U1〜U3</td><td>U1H 7,000円／U1A 40,000円／U3H 60,000円／U3A 150,000円（※）</td><td>—（アップライトの型番）</td><td>中古市場で最も需要が高い</td></tr><tr><td>カワイ K-3〜K-5</td><td>K-3 80,000〜120,000円／K-5 100,000〜170,000円（※）</td><td>—（アップライトの型番）</td><td>ヤマハに次ぐ人気ブランド</td></tr><tr><td>ヤマハ YU1</td><td>185,000円（※）</td><td>—（アップライトの型番）</td><td>新しめのモデルは高値</td></tr><tr><td>ディアパソン</td><td>125・126・132 は有料引取（費用40,000円〜）（※）</td><td>183E 15,000円／D164F 300,000円（※）</td><td>型番で差が大きい</td></tr><tr><td>スタインウェイ（アップライト）</td><td>V 1999年製 900,000円／K132 2009年製 2,200,000円（※）</td><td>—（アップライトの型番）</td><td>製造年と型番で大きく変動</td></tr></tbody></table></div>
+        <p className="text-xs text-warm-gray leading-relaxed mb-3">※ ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>・<a href="https://piano1.jp/brand/kawai/" target="_blank" rel="nofollow noopener" className="underline">カワイ</a>・<a href="https://piano1.jp/brand/diapason/" target="_blank" rel="nofollow noopener" className="underline">ディアパソン</a>・2026年12月28日確認）の額です。状態や搬出の状況で上下します。</p>
         <p><strong>重要</strong>: 年式が30年以内・整音整調が定期的に行われている個体は高値がつきやすい一方、40年以上の古いピアノは買取額が大きく下がります。</p>
 
         <h2 id="partner">おすすめのピアノ買取サービス</h2>

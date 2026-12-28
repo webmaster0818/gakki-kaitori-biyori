@@ -104,7 +104,7 @@ export default function GibsonEs335KaitoriPage() {
               <tbody className="divide-y divide-warm-border">
                 <tr className="bg-white"><td className="px-3 py-2 font-medium">ES-335 Dot（1980〜1990年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥210,000／¥190,000／¥170,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ES-335 Dot Reissue（1991〜1997年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥220,000／¥200,000／¥180,000</td></tr>
-                <tr className="bg-white"><td className="px-3 py-2 font-medium">ES-335 Pro（1979〜1981年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥280,000／¥255,000／¥225,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">ES-335 Pro（1979〜1981年）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥300,000／¥270,000／¥240,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">ES-335 Studio（1986〜1991年）</td><td className="px-3 py-2">¥76,000／¥61,000／¥43,000</td><td className="px-3 py-2">¥170,000／¥160,000／¥140,000</td></tr>
                 <tr className="bg-white"><td className="px-3 py-2 font-medium">ES-335 Traditional（2017〜2018年）</td><td className="px-3 py-2">¥175,000／¥142,000／¥98,000</td><td className="px-3 py-2">¥235,000／¥215,000／¥190,000</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">1959 ES-335 Dot Reissue VOS（Historic・2020年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥390,000／¥355,000／¥315,000</td></tr>

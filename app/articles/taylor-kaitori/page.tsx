@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/taylor-kaitori/' },
   title: "【2026年最新】テイラー（Taylor）買取おすすめ3社比較｜アコギの相場と価値",
-  description: "テイラー（Taylor）ギター買取の相場とおすすめ業者3社を比較します。800/900/Koa・GS Mini・Academy などシリーズ別の価値、状態による査定差を解説します。",
+  description: "テイラー（Taylor）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。214ce ES2（2015年〜）は島村で41,000〜73,000円、814ce V-Class（2018年〜）は島村で133,000〜237,000円。査定のポイントも紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "テイラーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "GS Mini・Academyで2万〜5万円、300〜500シリーズで5万〜15万円、800〜900・Koaは15万〜数十万円が目安です。" } },
+      { "@type": "Question", name: "テイラーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "モデルで変わります。2026年12月28日時点の掲示額は、214ce ES2（2015年〜）が島村楽器で41,000〜73,000円（C〜Aランク）、イシバシ楽器で50,000〜65,000円（並品〜美品）、814ce V-Class（2018年〜）が島村楽器で133,000〜237,000円、イシバシ楽器で175,000〜220,000円です。掲示が無いモデルは個別査定になります。" } },
       { "@type": "Question", name: "GS Miniでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい。人気の小型モデルで需要が高く安定して売れます。" } },
       { "@type": "Question", name: "エレアコ（ES2搭載）は評価されますか？", acceptedAnswer: { "@type": "Answer", text: "はい。ピックアップ搭載モデルも需要があります。" } },
       { "@type": "Question", name: "ケースがないと売れませんか？", acceptedAnswer: { "@type": "Answer", text: "売却可能ですが、純正ケースがあると有利です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】テイラー（Taylor）買取おすすめ3社比較｜アコギの相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】テイラー（Taylor）買取おすすめ3社比較｜アコギの相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,8 +71,28 @@ export default function TaylorKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】テイラー（Taylor）買取おすすめ3社比較｜アコギの相場と価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">テイラー（Taylor）のアコースティックギターを売りたい方へ。GS Mini・Academy から 300〜900シリーズ、Koa・Presentationまで、シリーズ別の価値、状態による査定差を解説します。Taylorは中古でも安定した人気があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">テイラー（Taylor）の掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。シリーズの番号（200・300・800など）と、V-Class かどうかで変わります。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">GS Mini Mahogany</td><td className="px-3 py-2">¥39,000／¥32,000／¥22,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">214ce ES2（2015年〜）</td><td className="px-3 py-2">¥73,000／¥59,000／¥41,000</td><td className="px-3 py-2">¥65,000／¥58,000／¥50,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">314ce V-Class（2018年〜）</td><td className="px-3 py-2">¥153,000／¥125,000／¥86,000</td><td className="px-3 py-2">¥130,000／¥120,000／¥110,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">414ce Rosewood</td><td className="px-3 py-2">¥158,000／¥128,000／¥89,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">514ce V-Class（2018年〜）</td><td className="px-3 py-2">¥200,000／¥163,000／¥113,000</td><td className="px-3 py-2">¥190,000／¥170,000／¥150,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">814ce V-Class（2018年〜）</td><td className="px-3 py-2">¥237,000／¥193,000／¥133,000</td><td className="px-3 py-2">¥220,000／¥200,000／¥175,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">914ce V-Class（2018年〜）</td><td className="px-3 py-2">¥395,000／¥321,000／¥222,000</td><td className="px-3 py-2">¥350,000／¥320,000／¥280,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=814&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Taylor&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。ほかの型番は、島村楽器の検索に型番を入れて確認できます。</p>
+        </section>
 
         <div className="article-body">
 
@@ -87,8 +107,21 @@ export default function TaylorKaitoriPage() {
 
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>テイラーの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、GS Mini/Academyで2万〜5万円、300〜500で5万〜15万円、800〜900・Koaは15万〜数十万円が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>ページ上部の表に無いモデルの掲示額です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">214ce Rosewood Plus</td><td className="px-3 py-2">¥79,000／¥64,000／¥44,000</td><td className="px-3 py-2">¥75,000／¥68,000／¥60,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">114ce ES2（2016年〜）</td><td className="px-3 py-2">¥60,000／¥48,000／¥34,000</td><td className="px-3 py-2">¥58,000／¥52,000／¥46,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">314ce ES2（2015年〜）</td><td className="px-3 py-2">¥124,000／¥101,000／¥69,000</td><td className="px-3 py-2">¥120,000／¥108,000／¥95,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">614ce V-Class（2018年〜）</td><td className="px-3 py-2">¥290,000／¥236,000／¥163,000</td><td className="px-3 py-2">¥195,000／¥175,000／¥155,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">714ce V-Class（2018年〜）</td><td className="px-3 py-2">¥215,000／¥174,000／¥120,000</td><td className="px-3 py-2">¥160,000／¥145,000／¥130,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">GS Mini-e Koa Plus</td><td className="px-3 py-2">¥81,000／¥66,000／¥46,000</td><td className="px-3 py-2">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=814&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Taylor&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>テイラーを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -113,7 +146,7 @@ export default function TaylorKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … たとえば 214ce ES2（2015年〜）（Aランク／美品）は、島村楽器が73,000円、イシバシ楽器が65,000円と、掲示額が8,000円違います（2026年12月28日確認）。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -129,7 +162,7 @@ export default function TaylorKaitoriPage() {
                 <span className="pr-4">テイラーの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">GS Mini・Academyで2万〜5万円、300〜500シリーズで5万〜15万円、800〜900・Koaは15万〜数十万円が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">モデルで変わります。2026年12月28日時点の掲示額は、214ce ES2（2015年〜）が島村楽器で41,000〜73,000円（C〜Aランク）、イシバシ楽器で50,000〜65,000円（並品〜美品）、814ce V-Class（2018年〜）が島村楽器で133,000〜237,000円、イシバシ楽器で175,000〜220,000円です。掲示が無いモデルは個別査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

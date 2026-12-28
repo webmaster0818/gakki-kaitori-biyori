@@ -58,8 +58,8 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "楽器を高く売るために最も効果的なことは何ですか？", acceptedAnswer: { "@type": "Answer", text: "最も効果的なのは複数の買取業者に相見積もりを取ることです。同じ楽器でも業者によって数万円の差がつくことがあります。ヒカカク！を使えば一度の入力で複数業者に査定依頼でき、査定額を比較できます。" } },
-      { "@type": "Question", name: "楽器の付属品がない場合、買取価格はどのくらい下がりますか？", acceptedAnswer: { "@type": "Answer", text: "付属品の有無による影響は楽器によって異なりますが、ケースがないと5〜15%、保証書がないと3〜10%程度の減額になることがあります。特にハードケースは単体でも価値があるため、必ず一緒に査定に出してください。" } },
+      { "@type": "Question", name: "楽器を高く売るために最も効果的なことは何ですか？", acceptedAnswer: { "@type": "Answer", text: "最も効果的なのは複数の買取業者に相見積もりを取ることです。たとえば Gibson Les Paul Standard 50s の掲示額は、島村楽器の Aランクが143,000円、イシバシ楽器の美品が190,000円です（2026年12月28日確認）。ヒカカク！を使えば一度の入力で複数業者に査定依頼でき、査定額を比較できます。" } },
+      { "@type": "Question", name: "楽器の付属品がない場合、買取価格はどのくらい下がりますか？", acceptedAnswer: { "@type": "Answer", text: "下がる割合を公表している店は、当サイトでは確認できていません。クロサワ楽器は公式のQ&Aで、付属品が無いとその分査定が減額になると案内しています（2026年12月28日確認）。ケースや保証書、電源アダプターが残っていれば、必ず一緒に査定に出してください。" } },
       { "@type": "Question", name: "楽器を売るのに最適な時期はいつですか？", acceptedAnswer: { "@type": "Answer", text: "需要が高まる2〜3月（新学期前）とボーナス時期（6〜7月、12月）が高く売れる傾向にあります。ただし、電子楽器は技術の進化で時間が経つほど価値が下がるため、使わなくなったら早めに売ることが最も重要です。" } },
     ],
   };
@@ -68,7 +68,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "楽器を高く売る5つのコツ｜買取額を上げるための準備",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-28",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -98,7 +98,7 @@ export default function TakakuUruKotsuPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             「もっと高く売れたのに...」と後悔しないために。同じ楽器でも、売り方ひとつで買取額が数万円変わることがあります。この記事では、ギター・ピアノ・管楽器など、すべての楽器に使える「高く売るための5つの実践的なコツ」を詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -118,15 +118,15 @@ export default function TakakuUruKotsuPage() {
 
         <section id="answer" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
           <h2 className="font-bold text-lg mb-2">楽器を高く売る方法：買取店の公式の掲示・案内で確かめられること</h2>
-          <p className="text-sm text-warm-gray leading-relaxed mb-3">楽器を高く売るには、①傷・汚れを減らし動作を確認して状態ランクを上げる、②付属品をそろえる、③店に持ち込む・買い替えなら下取りにする、④複数の店で見積もりを取り支払い方法も比べる、の4つです。楽器店の公式の掲示・案内で確かめられる根拠は次のとおりです（2026年11月13日確認）。</p>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">楽器を高く売るには、①傷・汚れを減らし動作を確認して状態ランクを上げる、②付属品をそろえる、③店に持ち込む・買い替えなら下取りにする、④複数の店で見積もりを取り支払い方法も比べる、の4つです。楽器店の公式の掲示・案内で確かめられる根拠は次のとおりです（2026年12月28日確認）。</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">方法</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">公式の掲示・案内</th></tr></thead>
               <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-3 py-2 font-medium whitespace-nowrap">状態を整える</td><td className="px-3 py-2">島村楽器の掲示買取価格は状態でA・B・Cの3段階。例：Pioneer DJ DJM-900NXS2 は A ¥119,000／C ¥79,000、Sonor SQ1 スネア（SQ1-1405SDW）は A ¥50,000／C ¥21,000（<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=DJM&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">買取価格検索</a>）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium whitespace-nowrap">状態を整える</td><td className="px-3 py-2">島村楽器の掲示買取価格は状態でA・B・Cの3段階。例：Gibson Les Paul Standard 50s（ゴールドトップ）は A ¥143,000／C ¥80,000、Standard 60s（アイスティー）は A ¥124,000／C ¥70,000（<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Les%20Paul%20Standard&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">買取価格検索</a>）</td></tr>
                 <tr className="bg-cream/50"><td className="px-3 py-2 font-medium whitespace-nowrap">付属品をそろえる</td><td className="px-3 py-2">クロサワ楽器のQ&amp;A：「付属品が欠品している場合はその分査定が減額」（<a href="https://www.kurosawagakki.com/kaikuro/" target="_blank" rel="nofollow noopener" className="underline">楽器買取ページ</a>）</td></tr>
-                <tr className="bg-white"><td className="px-3 py-2 font-medium whitespace-nowrap">店に持ち込む・下取りにする</td><td className="px-3 py-2">島村楽器：店舗への持ち込みで査定額5%UP、島村楽器で買った商品は5%UP、下取りは10%UP（アップライト・グランドピアノは対象外）（<a href="https://www.shimamura.co.jp/shop/yokohama/used/" target="_blank" rel="nofollow noopener" className="underline">店舗の買取案内</a>）</td></tr>
-                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium whitespace-nowrap">支払い方法を確かめる</td><td className="px-3 py-2">イシバシ楽器の店頭買取はその場で現金（鑑定合計50万円以上は振込）（<a href="https://www.ishibashi.co.jp/kaitori/tentou/" target="_blank" rel="nofollow noopener" className="underline">店頭買取ページ</a>）。島村楽器は銀行振込のみで、10万円以上は1週間ほど</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium whitespace-nowrap">店に持ち込む・下取りにする</td><td className="px-3 py-2">島村楽器：店舗への持ち込みで査定額5%UP、島村楽器で買った商品は5%UP（保証書やレシートが必要）、買い替え時の下取りは10%UP（アップライトピアノは5%UP、グランドピアノは対象外）（<a href="https://www.shimamura.co.jp/used/" target="_blank" rel="nofollow noopener" className="underline">買取案内</a>）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium whitespace-nowrap">支払い方法を確かめる</td><td className="px-3 py-2">イシバシ楽器の店頭買取はその場で現金（鑑定合計50万円以上は振込）（<a href="https://www.ishibashi.co.jp/kaitori/tentou/" target="_blank" rel="nofollow noopener" className="underline">店頭買取ページ</a>）。島村楽器は銀行振込のみ</td></tr>
               </tbody>
             </table>
           </div>
@@ -134,9 +134,9 @@ export default function TakakuUruKotsuPage() {
         </section>
 
         <div className="article-body">
-          <p>楽器の買取価格は、楽器そのものの価値だけでなく、<strong>「どう売るか」によっても大きく変わります</strong>。以下の5つのコツを実践するだけで、同じ楽器でも買取額が10〜30%アップすることも珍しくありません。</p>
+          <p>楽器の買取価格は、楽器そのものの価値だけでなく、<strong>「どう売るか」によっても大きく変わります</strong>。掲示額だけを見ても、Gibson Les Paul Standard 50s は島村楽器の Aランクが143,000円、イシバシ楽器の美品が190,000円と、店で47,000円違います（2026年12月28日確認）。</p>
 
-          <h2 id="tip1">コツ1: 複数業者に相見積もりを取る（効果: 最大数万円アップ）</h2>
+          <h2 id="tip1">コツ1: 複数業者に相見積もりを取る</h2>
 
           <p>これは楽器買取において<strong>最も重要で、最も効果が大きいコツ</strong>です。買取業者にはそれぞれ得意なジャンルや販売ルートがあり、同じ楽器でも業者によって査定額に大きな差がつきます。</p>
 
@@ -158,25 +158,27 @@ export default function TakakuUruKotsuPage() {
             <li><strong>査定額だけでなく条件も比較</strong>: 搬出費用、振込手数料、キャンセル料などもご確認ください。</li>
           </ol>
 
-          <div className="bg-gold/5 border border-gold/20 rounded-xl p-5 my-6">
-            <p className="font-bold text-sm text-gold-dark mb-2">実例: Gibson Les Paul Standardの査定額の差</p>
-            <ul className="text-sm space-y-1 text-warm-gray">
-              <li>A社（総合買取）: 12万円</li>
-              <li>B社（楽器専門）: 18万円</li>
-              <li>C社（ギター特化）: 22万円</li>
-            </ul>
-            <p className="text-sm text-gold-dark font-bold mt-2">→ 最大10万円の差が出る場合があります</p>
+          <h3>掲示額の比較例: Gibson Les Paul Standard</h3>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Les Paul Standard 50s（2019年〜）</td><td className="px-3 py-2">¥143,000／¥116,000／¥80,000</td><td className="px-3 py-2">¥190,000／¥175,000／¥155,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Les Paul Standard 60s（2019年〜）</td><td className="px-3 py-2">¥124,000／¥101,000／¥70,000</td><td className="px-3 py-2">¥180,000／¥165,000／¥145,000</td></tr>
+              </tbody>
+            </table>
           </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=Les%20Paul%20Standard&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=Les%20Paul%20Standard&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。島村楽器は色ごとに行が分かれていて、50s はゴールドトップ、60s はアイスティーの行です。</p>
 
-          <h2 id="tip2">コツ2: 付属品をすべて揃える（効果: 5〜20%アップ）</h2>
+          <h2 id="tip2">コツ2: 付属品をすべて揃える</h2>
 
-          <p>楽器の買取価格は、本体だけでなく<strong>付属品の有無によっても大きく変わります</strong>。買取業者は中古品として再販する際、付属品が揃っているほうが高値で販売できるため、その分を買取価格に反映してくれます。</p>
+          <p>楽器の買取価格は、本体だけでなく<strong>付属品の有無によっても大きく変わります</strong>。買取業者は中古品として再販する際、付属品が揃っているほうが高値で販売できるため、買取価格に影響します。クロサワ楽器も、付属品が無いとその分査定が減額になると案内しています。</p>
 
           <h3>楽器別の重要な付属品チェックリスト</h3>
 
           <h4>ギター・ベース</h4>
           <ul>
-            <li>純正ハードケース / ギグバッグ（最も重要。ケースだけで数千〜1万円の価値があることも）</li>
+            <li>純正ハードケース / ギグバッグ（純正品は捨てずに一緒に出す）</li>
             <li>保証書・購入証明書（正規品の証明。並行輸入品と正規品で査定が変わる）</li>
             <li>トレモロアーム、レンチ、六角レンチ</li>
             <li>取扱説明書</li>
@@ -203,13 +205,13 @@ export default function TakakuUruKotsuPage() {
 
           <h4>電子楽器</h4>
           <ul>
-            <li>電源アダプター（これがないと大幅減額）</li>
+            <li>電源アダプター（動作確認に必要）</li>
             <li>専用スタンド・ペダル</li>
             <li>取扱説明書</li>
             <li>USB ケーブル等の接続ケーブル</li>
           </ul>
 
-          <h2 id="tip3">コツ3: クリーニングして見た目を整える（効果: 5〜15%アップ）</h2>
+          <h2 id="tip3">コツ3: クリーニングして見た目を整える</h2>
 
           <p>査定士も人間です。きれいに手入れされた楽器は「大切に使われてきた」という印象を与え、査定額にプラスの影響があります。逆に、ホコリまみれで汚れた楽器は、実際の状態より低く評価されることがあります。</p>
 
@@ -240,7 +242,7 @@ export default function TakakuUruKotsuPage() {
 
           <p><strong>注意:</strong> クリーニングはあくまで「きれいにする」程度にとどめてください。深いキズを研磨で消そうとすると、かえってダメージを与えることがあります。</p>
 
-          <h2 id="tip4">コツ4: 売却のタイミングを見極める（効果: 5〜10%アップ）</h2>
+          <h2 id="tip4">コツ4: 売却のタイミングを見極める</h2>
 
           <p>楽器の買取需要は時期によって変動します。需要が高い時期に売却することで、通常よりも高い買取額を得られる可能性があります。</p>
 
@@ -274,7 +276,7 @@ export default function TakakuUruKotsuPage() {
 
           <p><strong>ただし、最も重要なのは「使わなくなったら早く売る」ことです。</strong>特に電子楽器は時間が経つほど価値が下がるため、「最適なタイミングを待つ」よりも「今すぐ売る」方が、結果的に高く売れる場合が多くなります。</p>
 
-          <h2 id="tip5">コツ5: 最適な買取方法を選ぶ（効果: 状況次第で大きな差）</h2>
+          <h2 id="tip5">コツ5: 最適な買取方法を選ぶ</h2>
 
           <p>楽器の種類やご自身の状況によって、最適な買取方法は異なります。間違った方法を選ぶと、本来の価値よりも低い金額になってしまうことがあります。</p>
 
@@ -371,8 +373,8 @@ export default function TakakuUruKotsuPage() {
 
           <div className="space-y-4 mt-6">
             {[
-              { q: "楽器を高く売るために最も効果的なことは何ですか？", a: "最も効果的なのは複数の買取業者に相見積もりを取ることです。同じ楽器でも業者によって数万円の差がつくことがあります。ヒカカク！を使えば一度の入力で複数業者に査定依頼でき、査定額を比較できます。" },
-              { q: "楽器の付属品がない場合、買取価格はどのくらい下がりますか？", a: "付属品の有無による影響は楽器によって異なりますが、ケースがないと5〜15%、保証書がないと3〜10%程度の減額になることがあります。特にハードケースは単体でも価値があるため、必ず一緒に査定に出してください。" },
+              { q: "楽器を高く売るために最も効果的なことは何ですか？", a: "最も効果的なのは複数の買取業者に相見積もりを取ることです。たとえば Gibson Les Paul Standard 50s の掲示額は、島村楽器の Aランクが143,000円、イシバシ楽器の美品が190,000円です（2026年12月28日確認）。ヒカカク！を使えば一度の入力で複数業者に査定依頼でき、査定額を比較できます。" },
+              { q: "楽器の付属品がない場合、買取価格はどのくらい下がりますか？", a: "下がる割合を公表している店は、当サイトでは確認できていません。クロサワ楽器は公式のQ&Aで、付属品が無いとその分査定が減額になると案内しています（2026年12月28日確認）。ケースや保証書、電源アダプターが残っていれば、必ず一緒に査定に出してください。" },
               { q: "楽器を売るのに最適な時期はいつですか？", a: "需要が高まる2〜3月（新学期前）とボーナス時期（6〜7月、12月）が高く売れる傾向にあります。ただし、電子楽器は時間が経つほど価値が下がるため、使わなくなったら早めに売ることが最も重要です。" },
             ].map((faq) => (
               <details key={faq.q} className="bg-white rounded-xl border border-warm-border overflow-hidden">

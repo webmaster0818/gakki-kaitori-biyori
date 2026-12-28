@@ -5,7 +5,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/rickenbacker-kaitori/' },
   title: "【2026年最新】リッケンバッカー買取おすすめ3社比較｜相場と価値",
-  description: "リッケンバッカー（Rickenbacker）買取の相場とおすすめ業者3社を比較します。330・360・4001/4003など人気モデルの価値、年式やカラーによる査定差を解説します。",
+  description: "リッケンバッカーの買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。330/12（12弦）は島村で75,000〜131,000円、4003S ファイアーグローは島村で67,000〜135,000円。査定のポイントとおすすめ業者3社も紹介します。",
 };
 
 function Breadcrumb() {
@@ -23,13 +23,13 @@ function Breadcrumb() {
 
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-      { "@type": "Question", name: "リッケンバッカーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "モデル・年式により幅がありますが、現行品で8万〜20万円、ヴィンテージは20万〜数十万円が目安です。" } },
+      { "@type": "Question", name: "リッケンバッカーの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "モデルで変わります。2026年12月28日時点の掲示額は、330/12（12弦）が島村楽器で75,000〜131,000円（C〜Aランク）、イシバシ楽器で135,000〜165,000円（並品〜美品）、4003S ファイアーグロー が島村楽器で67,000〜135,000円、イシバシ楽器で160,000〜200,000円です。掲示が無いモデルは個別査定になります。" } },
       { "@type": "Question", name: "4003ベースは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい。ロック系で根強い人気があり高評価です。" } },
       { "@type": "Question", name: "色（カラー）で価値は変わりますか？", acceptedAnswer: { "@type": "Answer", text: "定番カラーは需要が安定しています。希少色はプレミアが付くことも。" } },
       { "@type": "Question", name: "古い個体でも売れますか？", acceptedAnswer: { "@type": "Answer", text: "ヴィンテージは状態次第で高額になります。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】リッケンバッカー買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年最新】リッケンバッカー買取おすすめ3社比較｜相場と価値", datePublished: "2026-06-05", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,8 +71,28 @@ export default function RickenbackerKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年最新】リッケンバッカー買取おすすめ3社比較｜相場と価値</h1>
           <p className="text-warm-gray text-sm leading-relaxed">リッケンバッカー（Rickenbacker）を売りたい方へ。330・360のギター、4001/4003のベースなど人気モデルの価値、年式・カラー・状態による査定差を解説します。独特のサウンドで根強い人気のあるブランドです。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
         </header>
+
+        <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">リッケンバッカーの掲示買取価格（2026年12月28日確認）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">買取価格を公開している島村楽器とイシバシ楽器の掲示額です。ギターの330・360、ベースの4003で額が変わります。イシバシ楽器は色ごとに掲示しています。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330 ファイアーグロー／ジェットグロー</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥165,000／¥150,000／¥130,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">330（色の指定なし）</td><td className="px-3 py-2">¥121,000／¥98,000／¥69,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">330/12（12弦）</td><td className="px-3 py-2">¥131,000／¥106,000／¥75,000</td><td className="px-3 py-2">¥165,000／¥150,000／¥135,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">360 ファイアーグロー</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥200,000／¥180,000／¥160,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">4003 ファイアーグロー（1995年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥200,000／¥180,000／¥160,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">4003（色の指定なし）</td><td className="px-3 py-2">¥155,000／¥125,000／¥88,000</td><td className="px-3 py-2">—</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">4003S ファイアーグロー</td><td className="px-3 py-2">¥135,000／¥106,000／¥67,000</td><td className="px-3 py-2">¥200,000／¥180,000／¥160,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=330&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=RICKENBACKER&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。ほかの型番は、島村楽器の検索に型番を入れて確認できます。</p>
+        </section>
 
         <div className="article-body">
 
@@ -88,8 +108,21 @@ export default function RickenbackerKaitoriPage() {
 
 
           <h2 id="souba">買取相場の目安</h2>
-          <p>リッケンバッカーの買取相場は、ブランド・モデル・状態によって大きく変わります。あくまで目安として、現行品で8万〜20万円、ヴィンテージは20万〜数十万円が目安とされています。正確な査定額は楽器の状態や付属品、時期によって変動するため、無料査定で確認するのが確実です。</p>
-          <p className="text-xs text-warm-gray">※相場は一般的な中古市場の目安であり、実際の買取額を保証するものではありません。</p>
+          <p>ページ上部の表に無いモデルの掲示額です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">島村楽器（A／B／C）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">イシバシ楽器（美品／良品／並品）</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">360/12</td><td className="px-3 py-2">¥194,000／¥156,000／¥111,000</td><td className="px-3 py-2">¥220,000／¥200,000／¥180,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">360V64（1991〜2000年）</td><td className="px-3 py-2">¥132,000／¥107,000／¥75,000</td><td className="px-3 py-2">¥270,000／¥245,000／¥220,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">325C64（2002年〜）</td><td className="px-3 py-2">¥216,000／¥175,000／¥123,000</td><td className="px-3 py-2">¥240,000／¥215,000／¥190,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">381V69（2012年〜）</td><td className="px-3 py-2">—</td><td className="px-3 py-2">¥270,000／¥245,000／¥215,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">4001C64（2001〜2009年）</td><td className="px-3 py-2">¥259,000／¥210,000／¥148,000</td><td className="px-3 py-2">¥290,000／¥265,000／¥235,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">4001V63（1984〜2000年）</td><td className="px-3 py-2">¥138,000／¥112,000／¥79,000</td><td className="px-3 py-2">¥250,000／¥225,000／¥200,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=330&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>・<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=RICKENBACKER&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器の買取価格検索</a>（2026年12月28日確認）。島村楽器のA／B／Cは「新品同様／多少の傷や汚れ／使用感があり傷や汚れが目立つ」、イシバシ楽器は美品／良品／並品です。掲示額は目安で、実際の査定額は現物の状態と時期で変わります。「—」は掲示を確認していないものです。</p>
 
           <h2 id="points">査定額を左右するポイント</h2>
           <p>リッケンバッカーを売る際、以下のポイントが査定額に影響します。売却前にチェックしておいてください。</p>
@@ -114,7 +147,7 @@ export default function RickenbackerKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … たとえば 330/12（12弦）（Aランク／美品）は、島村楽器が131,000円、イシバシ楽器が165,000円と、掲示額が34,000円違います（2026年12月28日確認）。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>
@@ -130,7 +163,7 @@ export default function RickenbackerKaitoriPage() {
                 <span className="pr-4">リッケンバッカーの買取相場は？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">モデル・年式により幅がありますが、現行品で8万〜20万円、ヴィンテージは20万〜数十万円が目安です。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">モデルで変わります。2026年12月28日時点の掲示額は、330/12（12弦）が島村楽器で75,000〜131,000円（C〜Aランク）、イシバシ楽器で135,000〜165,000円（並品〜美品）、4003S ファイアーグロー が島村楽器で67,000〜135,000円、イシバシ楽器で160,000〜200,000円です。掲示が無いモデルは個別査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

@@ -4,18 +4,35 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-12-06 深夜02時の回）「ピアノ 下取り」。競合 sellpiano-highprc.net の queue から。
 // /articles/piano-kaitori/ に GSC「ピアノ 下取り 相場」1回（67位）のみ＝重複扱いにせず、下取りと買取の違い（新品購入時の条件）に絞る。
-// ⚠️ 事実は公式（2026-12-06 取得・2026-12-17 再取得で全項目一致）：
+// ⚠️ 事実は公式（2026-12-06 取得・2026-12-28 再取得で一致）：
 //   島村楽器 https://www.shimamura.co.jp/used/gakki/acoustic-piano（下取と買取の定義・査定5%UPの条件・下取の流れ・支払い）
 //   河合楽器製作所 よくあるご質問「ピアノを買い取ってほしい」（直営店で製造後の年数に応じた査定基準価格）
 //   比較の買取専門業者は既存記事と同じ公式：ピアノプラザ /buy/・/faq/、タケモトピアノ /kaitori/
+//   古いピアノの実績（2026-12-28 追加）：ピアノワン https://piano1.jp/item/old/ の実績83件のうちアップライト82件を製造年・メーカーで集計
 // 島村の店舗ブログにある「下取り10%UP」等は期間・店舗限定の告知のため使わない（本体ページの記載だけ）。
 
-const ASOF = "2026年12月17日";
+const ASOF = "2026年12月28日";
 const SHIMAMURA = "https://www.shimamura.co.jp/used/gakki/acoustic-piano";
 const KAWAI_FAQ =
   "https://www.kawai.jp/support_faq/%E3%83%94%E3%82%A2%E3%83%8E%E3%82%92%E8%B2%B7%E3%81%84%E5%8F%96%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84/";
 const PP_BUY = "https://www.pianoplaza.co.jp/buy/";
 const TAKEMOTO = "https://www.takemotopiano.com/kaitori/";
+
+const P1_OLD = "https://piano1.jp/item/old/";
+const OLD_ROWS: { k: string; n: string; range: string; med: string }[] = [
+  { k: "ヤマハ 1980〜1984年製", n: "29件", range: "20,000〜205,000円", med: "95,000円" },
+  { k: "ヤマハ 1970年代製", n: "40件", range: "2,000〜105,000円", med: "35,000円" },
+  { k: "カワイ 1986〜1989年製", n: "4件", range: "2,000〜30,000円", med: "9,000円" },
+];
+const OLD_MODELS: { k: string; v: string }[] = [
+  { k: "ヤマハ UX3（1983〜1984年製・5件）", v: "130,000〜205,000円" },
+  { k: "ヤマハ U3A（1983〜1984年製・3件）", v: "135,000〜185,000円" },
+  { k: "ヤマハ U3M（1980〜1982年製・4件）", v: "100,000〜120,000円" },
+  { k: "ヤマハ YUS（1981〜1982年製・5件）", v: "45,000〜75,000円" },
+  { k: "ヤマハ U3H（1977年製・6件）", v: "30,000〜55,000円" },
+  { k: "ヤマハ U1M（1981〜1982年製・2件）", v: "20,000〜25,000円" },
+  { k: "ヤマハ U1H（1972〜1979年製・8件）", v: "2,000〜10,000円" },
+];
 
 const COMPARE: { k: string; shita: string; kai: string }[] = [
   { k: "意味（島村楽器の定義）", shita: "新しく楽器を買うときに、お持ちの楽器を売ること", kai: "お持ちの楽器を売ること" },
@@ -37,6 +54,10 @@ const FAQ = [
   {
     q: "メーカーに下取りしてもらえますか？",
     a: "河合楽器製作所は、カワイのグランドピアノとアップライトピアノについて、製造後の年数に応じた査定基準価格で買取価格を提案し、査定は全国の直営店で受け付けると回答しています。製造年数が古いピアノや壊れているピアノは査定額が付かず、有料の廃棄処分になる可能性があるとも記載しています。",
+  },
+  {
+    q: "40年前のピアノの買取相場はいくらですか？",
+    a: `型番で大きく変わります。買取業者のピアノワンが古いピアノのページに載せている実績（${ASOF}確認）を当サイトで集計すると、1980〜1984年製のヤマハのアップライトは29件で20,000〜205,000円（中央値95,000円）、1986〜1989年製のカワイは4件で2,000〜30,000円でした。掲載された事例の集計で、相場そのものではありません。`,
   },
   {
     q: "古いピアノでも下取りしてもらえますか？",
@@ -90,7 +111,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの下取りとは？買取との違い・査定5%UPの条件・メーカー直営店の査定を公式情報で確認",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-17",
+        dateModified: "2026-12-28",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-shitadori/",
       },
@@ -171,6 +192,57 @@ export default function Page() {
           下取・買取ともに無料出張の対象は全国（一部地域と離島は別料金）で、引き上げ先は本人確認ができる自宅住所に限られます（古物営業法による）。
           階段作業などの特殊作業は有料で、その代金は買取金額から差し引かれます。
           スタインウェイ・ベヒシュタイン・ベーゼンドルファーなどの輸入ピアノは、事前に訪問査定をする場合があります。
+        </p>
+
+        <h2 id="old" className="text-xl font-bold mt-12 mb-4">40年前のピアノはいくらで売れているか（買取実績の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          下取りの査定額が安いか高いかを見るときは、買取業者が公開している実績が手がかりになります。ピアノワンが古いピアノのページに載せている実績から、アップライトを製造年ごとに集計しました。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">メーカー・製造年</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">買取額の範囲</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+              </tr>
+            </thead>
+            <tbody>
+              {OLD_ROWS.map((r) => (
+                <tr key={r.k} className="border-t border-warm-200">
+                  <td className="px-3 py-3 align-top">{r.k}</td>
+                  <td className="px-3 py-3 align-top">{r.n}</td>
+                  <td className="px-3 py-3 align-top">{r.range}</td>
+                  <td className="px-3 py-3 align-top">{r.med}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm leading-relaxed mb-4">
+          同じ年代でも型番で差が出ます。ヤマハの主な型番は次のとおりです。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">型番</th>
+                <th className="text-left px-3 py-3 font-medium">買取額の範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              {OLD_MODELS.map((r) => (
+                <tr key={r.k} className="border-t border-warm-200">
+                  <td className="px-3 py-3 align-top">{r.k}</td>
+                  <td className="px-3 py-3 align-top">{r.v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          集計元：<a href={P1_OLD} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">ピアノワン 古いピアノの買取</a>（{ASOF}取得）。掲載された事例だけの集計で、相場そのものではありません。同じページの参考表では、ヤマハ U1E・U1F（1970年製）やカワイ BL51（1975年製）などは「有料引取費用」と書かれ、引き取りに費用がかかる扱いです。
         </p>
 
         <h2 id="maker" className="text-xl font-bold mt-12 mb-4">メーカー（カワイ）の直営店での査定</h2>
