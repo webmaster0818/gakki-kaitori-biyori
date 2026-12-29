@@ -1422,3 +1422,4 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - yamaha-clavinova: #kakaku にピアノワンの参考額（2026年10月更新）、落札の表に 12/29 再集計の列（192件・`p=クラビノーバ&b=`）。題名の126件は 11/15 の集計のまま。🚨現行品は CLP-826・836（2026年10月発売）・845・875・885（825・835 は一覧から消えた）。denshi-piano-kaitori の同じ記述も訂正
 - piano1-kaitori: #kakaku に型番別の買取実績（2026年5/25〜11/15 の75件）。題名の63件は 12/6 時点の集計のまま
 - piano-kaitori-tokyo の「27件」は公式が30件に増えている（12/22 更新）。題名に件数があるため未変更
+- mercari-vs-gyosha（12/29 2回目）: 「相場の7〜9割」「手取りはほぼ同じ」を削除。メルカリ公式（手数料10%・振込200円・らくらく160サイズ1,700円・たのメル便160サイズ3,400円）と American Professional II Stratocaster の実例（落札27件の中央値158,000円、`closedsearch?p=American Professional II Stratocaster`・部品/左/70周年/Roasted Pine/未使用新品を除く）に置き換え。表・本文・FAQ・JSON-LD に同じ値がある
