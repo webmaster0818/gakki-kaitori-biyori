@@ -15,6 +15,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   島村楽器 https://www.shimamura.co.jp/used/（取扱いに「ギターアンプ・ベースアンプ」）
 
 const ASOF = "2026年12月6日";
+// 2026-12-29 追加確認：府中市 50音順一覧（「アンプ（ギター用）」「ギターアンプ」500円・令和5年3月改定）、中央区 PDF と分け方一覧（スピーカー 50cm未満200円・50cm以上600円／30cm以下は燃やさないごみ）
+const ASOF2 = "2026年12月29日";
+const FUCHU = "https://www.city.fuchu.tokyo.jp/kurashi/gomirisaikuru/dashikata/sodaigomi/sodaigomidasikata.files/gojuon.pdf";
 
 const CITIES: { city: string; amp: string; speaker: string; href: string }[] = [
   {
@@ -26,7 +29,7 @@ const CITIES: { city: string; amp: string; speaker: string; href: string }[] = [
   {
     city: "東京都中央区",
     amp: "オーディオ機器（単体。カラオケ・スピーカー除く）400円",
-    speaker: "一覧の「オーディオ機器」からは除外",
+    speaker: "スピーカー：最大辺50cm未満 1個200円／50cm以上 600円",
     href: "https://www.city.chuo.lg.jp/documents/5389/sodaihinmoku0701.pdf",
   },
   {
@@ -58,7 +61,7 @@ const CITIES: { city: string; amp: string; speaker: string; href: string }[] = [
 const FAQ = [
   {
     q: "ギターアンプは粗大ごみで出せますか？",
-    a: `当サイトが確認した6市区（新宿区・中央区・船橋市・相模原市・京都市・広島市）は、いずれもアンプを粗大ごみ（広島市は大型ごみ）の品目に挙げており、手数料は250〜400円です（${ASOF}確認）。ただし一覧の「アンプ」はオーディオ用の単体アンプを想定した書き方で、スピーカーを内蔵したギター用のコンボアンプをどの品目で申し込むかは書かれていません。申し込みの際に「スピーカー内蔵のギターアンプ」と伝えて確認してください。`,
+    a: `当サイトが確認した6市区（新宿区・中央区・船橋市・相模原市・京都市・広島市）は、いずれもアンプを粗大ごみ（広島市は大型ごみ）の品目に挙げており、手数料は250〜400円です（${ASOF}確認）。ただし一覧の「アンプ」はオーディオ用の単体アンプを想定した書き方で、スピーカーを内蔵したギター用のコンボアンプをどの品目で申し込むかは書かれていません。申し込みの際に「スピーカー内蔵のギターアンプ」と伝えて確認してください。東京都府中市は「ギターアンプ」を品目に挙げており、手数料は500円です（${ASOF2}確認）。`,
   },
   {
     q: "小型家電の回収ボックスに入れられますか？",
@@ -70,7 +73,7 @@ const FAQ = [
   },
   {
     q: "アンプヘッドとキャビネットは別々に申し込みますか？",
-    a: "確認した自治体の一覧には、アンプヘッドとキャビネットを分けた品目はありません。相模原市・新宿区・京都市はスピーカーを別の品目として大きさで手数料を分けているため、キャビネットはスピーカーとして扱われる可能性があります。2点として申し込むかどうかは、受付で確認してください。",
+    a: "確認した自治体の一覧には、アンプヘッドとキャビネットを分けた品目はありません。相模原市・新宿区・中央区・京都市はスピーカーを別の品目として大きさで手数料を分けているため、キャビネットはスピーカーとして扱われる可能性があります。2点として申し込むかどうかは、受付で確認してください。",
   },
 ];
 
@@ -120,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ギターアンプの処分方法｜粗大ごみの品目と手数料250〜400円を6自治体で比較",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/guitar-amp-shobun/",
       },
@@ -165,6 +168,9 @@ export default function Page() {
             注意したいのは品目の選び方です。一覧の「アンプ」はオーディオ用の単体アンプを想定しており、多くの自治体は<strong>スピーカーを別の品目</strong>にしています。
             スピーカーを内蔵したコンボアンプやキャビネットは、申し込みの際に区分を確認してください。
           </p>
+          <p className="text-sm leading-relaxed mt-3 mb-0">
+            品目に<strong>「ギターアンプ」とはっきり書いている自治体</strong>もあります。東京都府中市は<strong>ギターアンプ 500円</strong>です（{ASOF2}確認）。
+          </p>
         </div>
 
         <h2 id="fee" className="text-xl font-bold mt-12 mb-4">6自治体のアンプ・スピーカーの品目と手数料</h2>
@@ -193,14 +199,15 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-6">
-          出典：各自治体の粗大ごみ（大型ごみ）手数料の品目一覧・京都市告示第19号（{ASOF}取得）。表は当サイトがアンプとスピーカーの2項目にそろえたものです。
+          出典：各自治体の粗大ごみ（大型ごみ）手数料の品目一覧・京都市告示第19号（{ASOF}取得。中央区のスピーカーは{ASOF2}確認）。表は当サイトがアンプとスピーカーの2項目にそろえたものです。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           6市区とも、アンプそのものの手数料は1台250〜400円の範囲に収まりました。一方でスピーカーの扱いは分かれます。
-          新宿区・中央区・相模原市はオーディオ機器（映像・音響機器）の品目から<strong>スピーカーを除く</strong>と明記し、新宿区・相模原市・京都市はスピーカーを大きさで別料金にしています。
+          新宿区・中央区・相模原市はオーディオ機器（映像・音響機器）の品目から<strong>スピーカーを除く</strong>と明記し、新宿区・中央区・相模原市・京都市はスピーカーを大きさで別料金にしています。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          ギター用のコンボアンプは、アンプとスピーカーが1つの箱に入った製品です。どちらの品目に当たるかを明記した自治体は、確認した範囲ではありませんでした。
+          ギター用のコンボアンプは、アンプとスピーカーが1つの箱に入った製品です。上の6市区の一覧には、どちらの品目に当たるかの記載がありません。
+          一方、東京都府中市の<a href={FUCHU} target="_blank" rel="noopener noreferrer" className="text-accent underline">粗大ごみ処理手数料一覧（令和5年3月改定）</a>は「ギターアンプ」を独立した品目にしており、手数料は<strong>500円</strong>です（ステレオ用のアンプも30cm以上で500円）。
           また新宿区の「オーディオ機器」は10kg以下の品目で、10kgを超える大型のコンボアンプは一覧から区分を判断できません。受付では「スピーカー内蔵のギターアンプ」「重さ◯kg」と伝えると、品目と手数料を案内してもらえます。
         </p>
 
@@ -211,6 +218,9 @@ export default function Page() {
         </p>
         <p className="text-sm leading-relaxed mb-10">
           ギター用のアンプは小型の練習用でも奥行きがあり、投入口を通らないものが多くあります。なお堺市は同じ早見表で「コード類」を「○」（回収ボックスの対象）としているため、取り外せる電源コードだけを回収ボックスに出し、本体は粗大ごみにする分け方もできます。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          卓上用の小さなアンプは、粗大ごみにならないこともあります。東京都中央区の<a href="https://www.city.chuo.lg.jp/kurashi/gomi/bunbetsu/wakekata/ichiran/agyou/o.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">ごみの分け方一覧</a>では、オーディオ機器は一辺が30cm以下なら「燃やさないごみ」、30cmを超えると「粗大ごみ」（400円）です（{ASOF2}確認）。
         </p>
 
         <h2 id="steps" className="text-xl font-bold mt-12 mb-4">粗大ごみに出す手順</h2>

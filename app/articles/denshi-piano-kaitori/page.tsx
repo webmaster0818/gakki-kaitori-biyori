@@ -163,7 +163,7 @@ export default function DenshiPianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray -mt-4 mb-6">表のモデルはすべて旧世代です。現行のCLPはCLP-800シリーズ（CLP-825/835/845/875/885等）で、ヤマハのClavinova製品一覧にCLP-700・CLP-600シリーズの掲載はありません（2026年10月31日確認）。買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。参考表にはこのほか、CLP-645が23,000円、CLP-585が20,000円、CLP-545が13,000円、CLP-370が8,000円、CLP-340が4,000円と掲載されています。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">表のモデルはすべて旧世代です。現行のCLPはCLP-800シリーズ（CLP-826/836/845/875/885。826と836は2026年10月発売）で、ヤマハのClavinova製品一覧にCLP-700・CLP-600シリーズの掲載はありません（2026年12月29日確認）。買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。参考表にはこのほか、CLP-645が23,000円、CLP-585が20,000円、CLP-545が13,000円、CLP-370が8,000円、CLP-340が4,000円と掲載されています。</p>
 
           <h3>Clavinova CVPシリーズ</h3>
 

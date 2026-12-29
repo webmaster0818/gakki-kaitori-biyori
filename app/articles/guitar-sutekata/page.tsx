@@ -12,6 +12,8 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   広島市 https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021277/1003072/1026095/1026097/1003174.html（ギター 250円／更新日 2025年2月19日）
 
 const ASOF = "2026年12月6日";
+// ギターケースの扱い（2026-12-29 確認）：中央区 品目・手数料一覧 PDF／府中市 50音順一覧（令和5年3月改定）／大田区 粗大ごみ受付の品目検索／板橋区 品目一覧 令和8年4月／静岡市 ごみの分け方早見表
+const CASE_ASOF = "2026年12月29日";
 
 const CITIES: { city: string; item: string; fee: string; note: string; href: string }[] = [
   {
@@ -58,7 +60,7 @@ const FAQ = [
   },
   {
     q: "ギターケースも一緒に出せますか？",
-    a: "新宿区は、ギターの手数料400円に「ケース含む」と注記しています。ほかの自治体では、ケースを別の品目として数える場合もあるため、申し込みの際に確認してください。",
+    a: `はい、1点で出せる自治体があります。新宿区はギター400円に「ケース含む」、府中市もギター500円に「ケース含む」と記載し、中央区（200円）と板橋区（400円）はギターケースの品目を「ギター入り」でも同じ手数料としています。ケースだけを出す場合は中央区・府中市が200円、大田区が300円、板橋区が400円です（${CASE_ASOF}確認）。`,
   },
   {
     q: "壊れたギターでも売れますか？",
@@ -116,7 +118,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ギターの捨て方は？粗大ごみの手数料250〜400円を5自治体で比較・売る場合との違い",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/guitar-sutekata/",
       },
@@ -149,7 +151,7 @@ export default function Page() {
           ギターの捨て方は？粗大ごみの手数料250〜400円を5自治体で比較・売る場合との違い
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に各自治体の公式サイトの品目一覧を確認して記載しています。
+          {ASOF}に各自治体の公式サイトの品目一覧を確認して記載しています（ギターケースの扱いは{CASE_ASOF}に確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -160,6 +162,9 @@ export default function Page() {
           </p>
           <p className="text-sm leading-relaxed mb-0">
             一方、メーカー名の入ったギターは、古くても中古で売れることがあります。粗大ごみの手数料を払う前に、無料の買取査定で値段が付くかを確かめておくと、手放す方法を選びやすくなります。
+          </p>
+          <p className="text-sm leading-relaxed mt-3 mb-0">
+            <strong>ギターケースだけ</strong>を捨てる場合は、中央区・府中市が200円、大田区が300円、板橋区が400円です。静岡市はソフトケースを可燃ごみ、ハードケースを不燃・粗大ごみに分けています（<a href="#case" className="text-accent underline">ケースの扱いの一覧</a>）。
           </p>
         </div>
 
@@ -201,6 +206,57 @@ export default function Page() {
           新宿区は「ケース含む」と注記しているため、ハードケースやギグバッグに入れたまま1点として出せます。
           ドラムセットは京都市で800円、相模原市で1,600円と、ギターの2〜4倍の手数料です。楽器全般の処分の方法は
           <Link href="/articles/gakki-shobun-houhou/" className="text-accent underline">楽器の処分方法</Link>にまとめています。
+        </p>
+
+        <h2 id="case" className="text-xl font-bold mt-12 mb-4">ギターケースだけを処分する場合</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          ギターケースを品目に挙げている自治体では、<strong>ケースだけなら200〜400円の粗大ごみ</strong>です。ギターを入れたまま出したときに、ケースの分が加算されるかどうかも書かれています。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">自治体</th>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">ケースだけの扱い</th>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">ギターを入れて出す場合</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap"><a href="https://www.city.chuo.lg.jp/documents/5389/sodaihinmoku0701.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京都中央区</a></td>
+                <td className="px-3 py-3 align-top leading-relaxed">ギターケース 200円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">「ギター入り可」＝200円のまま</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap"><a href="https://www.city.fuchu.tokyo.jp/kurashi/gomirisaikuru/dashikata/sodaigomi/sodaigomidasikata.files/gojuon.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京都府中市</a></td>
+                <td className="px-3 py-3 align-top leading-relaxed">ギターのケースのみ 200円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">ギター（ケース含む）500円</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap"><a href="https://www.ota-sodai.com/items?page=2" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京都大田区</a></td>
+                <td className="px-3 py-3 align-top leading-relaxed">楽器ケース 300円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">どちらか1点分の300円（ギターをケースに入れて出せばケースの料金は不要）</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap"><a href="https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/001/869/sodai260401.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京都板橋区</a></td>
+                <td className="px-3 py-3 align-top leading-relaxed">ギターケース 400円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">「ギター入りを含む」＝400円のまま</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">静岡県静岡市</td>
+                <td className="px-3 py-3 align-top leading-relaxed"><a href="https://www.city.shizuoka.lg.jp/gomi/hinmoku/00934.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">ソフトケース</a>は可燃ごみ、<a href="https://www.city.shizuoka.lg.jp/gomi/hinmoku/00935.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">ハードケース</a>は不燃・粗大ごみ</td>
+                <td className="px-3 py-3 align-top leading-relaxed">記載を確認していません</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-6">
+          出典：各自治体の粗大ごみの品目一覧・分別の早見表（{CASE_ASOF}確認）。府中市の一覧は令和5年3月改定、板橋区の一覧は令和8年4月の版です。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          4つの区市とも、ギターとケースを別々に申し込むより、<strong>ギターをケースに入れて1点で出すほうが手数料は少なく</strong>なります。
+          静岡市のようにソフトケースとハードケースで区分が分かれる自治体もあるため、布製のギグバッグは可燃ごみに出せるかを先に確かめてください。
+          ギターを売る予定があるなら、ケースは付属品として査定に出せるので、先に捨てずに残しておくと選択肢が減りません。
         </p>
 
         <h2 id="steps" className="text-xl font-bold mt-12 mb-4">粗大ごみに出す手順</h2>

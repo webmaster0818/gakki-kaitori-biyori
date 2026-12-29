@@ -10,24 +10,26 @@ import RelatedArticles from "@/components/RelatedArticles";
 //     データファイルには書いていない（このページだけの集計）。
 //   - 島村楽器「電子ピアノ 出張買取」https://www.shimamura.co.jp/used/gakki/digital-piano/ （2026-11-15 作成・2026-12-01 再照合＝食い違いなし）
 //   - ヤマハ公式 クラビノーバ製品ページ（2026-11-15 作成・2026-12-01 再照合＝CLP-800シリーズ・CVP-905/909・CSP-255/275 で変化なし）
+//   - ピアノワン「電子ピアノ買取価格参考表」https://piano1.jp/item/electronic/ （2026年10月更新・2026-12-29 確認）
 //   ASOF＝ヤフオク集計の取得日（据え置き）、CHECKED＝島村楽器・ヤマハ公式の確認日。
 //   口コミ・評価・順位は載せない。落札価格は買取価格ではない。
 
 const ASOF = "2026年11月15日";
-const CHECKED = "2026年12月1日";
+const CHECKED = "2026年12月29日";
+const RE_ASOF = "2026年12月29日"; // ヤフオク再集計（「クラビノーバ」192件・終了日 7/4〜12/26・除外と外れ値の基準は 11/15 と同じ）
 const SHIM = "https://www.shimamura.co.jp/used/gakki/digital-piano/";
 const YAMAHA = "https://jp.yamaha.com/musical-instruments/pianos/products/clavinova/";
 const YAMAHA_CLP = "https://jp.yamaha.com/musical-instruments/pianos/products/clavinova/clp-800-series/";
 const YAHOO = "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%AF%E3%83%A9%E3%83%93%E3%83%8E%E3%83%BC%E3%83%90";
 
 // 当サイト集計（2026-11-15・ヤフオク落札）。n＝除外後の件数、median＝外れ値除外後の中央値、range＝外れ値除外後の最小〜最大
-const SOUBA: { g: string; models: string; years: string; n: number; median: number; range: string }[] = [
-  { g: "CLP-700番台", models: "CLP-735・745・775・785", years: "2020〜2023年", n: 13, median: 98000, range: "90,288〜110,000円" },
-  { g: "CLP-600番台", models: "CLP-635・645・675・685", years: "2017〜2020年", n: 20, median: 68700, range: "28,061〜133,100円" },
-  { g: "CLP-500番台", models: "CLP-535・545・575", years: "2014〜2017年", n: 21, median: 53000, range: "35,200〜78,100円" },
-  { g: "CLP-400番台", models: "CLP-430・440・470", years: "2011〜2013年", n: 8, median: 39800, range: "33,000〜55,000円" },
-  { g: "CLP-100〜300番台", models: "CLP-120・150・230・240・280・330 など", years: "1994〜2007年", n: 28, median: 18425, range: "1,000〜42,333円" },
-  { g: "CVP（旧型）", models: "CVP-69・103・109・201・303・501 など", years: "1996〜2003年", n: 17, median: 9800, range: "100〜28,000円" },
+const SOUBA: { g: string; models: string; years: string; n: number; median: number; range: string; re: string }[] = [
+  { g: "CLP-700番台", models: "CLP-735・745・775・785", years: "2020〜2023年", n: 13, median: 98000, range: "90,288〜110,000円", re: "99,600円（10件）" },
+  { g: "CLP-600番台", models: "CLP-635・645・675・685", years: "2017〜2020年", n: 20, median: 68700, range: "28,061〜133,100円", re: "64,350円（17件）" },
+  { g: "CLP-500番台", models: "CLP-535・545・575", years: "2014〜2017年", n: 21, median: 53000, range: "35,200〜78,100円", re: "53,500円（20件）" },
+  { g: "CLP-400番台", models: "CLP-430・440・470", years: "2011〜2013年", n: 8, median: 39800, range: "33,000〜55,000円", re: "37,675円（5件）" },
+  { g: "CLP-100〜300番台", models: "CLP-120・150・230・240・280・330 など", years: "1994〜2007年", n: 28, median: 18425, range: "1,000〜42,333円", re: "16,500円（31件）" },
+  { g: "CVP（旧型）", models: "CVP-69・103・109・201・303・501 など", years: "1996〜2003年", n: 17, median: 9800, range: "100〜28,000円", re: "5,000円（11件）" },
 ];
 
 const SHIM_NG = [
@@ -40,7 +42,7 @@ const SHIM_NG = [
 const FAQ = [
   {
     q: "クラビノーバはいくらで売れますか？",
-    a: `型番の世代と製造年で大きく変わります。当サイトが${ASOF}にヤフオクの落札（個人間売買）を集計したところ、中央値はCLP-700番台で約9.8万円、CLP-600番台で約6.9万円、CLP-500番台で約5.3万円、CLP-100〜300番台で約1.8万円でした。これは落札価格で、業者の買取価格はこれより低くなるのが一般的です。正確な金額は業者の査定でご確認ください。`,
+    a: `型番の世代と製造年で大きく変わります。当サイトが${ASOF}にヤフオクの落札（個人間売買）を集計したところ、中央値はCLP-700番台で約9.8万円、CLP-600番台で約6.9万円、CLP-500番台で約5.3万円、CLP-100〜300番台で約1.8万円でした。これは落札価格です。業者の参考額はこれより低く、ピアノワンの参考表（2026年10月更新・${CHECKED}確認）ではCLP-735とCLP-675が30,000円、CLP-645が23,000円、CLP-545が13,000円です。正確な金額は業者の査定でご確認ください。`,
   },
   {
     q: "古いクラビノーバでも買い取ってもらえますか？",
@@ -56,7 +58,7 @@ const FAQ = [
   },
   {
     q: "現行のクラビノーバはどの型番ですか？",
-    a: `ヤマハ公式サイトの製品ページ（${CHECKED}確認）では、CLPシリーズはCLP-800シリーズ（CLP-825・835・845・875・885など）、CVPシリーズはCVP-905・909、CSPシリーズはCSP-255・275が掲載されています。CLP-700番台以前は現行の製品一覧に掲載されていません。`,
+    a: `ヤマハ公式サイトの製品ページ（${CHECKED}確認）では、CLPシリーズはCLP-800シリーズ（CLP-826・836・845・875・885）、CVPシリーズはCVP-905・909、CSPシリーズはCSP-255・275が掲載されています。CLP-826とCLP-836は2026年10月発売の新製品です。CLP-700番台以前は現行の製品一覧に掲載されていません。`,
   },
 ];
 
@@ -106,7 +108,7 @@ export default function Page() {
         "@type": "Article",
         headline: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件",
         datePublished: "2026-11-15",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-clavinova-kaitori/",
       },
@@ -139,7 +141,7 @@ export default function Page() {
           クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に当サイトがヤフオクの落札データを集計し、{CHECKED}に島村楽器・ヤマハの公式ページを確認して記載しています。当サイトは口コミ・評価の掲載を行っていません。
+          {ASOF}に当サイトがヤフオクの落札データを集計し、{CHECKED}に島村楽器・ヤマハ・ピアノワンの公式ページを確認して記載しています。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -149,11 +151,54 @@ export default function Page() {
             <strong>CLP-700番台で約9.8万円、CLP-600番台で約6.9万円、CLP-500番台で約5.3万円</strong>、
             2007年以前のCLP-100〜300番台では<strong>約1.8万円</strong>でした。新しい世代ほど高く、世代が1つ古くなるごとに下がっています。
           </p>
+          <p className="text-sm leading-relaxed mb-3">
+            これは落札価格です。業者の参考額はこれより低く、ピアノワンの参考表では<strong>CLP-735・CLP-675が30,000円、CLP-645が23,000円</strong>です（<a href="#kakaku" className="text-accent underline">型番別の買取価格</a>）。
+          </p>
           <p className="text-sm leading-relaxed mb-0">
             業者の買取では年式の条件もあります。島村楽器の電子ピアノ出張買取は<strong>「製造から8年以上経過しているもの」を対象外</strong>としています。
             売る前に、本体ラベルで型番と製造年を確認してください。
           </p>
         </div>
+
+        <h2 id="kakaku" className="text-xl font-bold mt-10 mb-4">クラビノーバの型番別の買取価格（業者の参考額）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          ピアノワンが公開している電子ピアノの買取価格参考表では、<strong>CLP-735とCLP-675が30,000円、CLP-645が23,000円、CLP-545が13,000円</strong>です。旧世代のCLP-300番台は2,000〜8,000円まで下がります。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">世代</th>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">型番ごとの買取参考額</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">CLP-700番台</td>
+                <td className="px-3 py-3 align-top leading-relaxed">CLP-735 30,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">CLP-600番台</td>
+                <td className="px-3 py-3 align-top leading-relaxed">CLP-675 30,000円／CLP-645 23,000円／SCLP-6450 20,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">CLP-500番台</td>
+                <td className="px-3 py-3 align-top leading-relaxed">CLP-585 20,000円／CLP-545 13,000円／SCLP-5450 13,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">CLP-300番台</td>
+                <td className="px-3 py-3 align-top leading-relaxed">CLP-370 8,000円／CLP-340 4,000円／CLP-320 3,000円／CLP-330 2,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">CVP・CSP</td>
+                <td className="px-3 py-3 align-top leading-relaxed">参考表に掲載なし（個別査定）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・{CHECKED}確認）。同社は「ピアノの状態・搬出状況などにより金額は上下」「あくまでご参考」としています。
+        </p>
 
         <h2 id="souba" className="text-xl font-bold mt-12 mb-4">型番の世代別の落札価格（当サイト集計）</h2>
         <p className="text-sm leading-relaxed mb-4">
@@ -170,6 +215,7 @@ export default function Page() {
                 <th className="text-right px-3 py-3 font-medium">件数</th>
                 <th className="text-right px-3 py-3 font-medium">中央値</th>
                 <th className="text-left px-3 py-3 font-medium">範囲</th>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">12/29の再集計</th>
               </tr>
             </thead>
             <tbody>
@@ -181,12 +227,14 @@ export default function Page() {
                   <td className="px-3 py-3 text-right">{s.n}</td>
                   <td className="px-3 py-3 text-right whitespace-nowrap">{s.median.toLocaleString()}円</td>
                   <td className="px-3 py-3 whitespace-nowrap">{s.range}</td>
+                  <td className="px-3 py-3 whitespace-nowrap">{s.re}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
         <ul className="list-disc pl-6 text-xs text-warm-gray leading-relaxed space-y-1 mb-4">
+          <li>「12/29の再集計」は、{RE_ASOF}に同じ検索で表示された192件（終了日 2026年7月4日〜12月26日）を同じ基準でまとめた中央値です。落札の多くは11月の集計と重なります。CLP-400番台は5件と少ないため、参考にとどめてください。</li>
           <li>中央値と範囲は、四分位範囲から大きく外れた価格を除いて計算しています（CLP-700番台は13件中4件を除外）。</li>
           <li>「タイトルの製造年」は出品タイトルに書かれていた年の最小〜最大で、すべての出品に製造年が書かれているわけではありません。</li>
           <li>CLP-800番台（2件）・SCLP（8件・年式がばらつく）・1990年代のCLP-560・760・840 など（9件）は、世代としてまとめるには件数や条件がそろわないため表に入れていません。</li>
@@ -259,7 +307,7 @@ export default function Page() {
         <p className="text-sm leading-relaxed mb-10">
           ヤマハ公式サイトの製品ページ（{CHECKED}確認）に掲載されている現行品は、CLPシリーズが
           <a href={YAMAHA_CLP} target="_blank" rel="noopener noreferrer" className="text-accent underline">CLP-800シリーズ</a>
-          （CLP-825・835・845・875・885 など）、CVPシリーズがCVP-905・909、CSPシリーズがCSP-255・275です（
+          （CLP-826・836・845・875・885。826と836は2026年10月発売）、CVPシリーズがCVP-905・909、CSPシリーズがCSP-255・275です（
           <a href={YAMAHA} target="_blank" rel="noopener noreferrer" className="text-accent underline">クラビノーバ製品一覧</a>
           ）。CLP-700番台以前は現行の一覧に掲載されていない旧世代です。
         </p>

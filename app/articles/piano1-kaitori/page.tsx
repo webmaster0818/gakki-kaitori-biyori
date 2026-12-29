@@ -7,6 +7,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   会社概要 https://piano1.jp/company_info/（法人番号・創業 2022年4月・大阪府公安委員会 第62227R046045号・営業所7）
 //   買取の流れ https://piano1.jp/flow/（当日〜翌日に査定結果・1週間前後で引取り・現金払い・50万円以上は振込の場合あり・減額時は無料キャンセル・搬出費 5,000〜30,000円）
 //   キャンセル https://piano1.jp/cancel/（引取2日前16時まで無料）
+//   型番別の表（#kakaku）は 2026-12-29 に同ページを取り直し、2026年の買取日がある75件を型番で集計（63件の集計は 12/6 時点のまま据え置き）
 //   古いピアノ https://piano1.jp/item/old/（買取実績63件 2026/5/25〜10/3 を当サイトが集計。中央値・製造年別は当サイトの計算）
 const ASOF = "2026年12月6日";
 const FAQ = [
@@ -16,7 +17,7 @@ const FAQ = [
   },
   {
     q: "古いピアノはいくらで売れますか？",
-    a: "公式サイトの古いピアノの買取実績63件（2026年5月〜10月）を当サイトが集計すると、中央値は55,000円でした。1979年以前の製造は中央値30,000円、1980年以降は77,500円です。機種と状態で大きく変わるため、型番と製造番号を伝えて見積りを取ってください。"
+    a: "公式サイトの古いピアノの買取実績63件（2026年5月〜10月）を当サイトが集計すると、中央値は55,000円でした。1979年以前の製造は中央値30,000円、1980年以降は77,500円です。型番別では UX3 が130,000〜205,000円、U3H が25,000〜75,000円、U1H が2,000〜10,000円です（2026年12月29日確認の75件）。機種と状態で大きく変わるため、型番と製造番号を伝えて見積りを取ってください。"
   },
   {
     q: "引取日に減額されたら断れますか？",
@@ -73,7 +74,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノワンの買取とは？古いピアノ63件の公開実績と買取条件",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano1-kaitori/",
       },
@@ -106,14 +107,131 @@ export default function Page() {
           ピアノワンの買取とは？古いピアノ63件の公開実績と買取条件
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に公式サイトを確認して記載しています。当サイトは口コミ・評価の掲載を行っていません。
+          {ASOF}に公式サイトを確認して記載しています（型番別の買取実績は2026年12月29日に確認）。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">ピアノワンは、大阪府枚方市に本社を置く株式会社ピアノ買取ピアノワン（創業 2022年4月）のピアノ買取サービスです（<a href="https://piano1.jp/company_info/" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式 会社概要</a>）。東京・横浜・埼玉・名古屋・神戸・福岡に営業所があり、営業所への持ち込みは受け付けていません。</p>
-          <p className="text-sm leading-relaxed mb-0">公式サイトが公開している古いピアノの買取実績63件（2026年5月〜10月）を当サイトが集計したところ、<strong>中央値は55,000円</strong>でした。1979年以前の製造31件の中央値は30,000円、1980年以降の製造32件は77,500円で、製造年によって大きな差があります。</p>
+          <p className="text-sm leading-relaxed mb-0">公式サイトが公開している古いピアノの買取実績63件（買取日 2026年5月〜10月3日）を当サイトが集計したところ、<strong>中央値は55,000円</strong>でした。1979年以前の製造31件の中央値は30,000円、1980年以降の製造32件は77,500円で、製造年によって大きな差があります。</p>
         </div>
+
+        <h2 id="kakaku" className="text-xl font-bold mt-10 mb-4">型番別の買取実績（2026年5月〜11月の75件）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          ピアノワンが公開している古いピアノの買取実績を、2件以上ある型番でまとめました。いちばん多い<strong>ヤマハ U3H は25,000〜75,000円</strong>、<strong>UX3 は130,000〜205,000円</strong>、<strong>U1H は2,000〜10,000円</strong>です。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">型番</th>
+                <th className="text-right px-3 py-3 font-medium whitespace-nowrap">件数</th>
+                <th className="text-right px-3 py-3 font-medium whitespace-nowrap">中央値</th>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">買取価格の範囲</th>
+                <th className="text-left px-3 py-3 font-medium whitespace-nowrap">製造年</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ UX3</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">5件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">180,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">130,000〜205,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1983〜1984年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ U3A</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">135,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">135,000〜185,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1983〜1984年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ YUX</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">120,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">100,000〜140,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1981〜1982年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ U3M</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">105,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">100,000〜120,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1980〜1982年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ YUS</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">5件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">70,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">45,000〜75,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1981〜1982年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ UX</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">7件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">55,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">40,000〜65,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1976〜1980年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ W102</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">47,500円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">40,000〜55,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1977〜1978年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ U3H</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">16件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">45,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">25,000〜75,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1973〜1980年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ W106</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">26,500円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">25,000〜28,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1977〜1978年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ U1M</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">22,500円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">20,000〜25,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1981〜1982年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ W101</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">9,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">5,000〜18,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1975〜1978年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">ヤマハ U1H</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">8件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">7,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">2,000〜10,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1972〜1979年</td>
+              </tr>
+              <tr className="border-t border-warm-200">
+                <td className="px-3 py-3 align-top whitespace-nowrap">カワイ KU10S</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 align-top text-right whitespace-nowrap">2,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">2,000円</td>
+                <td className="px-3 py-3 align-top leading-relaxed">1996〜1997年</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          出典：<a href="https://piano1.jp/item/old/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 古いピアノ買取</a>（更新日 2026年12月28日・2026年12月29日確認）の買取実績のうち、買取日が2026年5月25日〜11月15日の75件（全体の中央値は45,000円）。中央値は当サイトの計算です。状態と搬出の条件で金額は変わります。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          反対に、値段がつかず<strong>有料の引き取り</strong>になる型番もあります。同じページの相場一覧（2025年10月1日付）では、ヤマハ U1F（1970年製）が20,000円〜、U1E（1970年製）が25,000円〜、カワイ BS20（1987年製）が13,000円〜、BL51（1975年製）が40,000円〜の引取費用とされています。
+        </p>
 
         <h2 id="company" className="text-xl font-bold mt-12 mb-4">会社概要（公式サイトの記載）</h2>
         <div className="overflow-x-auto mb-4">
@@ -162,7 +280,7 @@ export default function Page() {
         </div>
         <p className="text-xs text-warm-gray mb-10">出典：<a href="https://piano1.jp/company_info/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 会社概要</a>（更新日 2026年7月30日・{ASOF}取得）。同社は年間2,000台以上を買い取っていると記載しています。</p>
 
-        <h2 id="record" className="text-xl font-bold mt-12 mb-4">古いピアノの買取実績63件の集計</h2>
+        <h2 id="record" className="text-xl font-bold mt-12 mb-4">製造年で見た63件の集計（2026年5月〜10月3日）</h2>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
             <thead className="bg-warm-50">
