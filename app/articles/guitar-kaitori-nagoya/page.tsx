@@ -7,7 +7,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/guitar-kaitori-nagoya/' },
   title: "名古屋のギター買取おすすめ3社を比較【2026年12月】高く売るコツと相場",
-  description: "名古屋でギターを売るならどこがいい？エレキ・アコギ対応のおすすめ買取3社を比較します。Gibson・Fenderなど主要モデルの週次実勢相場、大須・栄の持ち込み事情、高く売るコツまで解説します。無料査定のみの利用も可能です。",
+  description: "名古屋でギターを持ち込める7店（栄・矢場町・伏見・鶴舞ほか）を、駅から・営業時間・現金か振込かで比較。50s Les Paul Standardは6.5万〜11.6万円など10モデルの買取価格（島村楽器の掲示・2026年12月29日確認）と、おすすめ3社の比較も掲載しています。",
   openGraph: { images: ["/og-image.png"], 
     title: "名古屋のギター買取おすすめ3社を比較【2026年12月】高く売るコツと相場",
     description: "名古屋でギターを売るなら。おすすめ3社の比較と主要モデルの週次相場、高く売るコツを解説します。",
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 function Schema() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"名古屋でギターの出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。ウリエルは愛知県を出張買取の対応エリアにしています（一部対応できない市町村があります）。出張料・査定料は無料の業者がほとんどで、アンプ・エフェクターとのまとめ売りも可能です。\"}}, {\"@type\": \"Question\", \"name\": \"弦が切れている・ネックが反っているギターでも名古屋で売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で査定対象になります。状態に応じた減額はありますが、Gibson・Fenderなど人気ブランドはジャンク扱いでも値が付くことがあります。修理費が買取額の上昇分を上回ることが多いため、修理せずそのまま無料査定に出すのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"名古屋のギター買取相場はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、名古屋だけ特別に高い・安いということは基本的にありません。買取店の提示額は中央値の概ね50〜70%が目安です。\"}}, {\"@type\": \"Question\", \"name\": \"ギター1本だけでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"1本から買取可能です。店頭持ち込みならその場で現金化でき、宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"名古屋のギター買取おすすめ3社を比較【2026年12月】高く売るコツと相場\", \"datePublished\": \"2026-07-04\", \"dateModified\": \"2026-07-04\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"名古屋でギターの出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。ウリエルは愛知県を出張買取の対応エリアにしています（一部対応できない市町村があります）。出張料・査定料は無料の業者がほとんどで、アンプ・エフェクターとのまとめ売りも可能です。\"}}, {\"@type\": \"Question\", \"name\": \"弦が切れている・ネックが反っているギターでも名古屋で売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で査定対象になります。状態に応じた減額はありますが、Gibson・Fenderなど人気ブランドはジャンク扱いでも値が付くことがあります。修理費が買取額の上昇分を上回ることが多いため、修理せずそのまま無料査定に出すのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"名古屋のギター買取相場はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、名古屋だけ特別に高い・安いということは基本的にありません。買取店の提示額は中央値の概ね50〜70%が目安です。\"}}, {\"@type\": \"Question\", \"name\": \"ギター1本だけでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"1本から買取可能です。店頭持ち込みならイシバシ楽器やロッキンなどはその場で現金を受け取れます（島村楽器は銀行振込のみ）。宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"名古屋のギター買取おすすめ3社を比較【2026年12月】高く売るコツと相場\", \"datePublished\": \"2026-07-04\", \"dateModified\": \"2026-12-29\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"ギター買取\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"ギター買取 名古屋\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori-nagoya/\"}]}" }} />
     </>
   );
@@ -72,12 +72,57 @@ export default function Page() {
           <p className="text-warm-gray text-sm leading-relaxed">
             名古屋（愛知県名古屋市）でギターの買取を検討している方へ。本記事では、名古屋で利用できるギター買取おすすめ3社の比較、Gibson・Fenderなど主要モデルの週次実勢相場（ヤフオク!落札データを毎週独自集計）、店頭・出張・宅配それぞれの売り方、高く売るコツまで解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月1日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月29日</p>
         </header>
+
+        <section id="shops" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">名古屋でギターを持ち込める店（早見表・7店）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">ギターを持ち込める店は栄・矢場町・伏見に集まっています。<strong>その日に現金がほしいなら、イシバシ楽器 名古屋栄店・ロッキン名古屋栄店・楽器の買取屋さん 名古屋守山店</strong>が候補です。島村楽器は現金払いをしておらず銀行振込のみですが、持ち込みで査定額が5%上がります（各店の公式ページで2026年12月29日に確認）。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">店</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">所在地・駅から</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">営業時間</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">支払い</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://www.ishibashi.co.jp/kaitori/tentou/nagoya-sakae.html" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器 名古屋栄店</a></td><td className="px-3 py-2 min-w-[11rem]">中区栄3-4-5 スカイル9F／栄駅 徒歩約5分</td><td className="px-3 py-2 min-w-[8rem]">11:00〜20:00</td><td className="px-3 py-2 min-w-[8rem]">その場で現金（査定合計50万円以上は振込）</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://www.rockin.co.jp/buy/nagoya_guitar/" target="_blank" rel="nofollow noopener" className="underline">ロッキン名古屋栄店</a></td><td className="px-3 py-2 min-w-[11rem]">中区栄3-32-6 BECOME SAKAE 10F／矢場町駅 徒歩2分</td><td className="px-3 py-2 min-w-[8rem]">11:00〜20:00（水曜定休）</td><td className="px-3 py-2 min-w-[8rem]">その場で現金（金額により振込）</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://www.kurosawagakki.com/sh_nagoya/index.html" target="_blank" rel="nofollow noopener" className="underline">クロサワ楽器 名古屋店</a></td><td className="px-3 py-2 min-w-[11rem]">中区栄2-3-1 名古屋広小路ビルヂング 地下1階／伏見駅4番出口 徒歩約4分</td><td className="px-3 py-2 min-w-[8rem]">月〜土11:00〜20:00・日祝11:00〜19:00</td><td className="px-3 py-2 min-w-[8rem]">店舗ページで確認できず</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://www.shimamura.co.jp/shop/nagoya/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器 名古屋パルコ店</a></td><td className="px-3 py-2 min-w-[11rem]">中区栄3-29-1 名古屋パルコ南館6F</td><td className="px-3 py-2 min-w-[8rem]">10:00〜20:00</td><td className="px-3 py-2 min-w-[8rem]">銀行振込のみ</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://www.shimamura.co.jp/shop/nagoya-repair-guitar/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器 名古屋ギター&amp;リペア店</a></td><td className="px-3 py-2 min-w-[11rem]">中区千代田5-4-26 S&amp;Tビル／鶴舞駅 徒歩7分</td><td className="px-3 py-2 min-w-[8rem]">11:00〜19:30（木曜定休）</td><td className="px-3 py-2 min-w-[8rem]">銀行振込のみ</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://www.shimamura.co.jp/shop/nagoya-noritake/used/" target="_blank" rel="nofollow noopener" className="underline">島村楽器 名古屋則武新町店</a></td><td className="px-3 py-2 min-w-[11rem]">西区則武新町3-1-17 イオンモール Nagoya Noritake Garden 3F／亀島駅 徒歩6分</td><td className="px-3 py-2 min-w-[8rem]">10:00〜21:00</td><td className="px-3 py-2 min-w-[8rem]">銀行振込のみ</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium min-w-[9rem]"><a href="https://gakkikaitori.co.jp/kaitori/shop/" target="_blank" rel="nofollow noopener" className="underline">楽器の買取屋さん 名古屋守山店</a></td><td className="px-3 py-2 min-w-[11rem]">守山区瀬古東2-919（駐車場あり）</td><td className="px-3 py-2 min-w-[8rem]">10:00〜19:00</td><td className="px-3 py-2 min-w-[8rem]">その場で現金</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed">年末年始は営業時間が変わる店があります。島村楽器はほかにイオンモール名古屋茶屋店・ららぽーと名古屋みなとアクルス店でも買取を受け付けています。ロッキンは18歳未満と高校生からの買取を断っており、保護者の同伴と保護者名義での買取が必要としています。</p>
+        </section>
+
+        <section id="price" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
+          <h2 className="font-bold text-lg mb-2">ギターの買取価格（島村楽器の掲示・10モデル）</h2>
+          <p className="text-sm text-warm-gray leading-relaxed mb-3">名古屋にも店舗がある島村楽器が公式に掲示している買取価格です。Gibson の 50s Les Paul Standard は65,000〜116,000円、Fender の Player Stratocaster は32,000〜58,000円です。A・B・C は状態の良い順です。</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
+              <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">モデル</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">A</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">B</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">C</th></tr></thead>
+              <tbody className="divide-y divide-warm-border">
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Gibson 50s Les Paul Standard (EB)</td><td className="px-3 py-2">¥116,000</td><td className="px-3 py-2">¥94,000</td><td className="px-3 py-2">¥65,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Gibson SG Standard (EB)</td><td className="px-3 py-2">¥85,000</td><td className="px-3 py-2">¥69,000</td><td className="px-3 py-2">¥48,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Gibson J-45 Standard（アコギ）</td><td className="px-3 py-2">¥201,000</td><td className="px-3 py-2">¥167,000</td><td className="px-3 py-2">¥123,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Martin D-28 Standard（アコギ）</td><td className="px-3 py-2">¥211,000</td><td className="px-3 py-2">¥172,000</td><td className="px-3 py-2">¥119,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Fender American Professional II Stratocaster Anniversary</td><td className="px-3 py-2">¥134,000</td><td className="px-3 py-2">¥109,000</td><td className="px-3 py-2">¥76,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Fender Player Stratocaster</td><td className="px-3 py-2">¥58,000</td><td className="px-3 py-2">¥47,000</td><td className="px-3 py-2">¥32,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">PRS CUSTOM 24</td><td className="px-3 py-2">¥307,000</td><td className="px-3 py-2">¥249,000</td><td className="px-3 py-2">¥172,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Ibanez RG550</td><td className="px-3 py-2">¥52,000</td><td className="px-3 py-2">¥43,000</td><td className="px-3 py-2">¥29,000</td></tr>
+                <tr className="bg-white"><td className="px-3 py-2 font-medium">Epiphone SG Standard</td><td className="px-3 py-2">¥27,000</td><td className="px-3 py-2">¥21,000</td><td className="px-3 py-2">¥15,000</td></tr>
+                <tr className="bg-cream/50"><td className="px-3 py-2 font-medium">Musicman STINGRAY（ベース）</td><td className="px-3 py-2">¥122,000</td><td className="px-3 py-2">¥99,000</td><td className="px-3 py-2">¥68,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray leading-relaxed">出典：<a href="https://www.shimamura.co.jp/used/search.html" target="_blank" rel="nofollow noopener" className="underline">島村楽器 買取価格検索</a>（2026年12月29日確認）。同じモデルでも色・仕様・年式で掲示価格が分かれます。</p>
+        </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
           <ol className="space-y-1.5 text-sm text-accent list-decimal list-inside">
+            <li><a href="#shops" className="hover:underline">名古屋でギターを持ち込める店（早見表）</a></li>
+            <li><a href="#price" className="hover:underline">ギターの買取価格（10モデル）</a></li>
             <li><a href="#comparison" className="hover:underline">名古屋対応のギター買取おすすめ3社比較</a></li>
             <li><a href="#souba" className="hover:underline">ギターの買取相場【週次更新】</a></li>
             <li><a href="#local" className="hover:underline">名古屋でギターを売る3つの方法と持ち込み事情</a></li>
@@ -140,7 +185,7 @@ export default function Page() {
 
           <h3>店頭買取（持ち込み）── 即日現金化したい方に</h3>
           <p>大須は名古屋最大の楽器街で、コメ兵のギターフロア（名古屋本店 本館5F）をはじめ楽器店が集中しています。栄にはイシバシ楽器・クロサワ楽器・ロッキンなど大手チェーンが揃っており、店頭持ち込みの選択肢が全国有数に豊富なエリアです。</p>
-          <p>店頭買取のメリットはその場で現金化できることです。ギター1本なら持ち運びやすいため、店頭・出張・宅配の中でも選びやすい方法です。</p>
+          <p>店頭買取のメリットは、その場で査定額が分かることです。支払いは店で異なり、イシバシ楽器やロッキンなどはその場で現金を受け取れます（島村楽器は銀行振込のみ）。ギター1本なら持ち運びやすいため、店頭・出張・宅配の中でも選びやすい方法です。</p>
 
           <h3>出張買取 ── 複数の機材をまとめて売りたい方に</h3>
           <p>ウリエルは愛知県を出張買取の対応エリアにしています（一部対応できない市町村があります）。出張料・査定料は無料の業者がほとんどで、アンプやエフェクター、ケースなど機材一式をまとめて査定してもらえます。本数が多い場合や大型アンプがある場合は出張買取が便利です。</p>
@@ -207,7 +252,7 @@ export default function Page() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                1本から買取可能です。店頭持ち込みならその場で現金化でき、宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。
+                1本から買取可能です。店頭持ち込みならイシバシ楽器やロッキンなどはその場で現金を受け取れます（島村楽器は銀行振込のみ）。宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。
               </div>
             </details>
           </div>

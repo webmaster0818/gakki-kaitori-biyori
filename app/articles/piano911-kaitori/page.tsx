@@ -8,7 +8,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   ピアノ買取について https://piano911.jp/usp/（ヤマハ・カワイのアコースティックピアノのみ・北海道/沖縄/離島を除く・引取運搬無料・現金払い・3〜4日）
 //   買取実績 https://piano911.jp/jisseki/（一覧1ページ目の12件の地域・年代を当サイトが数えた）／寄贈 https://piano911.jp/kizou/
 //   比較の相手：ヤマハピアノサービス https://www.yamahapianoservice.co.jp/kaitori/・ピアノワン https://piano1.jp/flow/
-const ASOF = "2026年12月6日";
+const ASOF = "2026年12月29日";
 const FAQ = [
   {
     q: "ピアノ買取911はどこの会社ですか？",
@@ -25,6 +25,10 @@ const FAQ = [
   {
     q: "代金はいつ受け取れますか？",
     a: "引取日に、査定額と同額をその場で現金で支払うと案内しています。電話で伝えた内容が実際と大きく違う場合や、特殊作業が加わる場合は、金額が変わることがあります。"
+  },
+  {
+    q: "ピアノ買取911の買取価格はいくらですか？",
+    a: "公式サイトの買取実績に買取額の記載はなく、電話で査定額が決まります。比べる目安として、別会社のピアノワンが公開する1都3県の実績では、アップライトの中央値がヤマハ73件で70,000円、カワイ35件で5,000円でした（2026年12月29日に当サイトが集計）。"
   }
 ];
 
@@ -73,7 +77,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノ買取911とは？ヤマハ・カワイ専門の買取条件と対応地域",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano911-kaitori/",
       },
@@ -114,6 +118,85 @@ export default function Page() {
           <p className="text-sm leading-relaxed mb-3">ピアノ買取911は、センチュリー・オー・カンパニーが運営するピアノ買取サービスです（<a href="https://piano911.jp/company/" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式 会社案内</a>）。本社は千葉県長生郡一宮町、総合受付は東京都中央区日本橋人形町にあります。</p>
           <p className="text-sm leading-relaxed mb-0">買い取るのは<strong>ヤマハとカワイのアコースティックピアノだけ</strong>です。電子ピアノ・エレクトーン・他メーカーのピアノは対象外で、北海道・沖縄・離島も対象外です。査定は電話で行い、引取日に査定額と同額を現金で支払うと案内しています。</p>
         </div>
+
+        <h2 id="price" className="text-xl font-bold mt-12 mb-4">査定額を比べる目安：ヤマハ・カワイの買取額（別会社の公開実績）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          ピアノ買取911の公式サイトの買取実績には、買取額の記載がありません。電話で出た金額を比べられるように、<strong>別会社のピアノワン</strong>が公開する東京・神奈川・千葉・埼玉の買取実績から、アップライト108件をメーカーと製造年で集計しました。ピアノ買取911の買取額ではありません。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">メーカー・製造年</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ（全体）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">73件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">70,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜415,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1979年以前</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">32,500円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜70,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1980年代</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">24件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">97,500円</td>
+                <td className="px-3 py-3 leading-relaxed">10,000〜250,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1990年代</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">22件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">160,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜415,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・2000年以降</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">60,000円</td>
+                <td className="px-3 py-3 leading-relaxed">30,000〜290,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">カワイ（全体）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">35件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">5,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜60,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">カワイ・1980年代</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">13件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">8,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜40,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">カワイ・1990年代</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">13件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜50,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">カワイ・2000年以降</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">8件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">12,500円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜60,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：ピアノワンの<a href="https://piano1.jp/tokyo/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">東京</a>・<a href="https://piano1.jp/kanagawa/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">神奈川</a>・<a href="https://piano1.jp/chiba/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">千葉</a>・<a href="https://piano1.jp/saitama/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">埼玉</a>の買取実績（2026年12月29日取得）。グランドピアノは除きました。製造年の記載がない実績は「全体」にだけ含めています。公開された事例だけの集計で、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          ヤマハは1990年代製が高く、1979年以前の製造でも値段が付いています。カワイは半数が5,000円以下です。同じ年代でも機種と状態で大きく変わるため、型番と製造番号を伝えて2社以上の金額を比べてください。
+        </p>
 
         <h2 id="company" className="text-xl font-bold mt-12 mb-4">運営会社（公式サイトの記載）</h2>
         <div className="overflow-x-auto mb-4">
@@ -192,7 +275,7 @@ export default function Page() {
 
         <h2 id="record" className="text-xl font-bold mt-12 mb-4">公開されている買取実績の傾向</h2>
         <p className="text-sm leading-relaxed mb-4"><a href="https://piano911.jp/jisseki/" target="_blank" rel="noopener noreferrer" className="text-accent underline">買取実績の一覧</a>の1ページ目（12件）を当サイトが数えたところ、所在地は横浜市・栃木県・群馬県・埼玉県が3件ずつで、すべて関東でした。製造年が書かれたものは1985年製・1987年製・1989年製・1990年代製など、1980〜1990年代のピアノが中心です。</p>
-        <p className="text-sm leading-relaxed mb-10">実績の各記事には金額が載っていないため、当サイトでは買取価格の目安を出していません。金額を比べたい場合は、買取価格を公開している業者の実績と見比べてください。</p>
+        <p className="text-sm leading-relaxed mb-10">実績の各記事には金額が載っていません。金額を比べたい場合は、<a href="#price" className="text-accent underline">ピアノワンの公開実績の集計</a>と見比べてください。</p>
 
         <h2 id="other" className="text-xl font-bold mt-12 mb-4">ほかのピアノ買取業者との条件の違い</h2>
         <div className="overflow-x-auto mb-4">

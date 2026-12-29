@@ -55,6 +55,10 @@ const FAQ = [
     q: "古い電子ピアノでも埼玉で売れますか？",
     a: "島村楽器は製造から8年以上の電子ピアノを買取できないとしています。高く売れるドットコムは製造から5年ほどを目安としつつ人気シリーズは相談可とし、楽器の買取屋さんは公式に年式の基準を記載していません。",
   },
+  {
+    q: "埼玉でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する埼玉県の買取実績では、アップライト25件の中央値が25,000円（1,000〜280,000円）です。ヤマハ17件の中央値は60,000円、カワイ8件は6,000円でした（2026年12月29日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -87,7 +91,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-saitama/" },
   title: "埼玉で電子ピアノを売るには？出張買取3社の比較と、さいたま市の粗大ごみ（大人2人で運べるものに限る）【2026年12月】",
   description:
-    "埼玉県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムを公式情報で比較。年式の基準・出張費・支払い方法の違いと、さいたま市で電子ピアノを粗大ごみに出せる条件（鍵盤2段まで・大人2人で運べるもの）・手数料を掲載。",
+    "埼玉県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムを公式情報で比較。年式の基準・出張費・支払い方法の違いと、さいたま市で電子ピアノを粗大ごみに出せる条件（鍵盤2段まで・大人2人で運べるもの）・手数料を掲載。アップライト・グランドピアノの県内の買取実績29件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "埼玉で電子ピアノを売るには？出張買取3社の比較【2026年12月】",
@@ -103,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "埼玉で電子ピアノを売るには？出張買取3社の比較とさいたま市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-saitama/",
       },
@@ -136,7 +140,7 @@ export default function Page() {
           埼玉で電子ピアノを売るには？出張買取3社の比較とさいたま市の粗大ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月29日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -148,6 +152,91 @@ export default function Page() {
             違いが出るのは<strong>年式の基準と支払い方法</strong>です。島村楽器は製造から8年以上を買取不可とし、支払いは現物確認後の口座振込です。楽器の買取屋さんと高く売れるドットコムは訪問時に査定し、原則その場で現金で支払うとしています。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを埼玉県で売る場合（買取実績29件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する埼玉県の買取実績29件では、<strong>ヤマハのアップライトは中央値60,000円、カワイは6,000円</strong>でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">25件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">25,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜280,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">17件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">60,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜280,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">8件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">6,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜25,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">670,000円</td>
+                <td className="px-3 py-3 leading-relaxed">190,000〜950,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/saitama/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 埼玉県のピアノ買取実績</a>（買取日 2025年5月30日〜2026年11月26日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          最高は川越市の UX10A（1992年製・戸建て2階からクレーン搬出）280,000円、次が上尾市の U30A（1993年製）240,000円です。川越市ではほかに U3H（1977年製）70,000円、MC301（1987年製）25,000円があります。同じヤマハでも、1971年製の U1G は2,000円、U3F は10,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">埼玉県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/saitama/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">埼玉営業所（さいたま市大宮区宮町・持ち込みは不可）。県内の市町村を対応エリアに掲載</td>
+                <td className="px-3 py-3 leading-relaxed">搬出・運送費を差し引いた額を提示し、後からの請求なし。引き取り当日に現金（50万円以上は振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに埼玉。店舗一覧に大宮店（さいたま市大宮区桜木町）</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano.miki.co.jp/purchase/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">三木楽器ピアノ買取センター</a></td>
+                <td className="px-3 py-3 leading-relaxed">対象地域に埼玉県</td>
+                <td className="px-3 py-3 leading-relaxed">査定見積りは無料。引き取り時に運送業者がその場で支払いを代行（高額品は振込の相談あり）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月29日取得）。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">埼玉に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

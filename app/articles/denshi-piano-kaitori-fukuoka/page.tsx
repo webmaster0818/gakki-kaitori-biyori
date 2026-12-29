@@ -72,6 +72,10 @@ const FAQ = [
     q: "製造から何年までなら売れますか？",
     a: "島村楽器は製造から8年以上の電子ピアノを買取できないとし、高く売れるドットコムは製造から5年ほどを目安としています（それ以上も相談可）。楽器の買取屋さんは公式に年式の基準を記載していません。年式の古い電子ピアノの買取実績は、古い電子ピアノの買取のページにまとめています。",
   },
+  {
+    q: "福岡でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する福岡県の買取実績では、アップライト20件（すべてヤマハ）の中央値が130,000円（7,000〜410,000円）です（2026年12月29日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -104,7 +108,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-fukuoka/" },
   title: "福岡で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と福岡市の粗大ごみ手数料【2026年12月】",
   description:
-    "福岡県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準（8年・5年目安）、搬出費、支払い方法を公式情報で比較。福岡県での買取実績2件と、福岡市の粗大ごみ手数料（1,000円）・持ち出しサービスも掲載。",
+    "福岡県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準（8年・5年目安）、搬出費、支払い方法を公式情報で比較。福岡県での買取実績2件と、福岡市の粗大ごみ手数料（1,000円）・持ち出しサービスも掲載。アップライト・グランドピアノの県内の買取実績22件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "福岡で電子ピアノを売るには？出張買取3社の比較【2026年12月】",
@@ -120,7 +124,7 @@ export default function Page() {
         "@type": "Article",
         headline: "福岡で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と福岡市の粗大ごみ手数料",
         datePublished: "2026-11-28",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-fukuoka/",
       },
@@ -153,7 +157,7 @@ export default function Page() {
           福岡で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と福岡市の粗大ごみ手数料
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと福岡市の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと福岡市の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月29日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -167,6 +171,79 @@ export default function Page() {
             売れなかった場合、福岡市の粗大ごみ手数料は<strong>1,000円</strong>（イスは別料金）です。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを福岡県で売る場合（買取実績22件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する福岡県の買取実績22件では、<strong>アップライト20件の中央値は130,000円</strong>でした。22件はすべてヤマハです。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">130,000円</td>
+                <td className="px-3 py-3 leading-relaxed">7,000〜410,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">310,000円・420,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/fukuoka/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 福岡県のピアノ買取実績</a>（買取日 2025年8月9日〜2026年11月28日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          最高は大牟田市の YU5（1997年製）410,000円、次が福岡市の UX30A（1994年製・マンション）350,000円です。北九州市は W3AMHC（1991年製）200,000円、U10A（1990年製）100,000円、YUS（1982年製）75,000円の3件です。1970年代の U1H・U3H は7,000〜45,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">福岡県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/fukuoka/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">福岡営業所（福岡市博多区博多駅東・持ち込みは不可）。県内の市町村を対応エリアに掲載。能古島・玄界島・相島などの離島は要問い合わせ</td>
+                <td className="px-3 py-3 leading-relaxed">搬出・運送費は同社負担で、提示額がそのまま手取り。引き取り当日に現金（50万円以上は振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに福岡。店舗一覧に福岡店（柳川市三橋町）</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano.miki.co.jp/purchase/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">三木楽器ピアノ買取センター</a></td>
+                <td className="px-3 py-3 leading-relaxed">対象地域に福岡県（離島を除く）</td>
+                <td className="px-3 py-3 leading-relaxed">査定見積りは無料。引き取り時に運送業者がその場で支払いを代行（高額品は振込の相談あり）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月29日取得）。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">福岡県に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

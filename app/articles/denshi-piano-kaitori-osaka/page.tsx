@@ -56,6 +56,10 @@ const FAQ = [
     q: "マンションの上の階からでも引き取ってもらえますか？",
     a: "島村楽器は、階段作業などのオプション作業を有料とし、その代金を買取金額から差し引くとしています。楽器の買取屋さんは搬出費用を無料としています。エレベーターの有無や階段の幅は、申し込み時に伝えておくと確認が早く進みます。",
   },
+  {
+    q: "大阪でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する大阪府の買取実績では、アップライト26件の中央値が70,000円（2,000〜390,000円）です（2026年12月29日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -104,7 +108,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大阪で電子ピアノを売るには？出張買取3社の対象地域・年式の基準・搬出費",
         datePublished: "2026-11-28",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-osaka/",
       },
@@ -137,7 +141,7 @@ export default function Page() {
           大阪で電子ピアノを売るには？出張買取3社の対象地域・年式の基準・搬出費
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと大阪市の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと大阪市の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月29日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -151,6 +155,55 @@ export default function Page() {
             売れなかった場合、大阪市の粗大ごみ手数料は<strong>1,000円</strong>です。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを大阪府で売る場合（買取実績30件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する大阪府の買取実績30件では、<strong>アップライト26件の中央値は70,000円</strong>でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">26件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">70,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">24件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">75,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">20,000円・60,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">380,000円</td>
+                <td className="px-3 py-3 leading-relaxed">160,000〜850,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/osaka/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 大阪府のピアノ買取実績</a>（買取日 2025年5月2日〜2026年11月22日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          府内に拠点がある業者の搬出費用・支払い方法は、<Link href="/articles/piano-kaitori-osaka/" className="text-accent underline">大阪のピアノ買取</Link>で比べています。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">大阪府に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

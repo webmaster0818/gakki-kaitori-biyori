@@ -55,6 +55,10 @@ const FAQ = [
     q: "古い電子ピアノでも奈良で売れますか？",
     a: "島村楽器は製造から8年以上の電子ピアノを買取できないとしています。高く売れるドットコムは製造から5年ほどを目安としつつ人気シリーズは相談可とし、楽器の買取屋さんは公式に年式の基準を記載していません。",
   },
+  {
+    q: "奈良でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する奈良県の買取実績では、アップライト17件の中央値が40,000円（2,000〜400,000円）です。ヤマハ13件の中央値は85,000円、カワイ4件は30,000円でした（2026年12月29日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -87,7 +91,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-nara/" },
   title: "奈良で電子ピアノを売るには？出張買取3社の対象地域（吉野郡・宇陀市・五條市の扱い）と奈良市の大型ごみ【2026年12月】",
   description:
-    "奈良県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器は吉野郡・宇陀郡・宇陀市・五條市を対象外としています。奈良市のごみ分別事典での電子ピアノの扱い（大型ごみ・工場持込）も掲載。",
+    "奈良県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器は吉野郡・宇陀郡・宇陀市・五條市を対象外としています。奈良市のごみ分別事典での電子ピアノの扱い（大型ごみ・工場持込）も掲載。アップライト・グランドピアノの県内の買取実績19件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "奈良で電子ピアノを売るには？出張買取3社の対応【2026年12月】",
@@ -103,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "奈良で電子ピアノを売るには？出張買取3社の対象地域と奈良市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-nara/",
       },
@@ -136,7 +140,7 @@ export default function Page() {
           奈良で電子ピアノを売るには？出張買取3社の対象地域と奈良市の大型ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月29日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -148,6 +152,91 @@ export default function Page() {
             ただし島村楽器は、<strong>吉野郡・宇陀郡・宇陀市・五條市を対象外</strong>としています（{ASOF}確認）。県南部・東部にお住まいの場合は、楽器の買取屋さんか高く売れるドットコムが候補です。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを奈良県で売る場合（買取実績19件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する奈良県の買取実績19件では、<strong>ヤマハのアップライトは中央値85,000円、カワイは30,000円</strong>でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">17件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">40,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜400,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">13件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">85,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜400,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">30,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜40,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">400,000円・430,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/nara/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 奈良県のピアノ買取実績</a>（買取日 2025年9月25日〜2026年11月16日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          最高は生駒市の YU11TA2（2020年製）400,000円、奈良市のアップライトでは U3A（1986年製）190,000円です。島村楽器が電子ピアノの出張買取の対象外にしている五條市で2件（W102BW 95,000円・U3H 30,000円、どちらも2階からクレーン搬出）、宇陀市で1件（カワイ US55 30,000円）の実績があります。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">奈良県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/nara/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内の市町村を対応エリアに掲載（五條市・宇陀市・吉野郡の町村を含む）。奈良県に営業所の記載はなく、本社は大阪府枚方市</td>
+                <td className="px-3 py-3 leading-relaxed">搬出・運送費は計算済みで、別途の請求なし。引き取り当日に現金（50万円以上は振込の場合あり）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに奈良。店舗一覧に奈良神殿店（奈良市神殿町）</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano.miki.co.jp/purchase/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">三木楽器ピアノ買取センター</a></td>
+                <td className="px-3 py-3 leading-relaxed">対象地域に奈良県</td>
+                <td className="px-3 py-3 leading-relaxed">査定見積りは無料。引き取り時に運送業者がその場で支払いを代行（高額品は振込の相談あり）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月29日取得）。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">奈良に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

@@ -55,6 +55,10 @@ const FAQ = [
     q: "横浜市で電子ピアノを粗大ごみに出すにはどうすればいいですか？",
     a: "横浜市は粗大ごみの処分に事前の申し込みと手数料が必要で、品目ごとの手数料は市の「粗大ごみ処理手数料（インターネット品目一覧）」で案内しています。申し込みは粗大ごみ受付センターで受け付けており、インターネット・LINE・チャットからは24時間申し込めます。",
   },
+  {
+    q: "横浜でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する神奈川県の買取実績では、アップライト28件の中央値が57,500円（1,000〜415,000円）です。横浜市の例では UX30A（1992年製）が300,000円、U100（1994年製・鼠の被害あり）が75,000円、MC301（1985年製）が10,000円でした（2026年12月29日確認）。機種と製造年で大きく変わります。",
+  },
 ];
 
 function Breadcrumb() {
@@ -103,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kanagawa/",
       },
@@ -136,7 +140,7 @@ export default function Page() {
           神奈川で電子ピアノを売るには？出張買取3社の対象地域・年式の基準と買取実績
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと横浜市の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと横浜市の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月29日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -148,6 +152,55 @@ export default function Page() {
             神奈川県での公開実績には、2015年製のヤマハ クラビノーバ CLP-545WA が<strong>23,000円</strong>で買い取られた例があります。製造から10年を超える機種で、島村楽器の「製造から8年以上は買取不可」の基準では対象外です。古い機種ほど、依頼先を変えて見積もりを取る意味があります。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを神奈川県で売る場合（買取実績30件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する神奈川県の買取実績30件では、<strong>ヤマハのアップライトは中央値90,000円、カワイは5,500円</strong>でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">28件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">57,500円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜415,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">90,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜415,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">8件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">5,500円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜60,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">1,150,000円・1,450,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/kanagawa/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 神奈川県のピアノ買取実績</a>（買取日 2025年8月28日〜2026年11月16日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          横浜市では UX30A（1992年製・1993年製）が各300,000円、U30Bl（1988年製）と UX3 が各180,000円でした。横浜に拠点がある買取業者の対象地域・搬出費用・支払い方法は、<Link href="/articles/piano-kaitori-kanagawa/" className="text-accent underline">神奈川のピアノ買取</Link>で比べています。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">神奈川県に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

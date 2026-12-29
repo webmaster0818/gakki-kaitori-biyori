@@ -39,7 +39,7 @@ const DEALERS: { name: string; base: string; area: string; cost: string; pay: st
   },
   {
     name: "ピアノの買取屋さん",
-    base: "運営は UNISOUND 株式会社（横浜市）。府内の拠点の記載なし",
+    base: "公式の店舗一覧に大阪心斎橋店（大阪市中央区）・大阪門真店（門真市）。運営は UNISOUND 株式会社（横浜市）",
     area: "出張対応エリア33都府県に大阪",
     cost: "出張・査定・搬出は基本無料。クレーン専用車などの特殊作業は別料金",
     pay: "搬出日にその場で現金",
@@ -58,7 +58,7 @@ const OSAKA_CASES: { place: string; model: string; price: string }[] = [
 const FAQ = [
   {
     q: "大阪に拠点があるピアノ買取業者はどこですか？",
-    a: `当サイトが公式サイトで確認したのは、本社が堺市堺区にあるタケモトピアノと、大阪・本町のピアノ専門店「開成館」を持つ三木楽器（ピアノ買取センター）の2社です（${ASOF}確認）。ピアノの買取屋さんも出張対応エリアに大阪を挙げていますが、運営会社は横浜市で、府内の拠点の記載はありません。`,
+    a: `当サイトが公式サイトで確認したのは、本社が堺市堺区にあるタケモトピアノと、大阪・本町のピアノ専門店「開成館」を持つ三木楽器（ピアノ買取センター）の2社です（${ASOF}確認）。ほかに、ピアノワンの本社が枚方市にあり、横浜市の会社が運営するピアノの買取屋さんも店舗一覧に大阪心斎橋店・大阪門真店を載せています（2026年12月29日確認）。`,
   },
   {
     q: "大阪市でピアノを粗大ごみに出せますか？",
@@ -120,7 +120,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大阪でピアノを売るには？府内に拠点がある買取2社と出張3社の搬出費用・府内の買取機種",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-osaka/",
       },
@@ -153,7 +153,7 @@ export default function Page() {
           大阪でピアノを売るには？府内に拠点がある買取2社と出張3社の搬出費用・府内の買取機種
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に各社の公式サイトと大阪市の公式ページを確認して記載しています。対象はアップライトピアノ・グランドピアノです（電子ピアノは
+          {ASOF}に各社の公式サイトと大阪市の公式ページを確認して記載しています。対象はアップライトピアノ・グランドピアノです（ピアノワンの実績と各社の府内の店舗は2026年12月29日に確認。電子ピアノは
           <Link href="/articles/denshi-piano-kaitori-osaka/" className="underline hover:text-accent">大阪の電子ピアノ買取</Link>
           、ギターなど楽器全般は
           <Link href="/articles/osaka-gakki-kaitori/" className="underline hover:text-accent">大阪の楽器買取</Link>
@@ -164,13 +164,92 @@ export default function Page() {
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
             大阪府には、府内に拠点があるピアノ買取業者として<strong>タケモトピアノ（本社 堺市堺区）</strong>と<strong>三木楽器ピアノ買取センター（大阪・本町の三木楽器 開成館）</strong>があります。
-            このほか、横浜市の運営会社によるピアノの買取屋さんも出張対応エリアに大阪を挙げています。
+            このほか、ピアノワンの本社が枚方市にあり、横浜市の会社が運営するピアノの買取屋さんも府内に2店（心斎橋・門真）を載せています。
           </p>
           <p className="text-sm leading-relaxed mb-0">
-            3社とも査定は無料で、通常の搬出に費用はかかりません。費用が発生するのは、クレーンなどの特殊作業が必要な場合です。
-            価格の目安を事前に知りたい場合は、機種・製造年ごとの標準買取価格を公開している三木楽器の一覧が参考になります。
+            タケモトピアノ・三木楽器・ピアノの買取屋さんは査定が無料で、通常の搬出に費用はかかりません。費用が発生するのは、クレーンなどの特殊作業が必要な場合です。
+            ピアノワンが公開する府内の買取実績では、アップライト26件の中央値が<strong>70,000円</strong>でした（下の表）。
           </p>
         </div>
+
+        <h2 id="jisseki" className="text-xl font-bold mt-12 mb-4">大阪府のピアノの買取実績30件の集計（ピアノワン公開分）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          枚方市に本社があるピアノワンは、府内の買取実績30件を機種・製造年・搬出方法つきで公開しています。当サイトで集計すると、ヤマハのアップライトは1979年以前の製造で中央値15,000円、2000年以降の製造で147,500円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">26件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">70,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1979年以前</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">7件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">15,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜70,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1980年代</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">105,000円</td>
+                <td className="px-3 py-3 leading-relaxed">30,000〜170,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1990年代</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">9件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">95,000円</td>
+                <td className="px-3 py-3 leading-relaxed">20,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・2000年以降</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">147,500円</td>
+                <td className="px-3 py-3 leading-relaxed">100,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">戸建て1階・通常搬出</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">15件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">60,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">エレベーター搬出</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">95,000円</td>
+                <td className="px-3 py-3 leading-relaxed">20,000〜390,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">戸建て2階・クレーン搬出</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">6件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">102,500円</td>
+                <td className="px-3 py-3 leading-relaxed">55,000〜150,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">380,000円</td>
+                <td className="px-3 py-3 leading-relaxed">160,000〜850,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/osaka/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 大阪府のピアノ買取実績</a>（買取日 2025年5月2日〜2026年11月22日・2026年12月29日取得）。公開された事例だけの集計で、相場そのものではありません。外階段から搬出した1件は搬出方法別に含めていません。件数の少ない区分は参考にとどめてください。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          最高は守口市の UX30A（1993年製）と箕面市の YU11（2018年製）の390,000円です。U3H は守口市で70,000円、大阪市の2階からのクレーン搬出で55,000円、1967年製の U3E は2,000円でした。ピアノワンは搬出・運送費を計算済みの額を提示し、提示額がそのまま受取額になるとしています。引き取り後に現場で現金払い（基準額50万円を超える分は振込）、お客様都合のキャンセルは引き取り日の2日前16時まで無料です。本社へのピアノの持ち込みは受け付けていません。
+        </p>
 
         <h2 id="dealers" className="text-xl font-bold mt-12 mb-4">大阪府でピアノを出張買取する3社</h2>
         <div className="overflow-x-auto mb-4">
