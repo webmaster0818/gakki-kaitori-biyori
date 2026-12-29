@@ -3,7 +3,7 @@ import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-11-20 深夜02時の回）「楽器買取 島根」。shiga-gakki-kaitori（11/18）と同じ構成。
-// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-20 取得・HTMLコメントと script は除外）から。
+// ⚠️ 本文の事実はすべて各社の公式サイト（2026-11-20 取得・2026-12-29 全出典を再照合。HTMLコメントと script は除外）から。
 //   ハードオフ 店舗検索: https://www.hardoff.co.jp/shop/list/?t1=on&a=32（2件・出張買取受付の表示）・店頭 /sell/tentou/
 //   島村楽器 店舗一覧: https://www.shimamura.co.jp/shops/index.html（イオンモール出雲店は「買取受付」「中古取扱」とも off 表示）・/shop/izumo/・出張 /used/flow/visit/
 //   中古楽器堂: https://gakkidou.co.jp/shop/shimane/（「対応する店舗」に店舗の記載なし・買取強化地域の一覧）
@@ -12,7 +12,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   クロサワ楽器 /kaikuro/syuchou.html・イケベ楽器 /Page/reuse_purchase_method.aspx の出張対応エリア
 //   店舗数・事例の内訳は当サイトが数えたもの。口コミ・評価は載せない。
 
-const ASOF = "2026年11月20日";
+const ASOF = "2026年12月29日";
 const HO = "https://www.hardoff.co.jp/shop/list/?t1=on&a=32";
 const HO_TENTOU = "https://www.hardoff.co.jp/sell/tentou/";
 const SHIMA = "https://www.shimamura.co.jp/shops/index.html";
@@ -29,7 +29,7 @@ const HO_SHOPS: { name: string; addr: string; visit: string }[] = [
   { name: "ハードオフ出雲高岡店", addr: "出雲市高岡町495", visit: "×" },
 ];
 
-// 楽器の買取屋さん「島根県の買取事例」（公式に掲載の12件・2026-11-20 確認）
+// 楽器の買取屋さん「島根県の買取事例」（公式に掲載の12件・2026-12-29 再確認＝変更なし）
 const CASES: { date: string; item: string; price: number; city: string }[] = [
   { date: "2026/08/05", item: "YANAGISAWA サックス", price: 68000, city: "松江市" },
   { date: "2026/05/08", item: "YAMAHA スネア", price: 40000, city: "出雲市" },
@@ -58,7 +58,7 @@ const CITY_PAGES: { slug: string; name: string }[] = [
 ];
 
 const FAQ = [
-  { q: "島根県で楽器を持ち込んで売れる店はどこですか？", a: "2026年11月20日時点の各社公式サイトでは、ハードオフが県内2店（松江浜乃木店・出雲高岡店）を掲載しています。島村楽器のイオンモール出雲店は、店舗一覧で「買取受付」「中古取扱」がいずれも対象外の表示です。中古楽器堂の島根県のページには、対応する店舗の記載がありません。" },
+  { q: "島根県で楽器を持ち込んで売れる店はどこですか？", a: "2026年12月29日時点の各社公式サイトでは、ハードオフが県内2店（松江浜乃木店・出雲高岡店）を掲載しています。島村楽器のイオンモール出雲店は、店舗一覧で「買取受付」「中古取扱」がいずれも対象外の表示です。中古楽器堂の島根県のページには、対応する店舗の記載がありません。" },
   { q: "島根県で出張買取を頼める業者はどこですか？", a: "楽器の買取屋さんは島根県全域を出張対象としています。ハードオフは松江浜乃木店が出張買取受付「○」、出雲高岡店は「×」です。島村楽器（中国・四国は広島市のみ）・イケベ楽器・クロサワ楽器の出張対象地域に島根県は含まれていません。" },
   { q: "ピアノを売りたい場合はどこに相談できますか？", a: "三木楽器のピアノ買取は、買取対象地域に島根県（離島を除く）を挙げています。グランドピアノ・アップライトピアノは買取可能、電子ピアノ・エレクトーンは「ご相談下さい」、オルガン・電子キーボードは買取不可と案内されています。" },
   { q: "島根県ではどんな楽器が買い取られていますか？", a: "楽器の買取屋さんの公式サイトに掲載された島根県の買取事例12件（2024年4月〜2026年8月）は、ギター・ベース・シンセサイザー・管楽器・スネア・エフェクター・アンプで、金額は20,000円〜185,000円でした。" },
@@ -110,7 +110,7 @@ export default function Page() {
         "@type": "Article",
         headline: "島根県の楽器買取はどこがいい？ハードオフ2店と県全域の出張・ピアノの買取地域を比較",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shimane-gakki-kaitori/",
       },
@@ -234,7 +234,7 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm leading-relaxed mb-4">12件のうち8件（江津市2件・安来市・浜田市・雲南市・大田市・益田市）は、県内で楽器の持ち込み先を確認できた松江市・出雲市以外の事例です。シンセサイザーが3件（30,000円〜182,000円）あり、管楽器（サックス・トロンボーン・ホルン）も3件あります。12件のうち10件は2024年の事例です。</p>
+        <p className="text-sm leading-relaxed mb-4">12件のうち7件（江津市2件・安来市・浜田市・雲南市・大田市・益田市）は、県内で楽器の持ち込み先を確認できた松江市・出雲市以外の事例です。シンセサイザーが3件（30,000円〜182,000円）あり、管楽器（サックス・トロンボーン・ホルン）も3件あります。12件のうち10件は2024年の事例です。</p>
         <p className="text-xs text-warm-gray mb-10">
           出典：
           <a href={GK_AREA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">楽器の買取屋さん「島根県周辺の楽器買取・出張買取」</a>（{ASOF}確認）。

@@ -9,10 +9,13 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   店舗検索 https://www.bookoff.co.jp/shop/search-result.html の検索API（公式ページが読み込む as.blue.asp.appirits.com/bookoff2/search.json）。
 //     「売りたい」の楽器4区分（弦楽器 p0601・管楽器 p0602・楽器周辺機器 p0603・その他楽器 p0604）の tag 2/3 で絞り込み＝公式の楽器買取ページの「店舗検索」リンクと同じ条件。
 //     絞り込みなし 779店・楽器 137店。店舗の業態（store_category）と都道府県は当サイトで集計。
+//     🚨 検索API は robots.txt が全面 Disallow（12/25 確認）＝再取得しない。店舗数は 11/19 時点の値として日付つきで残す（12/29 決定）。
+//   買取ページ・売りたいページ・島村 /used/・イシバシ /kaitori/ は 2026-12-29 に再照合（バイオリンの型番数 388 は 11/19 のまま）。
 // 比較の他社: 島村楽器 /used/・買取価格検索 cat=11（バイオリン388・チェロ231・ビオラ29 行）・イシバシ楽器 /kaitori/（買取可能な楽器・買取の難しい楽器の一例）。
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月19日";
+const ASOF = "2026年11月19日"; // 店舗数の集計日（更新しない）
+const CHECKED = "2026年12月29日"; // 買取対象外・売り方・支払いを公式ページで再確認した日
 const BO_MUSIC = "https://www.bookoff.co.jp/sell/electronic/music/";
 const BO_SELL = "https://www.bookoff.co.jp/sell/";
 const BO_SHOP =
@@ -103,11 +106,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/bookoff-gakki-kaitori/" },
   title: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店・買取対象外の楽器【2026年12月】",
   description:
-    "ブックオフで楽器を売れる店舗を公式の店舗検索で数えると、全779店のうち137店でした。業態・都道府県別の内訳、ピアノやバイオリンなど買取対象外の楽器、支払い方法を公式情報で整理し、楽器店2社の条件とも比べています。",
+    "ブックオフで楽器を売れる店舗を公式の店舗検索で数えると、2026年11月19日時点で全779店のうち137店でした。業態・都道府県別の内訳、ピアノやバイオリンなど買取対象外の楽器、支払い方法を公式情報で整理し、楽器店2社の条件とも比べています。",
   openGraph: {
     images: ["/og-image.png"],
     title: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店【2026年12月】",
-    description: "楽器を買い取る店舗の数と内訳、買取対象外の楽器、支払い方法。",
+    description: "楽器を買い取る店舗の数と内訳（2026年11月19日時点）、買取対象外の楽器、支払い方法。",
   },
 };
 
@@ -119,7 +122,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店・買取対象外の楽器",
         datePublished: "2026-11-19",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-29",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/bookoff-gakki-kaitori/",
       },
@@ -152,21 +155,21 @@ export default function Page() {
           ブックオフの楽器買取とは？｜楽器を買い取る店舗は779店中137店・買取対象外の楽器
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}にブックオフの公式サイトと店舗検索で確認し、店舗数は当サイトで集計しています。当サイトは口コミ・評価の掲載を行っていません。
+          店舗数は{ASOF}時点のブックオフの公式の店舗検索を当サイトで集計したもので、その後の出店・閉店や取扱いの変更は反映していません。買取対象外の楽器と支払い方法は{CHECKED}に公式サイトで確認しています。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
             ブックオフはギター・ベース・アンプ・エフェクター・キーボード・ドラム・管楽器などを買い取っていますが、
-            <strong>楽器の買取を行う店舗は公式の店舗検索で全{ALL_SHOPS}店のうち{GAKKI_SHOPS}店</strong>（約18%）でした。東京都・神奈川県で3分の1を占め、楽器を扱う店舗が見つからない県もあります。
+            <strong>楽器の買取を行う店舗は、{ASOF}時点の公式の店舗検索で全{ALL_SHOPS}店のうち{GAKKI_SHOPS}店</strong>（約18%）でした。東京都・神奈川県で3分の1を占め、楽器を扱う店舗が見つからない県もあります。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             <strong>ピアノ・エレクトーン、製造から5年以上の電子ピアノ、バイオリン・三味線・琴・ハープ</strong>は買取対象外です。査定に了承すればその場で現金で受け取れます（高額品などは後日の場合あり）。
           </p>
         </div>
 
-        <h2 id="shops" className="text-xl font-bold mt-12 mb-4">楽器を買い取る店舗（{GAKKI_SHOPS}店・当サイト集計）</h2>
+        <h2 id="shops" className="text-xl font-bold mt-12 mb-4">楽器を買い取る店舗（{GAKKI_SHOPS}店・{ASOF}時点の当サイト集計）</h2>
         <div className="grid md:grid-cols-2 gap-4 mb-4">
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-warm-200">
@@ -206,7 +209,7 @@ export default function Page() {
           </div>
         </div>
         <p className="text-sm leading-relaxed mb-4">
-          楽器を買い取る店舗がある都道府県は27で、残る20県では店舗検索で楽器の買取店舗が見つかりませんでした。
+          {ASOF}時点で楽器を買い取る店舗がある都道府県は27で、残る20県では店舗検索で楽器の買取店舗が見つかりませんでした。
           区分ごとの店舗数は、弦楽器{BY_CAT[0].n}店・楽器周辺機器{BY_CAT[1].n}店・その他楽器{BY_CAT[2].n}店・管楽器{BY_CAT[3].n}店で、管楽器を扱う店舗は少なめです。
           東京都の30店のうち21店は「Rehello by BOOKOFF」の店舗でした。
         </p>
@@ -214,7 +217,7 @@ export default function Page() {
           集計方法：
           <a href={BO_SHOP} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ブックオフ 店舗検索</a>
           で「売りたい」の楽器4区分（弦楽器・管楽器・楽器周辺機器・その他楽器）のいずれかにあてはまる店舗を{ASOF}に取得しました（公式の楽器買取ページの「店舗検索」と同じ条件）。
-          全店数は条件なしの検索結果です。取扱いは店舗ごとに変わるため、来店前に各店舗へご確認ください。
+          全店数は条件なしの検索結果です。{ASOF}より後の店舗数は集計していません。最新の取扱店は上の店舗検索でご確認ください。取扱いは店舗ごとに変わるため、来店前に各店舗へご確認ください。
         </p>
 
         <h2 id="exclude" className="text-xl font-bold mt-12 mb-4">買取対象外の楽器（楽器店2社との比較）</h2>
@@ -249,7 +252,7 @@ export default function Page() {
           <a href={BO_MUSIC} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ブックオフ 楽器の買取・査定</a>・
           <a href={SHIMAMURA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 楽器買取のご案内</a>・
           <a href={ISHIBASHI} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">イシバシ楽器 楽器買取（よくあるご質問）</a>
-          （いずれも{ASOF}取得）。「記載なし」は買取の可否を示すものではありません。
+          （いずれも{CHECKED}確認。島村楽器のバイオリンの型番数は{ASOF}時点）。「記載なし」は買取の可否を示すものではありません。
         </p>
 
         <h2 id="flow" className="text-xl font-bold mt-12 mb-4">売り方と支払い</h2>
@@ -258,7 +261,7 @@ export default function Page() {
             <strong>店頭</strong>：楽器を店舗に持ち込み、本人確認書類を提示します。1点ずつ査定し、金額に了承すればその場で現金で支払われます（高額な品物や店舗の状況により後日の場合あり）。
           </li>
           <li>
-            <strong>出張</strong>：出張買取は予約制で、出張費は無料です。スタッフが自宅で査定し、買取金額はその場で支払われます。対象エリアは買取方法ごとに異なります。
+            <strong>出張</strong>：出張買取は予約制で、出張費は無料です。「店舗出張買取」はスタッフが自宅で査定し、買取金額をその場で支払います。「出張買取センター」は自宅で品物を預かる方法です。対象エリアは買取方法ごとに異なります。
           </li>
           <li>
             <strong>持参したい物</strong>：保証書、本体の付属品（ケーブルなど）、カバーやケース。購入時の状態に近いほど高い査定につながると案内しています。
@@ -268,7 +271,7 @@ export default function Page() {
           出典：
           <a href={BO_MUSIC} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ブックオフ 楽器の買取・査定</a>・
           <a href={BO_SELL} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ブックオフ 売りたい</a>
-          （{ASOF}取得）。
+          （{CHECKED}確認）。
         </p>
 
         <p className="text-sm leading-relaxed mb-10">
