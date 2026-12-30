@@ -187,7 +187,7 @@ export default function Page() {
           <a href={YAMAHA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ヤマハ ピッコロ 製品一覧</a>・
           <a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（型番「ピッコロ」）</a>
           （{ASOF}確認）。ヤフオクは落札済み検索「YAMAHA ピッコロ」「ヤマハ ピッコロ」「YPC ピッコロ」の全ページ（{ASOF}取得・重複を除いて160件）のうち、タイトルに YPC の型番とピッコロがある本体95件（終了日 2026年7月5日〜12月28日）を型番別に集計しました。
-          頭部管やケースの単体・スネアドラム・お手入れ用品・カタログ、型番に「？」がつく出品は除外しています。落札価格は個人間・業者の販売価格であり、買取価格ではありません。
+          頭部管やケースの単体・スネアドラム・お手入れ用品・カタログ、型番に「？」がつく出品、表にない型番（YPC-3・YPC-621）は除外しています。落札価格は個人間・業者の販売価格であり、買取価格ではありません。
         </p>
 
         <h2 id="brands" className="text-xl font-bold mt-12 mb-4">島村楽器の掲示買取価格（ブランド別・Aランク）</h2>
