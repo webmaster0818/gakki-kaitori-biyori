@@ -14,6 +14,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 //   名古屋市＝粗大ごみ処理手数料の例（更新日 2026年9月30日・電子ピアノ〈脚付きのもの〉2,000円、ピアノは排出禁止物）
 //   買取側＝島村楽器 電子ピアノ出張買取／楽器の買取屋さん トップ／高く売れるドットコム 電子ピアノ買取
 
+//   岐阜市＝粗大ごみ処理手数料一覧表（例）2026年3月1日現在（PDF・電子オルガン）／廃棄物の処理及び清掃に関する規則 別表第2（エレクトーン・電子ピアノ 戸別1,680円・直接搬入840円）＝2026-12-30 取得
+const GIFU_RULE = "https://www1.g-reiki.net/gifu/reiki_honbun/i700RG00000428.html";
+const GIFU = "https://www.city.gifu.lg.jp/kurashi/gomi/1012143/1038453/1038458/index.html";
 const ASOF = "2026年11月28日";
 
 const FEES: { city: string; item: string; fee: string; note: string; date: string; src: string }[] = [
@@ -92,6 +95,10 @@ const FAQ = [
     a: `当サイトが確認した5市区（大阪市・福岡市・秋田市・東京都中央区・名古屋市）では、いずれも電子ピアノが粗大ごみの品目として手数料つきで掲載されていました（${ASOF}確認）。手数料は1,000〜2,000円です。ただし品目名や条件（重さ70kgまで、脚付きのもの等）は自治体ごとに異なるため、お住まいの自治体の品目一覧でご確認ください。`,
   },
   {
+    q: "岐阜市で電子ピアノを処分するといくらですか？",
+    a: "岐阜市の規則の手数料表では「エレクトーン・電子ピアノ」が、戸別収集1,680円、自分で施設へ持ち込む直接搬入840円です（2026年12月30日確認）。どちらも粗大ごみ受付センター（058-243-0530）かオンラインでの予約が必要です。屋内からの運び出しはしていないため、戸別収集では自分で屋外に出しておきます。",
+  },
+  {
     q: "アコースティックピアノと同じ扱いですか？",
     a: "確認した自治体では扱いが分かれていました。大阪市はピアノを「収集しません」（メーカー・販売店・専門業者等に相談）とし、名古屋市もピアノを排出禁止物としていますが、両市とも電子ピアノは粗大ごみの品目として掲載しています。",
   },
@@ -155,7 +162,7 @@ export default function Page() {
         "@type": "Article",
         headline: "電子ピアノは粗大ごみに出せる？5市区の手数料と買取・引取との比べ方",
         datePublished: "2026-11-28",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-sodaigomi/",
       },
@@ -196,6 +203,7 @@ export default function Page() {
           <p className="text-sm leading-relaxed mb-3">
             当サイトが確認した5市区では、電子ピアノはいずれも<strong>粗大ごみの品目</strong>として掲載され、手数料は<strong>1,000〜2,000円</strong>でした。
             一方、品目名の書き方（脚付きのもの、オルガンを含む等）や<strong>重量の条件</strong>、小型家電の回収を先に案内するかどうかは自治体ごとに違います。
+            このほか<strong>岐阜市は戸別収集1,680円・持ち込み840円</strong>です（<a href="#gifu" className="text-accent underline">岐阜市の出し方</a>）。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             粗大ごみは手数料に加えて、指定場所までの<strong>運び出しを自分で行う</strong>のが基本です。製造から年数の浅い電子ピアノなら、搬出を業者が行う出張買取で値段がつくかを先に確認すると、費用と手間の両方を抑えられる場合があります。
@@ -244,6 +252,38 @@ export default function Page() {
           <li><strong>ピアノとの違い</strong>：大阪市・名古屋市とも、アコースティックピアノは収集しない（排出禁止）としていますが、電子ピアノは品目として掲載しています。</li>
         </ul>
 
+        <h2 id="gifu" className="text-xl font-bold mt-12 mb-4">岐阜市で電子ピアノを処分する場合</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          岐阜市の規則の手数料表には「エレクトーン・電子ピアノ」の品目があり、<strong>戸別収集は1,680円、自分で運ぶ直接搬入は半額の840円</strong>です。オルガンと琴は1,260円（直接搬入630円）と、別の区分になっています。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-2 py-3 font-medium whitespace-nowrap">出し方</th>
+                <th className="text-right px-2 py-3 font-medium whitespace-nowrap">手数料</th>
+                <th className="text-left px-2 py-3 font-medium min-w-[9rem]">予約と当日</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-2 py-3 font-medium whitespace-nowrap">戸別収集</td>
+                <td className="px-2 py-3 text-right whitespace-nowrap">1,680円</td>
+                <td className="px-2 py-3 leading-relaxed">粗大ごみ受付センター（058-243-0530）かオンラインで予約（当日の予約は不可）。収集日（平日）の8時30分までに屋外へ出す。屋内からの運び出しはしていない</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-2 py-3 font-medium whitespace-nowrap">直接搬入</td>
+                <td className="px-2 py-3 text-right whitespace-nowrap">840円</td>
+                <td className="px-2 py-3 leading-relaxed">予約してから東部・北西部・南部の自己搬入施設へ。月〜木曜は9〜12時と13〜16時、金曜は9〜11時。第4土曜と翌日曜は、平日に予約した一般家庭のみ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：<a href={GIFU_RULE} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">岐阜市廃棄物の処理及び清掃に関する規則 別表第2</a>・
+          <a href={GIFU} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">岐阜市ごみ出しのルール（粗大ごみ）</a>（2026年12月30日確認）。市が配る「粗大ごみ処理手数料一覧表（例）」には「電子ピアノ」の名前がなく、「電子オルガン」が同じ1,680円／840円で載っています。手数料は変わることがあるため、予約のときに確認してください。
+        </p>
+
         <h2 id="carry" className="text-xl font-bold mt-12 mb-4">運び出しと申し込みについて</h2>
         <p className="text-sm leading-relaxed mb-4">
           粗大ごみは事前の申し込みが必要で、手数料券（シール）を購入して品目に貼る方式の自治体が多くあります（大阪市は200円・400円・700円・1,000円の4区分の手数料券）。
@@ -263,10 +303,10 @@ export default function Page() {
           <table className="w-full text-sm border border-warm-200">
             <thead className="bg-warm-50">
               <tr>
-                <th className="text-left px-4 py-3 font-medium">方法</th>
-                <th className="text-left px-4 py-3 font-medium">費用</th>
-                <th className="text-left px-4 py-3 font-medium">手間</th>
-                <th className="text-left px-4 py-3 font-medium">条件</th>
+                <th className="text-left px-4 py-3 font-medium min-w-[8rem]">方法</th>
+                <th className="text-left px-4 py-3 font-medium min-w-[10rem]">費用</th>
+                <th className="text-left px-4 py-3 font-medium min-w-[10rem]">手間</th>
+                <th className="text-left px-4 py-3 font-medium min-w-[10rem]">条件</th>
               </tr>
             </thead>
             <tbody>
