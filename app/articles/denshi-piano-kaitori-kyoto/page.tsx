@@ -57,7 +57,7 @@ const FAQ = [
   },
   {
     q: "京都でアップライトピアノを売るといくらになりますか？",
-    a: "ピアノワンが公開する京都府の買取実績では、アップライト20件の中央値が72,500円（2,000〜380,000円）です。宇治市の例ではヤマハ b113（2010年製）が90,000円、カワイ K2（2012年製）が45,000円でした（2026年12月29日確認）。公開された事例だけの集計で、査定額を約束するものではありません。",
+    a: "ピアノワンが公開する京都府の買取実績では、アップライト20件の中央値が72,500円（2,000〜380,000円）です。宇治市の例ではヤマハ b113（2010年製）が90,000円、カワイ K2（2012年製）が45,000円でした（2026年12月30日確認）。公開された事例だけの集計で、査定額を約束するものではありません。",
   },
 ];
 
@@ -107,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "京都で電子ピアノを売るには？出張買取3社の対象地域と京都市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-29",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kyoto/",
       },
@@ -140,7 +140,7 @@ export default function Page() {
           京都で電子ピアノを売るには？出張買取3社の対象地域と京都市の大型ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月29日確認）。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月30日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -155,7 +155,7 @@ export default function Page() {
 
         <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを京都府で売る場合（買取実績21件の集計）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する京都府の買取実績21件では、<strong>ヤマハのアップライトは中央値165,000円、カワイは20,000円</strong>でした。
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する京都府の買取実績21件では、<strong>ヤマハのアップライトは中央値165,000円、カワイは25,000円</strong>でした。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -176,14 +176,14 @@ export default function Page() {
               </tr>
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">16件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">17件</td>
                 <td className="px-3 py-3 leading-relaxed whitespace-nowrap">165,000円</td>
-                <td className="px-3 py-3 leading-relaxed">22,000〜380,000円</td>
+                <td className="px-3 py-3 leading-relaxed">15,000〜380,000円</td>
               </tr>
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20,000円</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">25,000円</td>
                 <td className="px-3 py-3 leading-relaxed">2,000〜45,000円</td>
               </tr>
               <tr className="border-t border-warm-200 align-top">
@@ -196,7 +196,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          集計元：<a href="https://piano1.jp/kyoto/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 京都府のピアノ買取実績</a>（買取日 2025年7月5日〜2026年11月28日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+          集計元：<a href="https://piano1.jp/kyoto/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 京都府のピアノ買取実績</a>（買取日 2025年7月5日〜2026年11月28日・2026年12月30日取得）。木津川市のカワイ Ku10S（1997年製）は、利用者が25,000円を支払う「有料引取費用」の事例のため除いています。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           宇治市は b113（2010年製）90,000円とカワイ K2（2012年製）45,000円の2件です。府北部でも、福知山市の YU11（2006年製）380,000円、舞鶴市の UX3 200,000円・W102（1978年製）50,000円の実績があります。府内の業者の条件は<Link href="/articles/piano-kaitori-kyoto/" className="text-accent underline">京都のピアノ買取</Link>で比べています。

@@ -78,6 +78,10 @@ const FAQ = [
     q: "国産でもマイナーなメーカーのピアノは売れますか？",
     a: "ぴあの屋ドットコムは、カワイ・ヤマハ・ディアパソン・ボストン・シュベスター・クロイツェル（KE600のみ）・大橋・アポロ（SSSシリーズのみ）以外の国産ブランドは、一部を除いて買い取りできないとしています。十字屋は査定対象を「ヤマハ、その他メーカー」としているため、該当しないメーカーの場合は十字屋や全国対応の業者に問い合わせてください。",
   },
+  {
+    q: "京都でピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する京都府の買取実績では、アップライト20件の中央値が72,500円（2,000〜380,000円）です。ヤマハ UX3 は5件の中央値が180,000円、1970年代製のヤマハは4件で15,000〜55,000円でした（2026年12月30日に当サイトが集計）。値段が付かず、利用者が費用を支払って引き取られた事例もあります。",
+  },
 ];
 
 function Breadcrumb() {
@@ -110,7 +114,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-kyoto/" },
   title: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法・対象ブランド・京都市の大型ごみ【2026年12月】",
   description:
-    "京都府でアップライト・グランドピアノを売る場合に、府内に拠点がある十字屋（JEUGIA）とぴあの屋ドットコム（伏見区）の対象地域・査定の方法・対象ブランド・運送費の扱いを公式情報で比較。京都市の大型ごみ手数料でのピアノの扱いも掲載。",
+    "京都府でアップライト・グランドピアノを売る場合に、府内に拠点がある十字屋（JEUGIA）とぴあの屋ドットコム（伏見区）の対象地域・査定の方法・対象ブランド・運送費の扱いを公式情報で比較。府内の買取実績21件の機種別の集計と、京都市の大型ごみ手数料でのピアノの扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法【2026年12月】",
@@ -126,7 +130,7 @@ export default function Page() {
         "@type": "Article",
         headline: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法・対象ブランド・京都市の大型ごみ",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-02",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-kyoto/",
       },
@@ -159,7 +163,7 @@ export default function Page() {
           京都でピアノを売るには？府内に拠点がある買取2社の査定方法・対象ブランド・京都市の大型ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に各社の公式サイトと京都市の告示を確認して記載しています。対象はアップライトピアノ・グランドピアノです（電子ピアノは
+          {ASOF}に各社の公式サイトと京都市の告示を確認して記載しています。対象はアップライトピアノ・グランドピアノです（ピアノワンの買取実績は2026年12月30日に確認。電子ピアノは
           <Link href="/articles/denshi-piano-kaitori-kyoto/" className="underline hover:text-accent">京都の電子ピアノ買取</Link>
           、ギターなど楽器全般は
           <Link href="/articles/kyoto-gakki-kaitori/" className="underline hover:text-accent">京都の楽器買取</Link>
@@ -177,6 +181,68 @@ export default function Page() {
             ぴあの屋ドットコムは買い取る国産ブランドを限っているため、メーカーによってはどちらに頼むかが決まります。
           </p>
         </div>
+
+        <h2 id="jisseki" className="text-xl font-bold mt-12 mb-4">京都府のピアノの買取実績21件の集計（ピアノワン公開分）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          府内の2社は、公式サイトの買取ページに機種ごとの買取額を載せていません。金額の目安として、大阪府枚方市に本社があるピアノワンが公開する京都府の買取実績を機種別に集計すると、件数の多い<strong>ヤマハ UX3 は中央値180,000円</strong>、1970年代製のヤマハは15,000〜55,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">72,500円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜380,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ UX3</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">5件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">180,000円</td>
+                <td className="px-3 py-3 leading-relaxed">165,000〜200,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ U30Bl</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">200,000円</td>
+                <td className="px-3 py-3 leading-relaxed">190,000〜205,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1970年代製（W102・U3H・U1H）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">45,000円</td>
+                <td className="px-3 py-3 leading-relaxed">15,000〜55,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">カワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">25,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜45,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（カワイ GX2・2021年製）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">1件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">1,000,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/kyoto/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 京都府のピアノ買取実績</a>（買取日 2025年7月5日〜2026年11月28日・2026年12月30日取得）。表の機種別の行は、アップライト20件のうち件数の多い機種だけを抜き出しています。公開された事例だけの集計で、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-10">
+          最高は福知山市の YU11（2006年製）380,000円です。舞鶴市でも UX3 200,000円・W102（1978年製）50,000円の実績があります。一方、木津川市のカワイ Ku10S（1997年製）は値段が付かず、利用者が25,000円を支払う「有料引取費用」の事例として掲載されており、集計から除いています。
+          メーカー別の中央値は<Link href="/articles/denshi-piano-kaitori-kyoto/#acoustic" className="text-accent underline">京都の電子ピアノ買取のページ</Link>にまとめています。
+        </p>
 
         <h2 id="dealers" className="text-xl font-bold mt-12 mb-4">府内に拠点があるピアノ買取2社の比較</h2>
         <div className="overflow-x-auto mb-4">

@@ -55,6 +55,10 @@ const FAQ = [
     q: "古い電子ピアノでも熊本で売れますか？",
     a: "島村楽器は製造から8年以上の電子ピアノを買取できないとしています。高く売れるドットコムは製造から5年ほどを目安としつつ人気シリーズは相談可とし、楽器の買取屋さんは公式に年式の基準を記載していません。",
   },
+  {
+    q: "熊本でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する熊本県の買取実績では、アップライト20件の中央値が82,500円（5,000〜350,000円）です。ヤマハ18件の中央値は72,500円、カワイ2件は90,000円・130,000円でした（2026年12月30日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -87,7 +91,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kumamoto/" },
   title: "熊本で電子ピアノを売るには？出張買取3社の対象地域と、熊本市の処理施設での扱い【2026年12月】",
   description:
-    "熊本県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムを公式情報で比較。県内に3社とも店舗がなく、近い拠点は福岡県・鹿児島県です。熊本市の処理施設（扇田環境センター）での電子ピアノの扱いも掲載。",
+    "熊本県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムを公式情報で比較。県内に3社とも店舗がなく、近い拠点は福岡県・鹿児島県です。熊本市の処理施設（扇田環境センター）での電子ピアノの扱いも掲載。アップライト・グランドピアノの県内の買取実績21件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "熊本で電子ピアノを売るには？出張買取3社の対象地域【2026年12月】",
@@ -103,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "熊本で電子ピアノを売るには？出張買取3社の対象地域と熊本市での処分",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-kumamoto/",
       },
@@ -136,7 +140,7 @@ export default function Page() {
           熊本で電子ピアノを売るには？出張買取3社の対象地域と熊本市での処分
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月30日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -148,6 +152,86 @@ export default function Page() {
             3社とも<strong>熊本県内に買取の拠点はありません</strong>。楽器の買取屋さんの近隣店舗は福岡店（柳川市）と鹿児島店、高く売れるドットコムの九州のリユースセンターは福岡です。電子ピアノは持ち込みが難しいため、出張の日程を先に確認するのが現実的です。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを熊本県で売る場合（買取実績21件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する熊本県の買取実績21件では、<strong>ヤマハのアップライトは中央値72,500円</strong>、カワイの2件は90,000円と130,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">82,500円</td>
+                <td className="px-3 py-3 leading-relaxed">5,000〜350,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">18件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">72,500円</td>
+                <td className="px-3 py-3 leading-relaxed">5,000〜350,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">90,000円・130,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（カワイ GX2・2021年製）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">1件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">950,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/kumamoto/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 熊本県のピアノ買取実績</a>（買取日 2025年7月1日〜2026年11月19日・2026年12月30日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          八代市は2件で、ヤマハ YU10（2006年製）240,000円と b113SD（2010年製・戸建て2階からクレーン搬出）70,000円です。熊本市は7件で、YU3（1998年製）350,000円から U1M（1982年製）20,000円まで差があります。天草市の U100SX（1997年製）150,000円、人吉市の U3H（1979年製）60,000円の実績もあります。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">熊本県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/kumamoto/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内の市町村を対応エリアに掲載。湯島・御所浦島・牧島・横浦島（天草市）は要問合せ。県内に営業所の記載はなく、九州の営業所は福岡</td>
+                <td className="px-3 py-3 leading-relaxed">搬出・運送費は計算済みの額を提示。引き取り当日に現金（50万円以上は残額を振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに熊本。県内の店舗はなく、九州の店舗は福岡店（柳川市）・鹿児島店</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）。搬出日に現金</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月30日取得）。三木楽器ピアノ買取センターの九州の対象は福岡県・佐賀県で、熊本県は含まれません。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">熊本に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

@@ -208,11 +208,11 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-10">
-          出典：各社の公式ページ（業者名のリンク先・{ASOF}取得）。ティファナの宅配買取の停止は
+          出典：各社の公式ページ（業者名のリンク先・{ASOF}取得）。ティファナの宅配買取の受付状況は
           <a href="https://www.tifana.net/shipping/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">
             公式「宅配買取」ページ
           </a>
-          、ウリエルの出張エリアは
+          （2026年12月26日確認）、ウリエルの出張エリアは
           <a href="https://www.uriel-cuore.co.jp/visit/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">
             公式「出張買取」ページ
           </a>

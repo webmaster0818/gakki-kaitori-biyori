@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ドラム買取おすすめ3社比較｜相場・高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -109,7 +109,7 @@ export default function DrumKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             ドラムセットや電子ドラムを売りたいものの、大きくて持ち運びが大変、どこに売ればよいかわからないという方へ。本記事では、ドラム買取の人気3サービスを比較し、アコースティックドラム・電子ドラム・シンバル単品の買取相場、Pearl・TAMA・DW・Roland・YAMAHAなどブランド別の相場目安、パーツ単品での売却可否、そして出張買取がおすすめな理由を詳しく解説します。ドラムは楽器の中でも特に大型で重いため、売却方法の選び方が重要です。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月30日</p>
         </header>
 
         <section id="kotae" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -360,7 +360,7 @@ export default function DrumKaitoriPage() {
 
           <h3>Pearl（パール）の買取相場</h3>
 
-          <p>Pearlは日本が誇る世界最大級のドラムメーカーです。Export Seriesは世界で最も売れたドラムセットとして知られ、中古市場でも常に安定した需要があります。上位のMasters MapleやReference Pureは高額買取が期待できます。</p>
+          <p>Pearl（パール）は日本のドラムメーカーです。島村楽器の買取価格検索に載っているスネアドラム2,914型番のうち544型番がPearlで、ブランド別で最も多くなっています（2026年12月25日取得・<a href="/articles/snare-drum-kaitori/" className="text-accent-dark underline">スネアドラムの買取価格</a>で集計）。</p>
 
           <p>公開されている買取額の例は、ROADSHOW RS525SCWN/CN が25,000円（イケベリユース・A）、ドラムセットの事例が86,400円（楽器の買取屋さん・2019年7月）です。スネアの掲示は544型番で中央値18,500円（島村楽器・Aランク）です。</p>
 

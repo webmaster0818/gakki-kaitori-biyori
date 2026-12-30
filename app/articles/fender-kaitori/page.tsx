@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年12月 週次相場更新】Fender(フェンダー)買取相場・おすすめ業者3選｜高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-28",
+    dateModified: "2026-12-30",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -111,7 +111,7 @@ export default function FenderKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             Fender(フェンダー)のギター・ベースを売りたい方へ。本記事では、Stratocaster・Telecaster・Jazz Bassなどモデル別の買取相場をUSA製・メキシコ製・日本製に分けて解説。Custom Shop製品の査定ポイントや、高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月30日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -172,7 +172,7 @@ export default function FenderKaitoriPage() {
 
           <h2 id="market-price">Fenderモデル別・製造国別 買取相場【2026年12月 週次相場更新】</h2>
 
-          <p>Fender(フェンダー)は世界で最も売れているギターブランドの一つです。買取価格は<strong>製造国（USA・メキシコ・日本）とモデルラインによって明確にランク分け</strong>されます。</p>
+          <p>Fender(フェンダー)のギターの買取価格は<strong>製造国（USA・メキシコ・日本）とモデルラインによって明確にランク分け</strong>されます。</p>
 
           <h3>Fender USA エレキギターの掲示買取価格</h3>
 

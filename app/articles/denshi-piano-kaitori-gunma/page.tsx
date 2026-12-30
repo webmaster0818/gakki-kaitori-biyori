@@ -47,6 +47,10 @@ const FAQ = [
     q: "古い電子ピアノでも群馬で売れますか？",
     a: "高く売れるドットコムは製造から5年ほどを目安としつつ人気シリーズは相談可としています。楽器の買取屋さんは公式に年式の基準を記載していません。",
   },
+  {
+    q: "群馬でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する群馬県の買取実績では、アップライト24件の中央値が50,000円（2,000〜350,000円）です。ヤマハ18件の中央値は95,000円、カワイ6件は25,000円でした（2026年12月30日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -79,7 +83,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-gunma/" },
   title: "群馬で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と前橋市の粗大ごみ【2026年12月】",
   description:
-    "群馬県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は群馬県が対象地域に入っていません。前橋市のごみ分別ガイドブックでの扱い（粗大ごみの戸別収集は1回3点まで無料）も掲載。",
+    "群馬県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は群馬県が対象地域に入っていません。前橋市のごみ分別ガイドブックでの扱い（粗大ごみの戸別収集は1回3点まで無料）も掲載。アップライト・グランドピアノの県内の買取実績27件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "群馬で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
@@ -95,7 +99,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬で電子ピアノを売るには？出張買取2社の対応と前橋市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-gunma/",
       },
@@ -128,7 +132,7 @@ export default function Page() {
           群馬で電子ピアノを売るには？出張買取2社の対応と前橋市の粗大ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月30日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -140,6 +144,86 @@ export default function Page() {
             なお、島村楽器の電子ピアノ出張買取は、<strong>対象地域に群馬県が入っていません</strong>（関東は東京都・千葉県・埼玉県・神奈川県のみ、{ASOF}確認）。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを群馬県で売る場合（買取実績27件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する群馬県の買取実績27件では、<strong>ヤマハのアップライトは中央値95,000円</strong>、カワイは中央値25,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">24件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">50,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜350,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">18件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">95,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜350,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">6件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">25,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜90,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">155,000円</td>
+                <td className="px-3 py-3 leading-relaxed">150,000〜330,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/gunma/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 群馬県のピアノ買取実績</a>（買取日 2025年8月30日〜2026年10月31日・2026年12月30日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          前橋市のアップライトは4件で、YU3SXG（1997年製）320,000円・U30A 290,000円と220,000円に対し、U1H（1976年製）は3,000円でした。高崎市は3件で、カワイ US6X（1989年製）90,000円・ヤマハ YUS（1981年製）65,000円・カワイ K25（2000年製）25,000円です。最高は安中市の YU5SXG（1998年製）350,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">群馬県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/gunma/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内の市町村を対応エリアに掲載。県内に営業所の記載はなく、関東の営業所は東京・埼玉・神奈川</td>
+                <td className="px-3 py-3 leading-relaxed">運送費等を含めた総支払額を提示。引き取り当日に現金（50万円以上は振込の場合あり）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに群馬。店舗一覧に群馬桐生店（桐生市相生町）</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）。搬出日に現金</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月30日取得）。三木楽器ピアノ買取センターの対象地域に群馬県の記載はありません。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">群馬に出張する電子ピアノ買取2社</h2>
         <div className="overflow-x-auto mb-4">

@@ -80,7 +80,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年12月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-28",
+    dateModified: "2026-12-30",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,7 +110,7 @@ export default function YamahaKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             YAMAHA(ヤマハ)の楽器を売りたい方へ。本記事では、ピアノ・ギター・管楽器・電子ピアノ・ドラムなどYAMAHA製品の買取相場をジャンル別・シリーズ別に解説します。おすすめ買取業者3社の比較や、高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月30日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -165,7 +165,7 @@ export default function YamahaKaitoriPage() {
 
           <h2 id="piano">YAMAHAピアノの買取相場</h2>
 
-          <p>YAMAHA(ヤマハ)は日本最大の楽器メーカーであり、特にピアノは国内シェアNo.1を誇ります。買取額は型番と年式で大きく変わり、ピアノワンの参考表では<strong>同じ C3 でも1979〜1985年が180,000〜260,000円、2007〜2012年が1,000,000〜1,200,000円</strong>です。</p>
+          <p>YAMAHA(ヤマハ)は総合楽器メーカーで、楽器事業を「グローバル楽器市場でNo.1のシェアを持つ」中核事業と説明しています（<a href="https://www.yamaha.com/ja/about/business/" target="_blank" rel="noopener noreferrer" className="text-accent-dark underline">ヤマハ 事業紹介</a>・2026年12月30日確認）。買取額は型番と年式で大きく変わり、ピアノワンの参考表では<strong>同じ C3 でも1979〜1985年が180,000〜260,000円、2007〜2012年が1,000,000〜1,200,000円</strong>です。</p>
 
           <h3>アップライトピアノの買取相場</h3>
 

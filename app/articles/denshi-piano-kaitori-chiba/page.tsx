@@ -55,6 +55,10 @@ const FAQ = [
     q: "買取できなかった電子ピアノは引き取ってもらえますか？",
     a: "島村楽器は、買取できない品番を有料引取サービスで引き上げると案内しています（WEB/LINE査定フォームで選択できる品番に限る）。費用は申し込み時に確認してください。",
   },
+  {
+    q: "千葉でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する千葉県の買取実績では、アップライト26件の中央値が32,500円（2,000〜350,000円）です。ヤマハ17件の中央値は50,000円、カワイ9件は4,000円でした（2026年12月30日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -87,7 +91,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-chiba/" },
   title: "千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績3件・千葉市の粗大ごみ【2026年12月】",
   description:
-    "千葉県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費を公式情報で比較。千葉県でのクラビノーバ買取実績3件（2007〜2021年製・5,000〜45,000円）と、千葉市の粗大ごみ手数料一覧での扱いも掲載。",
+    "千葉県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費を公式情報で比較。千葉県でのクラビノーバ買取実績3件（2007〜2021年製・5,000〜45,000円）と、千葉市の粗大ごみ手数料一覧での扱いも掲載。アップライト・グランドの実績27件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "千葉で電子ピアノを売るには？出張買取3社と県内の買取実績【2026年12月】",
@@ -103,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-chiba/",
       },
@@ -136,7 +140,7 @@ export default function Page() {
           千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと千葉市の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと千葉市の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月30日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -148,6 +152,91 @@ export default function Page() {
             千葉県での公開実績は<strong>クラビノーバ3件</strong>で、2021年製の CLP-735WA が45,000円、2016年製の CLP-545WA が15,000円、2007年製の CLP-280PE が5,000円でした。同じシリーズでも、年式で金額に大きな差が出ています。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを千葉県で売る場合（買取実績27件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する千葉県の買取実績27件では、<strong>ヤマハのアップライトは中央値50,000円</strong>、カワイは中央値4,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">26件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">32,500円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜350,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">17件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">50,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜350,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">9件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜40,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（ヤマハ C1TD）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">1件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">800,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/chiba/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 千葉県のピアノ買取実績</a>（買取日 2025年7月17日〜2026年11月24日・2026年12月30日取得）。このほかに、値段が付かず利用者が18,000円を支払う「有料引取費用」の事例が1件（君津市・ヤマハ U1G・1973年製）あり、集計から除いています。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          最高は柏市の YU11 350,000円、次が南房総市の YU1S（1998年製・3階からクレーン搬出）205,000円です。千葉市は5件で、中央区の YUX（1981年製）100,000円から W104（1976年製）2,000円まで、習志野市は MX100MR（1990年製）35,000円の1件でした。カワイは9件のうち7件が8,000円以下でした。上記の有料引取費用のように、機種と状態によっては費用を支払って引き取ってもらう場合もあります。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">千葉県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/chiba/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内の市町村を対応エリアに掲載。県内に営業所の記載はなく、関東の営業所は東京・埼玉・神奈川</td>
+                <td className="px-3 py-3 leading-relaxed">搬出・運送費は計算済みの額を提示。引き取り当日に現金（50万円以上は振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに千葉。店舗一覧に柏店（柏市柏）</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）。搬出日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano.miki.co.jp/purchase/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">三木楽器ピアノ買取センター</a></td>
+                <td className="px-3 py-3 leading-relaxed">対象地域に千葉県北西部</td>
+                <td className="px-3 py-3 leading-relaxed">査定見積りは無料。引き取り時に運送業者がその場で支払いを代行</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月30日取得）。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">千葉県に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

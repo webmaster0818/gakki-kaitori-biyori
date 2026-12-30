@@ -57,7 +57,7 @@ const FAQ = [
   },
   {
     q: "奈良でアップライトピアノを売るといくらになりますか？",
-    a: "ピアノワンが公開する奈良県の買取実績では、アップライト17件の中央値が40,000円（2,000〜400,000円）です。ヤマハ13件の中央値は85,000円、カワイ4件は30,000円でした（2026年12月29日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+    a: "ピアノワンが公開する奈良県の買取実績では、アップライト17件の中央値が40,000円（2,000〜400,000円）です。ヤマハ12件の中央値は90,000円、カワイ5件は30,000円でした（2026年12月30日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
   },
 ];
 
@@ -107,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "奈良で電子ピアノを売るには？出張買取3社の対象地域と奈良市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-29",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-nara/",
       },
@@ -155,7 +155,7 @@ export default function Page() {
 
         <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを奈良県で売る場合（買取実績19件の集計）</h2>
         <p className="text-sm leading-relaxed mb-4">
-          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する奈良県の買取実績19件では、<strong>ヤマハのアップライトは中央値85,000円、カワイは30,000円</strong>でした。
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する奈良県の買取実績19件では、<strong>ヤマハのアップライトは中央値90,000円、カワイは30,000円</strong>でした。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">
@@ -176,13 +176,13 @@ export default function Page() {
               </tr>
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">13件</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">85,000円</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">12件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">90,000円</td>
                 <td className="px-3 py-3 leading-relaxed">2,000〜400,000円</td>
               </tr>
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">4件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">5件</td>
                 <td className="px-3 py-3 leading-relaxed whitespace-nowrap">30,000円</td>
                 <td className="px-3 py-3 leading-relaxed">2,000〜40,000円</td>
               </tr>
@@ -196,7 +196,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          集計元：<a href="https://piano1.jp/nara/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 奈良県のピアノ買取実績</a>（買取日 2025年9月25日〜2026年11月16日・2026年12月29日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+          集計元：<a href="https://piano1.jp/nara/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 奈良県のピアノ買取実績</a>（買取日 2025年9月25日〜2026年11月16日・2026年12月30日取得）。奈良市の U1H（1973年製）は、利用者が10,000円を支払う「有料引取」の事例のため除いています。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           最高は生駒市の YU11TA2（2020年製）400,000円、奈良市のアップライトでは U3A（1986年製）190,000円です。島村楽器が電子ピアノの出張買取の対象外にしている五條市で2件（W102BW 95,000円・U3H 30,000円、どちらも2階からクレーン搬出）、宇陀市で1件（カワイ US55 30,000円）の実績があります。

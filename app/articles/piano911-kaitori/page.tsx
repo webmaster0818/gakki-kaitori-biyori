@@ -77,7 +77,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノ買取911とは？ヤマハ・カワイ専門の買取条件と対応地域",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-29",
+        dateModified: "2026-12-30",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano911-kaitori/",
       },
@@ -142,8 +142,8 @@ export default function Page() {
               </tr>
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1979年以前</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">20件</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">32,500円</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">19件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">30,000円</td>
                 <td className="px-3 py-3 leading-relaxed">1,000〜70,000円</td>
               </tr>
               <tr className="border-t border-warm-200 align-top">
@@ -154,8 +154,8 @@ export default function Page() {
               </tr>
               <tr className="border-t border-warm-200 align-top">
                 <td className="px-3 py-3 leading-relaxed font-medium">ヤマハ・1990年代</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">22件</td>
-                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">160,000円</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">23件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">150,000円</td>
                 <td className="px-3 py-3 leading-relaxed">1,000〜415,000円</td>
               </tr>
               <tr className="border-t border-warm-200 align-top">
@@ -192,7 +192,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-4">
-          集計元：ピアノワンの<a href="https://piano1.jp/tokyo/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">東京</a>・<a href="https://piano1.jp/kanagawa/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">神奈川</a>・<a href="https://piano1.jp/chiba/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">千葉</a>・<a href="https://piano1.jp/saitama/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">埼玉</a>の買取実績（2026年12月29日取得）。グランドピアノは除きました。製造年の記載がない実績は「全体」にだけ含めています。公開された事例だけの集計で、相場そのものではありません。
+          集計元：ピアノワンの<a href="https://piano1.jp/tokyo/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">東京</a>・<a href="https://piano1.jp/kanagawa/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">神奈川</a>・<a href="https://piano1.jp/chiba/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">千葉</a>・<a href="https://piano1.jp/saitama/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">埼玉</a>の買取実績（2026年12月30日取得）。グランドピアノと、利用者が費用を支払う「有料引取費用」の1件（千葉県君津市・U1G・1973年製）は除きました。製造年の記載がない実績は「全体」にだけ含めています。公開された事例だけの集計で、相場そのものではありません。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           ヤマハは1990年代製が高く、1979年以前の製造でも値段が付いています。カワイは半数が5,000円以下です。同じ年代でも機種と状態で大きく変わるため、型番と製造番号を伝えて2社以上の金額を比べてください。
