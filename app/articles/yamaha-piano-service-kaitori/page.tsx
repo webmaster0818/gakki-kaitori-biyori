@@ -6,7 +6,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 // ⚠️ 事実はすべて公式（2026-12-06 取得）：
 //   ピアノ買取 https://www.yamahapianoservice.co.jp/kaitori/（査定金額100%保証・有効期限1か月・運搬費込み・買受契約書・ヤマハ製のみ・電子ピアノ不可・振込 1週間〜10日・北海道/沖縄/一部離島は運送費割高・下見は有料）
 //   買取可能ピアノ一覧 https://www.yamahapianoservice.co.jp/kaitori/piano/・U シリーズ https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html（U1 製番6〜10万から U3A 400万台まで。U シリーズの行数は当サイトが数えた）
-//   比較の相手：ピアノワン https://piano1.jp/item/old/（U1H 5件 2,000〜10,000円）・ピアノ買取911 https://piano911.jp/usp/
+//   比較の相手：ピアノワン https://piano1.jp/item/old/（U1H 2026-12-31 に取り直し 8件 2,000〜10,000円）・ピアノ買取911 https://piano911.jp/usp/
 const ASOF = "2026年12月6日";
 const FAQ = [
   {
@@ -72,7 +72,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤマハピアノサービスの買取とは？査定額の保証と買取できるピアノ",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2026-12-31",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-piano-service-kaitori/",
       },
@@ -165,7 +165,7 @@ export default function Page() {
         <h2 id="models" className="text-xl font-bold mt-12 mb-4">買取できるピアノの一覧と、古い U シリーズの扱い</h2>
         <p className="text-sm leading-relaxed mb-4"><a href="https://www.yamahapianoservice.co.jp/kaitori/piano/" target="_blank" rel="noopener noreferrer" className="text-accent underline">買取可能ピアノ一覧</a>は、アップライトの U・W・Y・b-T、グランドの C・G・No./A-Z の7区分で品番と製造番号の範囲を掲載しています。<a href="https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">U シリーズのページ</a>には、製造番号6万〜10万番台の U1・U2A・U3 から、400万番台の U1A・U2A・U3A まで載っています。</p>
         <p className="text-sm leading-relaxed mb-4">ただし各表には「諸条件によっては買取りが難しくお引取り費用を頂戴する場合がございます」と添えられており、一覧に載っていることは値段が付くことを意味しません。</p>
-        <p className="text-sm leading-relaxed mb-10">参考として、価格を公開している<Link href="/articles/piano1-kaitori/" className="text-accent underline">ピアノワン</Link>の買取実績では、ヤマハ U1H（1972〜1978年製）の5件が2,000〜10,000円でした。古い U1H は、業者によっては値段がほとんど付かない機種です。製造番号の確かめ方は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">ヤマハの製造番号</Link>にまとめています。</p>
+        <p className="text-sm leading-relaxed mb-10">参考として、価格を公開している<Link href="/articles/piano1-kaitori/" className="text-accent underline">ピアノワン</Link>の買取実績では、ヤマハ U1H（1972〜1979年製）の8件が2,000〜10,000円でした（2026年12月31日に確認）。古い U1H は、業者によっては値段がほとんど付かない機種です。製造番号の確かめ方は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">ヤマハの製造番号</Link>にまとめています。</p>
 
         <h2 id="other" className="text-xl font-bold mt-12 mb-4">ほかのピアノ買取業者との条件の違い</h2>
         <div className="overflow-x-auto mb-4">

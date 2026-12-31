@@ -1461,3 +1461,10 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 言い切りの置き換え: selmer（公式の年表）・violin（Museo del Violino、鈴木バイオリンの会社概要）・guitar（gibson.com）・martin（掲示額）・sonor（sonor.com と島村の掲示。FAQ・JSON-LD も）・cornet・gibson-explorer。ストラディバリウスの現存数は si.edu（robots 403）・smithsonianmag.com と britannica.com（本文403）が開けず、数字ごと削除
 - 未変更で残る定型文: 「世界的に高い評価を持つメーカー」「新品以上の値段がつくことも」（bach・boss・korg など14頁）、「業者により査定額は数千〜数万円変わります」（17頁）、「新生活前（1〜3月）…需要のピーク」（78頁）、「最高峰」（selmer の title・h1、selmer-markvi・muramatsu・martin-d45 ほか）
 - 変更なし: bechstein・prefla・kamaka（出典なしの相場・言い切りは見当たらない）
+
+### 2026-12-31 16:00 成長①: 茨城・岡山・大分の電子ピアノに買取実績の集計・商品/業者頁の公式照合
+- denshi-piano-kaitori- ibaraki/okayama/oita: `#acoustic`（ピアノワンの県別実績 28・21・20件＋買取業者の表・FAQ）。茨城は掲載29件のうち土浦市 U3M（2026/10/4・120,000円）が同一内容で2回載る＝1件として集計。「40000円」のようにカンマの無い表記もある。大分の YU1SZ は買取日が 2026/12/31 の表記。有料引取は3県とも無し。これで表示のある県別の電子ピアノ頁は全部に集計が入った
+- behringer: 島村の掲示を取り直し。BMX 47,000→25,000・CAT 12,000→10,000・STEPS 6,000→5,000（A）。ほか34型番は一致。ヤフオクの集計は 11/25 のまま（10件＋178件＝188件で、全体189件と1件合わない＝未解決）
+- studio-kizai: 島村 PA機器 866→867行で区分別・ブランド別を再計算、楽器の買取屋さんの公開事例 43→58件。title・h1 の「866行」は 11/25 の行数（本文に注記）
+- yamaha-piano-service: ピアノワンの U1H 5→8件（金額の幅は同じ）
+- 一致・変更なし: bechstein・piano-plaza・prefla・niko・shamisen-kawa-yabure・piano-omosa（重さ13機種とも一致。ヤマハの仕様ページは jp.yamaha.com/musical-instruments/ 配下へ301）

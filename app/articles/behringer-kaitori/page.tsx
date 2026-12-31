@@ -10,7 +10,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 //     除外：ジャンク・新品・未使用・まとめ/セット/複数台・ケーブル/電源/ケース類・TC Electronic/MIDAS など同グループ他ブランド・メガネ（bellinger）・ステッカー。
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月25日";
+// 島村の掲示は 2026-12-31 に取り直し（37行。BMX・CAT・STEPS の3型番が変更、ほか34型番は一致）。ヤフオクの集計は 11-25 のまま。
+const ASOF = "2026年11月25日"; // ヤフオクの集計
+const SHIMA_ASOF = "2026年12月31日";
 const SHIMA_SYN = "https://www.shimamura.co.jp/used/search.html?cat=13&inst=&brand=1060&model=&num=100&pg=1";
 const SHIMA_PA = "https://www.shimamura.co.jp/used/search.html?cat=16&inst=&brand=1060&model=&num=100&pg=1";
 const SHIMA_USED = "https://www.shimamura.co.jp/used/";
@@ -22,8 +24,8 @@ const SYN: { model: string; a: string; b: string; c: string }[] = [
   { model: "SYSTEM 15", a: "64,000", b: "51,000", c: "32,000" },
   { model: "SYSTEM 35", a: "57,000", b: "48,000", c: "33,000" },
   { model: "UB-Xa D", a: "49,000", b: "41,000", c: "29,000" },
-  { model: "BMX（テーブルトップ）", a: "47,000", b: "41,000", c: "32,000" },
   { model: "POLY D", a: "34,000", b: "28,000", c: "19,000" },
+  { model: "BMX（テーブルトップ）", a: "25,000", b: "21,000", c: "14,000" },
   { model: "LM DRUM（テーブルトップ）", a: "25,000", b: "21,000", c: "14,000" },
   { model: "PROTON", a: "23,000", b: "19,000", c: "13,000" },
   { model: "MonoPoly", a: "22,000", b: "17,000", c: "11,000" },
@@ -32,11 +34,11 @@ const SYN: { model: string; a: string; b: string; c: string }[] = [
   { model: "2-XM", a: "21,000", b: "18,000", c: "12,000" },
   { model: "MODEL 15", a: "15,000", b: "13,000", c: "9,000" },
   { model: "SolinaStringEnsemble", a: "14,000", b: "12,000", c: "8,000" },
-  { model: "CAT", a: "12,000", b: "10,000", c: "7,000" },
   { model: "KOBOL EXPANDER", a: "12,000", b: "10,000", c: "7,000" },
   { model: "EDGE", a: "11,000", b: "9,000", c: "6,000" },
+  { model: "CAT", a: "10,000", b: "9,000", c: "6,000" },
   { model: "SKIES", a: "6,000", b: "5,000", c: "3,000" },
-  { model: "STEPS", a: "6,000", b: "5,000", c: "3,000" },
+  { model: "STEPS", a: "5,000", b: "4,000", c: "3,000" },
 ];
 
 const PA: { model: string; kind: string; a: string }[] = [
@@ -61,7 +63,7 @@ const PA: { model: string; kind: string; a: string }[] = [
 const FAQ = [
   {
     q: "ベリンガーの機材は買い取ってもらえますか？",
-    a: `島村楽器の買取価格検索には、ベリンガーのシンセサイザー21型番とPA機器・音響機器16型番の買取価格が掲示されています（${ASOF}確認）。エフェクターやオーディオインターフェースのカテゴリーにはベリンガーの掲示がなく、それらの機種は店舗やWeb査定で個別に確認します。`,
+    a: `島村楽器の買取価格検索には、ベリンガーのシンセサイザー21型番とPA機器・音響機器16型番の買取価格が掲示されています（${SHIMA_ASOF}確認）。エフェクターやオーディオインターフェースのカテゴリーにはベリンガーの掲示がなく、それらの機種は店舗やWeb査定で個別に確認します。`,
   },
   {
     q: "ベリンガーのミキサーはいくらで売れますか？",
@@ -123,7 +125,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件",
         datePublished: "2026-11-25",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-31",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/behringer-kaitori/",
       },
@@ -156,7 +158,7 @@ export default function Page() {
           ベリンガー（BEHRINGER）の買取価格｜島村楽器の掲示37型番と落札189件
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に島村楽器の買取価格検索のベリンガー掲示を全件取得し、同日のヤフオクの落札データとあわせて当サイトで集計しています。当サイトは口コミ・評価の掲載を行っていません。
+          {SHIMA_ASOF}に島村楽器の買取価格検索のベリンガー掲示を全件取得し、{ASOF}に取得したヤフオクの落札データとあわせて当サイトで集計しています。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -198,7 +200,7 @@ export default function Page() {
           21型番のうち9型番がAランク2万円未満で、5万円を超えるのは SYSTEM 55・JN-80・UB-Xa・SYSTEM 15・SYSTEM 35 の5型番です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          出典：<a href={SHIMA_SYN} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（シンセサイザー × BEHRINGER）</a>（{ASOF}確認・21行）。
+          出典：<a href={SHIMA_SYN} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（シンセサイザー × BEHRINGER）</a>（{SHIMA_ASOF}確認・21行）。
           島村楽器は表示の買取価格を目安とし、最終的な価格は現物確認の上で決めるとしています。
         </p>
 
@@ -227,7 +229,7 @@ export default function Page() {
           マイクプリアンプやコンプレッサーの型番（1273・369・676）が3万円台で、ミキサーとスピーカーは1万円前後かそれ以下です。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          出典：<a href={SHIMA_PA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（PA機器・音響機器 × BEHRINGER）</a>（{ASOF}確認・16行）。
+          出典：<a href={SHIMA_PA} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（PA機器・音響機器 × BEHRINGER）</a>（{SHIMA_ASOF}確認・16行）。
         </p>
 
         <h2 id="auction" className="text-xl font-bold mt-12 mb-4">ヤフオクの落札価格（ベリンガー製品189件）</h2>

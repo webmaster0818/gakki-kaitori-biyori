@@ -11,7 +11,8 @@ import RelatedArticles from "@/components/RelatedArticles";
 // 音楽制作・配信機器（cat=18：インターフェース・MIDIキーボード）は dtm-kizai-kaitori で集計済みのため、ここでは扱わない。
 // 口コミ・★・人物は載せない。
 
-const ASOF = "2026年11月25日";
+// 2026-12-31 に全項目を取り直し（島村 867行・楽器の買取屋さん 58件）。title・h1 の「866行」は 11-25 取得時の行数。
+const ASOF = "2026年12月31日";
 const SHIMA_SEARCH = "https://www.shimamura.co.jp/used/search.html?cat=16&inst=&brand=&model=&num=100&pg=1";
 const SHIMA_PA = "https://www.shimamura.co.jp/used/gakki/pa/";
 const KAITORIYA = "https://gakkikaitori.co.jp/purchase/category/?big-cat=recording-equipment";
@@ -19,17 +20,17 @@ const ISHIBASHI = "https://www.ishibashi.co.jp/kaitori/";
 
 const KINDS: { kind: string; n: string; median: string; max: string; over100k: string }[] = [
   { kind: "マイク", n: "269行", median: "21,000円", max: "616,000円（SONY C-800G/9X）", over100k: "27行" },
-  { kind: "スピーカー（モニタースピーカーなど）", n: "264行", median: "24,000円", max: "540,000円（amphion One25A）", over100k: "19行" },
-  { kind: "その他PA機器・音響機器（プリアンプ・EQ・コンプレッサーなど）", n: "175行", median: "37,000円", max: "401,000円（AMS Neve 1073OPX）", over100k: "44行" },
+  { kind: "スピーカー（モニタースピーカーなど）", n: "264行", median: "24,000円", max: "254,000円（amphion Two18X）", over100k: "18行" },
+  { kind: "その他PA機器・音響機器（プリアンプ・EQ・コンプレッサーなど）", n: "175行", median: "37,000円", max: "395,000円（AMS Neve 1073OPX）", over100k: "44行" },
   { kind: "ミキサー", n: "112行", median: "26,000円", max: "297,000円", over100k: "8行" },
-  { kind: "ヘッドホン・イヤホン", n: "46行", median: "16,500円", max: "177,000円", over100k: "4行" },
+  { kind: "ヘッドホン・イヤホン", n: "47行", median: "17,000円", max: "177,000円", over100k: "3行" },
 ];
 
 const BRANDS: { brand: string; n: string; median: string }[] = [
   { brand: "NEUMANN（ノイマン）", n: "16行", median: "177,500円" },
-  { brand: "Solid State Logic", n: "10行", median: "123,000円" },
+  { brand: "Solid State Logic", n: "12行", median: "123,000円" },
   { brand: "GENELEC（ジェネレック）", n: "55行", median: "54,000円" },
-  { brand: "ADAM Audio", n: "21行", median: "26,000円" },
+  { brand: "ADAM Audio", n: "21行", median: "30,000円" },
   { brand: "SHURE（シュア）", n: "63行", median: "19,000円" },
   { brand: "YAMAHA（ヤマハ）", n: "104行", median: "18,500円" },
   { brand: "audio-technica", n: "30行", median: "11,500円" },
@@ -50,7 +51,7 @@ const MODELS: { model: string; a: string; b: string; c: string }[] = [
 const FAQ = [
   {
     q: "スタジオ機材はどこで売れますか？",
-    a: `島村楽器はPA機器・音響機器の買取価格を866行掲示しており、イシバシ楽器は音響機器・PAシステム・マイクロフォン・ヘッドフォンの買取を案内しています。楽器の買取屋さんは「レコーディング・PA・DAW」の区分で43件の買取事例を公開しています（${ASOF}確認）。`,
+    a: `島村楽器はPA機器・音響機器の買取価格を867行掲示しており、イシバシ楽器は音響機器・PAシステム・マイクロフォン・ヘッドフォンの買取を案内しています。楽器の買取屋さんは「レコーディング・PA・DAW」の区分で58件の買取事例を公開しています（${ASOF}確認）。`,
   },
   {
     q: "オーディオ用のアンプやスピーカーも買い取ってもらえますか？",
@@ -62,7 +63,7 @@ const FAQ = [
   },
   {
     q: "傷があるとどのくらい下がりますか？",
-    a: "島村楽器の掲示866行では、Bランク（多少の傷や汚れ）はAランクの約84%、Cランク（使用感があり傷や汚れが目立つ）は約59%が中央値でした。付属品の欠品は別途減額です。",
+    a: "島村楽器の掲示867行では、Bランク（多少の傷や汚れ）はAランクの約84%、Cランク（使用感があり傷や汚れが目立つ）は約59%が中央値でした。付属品の欠品は別途減額です。",
   },
 ];
 
@@ -112,7 +113,7 @@ export default function Page() {
         "@type": "Article",
         headline: "スタジオ機材の買取相場｜島村楽器の掲示866行をマイク・モニター・アウトボード別に集計",
         datePublished: "2026-11-25",
-        dateModified: "2026-12-01",
+        dateModified: "2026-12-31",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/studio-kizai-kaitori/",
       },
@@ -145,14 +146,14 @@ export default function Page() {
           スタジオ機材の買取相場｜島村楽器の掲示866行をマイク・モニター・アウトボード別に集計
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          {ASOF}に島村楽器の買取価格検索「PA機器・音響機器」の掲示を全件取得し、当サイトで集計しています。業者の取り扱いは各社の公式サイトで確認しました。当サイトは口コミ・評価の掲載を行っていません。
+          {ASOF}に島村楽器の買取価格検索「PA機器・音響機器」の掲示を全件取得し、当サイトで集計しています（見出しの866行は2026年11月25日に取得したときの行数で、今回は867行でした）。業者の取り扱いは各社の公式サイトで確認しました。当サイトは口コミ・評価の掲載を行っていません。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
           <p className="text-xs font-medium text-accent mb-2">概要</p>
           <p className="text-sm leading-relaxed mb-3">
-            島村楽器の買取価格検索「PA機器・音響機器」には866行の掲示があり、Aランクの中央値は<strong>プリアンプ・EQ・コンプレッサーなどのアウトボードが37,000円</strong>、ミキサー26,000円、スピーカー24,000円、マイク21,000円、ヘッドホン16,500円です。
-            866行のうち102行が10万円以上、176行が1万円未満でした。
+            島村楽器の買取価格検索「PA機器・音響機器」には867行の掲示があり、Aランクの中央値は<strong>プリアンプ・EQ・コンプレッサーなどのアウトボードが37,000円</strong>、ミキサー26,000円、スピーカー24,000円、マイク21,000円、ヘッドホン17,000円です。
+            867行のうち100行が10万円以上、176行が1万円未満でした。
           </p>
           <p className="text-sm leading-relaxed mb-0">
             ブランドではノイマン（中央値177,500円）とSolid State Logic（123,000円）が高く、ジェネレックのモニタースピーカーは55行で中央値54,000円です。
@@ -187,10 +188,10 @@ export default function Page() {
         </div>
         <p className="text-sm leading-relaxed mb-4">
           10万円以上の割合が最も高いのはアウトボード（175行中44行）で、AMS Neve 1073 系・Rupert Neve Designs・API・WesAudio などのプリアンプやEQ・コンプレッサーが上位に並びます。
-          全866行では、Bランクの価格はAランクの約84%、Cランクは約59%が中央値でした。
+          全867行では、Bランクの価格はAランクの約84%、Cランクは約59%が中央値でした。
         </p>
         <p className="text-xs text-warm-gray mb-10">
-          出典：<a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（PA機器・音響機器）</a>（{ASOF}確認・866行）。
+          出典：<a href={SHIMA_SEARCH} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">島村楽器 買取価格検索（PA機器・音響機器）</a>（{ASOF}確認・867行）。
           島村楽器は表示の買取価格を目安とし、最終的な価格は現物確認の上で決めるとしています。インターフェース・MIDIキーボードなど「音楽制作・配信機器」の掲示は<Link href="/articles/dtm-kizai-kaitori/" className="text-accent underline">DTM機材の買取相場</Link>で集計しています。
         </p>
 
@@ -244,9 +245,9 @@ export default function Page() {
 
         <h2 id="buyers" className="text-xl font-bold mt-12 mb-4">スタジオ機材の買取の扱い（業者別）</h2>
         <ul className="list-disc pl-6 text-sm leading-relaxed space-y-2 mb-4">
-          <li><strong>島村楽器</strong>：PA機器・音響機器の買取価格を866行掲示。店舗買取は通常の買取価格より5%アップ。ピュアオーディオ機器・ホームシアターは対象外</li>
+          <li><strong>島村楽器</strong>：PA機器・音響機器の買取価格を867行掲示。店舗買取は通常の買取価格より5%アップ。ピュアオーディオ機器・ホームシアターは対象外</li>
           <li><strong>イシバシ楽器</strong>：買取の案内に「音響機器、PAシステム、マイクロフォン、ヘッドフォンなどの買取」と記載</li>
-          <li><strong>楽器の買取屋さん</strong>：「レコーディング・PA・DAW」の公開事例43件（中間価格50,400円）。区分別ではインターフェース10件 45,900円、PAミキサー9件 53,100円（最高250,000円）、マイク5件 43,000円、サンプラー4件 53,000円。事例の多くは2019年以前で、新しいものは2024年7〜8月のサンプラー3件</li>
+          <li><strong>楽器の買取屋さん</strong>：「レコーディング・PA・DAW」の公開事例58件（中間価格50,400円）。区分別ではインターフェース10件 45,900円、PAミキサー9件 53,100円（最高250,000円）、マイク5件 43,000円、サンプラー4件 53,000円。事例の多くは2019年以前で、新しいものは2024年7〜8月のサンプラー3件</li>
         </ul>
         <p className="text-xs text-warm-gray mb-10">
           出典：
