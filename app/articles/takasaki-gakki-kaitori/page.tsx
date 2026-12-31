@@ -14,7 +14,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"高崎で出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"高崎（群馬県高崎市）の出張対応は業者によって異なります。ウリエルの出張買取エリアに群馬県は含まれていません。ヒカカク！は一括査定サービスのため、出張の可否は査定を出す業者によります。ティファナの出張買取は東京都・埼玉県・神奈川県・千葉県の一部のみのため、高崎からは宅配買取になります。なお、ティファナの宅配買取は2026年12月26日時点で受付中です（公式サイト）。出張料・査定料は無料の業者がほとんどです。\"}}, {\"@type\": \"Question\", \"name\": \"高崎で地域密着の楽器買取店はありますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"市内で楽器を持ち込める店は、ハードオフ高崎高関店・ハードオフ高前バイパス高崎緑店・島村楽器 イオンモール高崎店です（各店の公式ページで2026年12月24日に確認）。ハードオフはその場で現金、島村楽器は銀行振込のみです。\"}}, {\"@type\": \"Question\", \"name\": \"高崎から大型楽器（ピアノ・ドラム）の出張買取は可能ですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"業者と品目によります。島村楽器は電子ピアノ・アップライトピアノ・グランドピアノ・防音室の出張買取を店舗を問わず受け付けています。楽器の買取屋さんは群馬県を出張買取の対象にしています。ウリエルとティファナの出張エリアに群馬県は含まれていません。\"}}, {\"@type\": \"Question\", \"name\": \"高崎で当日中に現金化できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ハードオフの店頭買取なら、査定後その場で現金を受け取れます。島村楽器 イオンモール高崎店は銀行振込のみで、10万円以上は1週間ほどかかります。\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-24\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2027-01-01\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"areaServed\": {\"@type\": \"City\", \"name\": \"\u9ad8\u5d0e\"}, \"serviceType\": \"\u697d\u5668\u8cb7\u53d6\", \"provider\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
     </>
   );
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方</h1>
           <p className="text-warm-gray text-sm leading-relaxed">高崎市で楽器を売りたい方へ。持ち込める3店の所在地・受付時間・支払い方法を早見表にまとめ、出張買取・宅配買取を使う場合の注意点も整理しました。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月24日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">
@@ -56,7 +56,7 @@ export default function Page() {
           </div>
         <p className="text-xs text-warm-gray">各店の公式店舗ページで2026年12月24日に確認しました。</p>
         <ul>
-          <li><strong>年末年始</strong>：ハードオフ2店は12月31日が17:00閉店、1月1日は休業、1月2日から通常営業です。</li>
+          <li><strong>年始</strong>：ハードオフ2店は2027年1月1日は休業、1月2日から通常営業です。</li>
           <li><strong>自宅まで来てほしい場合</strong>：<a href="https://gakkikaitori.co.jp/gunma/" target="_blank" rel="nofollow noopener noreferrer" className="underline">楽器の買取屋さん</a>が群馬県を出張買取の対象にしています。公式には高崎市のヤナギサワのアルトサックス（A-WO20）を出張で買い取った事例も載っています。</li>
           <li><strong>持ち込みで査定額アップ</strong>：島村楽器は店舗への持ち込みで5%、下取りで10%査定額が上がります（ピアノは対象外）。</li>
         </ul>

@@ -113,7 +113,7 @@ export default function Page() {
         "@type": "Article",
         headline: "香川県の楽器買取はどこがいい？ハードオフ5店・高松の楽器店2店と県全域の出張を比較",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-24",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kagawa-gakki-kaitori/",
       },
@@ -176,8 +176,8 @@ export default function Page() {
           </table>
         </div>
         <ul className="list-disc pl-5 text-sm leading-relaxed space-y-2 mb-4">
-          <li><strong>年末年始</strong>：ハードオフは12月31日が17:00閉店、1月1日は原則休業、1月2日から通常営業です。<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のお知らせ</a>にある元日営業店舗の一覧に、香川県の店舗はありません。楽器の買取屋さん・中古楽器堂の高松店と島村楽器 綾川店の店舗ページには、年末年始の案内がありません（{ASOF}時点）。</li>
-          <li><strong>島村楽器の年末キャンペーン</strong>：2026年12月1日〜12月31日は、Fender JAPAN・Rickenbacker・Suhr のエレキギター（<a href="https://www.shimamura.co.jp/p/campaign/used/eg-fenderjapan_rickenbacker_suhr-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）と、HISTORY・Fender JAPAN・DINGWALL のエレキベース（<a href="https://www.shimamura.co.jp/p/campaign/used/eb-history_fenderjapan_dingwall-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）の買取価格が10%アップします。申込時にキャンペーンコードの提示が必要です。</li>
+          <li><strong>年始</strong>：ハードオフは2027年1月1日は原則休業、1月2日から通常営業です。<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のお知らせ</a>にある元日営業店舗の一覧に、香川県の店舗はありません。楽器の買取屋さん・中古楽器堂の高松店と島村楽器 綾川店の店舗ページには、年末年始の案内がありません（{ASOF}時点）。</li>
+          <li><strong>島村楽器の買取キャンペーン</strong>：Fender JAPAN・Rickenbacker・Suhr などのギターとベースが対象だった10%アップは、2026年12月31日で終了しました。2027年1月1日時点の<a href="https://www.shimamura.co.jp/used/campaign/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のキャンペーン情報</a>は「ただいま準備中です」の表示です。</li>
           <li><strong>ピアノを売る場合</strong>：<a href="https://www.takamatsu-gakki.jp/used/kaitori" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">たかまつ楽器</a>（高松市伏石町2062-5・10:00〜18:00・第1火曜と毎週水曜定休）が自宅での査定に対応し、引き取り費用は同社の負担と案内しています。</li>
           <li><strong>このほかの相談先</strong>：<a href="https://www.gakkido-opus.jp/form/purchase" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">楽器堂オーパス イオンモール高松店</a>（香西本町1-1 イオンモール高松1F・10:00〜21:00）は管楽器・鍵盤楽器などの買取相談、<a href="https://treve-1.com/news/7529/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">トレリバ 高松レインボー通り店</a>（松縄町1053-21・10:00〜19:00・年末年始を除き無休）は和楽器や小物の持ち込みも受け付けています。</li>
         </ul>

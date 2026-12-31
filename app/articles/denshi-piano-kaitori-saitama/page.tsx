@@ -107,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "埼玉で電子ピアノを売るには？出張買取3社の比較とさいたま市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-29",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-saitama/",
       },
@@ -298,7 +298,7 @@ export default function Page() {
           さいたま市の<a href="https://www.city.saitama.lg.jp/001/006/010/003/p005300_d/fil/r8_jp_gomimanual.pdf" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">家庭ごみの出し方マニュアル（令和8年度版）</a>では、電子ピアノは<strong>粗大ごみ（直接持込みまたは戸別収集）</strong>です。ただし注記があり、<strong>「鍵盤が2段までの大人2人で運べるものに限ります。それより大きいものは販売店に処理を依頼してください」</strong>としています（{ASOF}確認）。
         </p>
         <p className="text-sm leading-relaxed mb-10">
-          手数料は、戸別収集が最大の一辺90cm以上2m未満のごみ<strong>1品550円</strong>（納付券）、処理施設への持込みが<strong>10kgあたり180円（令和8年12月まで）・240円（令和9年1月から）</strong>で、10kg以下は無料です。持込みの手数料には別途10%の消費税相当額が加算されます。重い電子ピアノは「大人2人で運べるもの」の条件に当たるかを先に確かめてください。質量の目安は<Link href="/articles/denshi-piano-hakobu/" className="text-accent underline">電子ピアノの運び方（機種別の重さ）</Link>、県内の楽器買取店（店頭）は<Link href="/articles/saitama-ken-gakki-kaitori/" className="text-accent underline">埼玉の楽器買取</Link>をご覧ください。
+          手数料は、戸別収集が最大の一辺90cm以上2m未満のごみ<strong>1品550円</strong>（納付券）、処理施設への持込みが<strong>10kgあたり240円（2027年1月から。2026年12月までは180円）</strong>で、10kg以下は無料です。持込みの手数料には別途10%の消費税相当額が加算されます。重い電子ピアノは「大人2人で運べるもの」の条件に当たるかを先に確かめてください。質量の目安は<Link href="/articles/denshi-piano-hakobu/" className="text-accent underline">電子ピアノの運び方（機種別の重さ）</Link>、県内の楽器買取店（店頭）は<Link href="/articles/saitama-ken-gakki-kaitori/" className="text-accent underline">埼玉の楽器買取</Link>をご覧ください。
         </p>
 
         <p className="mb-12">

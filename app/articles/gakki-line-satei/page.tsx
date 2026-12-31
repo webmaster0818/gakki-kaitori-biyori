@@ -103,7 +103,7 @@ export default function Page() {
         "@type": "Article",
         headline: "楽器のLINE査定を3社で比較｜返答までの時間・出る金額の意味・送る写真",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/gakki-line-satei/",
       },
@@ -187,7 +187,7 @@ export default function Page() {
           イシバシ楽器は依頼の時間帯で返答が変わり、11時〜17時に送れば当日中に鑑定結果が届きます。楽器の買取屋さんは「大まかな買取お見積もり」としており、返答時間の目安は公式ページに書かれていません。
         </p>
         <p className="text-sm leading-relaxed mb-4">
-          <strong>年末年始のイシバシ楽器</strong>：12月31日は16時までの依頼分が当日中の返答、1月1日は LINE鑑定が休業、1月2日から通常営業です（公式ページ・2026年12月28日確認）。
+          <strong>年始のイシバシ楽器</strong>：2027年1月1日は LINE鑑定が休業、1月2日から通常営業です（公式ページ・2026年12月28日確認）。
         </p>
         <p className="text-sm leading-relaxed mb-10">
           査定後の進め方にも違いがあります。イシバシ楽器は、LINE鑑定のあと店頭・出張・宅配のどの方法でも申し込め、そのときに鑑定NO.を伝えます。

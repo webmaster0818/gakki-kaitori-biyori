@@ -135,7 +135,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬県の楽器買取はどこがいい？ハードオフ9店・島村楽器3店・出張対応の業者を比較",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-24",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/gunma-gakki-kaitori/",
       },
@@ -198,8 +198,8 @@ export default function Page() {
           </table>
         </div>
         <ul className="list-disc pl-5 text-sm leading-relaxed space-y-2 mb-4">
-          <li><strong>年末年始</strong>：ハードオフは12月31日が17:00閉店、1月1日は原則休業、1月2日から通常営業です。<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のお知らせ</a>にある元日営業店舗の一覧に、群馬県の店舗はありません。楽器の買取屋さん 群馬桐生店と島村楽器3店の店舗ページには、年末年始の案内がありません（{ASOF}時点）。</li>
-          <li><strong>島村楽器の年末キャンペーン</strong>：2026年12月1日〜12月31日は、Fender JAPAN・Rickenbacker・Suhr のエレキギター（<a href="https://www.shimamura.co.jp/p/campaign/used/eg-fenderjapan_rickenbacker_suhr-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）と、HISTORY・Fender JAPAN・DINGWALL のエレキベース（<a href="https://www.shimamura.co.jp/p/campaign/used/eb-history_fenderjapan_dingwall-sell.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式</a>）の買取価格が10%アップします。申込時にキャンペーンコードの提示が必要です。</li>
+          <li><strong>年始</strong>：ハードオフは2027年1月1日は原則休業、1月2日から通常営業です。<a href="https://www.hardoff.co.jp/news/info/n5182/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のお知らせ</a>にある元日営業店舗の一覧に、群馬県の店舗はありません。楽器の買取屋さん 群馬桐生店と島村楽器3店の店舗ページには、年末年始の案内がありません（{ASOF}時点）。</li>
+          <li><strong>島村楽器の買取キャンペーン</strong>：Fender JAPAN・Rickenbacker・Suhr などのギターとベースが対象だった10%アップは、2026年12月31日で終了しました。2027年1月1日時点の<a href="https://www.shimamura.co.jp/used/campaign/" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">公式のキャンペーン情報</a>は「ただいま準備中です」の表示です。</li>
           <li><strong>桐生市のこのほかの相談先</strong>：<a href="https://kiryu-daikichi.com/items/instrument.html" target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-accent">買取大吉 桐生相生町店</a>（相生町二丁目588-70・10:00〜19:00・木曜定休）は、ギター・バイオリン・管楽器・三味線などの査定を案内しています。</li>
         </ul>
         <p className="text-xs text-warm-gray mb-8">

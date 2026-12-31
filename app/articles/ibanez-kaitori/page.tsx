@@ -6,7 +6,7 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/ibanez-kaitori/' },
   title: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
-  description: "アイバニーズ（Ibanez）の買取価格を型番別に掲載。島村楽器の掲示ではRG421が1万〜1.7万円、AZ2204が5.9万〜10.5万円、JEM7Vが5.9万〜10.4万円、J.Customは52万円の型番も。島村の10%UP（11/30終了・12月はIbanez対象外）、他店の買取実績、おすすめ3社も比較します。",
+  description: "アイバニーズ（Ibanez）の買取価格を型番別に掲載。島村楽器の掲示ではRG421が1万〜1.7万円、AZ2204が5.9万〜10.5万円、JEM7Vが5.9万〜10.4万円、J.Customは52万円の型番も。島村の10%UPの終了、他店の買取実績、おすすめ3社も比較します。",
   openGraph: { images: ["/og-image.png"], 
     title: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
     description: "アイバニーズの型番別の掲示買取価格（島村楽器）とシリーズ別の相場、おすすめ3社を比較します。",
@@ -42,7 +42,7 @@ function FaqSchema() {
       { "@type": "Question", name: "Ibanezを高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "日本製かどうかを確認する、トレモロの状態を確認する、複数業者に査定を依頼する、付属品を揃える、の4つが重要です。" } },
       { "@type": "Question", name: "Ibanezのベースも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、IbanezのSR・BTBなどのベースシリーズも買取対象です。日本製のSR4000・5000番台の掲示額は20,700〜136,000円です（島村楽器・イシバシ楽器、2026年12月27日確認）。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場", datePublished: "2026-04-26", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場", datePublished: "2026-04-26", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/ibanez-kaitori/\"}]}" }} /></>);
 }
@@ -60,7 +60,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Ibanez（アイバニーズ）のギターを売りたい方へ。本記事では、Ibanez製ギターの買取に強い3社を比較し、RG・JEM・S・AZ・Prestigeなどシリーズ別の買取相場と高く売るコツを詳しく解説します。Ibanezは星野楽器が展開する日本発のグローバルギターブランドで、テクニカル系ギタリストから絶大な支持を受けています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -92,8 +92,8 @@ export default function Page() {
           </div>
           <p className="text-xs text-warm-gray leading-relaxed">出典：<a href="https://www.shimamura.co.jp/used/search.html?cat=4&amp;inst=&amp;brand=&amp;model=JCRG&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器「買取価格検索」</a>（型番で検索・2026年11月21日確認）。島村楽器の定義は、Aランク＝新品同様で傷や汚れがない、Bランク＝多少の傷や汚れがあるが機能に問題がない、Cランク＝使用感があり傷や汚れが目立つが機能に問題がない。付属品の欠品は別途減額、修理・調整が必要な場合はその費用が差し引かれます。掲示額は目安で、買取を保証するものではありません。同じ型番でもカラーや仕様の違う行は金額が異なります（例：RG8570M は A ¥88,000）。GIOシリーズは GSR186（A ¥21,000）・GSR200PC（A ¥17,000）・GAX70（A ¥11,000）などの掲示があり、GRG の掲示は見つかりませんでした（2026年12月27日確認）。</p>
           <h3 className="font-bold text-base mt-4 mb-2">島村楽器の Ibanez 買取10%アップは11月30日で終了</h3>
-          <p className="text-sm text-warm-gray leading-relaxed mb-2">島村楽器が2026年11月1日〜11月30日に行っていた「一本からのギター整理応援！買取10%UPキャンペーン」（Ibanez・ESP・MUSICMAN のエレキギター）は終了し、公式のキャンペーンページも表示されなくなりました。12月1日〜12月31日に実施中の「年末のギターコレクション整理応援！エレキギター買取10%UPキャンペーン」の対象は Fender JAPAN・Rickenbacker・Suhr で、<strong>Ibanez は対象外</strong>です。店舗買取特典（通常の買取価格から5%アップ）は引き続き案内されています。上の表の掲示額はキャンペーンを含まない通常の買取価格です。</p>
-          <p className="text-xs text-warm-gray leading-relaxed mb-3">出典：<a href="https://www.shimamura.co.jp/used/campaign/" target="_blank" rel="nofollow noopener" className="underline">島村楽器「キャンペーン情報」</a>・<a href="https://www.shimamura.co.jp/p/campaign/used/eg-fenderjapan_rickenbacker_suhr-sell.html" target="_blank" rel="nofollow noopener" className="underline">「年末のギターコレクション整理応援！エレキギター買取10%UPキャンペーン」</a>（2026年12月1日確認）。</p>
+          <p className="text-sm text-warm-gray leading-relaxed mb-2">島村楽器が2026年11月1日〜11月30日に行っていた「一本からのギター整理応援！買取10%UPキャンペーン」（Ibanez・ESP・MUSICMAN のエレキギター）は終了し、公式のキャンペーンページも表示されなくなりました。2026年12月の「年末のギターコレクション整理応援！エレキギター買取10%UPキャンペーン」は Fender JAPAN・Rickenbacker・Suhr が対象で（<strong>Ibanez は対象外</strong>）、12月31日で終了しました。2027年1月1日時点のキャンペーン情報のページは「ただいま準備中です」の表示です。店舗買取特典（通常の買取価格から5%アップ）は引き続き案内されています。上の表の掲示額はキャンペーンを含まない通常の買取価格です。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-3">出典：<a href="https://www.shimamura.co.jp/used/campaign/" target="_blank" rel="nofollow noopener" className="underline">島村楽器「キャンペーン情報」</a>（2027年1月1日確認。2026年12月の対象ブランドは同年12月1日の表示）。</p>
           <h3 className="font-bold text-base mt-4 mb-2">ほかの買取店の公表実績（高く売れるドットコム）</h3>
           <p className="text-sm text-warm-gray leading-relaxed mb-2">高く売れるドットコムは Ibanez のページで、直近の買取実績（買取日・都道府県・状態つき）と「Ibanez製品の買取相場は5,000円〜50,000円前後」という目安を公表しています。掲載されている実績の一部です。</p>
           <div className="table-wrapper mb-2">

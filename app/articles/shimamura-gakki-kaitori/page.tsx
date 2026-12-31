@@ -126,7 +126,7 @@ export default function Page() {
         "@type": "Article",
         headline: "島村楽器の買取とは？店舗・出張・宅配・委託の条件と買い取らない楽器を公式情報で整理",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-09",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shimamura-gakki-kaitori/",
       },
@@ -259,7 +259,7 @@ export default function Page() {
           <li>島村楽器で購入した楽器：5%アップ（保証書・レシートなどの提示が必要）</li>
         </ul>
         <p className="text-sm leading-relaxed mb-10">
-          このほか、期間・楽器・ブランドを限った買取キャンペーンが随時行われています（{ASOF}時点では年末のエレキギター・エレキベース・エフェクターボードの「買取10%UP」キャンペーンが掲載）。
+          このほか、期間・楽器・ブランドを限った買取キャンペーンが行われることがあります。2026年12月のエレキギター・エレキベース・エフェクターボードの「買取10%UP」は掲載が終わり、2027年1月1日時点の<a href="https://www.shimamura.co.jp/used/campaign/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">キャンペーン情報</a>は「ただいま準備中です」の表示です。
           島村楽器は買取価格検索で型番ごとの買取価格を公開しており、当サイトでは
           <Link href="/articles/martin-kaitori/" className="text-accent underline">Martin</Link>・
           <Link href="/articles/sonor-kaitori/" className="text-accent underline">Sonor スネア</Link>・
