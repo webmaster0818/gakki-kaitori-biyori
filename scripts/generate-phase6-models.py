@@ -690,22 +690,6 @@ export default function Page() {{
             {factors_html}
           </ul>
 
-          <h3>状態ランク別の査定額の目安</h3>
-          <p>多くの買取業者は、外観・動作・付属品などを総合して状態ランクを判定します。同じ{model}でも、状態によって査定額は次のように差が出やすい傾向があります（あくまで一般的な目安です）。</p>
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">状態ランク</th><th className="px-4 py-3 text-left font-medium">目安となる評価比率</th><th className="px-4 py-3 text-left font-medium">主な状態</th></tr></thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">新品同様</td><td className="px-4 py-3 text-gold-dark font-bold">90〜100%</td><td className="px-4 py-3 text-warm-gray">使用感がほぼなく付属品も完備</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">非常に良い</td><td className="px-4 py-3 text-gold-dark font-bold">75〜90%</td><td className="px-4 py-3 text-warm-gray">わずかな使用感のみ。動作良好</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">良い</td><td className="px-4 py-3 text-gold-dark font-bold">55〜75%</td><td className="px-4 py-3 text-warm-gray">通常使用の傷あり。実用上問題なし</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">並</td><td className="px-4 py-3 text-gold-dark font-bold">35〜55%</td><td className="px-4 py-3 text-warm-gray">目立つ傷や経年劣化が見られる</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">難あり</td><td className="px-4 py-3 text-gold-dark font-bold">10〜35%</td><td className="px-4 py-3 text-warm-gray">要修理・付属品欠品など</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-warm-gray">※比率は同型同年式を基準とした一般的な目安で、{model}の実際の査定額を示すものではありません。最終的な金額は実物確認で決まります。</p>
-
 {cta(model)}
 
           <h2 id="tips">{model}を高く売るコツ</h2>

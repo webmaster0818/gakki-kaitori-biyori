@@ -1449,3 +1449,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 静岡の U30BL・UX は公式で「グランド」表示だがアップライトの型番＝アップライトに含めた。ページ下部の「ピックアップ参考買取価格」は実績ではないので数えない
 - 出典なしの言い切り: yamaha「国内シェアNo.1」→ヤマハ公式の事業紹介「グローバル楽器市場でNo.1のシェア」、fender「世界で最も売れている」→削除（fender.com は403）、drum「世界最大級・最も売れた」→島村の掲示の型番数（pearl の公式は robots 403）
 - 未変更で残る同種の文: selmer「プロ奏者の使用率が世界で最も高い」・guitar「世界で最も有名」・violin「世界で最も価値のある」「現存約600挺」
+
+### 2026-12-31 朝ルーチン: 型番19頁から「状態ランク別の査定額の目安」の比率表を削除（12/30 宣言の既定案）
+- 対象は `generate-phase6-models.py` の20頁のうち、12/11 に削除済みの selmer-markvi を除く19頁（判断待ちの記録では「21頁」と書いていたが、表があったのは19頁）: yamaha-u1/u3/yus5/yas62・kawai-k300・steinway-b211・gibson-lespaul-standard/custom/sg・fender-stratocaster/telecaster/jazzbass/twinreverb・selmer-series2・bach-stradivarius・marshall-jcm800・pearl-masters・boss-ds1・ibanez-ts9
+- h3・導入文・比率表（新品同様 90〜100%〜難あり 10〜35%・出典なし）・注記を表ごと削除。title・description・FAQ・JSON-LD に表の値は無かった（dateModified だけ更新）。生成器のひな型からも削除
+- 状態別の額が本文に残らない5頁（u1・u3・yus5・k300・pearl-masters）は、#souba の見出しと目次の「（年式・状態別の目安）」を中身に合わせて変更。ほかの頁は店の A／B／C・美品／良品／並品の掲示額があるため変更なし
+- 未変更（判断待ち）: 「状態別の査定額目安」の表（査定額比率 80〜90% ほか・出典なし）がある33頁（marshall・trombone・trumpet を含む）と、共通部品の「50〜70%」

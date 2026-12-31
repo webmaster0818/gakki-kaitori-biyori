@@ -23,7 +23,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"\u30e4\u30de\u30cf U3\u306e\u8cb7\u53d6\u76f8\u5834\u306f\u3044\u304f\u3089\u3067\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u578b\u756a\u3067\u5909\u308f\u308a\u307e\u3059\u3002\u30d4\u30a2\u30ce\u30ef\u30f3\u306e\u516c\u958b\u984d\uff082026\u5e7412\u670828\u65e5\u78ba\u8a8d\uff09\u3067\u306f\u3001\u53c2\u8003\u984d\u304c U3H 60,000\u5186\u3001U3M 95,000\u5186\u3001U3A 150,000\u5186\u3001U30A 240,000\u5186\u3067\u3059\u30022026\u5e74\u306e\u8cb7\u53d6\u5b9f\u7e3e\u306f U3H \u304c10,000\u301c75,000\u5186\uff081973\u301c1980\u5e74\u88fd\u30fb34\u4ef6\uff09\u3001U3A \u304c70,000\u301c190,000\u5186\uff081983\u301c1990\u5e74\u88fd\u30fb25\u4ef6\uff09\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u53e4\u3044\u30e4\u30de\u30cf U3\u3067\u3082\u8cb7\u3044\u53d6\u3063\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001\u30e4\u30de\u30cf U3\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u9700\u8981\u304c\u3042\u308b\u305f\u3081\u3001\u5e74\u5f0f\u304c\u53e4\u304f\u3066\u3082\u72b6\u614b\u6b21\u7b2c\u3067\u8cb7\u53d6\u306e\u5bfe\u8c61\u3068\u306a\u308b\u5834\u5408\u304c\u591a\u304f\u3042\u308a\u307e\u3059\u3002\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u4fa1\u5024\u304c\u8a55\u4fa1\u3055\u308c\u308b\u500b\u4f53\u3082\u3042\u308a\u307e\u3059\u3002\u307e\u305a\u306f\u7121\u6599\u67fb\u5b9a\u306b\u51fa\u3057\u3066\u307f\u308b\u3053\u3068\u3092\u304a\u3059\u3059\u3081\u3057\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30e4\u30de\u30cf U3\u3092\u9ad8\u304f\u58f2\u308b\u306b\u306f\u3069\u3046\u3059\u308c\u3070\u3088\u3044\u3067\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"(1)\u8907\u6570\u696d\u8005\u306b\u4e00\u62ec\u67fb\u5b9a\u3057\u3066\u76f8\u898b\u7a4d\u3082\u308a\u3092\u53d6\u308b\u3001(2)\u7d14\u6b63\u30b1\u30fc\u30b9\u30fb\u4ed8\u5c5e\u54c1\u30fb\u4fdd\u8a3c\u66f8\u3092\u63c3\u3048\u308b\u3001(3)\u8efd\u3044\u6e05\u6383\u3067\u898b\u305f\u76ee\u3092\u6574\u3048\u308b\u3001(4)\u9700\u8981\u304c\u9ad8\u307e\u308b\u6642\u671f\u306b\u58f2\u308b\u3001\u306e4\u70b9\u304c\u57fa\u672c\u3067\u3059\u3002\u6df1\u3044\u4fee\u7406\u30fb\u6539\u9020\u306f\u81ea\u5206\u3067\u884c\u308f\u305a\u696d\u8005\u306b\u4efb\u305b\u3066\u304f\u3060\u3055\u3044\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30e4\u30de\u30cf U3\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u304f\u3066\u3082\u67fb\u5b9a\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u67fb\u5b9a\u30fb\u8cb7\u53d6\u306f\u53ef\u80fd\u3067\u3059\u304c\u3001\u7d14\u6b63\u30b1\u30fc\u30b9\u3084\u4ed8\u5c5e\u54c1\u304c\u63c3\u3063\u3066\u3044\u308b\u3068\u67fb\u5b9a\u984d\u304c\u4e0a\u304c\u308b\u50be\u5411\u304c\u3042\u308a\u307e\u3059\u3002\u53ef\u80fd\u306a\u7bc4\u56f2\u3067\u63c3\u3048\u3066\u304b\u3089\u67fb\u5b9a\u306b\u51fa\u3059\u306e\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u30e4\u30de\u30cf U3\u306e\u6b63\u78ba\u306a\u67fb\u5b9a\u984d\u306f\u3069\u3053\u3067\u5206\u304b\u308a\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u76f8\u5834\u306f\u3042\u304f\u307e\u3067\u76ee\u5b89\u3067\u3059\u3002\u30e4\u30de\u30cf U3\u306e\u72b6\u614b\u306f\u500b\u4f53\u3054\u3068\u306b\u7570\u306a\u308b\u305f\u3081\u3001\u6b63\u78ba\u306a\u91d1\u984d\u306f\u30d4\u30a2\u30ce\u8cb7\u53d6\u30fbYAMAHA\u306b\u5bfe\u5fdc\u3057\u305f\u8cb7\u53d6\u696d\u8005\u306e\u7121\u6599\u67fb\u5b9a\u3067\u78ba\u8a8d\u3059\u308b\u306e\u304c\u78ba\u5b9f\u3067\u3059\u3002\u4e00\u62ec\u67fb\u5b9a\u306a\u3089\u8907\u6570\u793e\u306e\u91d1\u984d\u3092\u6bd4\u8f03\u3067\u304d\u307e\u3059\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30e4\u30de\u30cf U3\u306e\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-28\", \"dateModified\": \"2026-12-28\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"\u30e4\u30de\u30cf U3\u306e\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30b3\u30c4\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-28\", \"dateModified\": \"2026-12-31\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"\u30db\u30fc\u30e0\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"\u30d4\u30a2\u30ce\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/piano-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"YAMAHA\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/yamaha-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"\u30e4\u30de\u30cf U3\u8cb7\u53d6\", \"item\": \"https://gakkikaitori-biyori.com/articles/yamaha-u3-kaitori/\"}]}" }} />
     </>
   );
@@ -55,7 +55,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ヤマハ U3の買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ヤマハ U3は高さ131cmの大型アップライトピアノで、豊かな音量と響きから一般家庭・音楽教室・学校で長く愛されてきた定番モデルです。中古市場でも流通量・需要ともに多く、アップライトの代表的な買取対象です。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -83,7 +83,7 @@ export default function Page() {
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
           <p className="font-bold text-sm mb-3">この記事の目次</p>
           <ol className="space-y-1.5 text-sm text-accent list-decimal list-inside">
-            <li><a href="#souba" className="hover:underline">ヤマハ U3の買取相場（年式・状態別の目安）</a></li>
+            <li><a href="#souba" className="hover:underline">ヤマハ U3の買取相場（型番別の買取実績）</a></li>
             <li><a href="#spec" className="hover:underline">ヤマハ U3の特徴と人気の理由</a></li>
             <li><a href="#factors" className="hover:underline">買取価格を左右するポイント</a></li>
             <li><a href="#tips" className="hover:underline">ヤマハ U3を高く売るコツ</a></li>
@@ -93,7 +93,7 @@ export default function Page() {
         </nav>
 
         <div className="article-body">
-          <h2 id="souba">ヤマハ U3の買取相場（年式・状態別の目安）</h2>
+          <h2 id="souba">ヤマハ U3の買取相場（型番別の買取実績）</h2>
           <p>型番は、鍵盤のふたを開けた内側か、上のふたを開けた内部で確認できます。ピアノワンの買取実績は、U3H（1973〜1980年製・35件）が10,000〜75,000円、U3A（1983〜1990年製・25件）が70,000〜190,000円です。古い型番では、U3F（1971年製・2件）が5,000〜10,000円、U3E（1965〜1967年製・2件）が1,000〜2,000円でした。型番ごとの額はページ上部の表で確認してください。</p>
 
         <div className="bg-cream border border-warm-border rounded-2xl p-6 my-8">
@@ -125,22 +125,6 @@ export default function Page() {
             <li><strong>付属品</strong>: 専用椅子・取扱説明書・調律記録があると印象が上がります。</li>
             <li><strong>搬出環境</strong>: 階数・エレベーター有無・クレーン要否で搬出費の扱いが変わる場合があります。</li>
           </ul>
-
-          <h3>状態ランク別の査定額の目安</h3>
-          <p>多くの買取業者は、外観・動作・付属品などを総合して状態ランクを判定します。同じヤマハ U3でも、状態によって査定額は次のように差が出やすい傾向があります（あくまで一般的な目安です）。</p>
-          <div className="table-wrapper mb-6">
-            <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
-              <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">状態ランク</th><th className="px-4 py-3 text-left font-medium">目安となる評価比率</th><th className="px-4 py-3 text-left font-medium">主な状態</th></tr></thead>
-              <tbody className="divide-y divide-warm-border">
-                <tr className="bg-white"><td className="px-4 py-3">新品同様</td><td className="px-4 py-3 text-gold-dark font-bold">90〜100%</td><td className="px-4 py-3 text-warm-gray">使用感がほぼなく付属品も完備</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">非常に良い</td><td className="px-4 py-3 text-gold-dark font-bold">75〜90%</td><td className="px-4 py-3 text-warm-gray">わずかな使用感のみ。動作良好</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">良い</td><td className="px-4 py-3 text-gold-dark font-bold">55〜75%</td><td className="px-4 py-3 text-warm-gray">通常使用の傷あり。実用上問題なし</td></tr>
-                <tr className="bg-cream/50"><td className="px-4 py-3">並</td><td className="px-4 py-3 text-gold-dark font-bold">35〜55%</td><td className="px-4 py-3 text-warm-gray">目立つ傷や経年劣化が見られる</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3">難あり</td><td className="px-4 py-3 text-gold-dark font-bold">10〜35%</td><td className="px-4 py-3 text-warm-gray">要修理・付属品欠品など</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-warm-gray">※比率は同型同年式を基準とした一般的な目安で、ヤマハ U3の実際の査定額を示すものではありません。最終的な金額は実物確認で決まります。</p>
 
         <div className="bg-cream border border-warm-border rounded-2xl p-6 my-8">
           <p className="font-bold text-base mb-4 text-center text-accent-dark">ヤマハ U3の買取価格を今すぐ無料でチェック</p>
