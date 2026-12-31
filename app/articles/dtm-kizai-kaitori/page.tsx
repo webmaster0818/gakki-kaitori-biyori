@@ -137,12 +137,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/dtm-kizai-kaitori/" },
-  title: "DTM機材の買取相場｜島村楽器の掲示516行をインターフェース・MIDIキーボード別に集計【2026年12月】",
+  title: "DTM機材の買取相場｜島村楽器の掲示516行をインターフェース・MIDIキーボード別に集計【2027年1月】",
   description:
     "DTM機材の買取相場を、島村楽器の買取価格検索「音楽制作・配信機器」516行から、オーディオインターフェース・キーボードコントローラーのブランド別・価格帯別に集計しました。ソフトウェアやライセンス移行の扱い、付属品の条件も公式情報で確認しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "DTM機材の買取相場｜インターフェース・MIDIキーボードのブランド別【2026年12月】",
+    title: "DTM機材の買取相場｜インターフェース・MIDIキーボードのブランド別【2027年1月】",
     description: "島村楽器の掲示516行の集計と、DTMソフト・ライセンス移行・付属品の扱い。",
   },
 };
@@ -155,7 +155,7 @@ export default function Page() {
         "@type": "Article",
         headline: "DTM機材の買取相場｜島村楽器の掲示516行をインターフェース・MIDIキーボード別に集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/dtm-kizai-kaitori/",
       },

@@ -5,10 +5,10 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/ibanez-kaitori/' },
-  title: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
+  title: "【2027年1月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
   description: "アイバニーズ（Ibanez）の買取価格を型番別に掲載。島村楽器の掲示ではRG421が1万〜1.7万円、AZ2204が5.9万〜10.5万円、JEM7Vが5.9万〜10.4万円、J.Customは52万円の型番も。島村の10%UPの終了、他店の買取実績、おすすめ3社も比較します。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
+    title: "【2027年1月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場",
     description: "アイバニーズの型番別の掲示買取価格（島村楽器）とシリーズ別の相場、おすすめ3社を比較します。",
   },
 };
@@ -42,9 +42,9 @@ function FaqSchema() {
       { "@type": "Question", name: "Ibanezを高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "日本製かどうかを確認する、トレモロの状態を確認する、複数業者に査定を依頼する、付属品を揃える、の4つが重要です。" } },
       { "@type": "Question", name: "Ibanezのベースも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、IbanezのSR・BTBなどのベースシリーズも買取対象です。日本製のSR4000・5000番台の掲示額は20,700〜136,000円です（島村楽器・イシバシ楽器、2026年12月27日確認）。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場", datePublished: "2026-04-26", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2027年1月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場", datePublished: "2026-04-26", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/ibanez-kaitori/\"}]}" }} /></>);
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2027年1月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/ibanez-kaitori/\"}]}" }} /></>);
 }
 
 export default function Page() {
@@ -58,7 +58,7 @@ export default function Page() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">Ibanez買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2027年1月 週次相場更新】Ibanez（アイバニーズ）買取おすすめ3社比較｜RG・JEM・Prestigeの相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Ibanez（アイバニーズ）のギターを売りたい方へ。本記事では、Ibanez製ギターの買取に強い3社を比較し、RG・JEM・S・AZ・Prestigeなどシリーズ別の買取相場と高く売るコツを詳しく解説します。Ibanezは星野楽器が展開する日本発のグローバルギターブランドで、テクニカル系ギタリストから絶大な支持を受けています。</p>
           <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>

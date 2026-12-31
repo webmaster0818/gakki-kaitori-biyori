@@ -91,12 +91,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/shield-cable-sutekata/" },
-  title: "シールド（ギターケーブル）の捨て方｜4自治体で燃やす・不燃・小型家電に分かれる分別区分を比較【2026年12月】",
+  title: "シールド（ギターケーブル）の捨て方｜4自治体で燃やす・不燃・小型家電に分かれる分別区分を比較【2027年1月】",
   description:
     "ギターのシールド（ケーブル）の捨て方を、横浜市・広島市・中央区・堺市の公式の分別表で比較。同じコードでも燃やすごみ・不燃ごみ・小型家電回収に分かれます。楽器店で買い取ってもらえるかも整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "シールド（ギターケーブル）の捨て方｜4自治体の分別区分を比較【2026年12月】",
+    title: "シールド（ギターケーブル）の捨て方｜4自治体の分別区分を比較【2027年1月】",
     description: "自治体公式の分別表で確認したコード類の区分と、楽器店の買取の扱い。",
   },
 };
@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "シールド（ギターケーブル）の捨て方｜4自治体の分別区分を比較",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-27",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shield-cable-sutekata/",
       },

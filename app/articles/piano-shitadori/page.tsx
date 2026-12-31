@@ -93,12 +93,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-shitadori/" },
-  title: "ピアノの下取りとは？買取との違い・査定5%UPの条件・メーカー直営店の査定を公式情報で確認【2026年12月】",
+  title: "ピアノの下取りとは？買取との違い・査定5%UPの条件・メーカー直営店の査定を公式情報で確認【2027年1月】",
   description:
     "ピアノを買い替えるときの下取りについて、島村楽器の下取と買取の違い（査定5%UP・グランドは対象外・納品時の引き上げ・支払い）と、河合楽器製作所の直営店での買取査定を公式情報で整理。買取専門業者と比べるときの注意点も。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノの下取りとは？買取との違いと条件【2026年12月】",
+    title: "ピアノの下取りとは？買取との違いと条件【2027年1月】",
     description: "楽器店とメーカーの公式情報で確認した、下取りと買取の違い。",
   },
 };
@@ -111,7 +111,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの下取りとは？買取との違い・査定5%UPの条件・メーカー直営店の査定を公式情報で確認",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-shitadori/",
       },

@@ -6,11 +6,11 @@ import KaitoriyasanInfo from "@/components/KaitoriyasanInfo";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/yokohama-gakki-kaitori/' },
-  title: "横浜の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ業者【2026年12月】",
+  title: "横浜の楽器買取はどこがいい？近くの店・持ち込み・出張の選び方とおすすめ業者【2027年1月】",
   description:
     "横浜で楽器を持ち込むなら横浜駅西口のイシバシ楽器（その場で現金）・クロサワ楽器・島村楽器（振込のみ）。楽器の買取屋さん横浜店（中区万代町・10〜19時）の公式情報と、出張・宅配の選び方も早見表で比較。",
   openGraph: { images: ["/og-image.png"], 
-    title: "横浜の楽器買取はどこがいい？相場とおすすめ3社を比較【2026年12月】",
+    title: "横浜の楽器買取はどこがいい？相場とおすすめ3社を比較【2027年1月】",
     description: "横浜で楽器を売るなら。買取相場の目安とおすすめ3社の比較、高く売るコツを解説します。",
   },
 };
@@ -78,7 +78,7 @@ function FaqSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "【2026年12月最新】楽器買取 横浜おすすめ3選｜横浜駅周辺の専門店も比較",
+    headline: "【2027年1月最新】楽器買取 横浜おすすめ3選｜横浜駅周辺の専門店も比較",
     datePublished: "2026-04-26",
     dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
@@ -88,7 +88,7 @@ function FaqSchema() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月最新】楽器買取 横浜おすすめ3選｜横浜駅周辺の専門店も比較\", \"item\": \"https://gakkikaitori-biyori.com/articles/yokohama-gakki-kaitori/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2027年1月最新】楽器買取 横浜おすすめ3選｜横浜駅周辺の専門店も比較\", \"item\": \"https://gakkikaitori-biyori.com/articles/yokohama-gakki-kaitori/\"}]}" }} />
     </>
   );
 }
@@ -105,7 +105,7 @@ export default function YokohamaGakkiKaitoriPage() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">
-            【2026年12月最新】楽器買取 横浜おすすめ3選｜横浜駅周辺の専門店も比較
+            【2027年1月最新】楽器買取 横浜おすすめ3選｜横浜駅周辺の専門店も比較
           </h1>
           <p className="text-warm-gray text-sm leading-relaxed">
             横浜で楽器を売りたいものの、どの業者を選べばよいかわからない方へ。本記事では、横浜エリア対応の楽器買取おすすめ3社を比較します。横浜駅周辺のイシバシ楽器・クロサワ楽器・島村楽器など専門店の情報から、出張買取・店頭買取・宅配買取それぞれのメリット・デメリット、高く売るためのコツまで詳しく解説します。

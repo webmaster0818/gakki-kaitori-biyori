@@ -4,9 +4,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/sonor-kaitori/' },
-  title: "【2026年12月最新】SONOR（ソナー）買取価格・相場｜スネア掲示額 最大25.7万円",
+  title: "【2027年1月最新】SONOR（ソナー）買取価格・相場｜スネア掲示額 最大25.7万円",
   description: "SONOR（ソナー）スネアの買取価格は島村楽器の掲示（Aランク）でArtist AS-1406BRBが25.7万円、D-516が8.6万円、ProLiteが3.8万〜7.4万円、SQ1が5万〜5.8万円、AQ2が0.9万〜1.2万円（12/4確認）。型番別の掲示表と高く売るコツ。",
-  openGraph: { images: ["/og-image.png"], title: "【2026年12月最新】SONOR（ソナー）買取価格・相場｜スネア掲示額 最大25.7万円", description: "Sonor（ソナー）のプロフェッショナルドラムセット、スネア買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "【2027年1月最新】SONOR（ソナー）買取価格・相場｜スネア掲示額 最大25.7万円", description: "Sonor（ソナー）のプロフェッショナルドラムセット、スネア買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
 };
 
 function Schema() {
@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">SONOR（ソナー）買取価格と相場｜型番別の掲示額と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Sonor（ソナー）は1875年創業のドラムメーカーです。本記事ではSonor（ソナー）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

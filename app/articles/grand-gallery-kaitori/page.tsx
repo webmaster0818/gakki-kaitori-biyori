@@ -96,12 +96,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/grand-gallery-kaitori/" },
-  title: "グランドギャラリーのピアノ買取とは？運営会社・当日の再査定・キャンセル料を公式情報で確認【2026年12月】",
+  title: "グランドギャラリーのピアノ買取とは？運営会社・当日の再査定・キャンセル料を公式情報で確認【2027年1月】",
   description:
     "愛知県岡崎市の株式会社グランドギャラリーが行うピアノ買取について、会社概要・古物営業許可・対応地域・査定の有効期限・当日の再査定の条件・キャンセル料・椅子の扱いを公式情報で整理。ほかのピアノ買取業者との条件の違いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "グランドギャラリーのピアノ買取とは？運営会社・当日の再査定・キャンセル料【2026年12月】",
+    title: "グランドギャラリーのピアノ買取とは？運営会社・当日の再査定・キャンセル料【2027年1月】",
     description: "公式サイトに記載の会社概要と買取の条件、他社との違い。",
   },
 };
@@ -114,7 +114,7 @@ export default function Page() {
         "@type": "Article",
         headline: "グランドギャラリーのピアノ買取とは？運営会社・当日の再査定・キャンセル料を公式情報で確認",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-02",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/grand-gallery-kaitori/",
       },

@@ -133,12 +133,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-plaza-kaitori/" },
-  title: "ピアノプラザのピアノ買取とは？運営会社・費用・査定の有効期限を公式情報で確認【2026年12月】",
+  title: "ピアノプラザのピアノ買取とは？運営会社・費用・査定の有効期限を公式情報で確認【2027年1月】",
   description:
     "千葉県野田市の株式会社ピアノプラザが行うピアノ買取について、会社概要・古物営業許可・対応地域・運搬費の扱い・査定の有効期限・買取できないピアノを公式情報で整理。タケモトピアノ・三木楽器・島村楽器との条件の違いも比較。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノプラザのピアノ買取とは？運営会社・費用・査定の有効期限【2026年12月】",
+    title: "ピアノプラザのピアノ買取とは？運営会社・費用・査定の有効期限【2027年1月】",
     description: "公式サイトに記載の会社概要と買取の条件、他社との違い。",
   },
 };
@@ -151,7 +151,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノプラザのピアノ買取とは？運営会社・費用・査定の有効期限を公式情報で確認",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-20",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-plaza-kaitori/",
       },

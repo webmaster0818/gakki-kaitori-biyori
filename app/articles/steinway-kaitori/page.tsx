@@ -5,9 +5,9 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/steinway-kaitori/' },
-  title: "【2026年12月 週次相場更新】Steinway & Sons買取相場ガイド｜全モデル査定額・高く売るコツ",
+  title: "【2027年1月 週次相場更新】Steinway & Sons買取相場ガイド｜全モデル査定額・高く売るコツ",
   description: "Steinway & Sons（スタインウェイ）のグランドピアノ、アップライトピアノ買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。",
-  openGraph: { images: ["/og-image.png"], title: "【2026年12月 週次相場更新】Steinway & Sons買取相場ガイド｜全モデル査定額・高く売るコツ", description: "Steinway & Sons（スタインウェイ）のグランドピアノ、アップライトピアノ買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "【2027年1月 週次相場更新】Steinway & Sons買取相場ガイド｜全モデル査定額・高く売るコツ", description: "Steinway & Sons（スタインウェイ）のグランドピアノ、アップライトピアノ買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
 };
 
 function Schema() {
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">Steinway & Sons買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Steinway & Sons（スタインウェイ）はピアノカテゴリで世界的に高い評価を持つメーカーです。グランドピアノ、アップライトピアノなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではSteinway & Sons（スタインウェイ）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">
@@ -76,7 +76,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-        <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「スタインウェイピアノ買取価格参考表」</a>（2026年10月更新）、<a href="https://miraipiano.co.jp/pianokaitori_brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">未来ピアノガーデン「スタインウェイピアノ買取・査定実績」</a>（いずれも2026年12月26日確認）。1台ごとの公開額で、同じ型が同じ額になるという意味ではありません。両店とも、運送・搬出の費用を見込んだうえでの提示額が受け取る額になると案内しています。「—」は公開額を確認できなかったものです。C型の公開額は両店とも見つかりませんでした。</p>
+        <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「スタインウェイピアノ買取価格参考表」</a>（2027年1月更新）、<a href="https://miraipiano.co.jp/pianokaitori_brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">未来ピアノガーデン「スタインウェイピアノ買取・査定実績」</a>（いずれも2026年12月26日確認）。1台ごとの公開額で、同じ型が同じ額になるという意味ではありません。両店とも、運送・搬出の費用を見込んだうえでの提示額が受け取る額になると案内しています。「—」は公開額を確認できなかったものです。C型の公開額は両店とも見つかりませんでした。</p>
 
         <h2>3. 製造年による差</h2>
         <p>ピアノワンの参考表で同じ型を比べると、新しい年式ほど高くなっています。</p>

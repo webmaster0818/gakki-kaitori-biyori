@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">フェンダー ジャズベースの買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">フェンダー ジャズベース（Jazz Bass）は、2基のシングルコイルとスリムなネックを備えたエレキベースの定番です。プレシジョンベースと並ぶ名機で、幅広いジャンルで使われ、中古買取でも高い人気があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

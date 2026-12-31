@@ -10,7 +10,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 //     データファイルには書いていない（このページだけの集計）。
 //   - 島村楽器「電子ピアノ 出張買取」https://www.shimamura.co.jp/used/gakki/digital-piano/ （2026-11-15 作成・2026-12-01 再照合＝食い違いなし）
 //   - ヤマハ公式 クラビノーバ製品ページ（2026-11-15 作成・2026-12-01 再照合＝CLP-800シリーズ・CVP-905/909・CSP-255/275 で変化なし）
-//   - ピアノワン「電子ピアノ買取価格参考表」https://piano1.jp/item/electronic/ （2026年10月更新・2026-12-29 確認）
+//   - ピアノワン「電子ピアノ買取価格参考表」https://piano1.jp/item/electronic/ （2027年1月更新・2026-12-29 確認）
 //   ASOF＝ヤフオク集計の取得日（据え置き）、CHECKED＝島村楽器・ヤマハ公式の確認日。
 //   口コミ・評価・順位は載せない。落札価格は買取価格ではない。
 
@@ -42,7 +42,7 @@ const SHIM_NG = [
 const FAQ = [
   {
     q: "クラビノーバはいくらで売れますか？",
-    a: `型番の世代と製造年で大きく変わります。当サイトが${ASOF}にヤフオクの落札（個人間売買）を集計したところ、中央値はCLP-700番台で約9.8万円、CLP-600番台で約6.9万円、CLP-500番台で約5.3万円、CLP-100〜300番台で約1.8万円でした。これは落札価格です。業者の参考額はこれより低く、ピアノワンの参考表（2026年10月更新・${CHECKED}確認）ではCLP-735とCLP-675が30,000円、CLP-645が23,000円、CLP-545が13,000円です。正確な金額は業者の査定でご確認ください。`,
+    a: `型番の世代と製造年で大きく変わります。当サイトが${ASOF}にヤフオクの落札（個人間売買）を集計したところ、中央値はCLP-700番台で約9.8万円、CLP-600番台で約6.9万円、CLP-500番台で約5.3万円、CLP-100〜300番台で約1.8万円でした。これは落札価格です。業者の参考額はこれより低く、ピアノワンの参考表（2027年1月更新・${CHECKED}確認）ではCLP-735とCLP-675が30,000円、CLP-645が23,000円、CLP-545が13,000円です。正確な金額は業者の査定でご確認ください。`,
   },
   {
     q: "古いクラビノーバでも買い取ってもらえますか？",
@@ -90,12 +90,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamaha-clavinova-kaitori/" },
-  title: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件【2026年12月】",
+  title: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件【2027年1月】",
   description:
     "ヤマハ クラビノーバの中古相場を、ヤフオクの落札126件から型番の世代別に集計しました（2026年11月15日）。CLP-700番台は中央値約9.8万円、100〜300番台は約1.8万円。島村楽器の出張買取は製造8年以上を対象外としています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "クラビノーバの買取相場は型番の世代で決まる【2026年12月】",
+    title: "クラビノーバの買取相場は型番の世代で決まる【2027年1月】",
     description: "ヤフオク落札126件の世代別中央値と、島村楽器の電子ピアノ出張買取の条件。",
   },
 };
@@ -108,7 +108,7 @@ export default function Page() {
         "@type": "Article",
         headline: "クラビノーバの買取相場は型番の世代で決まる｜落札126件の集計と年式の条件",
         datePublished: "2026-11-15",
-        dateModified: "2026-12-29",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-clavinova-kaitori/",
       },
@@ -197,7 +197,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray mb-10">
-          出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・{CHECKED}確認）。同社は「ピアノの状態・搬出状況などにより金額は上下」「あくまでご参考」としています。
+          出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新・{CHECKED}確認）。同社は「ピアノの状態・搬出状況などにより金額は上下」「あくまでご参考」としています。
         </p>
 
         <h2 id="souba" className="text-xl font-bold mt-12 mb-4">型番の世代別の落札価格（当サイト集計）</h2>

@@ -62,7 +62,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">楽器の断捨離・整理術｜売る・譲る・捨ての判断基準と実践ステップ</h1>
           <p className="text-warm-gray text-sm leading-relaxed">「使わないものの捨てるには忍びない」——楽器の断捨離は、思い入れと現実のせめぎ合いです。本記事では、楽器の断捨離における判断基準、実践的なステップ、そして手放した後に後悔しないコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月30日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">

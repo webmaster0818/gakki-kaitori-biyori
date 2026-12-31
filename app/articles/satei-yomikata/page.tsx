@@ -39,7 +39,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">楽器査定書の読み方ガイド｜減額理由・項目・チェックポイント</h1>
           <p className="text-warm-gray text-sm leading-relaxed">「査定書を渡されたものの、何を見ればよいかわからない」——査定書の読み方を理解すれば、適正価格か判断でき、複数業者の比較も容易になります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

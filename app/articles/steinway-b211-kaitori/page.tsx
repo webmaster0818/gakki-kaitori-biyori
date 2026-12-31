@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">スタインウェイ B-211の買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">スタインウェイ B-211（モデルB）は全長約211cmのグランドピアノで、コンサートグランドDに次ぐ表現力を持ち「完璧なピアノ」とも称される名機です。中古市場でも極めて高い価値を保ち、買取でも高額査定が期待できます。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <ModelSpotPriceCard slug="steinway-b211-kaitori" modelName="Steinway B-211" />
@@ -77,7 +77,7 @@ export default function Page() {
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">製造年</th><th className="px-4 py-3 text-left font-medium">公開額</th><th className="px-4 py-3 text-left font-medium">掲載元</th></tr></thead>
-              <tbody className="divide-y divide-warm-border"><tr className="bg-white"><td className="px-4 py-3">2011年製（B型）</td><td className="px-4 py-3 text-gold-dark font-bold">6,500,000円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの買取価格参考表（2026年10月更新）</td></tr><tr className="bg-cream/50"><td className="px-4 py-3">2003年製（B211）</td><td className="px-4 py-3 text-gold-dark font-bold">6,800,000円</td><td className="px-4 py-3 text-warm-gray">未来ピアノガーデンの買取・査定実績</td></tr><tr className="bg-white"><td className="px-4 py-3">1989年製（B型）</td><td className="px-4 py-3 text-gold-dark font-bold">5,000,000円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの買取価格参考表（2026年10月更新）</td></tr></tbody>
+              <tbody className="divide-y divide-warm-border"><tr className="bg-white"><td className="px-4 py-3">2011年製（B型）</td><td className="px-4 py-3 text-gold-dark font-bold">6,500,000円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの買取価格参考表（2027年1月更新）</td></tr><tr className="bg-cream/50"><td className="px-4 py-3">2003年製（B211）</td><td className="px-4 py-3 text-gold-dark font-bold">6,800,000円</td><td className="px-4 py-3 text-warm-gray">未来ピアノガーデンの買取・査定実績</td></tr><tr className="bg-white"><td className="px-4 py-3">1989年製（B型）</td><td className="px-4 py-3 text-gold-dark font-bold">5,000,000円</td><td className="px-4 py-3 text-warm-gray">ピアノワンの買取価格参考表（2027年1月更新）</td></tr></tbody>
             </table>
           </div>
           <p className="text-xs text-warm-gray">出典：<a href="https://piano1.jp/brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「スタインウェイピアノ買取価格参考表」</a>、<a href="https://miraipiano.co.jp/pianokaitori_brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">未来ピアノガーデン「スタインウェイピアノ買取・査定実績」</a>（いずれも2026年12月27日確認）。ピアノワンは、状態・年式・搬出状況などにより金額が大きく変動するとしています。両店とも、運送・搬出の費用を見込んだ額を提示すると案内しています。公開額の製造地（ハンブルク・ニューヨーク）は、2店とも表に記載がありません。</p>
@@ -175,7 +175,7 @@ export default function Page() {
           <div className="space-y-4 mt-6">
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">スタインウェイ B-211の買取相場はいくらですか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">ピアノ買取店の公開額では、2011年製が650万円、1989年製が500万円（ピアノワンの参考表・2026年10月更新）、2003年製のB211が680万円（未来ピアノガーデンの実績）です（いずれも2026年12月27日確認）。1台ごとの公開額で、状態・年式・搬出状況によって変わります。正確な査定額は、買取店の査定でご確認ください。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">ピアノ買取店の公開額では、2011年製が650万円、1989年製が500万円（ピアノワンの参考表・2027年1月更新）、2003年製のB211が680万円（未来ピアノガーデンの実績）です（いずれも2026年12月27日確認）。1台ごとの公開額で、状態・年式・搬出状況によって変わります。正確な査定額は、買取店の査定でご確認ください。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">古いスタインウェイ B-211でも買い取ってもらえますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary>

@@ -100,12 +100,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/drum-set-shobun/" },
-  title: "ドラムセットの処分方法｜粗大ごみ手数料800〜1,600円を3自治体で比較・売る場合の業者の受付方法【2026年12月】",
+  title: "ドラムセットの処分方法｜粗大ごみ手数料800〜1,600円を3自治体で比較・売る場合の業者の受付方法【2027年1月】",
   description:
     "ドラムセットを粗大ごみに出す場合の手数料を、中央区・京都市・相模原市の公式一覧で比較（一式800〜1,600円）。単体で出す場合の区分と、島村楽器・イシバシ楽器・楽器の買取屋さんの受付方法の違いも整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ドラムセットの処分方法｜粗大ごみ手数料を3自治体で比較【2026年12月】",
+    title: "ドラムセットの処分方法｜粗大ごみ手数料を3自治体で比較【2027年1月】",
     description: "自治体公式の品目一覧で確認したドラムセットの粗大ごみ手数料と、売る場合の受付方法。",
   },
 };
@@ -118,7 +118,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ドラムセットの処分方法｜粗大ごみ手数料800〜1,600円を3自治体で比較",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/drum-set-shobun/",
       },

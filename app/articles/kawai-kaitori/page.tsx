@@ -5,10 +5,10 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kawai-kaitori/' },
-  title: "【2026年12月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場",
+  title: "【2027年1月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場",
   description: "カワイ（KAWAI）ピアノの買取価格を型番別に掲載。K-3は8万〜12万円、RX-2は50万〜65万円、SK-2は180万〜200万円（ピアノ買取店の参考表）。古い型は数千円や有料引取の実績もあります。出張・持ち込みの違いも解説します。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場",
+    title: "【2027年1月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場",
     description: "カワイのピアノの型番別の掲示買取価格（ピアノ買取店の参考表・実績）と、出張・持ち込みの違いを解説します。",
   },
 };
@@ -37,14 +37,14 @@ function CtaBox() {
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
       { "@type": "Question", name: "KAWAIアップライトピアノの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "ピアノ買取店の掲示では、K-3が8万〜12万円、K-7が24万〜28万円、K-70が12万〜15.5万円です（ピアノワンの参考表）。2023年製のK400は40.5万円、K700は65万円の買取実績があります（未来ピアノガーデン）。一方、1980年代以前の古い型番は数千円〜1万円の実績や有料引取もあります（2026年11月9日確認）。年式・状態・モデルで大きく変動します。" } },
-      { "@type": "Question", name: "KAWAI電子ピアノのCAシリーズの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "CAシリーズは、ピアノワンの参考表（2026年10月更新）でCA79Aが5.3万円、CA49が2万〜2.3万円、CA48が1.5万〜1.7万円、CA97が7,000円です（2026年12月26日確認）。現行モデルはCA401/CA501/CA701/CA901です（河合楽器製作所の製品情報・2026年10月30日確認）。木製鍵盤搭載で人気が高く、中古市場でも安定した需要があります。" } },
+      { "@type": "Question", name: "KAWAI電子ピアノのCAシリーズの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "CAシリーズは、ピアノワンの参考表（2027年1月更新）でCA79Aが5.3万円、CA49が2万〜2.3万円、CA48が1.5万〜1.7万円、CA97が7,000円です（2026年12月26日確認）。現行モデルはCA401/CA501/CA701/CA901です（河合楽器製作所の製品情報・2026年10月30日確認）。木製鍵盤搭載で人気が高く、中古市場でも安定した需要があります。" } },
       { "@type": "Question", name: "KAWAIピアノを高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "複数業者に査定を依頼する、椅子や付属品を揃える、クリーニングする、調律履歴を伝える、の4つが重要です。" } },
       { "@type": "Question", name: "大型のKAWAIピアノを出張買取できますか？", acceptedAnswer: { "@type": "Answer", text: "ウリエルの出張買取は出張料・査定料が無料で、大きい品物も買取可能としています（申し込み時におおよその大きさを伝える・後日の引き取りになる場合あり）。ただし、公式の楽器買取ページに挙がっている主な買取対象（ギター・ベース、弦楽器、管楽器、和楽器、デジタル楽器）にピアノは含まれていないため、グランドピアノ・アップライトピアノは申し込み時に対応できるかをご確認ください（2026年10月29日確認）。" } },
       { "@type": "Question", name: "古いKAWAIピアノでも買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、古いモデルでも買取可能です。KAWAIの旧モデル（BL・US・BSシリーズ等）は今でも需要があります。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場", datePublished: "2026-04-26", dateModified: "2026-12-26", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2027年1月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場", datePublished: "2026-04-26", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/kawai-kaitori/\"}]}" }} /></>);
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2027年1月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/kawai-kaitori/\"}]}" }} /></>);
 }
 
 export default function Page() {
@@ -58,9 +58,9 @@ export default function Page() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">KAWAI買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2027年1月 週次相場更新】KAWAI買取おすすめ3社比較｜ピアノ・電子ピアノの相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">KAWAI（カワイ/河合楽器）のピアノ・電子ピアノを売りたい方へ。本記事では、KAWAI製品の買取に強い3社を比較し、グランドピアノ・アップライトピアノ・電子ピアノのシリーズ別買取相場、高く売るコツまで詳しく解説します。KAWAIは1927年創業の日本を代表するピアノメーカーで、YAMAHAと並ぶ国産ピアノの二大ブランドです。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -149,7 +149,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray mb-6">備考欄の型番には、現行モデルと旧世代の型番が混在しています。現行かどうかは河合楽器製作所の製品情報ページ（各シリーズの製品一覧・「生産終了」表示）で確認しました（2026年10月30日確認）。CA・CN の金額は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新）、ES は<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=ES120&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器</a>、MP は<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=MP11&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器</a>の掲示です（いずれも2026年12月26日確認）。同じ型番でも色で額が違い、製造年と状態で変わる参考額です。</p>
+          <p className="text-xs text-warm-gray mb-6">備考欄の型番には、現行モデルと旧世代の型番が混在しています。現行かどうかは河合楽器製作所の製品情報ページ（各シリーズの製品一覧・「生産終了」表示）で確認しました（2026年10月30日確認）。CA・CN の金額は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新）、ES は<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=ES120&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器</a>、MP は<a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=MP11&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器</a>の掲示です（いずれも2026年12月26日確認）。同じ型番でも色で額が違い、製造年と状態で変わる参考額です。</p>
 
           <p>KAWAIの電子ピアノは<strong>木製鍵盤のCAシリーズが特に人気</strong>で、中古市場でも安定した需要があります。ピアノ教室でも推奨されるモデルが多く、初心者〜上級者まで幅広い層に需要があります。</p>
 
@@ -176,7 +176,7 @@ export default function Page() {
           <h2 id="faq">KAWAI買取に関するよくある質問</h2>
           <div className="space-y-4 mt-6">
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">KAWAIアップライトピアノの買取相場は？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">ピアノ買取店の掲示では、K-3が8万〜12万円、K-7が24万〜28万円、K-70が12万〜15.5万円です（ピアノワンの参考表）。2023年製のK400は40.5万円、K700は65万円の買取実績があります（未来ピアノガーデン）。一方、1980年代以前の古い型番は数千円〜1万円の実績や有料引取もあります（2026年11月9日確認）。年式・状態・モデルで大きく変動します。</div></details>
-            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">KAWAI電子ピアノのCAシリーズの買取相場は？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">CAシリーズは、ピアノワンの参考表（2026年10月更新）でCA79Aが5.3万円、CA49が2万〜2.3万円、CA48が1.5万〜1.7万円、CA97が7,000円です（2026年12月26日確認）。現行モデルはCA401/CA501/CA701/CA901です（河合楽器製作所の製品情報・2026年10月30日確認）。木製鍵盤搭載で人気が高く、中古市場でも安定した需要があります。</div></details>
+            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">KAWAI電子ピアノのCAシリーズの買取相場は？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">CAシリーズは、ピアノワンの参考表（2027年1月更新）でCA79Aが5.3万円、CA49が2万〜2.3万円、CA48が1.5万〜1.7万円、CA97が7,000円です（2026年12月26日確認）。現行モデルはCA401/CA501/CA701/CA901です（河合楽器製作所の製品情報・2026年10月30日確認）。木製鍵盤搭載で人気が高く、中古市場でも安定した需要があります。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">KAWAIピアノを高く売るコツは？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">複数業者に査定を依頼する、椅子や付属品を揃える、クリーニングする、調律履歴を伝える、の4つが重要です。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">大型のKAWAIピアノを出張買取できますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">ウリエルの出張買取は出張料・査定料が無料で、大きい品物も買取可能としています（申し込み時におおよその大きさを伝える・後日の引き取りになる場合あり）。ただし、公式の楽器買取ページに挙がっている主な買取対象（ギター・ベース、弦楽器、管楽器、和楽器、デジタル楽器）にピアノは含まれていないため、グランドピアノ・アップライトピアノは申し込み時に対応できるかをご確認ください（2026年10月29日確認）。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">古いKAWAIピアノでも買い取ってもらえますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、古いモデルでも買取可能です。KAWAIの旧モデル（BL・US・BSシリーズ等）は今でも需要があります。</div></details>

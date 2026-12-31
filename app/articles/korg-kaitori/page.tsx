@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">Korg買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Korg（コルグ）はシンセ・キーボードカテゴリで世界的に高い評価を持つメーカーです。シンセサイザー、ステージピアノ、DJ機器、エフェクターなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではKorg（コルグ）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">
@@ -63,7 +63,7 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-warm-gray leading-relaxed mb-3">※1 <a href="https://www.shimamura.co.jp/used/search.html?cat=&amp;inst=&amp;brand=&amp;model=minilogue&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器</a>と<a href="https://reuse.ishibashi.co.jp/ja/search?search_text=minilogue&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器</a>の掲示買取価格の最安〜最高です（2026年12月28日確認）。※2 <a href="https://reuse.ishibashi.co.jp/ja/search?search_text=KORG&amp;sort=desc" target="_blank" rel="nofollow noopener" className="underline">イシバシ楽器</a>の掲示買取価格の並品〜美品です（2026年12月28日確認）。</p>
-        <p>※相場は2026年12月時点の参考値。状態・付属品・買取業者により上下します。</p>
+        <p>※相場は2027年1月時点の参考値。状態・付属品・買取業者により上下します。</p>
 
         <h2>3. 状態別の査定額目安</h2>
         <div className="table-wrapper">

@@ -54,7 +54,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ヤマハ U1の買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ヤマハ U1は高さ121cmのスタンダードなアップライトピアノで、ヤマハのアップライトの中で最も流通している定番モデルです。家庭用として扱いやすいサイズと安定した品質で、中古買取でも需要が高い1台です。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -74,7 +74,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトの買取価格参考表と買取実績</a>（参考表は2026年1月更新）・<a href="https://piano1.jp/brand/yamaha/" target="_blank" rel="nofollow noopener" className="underline">ヤマハの買取実績</a>・<a href="https://piano1.jp/item/old/" target="_blank" rel="nofollow noopener" className="underline">古いピアノの買取実績</a>（いずれも2026年12月28日確認）。実績は掲載された事例の最安〜最高で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトの買取価格参考表と買取実績</a>（参考表は2027年1月更新）・<a href="https://piano1.jp/brand/yamaha/" target="_blank" rel="nofollow noopener" className="underline">ヤマハの買取実績</a>・<a href="https://piano1.jp/item/old/" target="_blank" rel="nofollow noopener" className="underline">古いピアノの買取実績</a>（いずれも2026年12月28日確認）。実績は掲載された事例の最安〜最高で、状態や搬出の状況で上下します。</p>
         </section>
 
         <ModelSpotPriceCard slug="yamaha-u1-kaitori" modelName="YAMAHA U1" />

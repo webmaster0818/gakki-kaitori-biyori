@@ -25,11 +25,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-isu-kaitori/" },
-  title: "ピアノの椅子は買取できる？買取業者2社の扱いと粗大ごみ手数料（3市）を公式情報で比較【2026年12月】",
+  title: "ピアノの椅子は買取できる？買取業者2社の扱いと粗大ごみ手数料（3市）を公式情報で比較【2027年1月】",
   description: "ピアノ椅子を売る・処分する方法を公式情報で整理。買取業者は本体と一緒なら無料で引き取るが椅子だけの買取価格は付かないことが多い。椅子だけを粗大ごみに出す場合の手数料（250〜400円）を3市で比較。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノの椅子は買取できる？業者の扱いと粗大ごみ手数料【2026年12月】",
+    title: "ピアノの椅子は買取できる？業者の扱いと粗大ごみ手数料【2027年1月】",
     description: "買取業者2社の扱いと、自治体3市の手数料を比較。",
   },
 };
@@ -68,7 +68,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの椅子は買取できる？業者の扱いと粗大ごみ手数料",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-isu-kaitori/",
       },

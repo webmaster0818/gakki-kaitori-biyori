@@ -32,11 +32,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/zubat-piano-kaitori/" },
-  title: "ズバット ピアノ買取比較とは？最大5社の一括査定の流れ・参加会社・電話を止める方法【2026年12月】",
+  title: "ズバット ピアノ買取比較とは？最大5社の一括査定の流れ・参加会社・電話を止める方法【2027年1月】",
   description: "ズバット ピアノ買取比較（ウェブクルー）の仕組みを公式ページとQ&Aで確認。最大5社・参加会社・電子ピアノの扱い・電話連絡の止め方を整理し、引越し侍・ヒカカク！と同じ項目で比較。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ズバット ピアノ買取比較とは？最大5社の一括査定【2026年12月】",
+    title: "ズバット ピアノ買取比較とは？最大5社の一括査定【2027年1月】",
     description: "運営・参加会社・電子ピアノ・電話の止め方。引越し侍・ヒカカク！との比較表つき。",
   },
 };
@@ -83,7 +83,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ズバット ピアノ買取比較とは？最大5社の一括査定の流れ・参加会社・電話を止める方法",
         datePublished: "2026-12-07",
-        dateModified: "2026-12-27",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/zubat-piano-kaitori/",
       },

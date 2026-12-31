@@ -4,7 +4,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/cornet-kaitori/' },
-  title: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】",
+  title: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2027年1月】",
   description: "コルネットの買取価格を島村楽器の掲示35型番で比較。Besson SOVEREIGNは9.1万〜14.9万円、YAMAHA YCR-9435は15.1万〜22.6万円、入門機のPRODIGEは2.6万〜4.7万円（2026年12月24日確認）。状態ランクによる差と売り方も整理しました。",
 };
 
@@ -29,11 +29,11 @@ function FaqSchema() {
       { "@type": "Question", name: "Bessonは高いですか？", acceptedAnswer: { "@type": "Answer", text: "モデルによります。島村楽器の掲示（Aランク）は、PRESTIGE の銀メッキが244,000円、SOVEREIGN の銀メッキが149,000円、入門機の PRODIGE BE120 は41,000〜47,000円です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-31", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2027年1月】", datePublished: "2026-06-05", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
-    { "@type": "ListItem", position: 3, name: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】", item: "https://gakkikaitori-biyori.com/articles/cornet-kaitori/" },
+    { "@type": "ListItem", position: 3, name: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2027年1月】", item: "https://gakkikaitori-biyori.com/articles/cornet-kaitori/" },
   ] };
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
@@ -69,9 +69,9 @@ export default function CornetKaitoriPage() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">コルネット買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2027年1月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">コルネットを売りたい方へ。島村楽器が買取価格を掲示しているコルネット35型番を、ベッソン・ヤマハ・バックなどメーカー別に整理しました。状態ランクによる差と、売り方の選び方もまとめています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

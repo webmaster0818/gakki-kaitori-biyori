@@ -91,12 +91,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/takemoto-piano/" },
-  title: "タケモトピアノとは？運営会社・古物商許可・費用・対応エリアを公式情報で確認【2026年12月】",
+  title: "タケモトピアノとは？運営会社・古物商許可・費用・対応エリアを公式情報で確認【2027年1月】",
   description:
     "タケモトピアノの運営会社（タケモトピアノ株式会社・大阪府堺市）、古物商許可番号、創業からの沿革、買取の費用と特殊作業の扱い、対応エリア、支払い方法、公式サイトの告知を整理しました。口コミの転載は行っていません。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "タケモトピアノの運営会社・古物商許可・費用・対応エリア【2026年12月】",
+    title: "タケモトピアノの運営会社・古物商許可・費用・対応エリア【2027年1月】",
     description: "公式サイトに記載の会社概要と買取の条件。",
   },
 };
@@ -109,7 +109,7 @@ export default function Page() {
         "@type": "Article",
         headline: "タケモトピアノとは？運営会社・古物商許可・費用・対応エリアを公式情報で確認",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/takemoto-piano/",
       },

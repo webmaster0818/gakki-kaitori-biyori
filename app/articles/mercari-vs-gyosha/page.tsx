@@ -41,7 +41,7 @@ function FaqSchema() {
       { "@type": "Question", name: "エフェクターはメルカリと業者どちらがお得？", acceptedAnswer: { "@type": "Answer", text: "メルカリの方が多く残る例があります。BOSS GT-1000CORE は落札額の中央値が60,000円で、手数料10%・送料1,050円（100サイズの場合）・振込手数料200円を引いて52,750円、買取の掲示額は37,000〜40,000円でした。売れるまでの時間と梱包の手間は別にかかります。" } },
       { "@type": "Question", name: "すぐに現金が必要な場合はどうすべきですか？", acceptedAnswer: { "@type": "Answer", text: "買取業者の利用がおすすめです。店頭買取や出張買取には、査定に納得すればその場で現金を受け取れる業者があります。宅配買取の入金日は業者ごとに違うため、申込み前に確認してください。メルカリは売れるまでの日数が読めません。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年版】楽器を売るならメルカリvs買取業者どっちが得？", datePublished: "2026-04-26", dateModified: "2026-12-29", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年版】楽器を売るならメルカリvs買取業者どっちが得？", datePublished: "2026-04-26", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年版】楽器を売るならメルカリvs買取業者どっちが得？\", \"item\": \"https://gakkikaitori-biyori.com/articles/mercari-vs-gyosha/\"}]}" }} /></>);
 }
@@ -59,7 +59,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年版】楽器を売るならメルカリvs買取業者どっちが得？</h1>
           <p className="text-warm-gray text-sm leading-relaxed">楽器を売るならメルカリ（フリマアプリ）と買取業者どちらがお得？手数料・送料・トラブルリスク・売却スピードなど7項目で比較します。楽器の種類別おすすめ売却方法も解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月29日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

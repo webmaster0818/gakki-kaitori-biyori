@@ -5,10 +5,10 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/selmer-kaitori/' },
-  title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
+  title: "【2027年1月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
   description: "セルマー（Selmer）サックスの買取価格は、アルトのSeries IIが11.3万〜28.5万円、Series IIIが13.0万〜26.0万円、Supremeが38.0万〜55.7万円（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。26モデルの比較表、Mark VIの買取実績、おすすめ3社を解説。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
+    title: "【2027年1月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場",
     description: "Selmerサックスの買取相場とおすすめ3社を比較します。高く売るコツまで解説します。",
   },
 };
@@ -42,9 +42,9 @@ function FaqSchema() {
       { "@type": "Question", name: "タンポが劣化していても買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、タンポの劣化は査定で減額対象になりますが、Selmerクラスのサックスはタンポ交換前提で査定されるため、十分な買取価格がつきます。" } },
       { "@type": "Question", name: "Selmerのクラリネットも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、島村楽器の買取価格検索にSelmerのクラリネット（Recital、Privilege、Signature）の掲示があります。B♭クラリネットは3機種とも Cランク21.6万〜Aランク34.0万円です（2026年12月27日確認）。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-31", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2027年1月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}]}" }} /></>);
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2027年1月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}]}" }} /></>);
 }
 
 export default function Page() {
@@ -58,9 +58,9 @@ export default function Page() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">Selmer買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2027年1月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Selmer（セルマー/セルマーパリ）のサックスを売りたい方へ。本記事では、Selmer製サックスの買取に強い3社を比較し、Series III・Reference・Super Action 80 IIなどモデル別の買取相場、ヴィンテージSelmerの価値、高く売るコツまで詳しく解説します。Selmerは1885年創業のフランスの管楽器メーカーです。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

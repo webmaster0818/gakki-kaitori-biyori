@@ -102,12 +102,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-osaka/" },
-  title: "大阪でピアノを売るには？府内に拠点がある買取2社と出張3社の搬出費用・府内の買取機種【2026年12月】",
+  title: "大阪でピアノを売るには？府内に拠点がある買取2社と出張3社の搬出費用・府内の買取機種【2027年1月】",
   description:
     "大阪府でアップライト・グランドピアノを売る場合に、府内に拠点があるタケモトピアノ（堺市）・三木楽器ピアノ買取センター（本町）とピアノの買取屋さんの対象地域・搬出費用・支払い方法を公式情報で比較。三木楽器の府内の利用例の機種と標準買取価格、大阪市の粗大ごみでの扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "大阪でピアノを売るには？府内に拠点がある買取2社と出張3社【2026年12月】",
+    title: "大阪でピアノを売るには？府内に拠点がある買取2社と出張3社【2027年1月】",
     description: "対象地域・搬出費用・支払い方法と、府内の利用例の機種。",
   },
 };
@@ -120,7 +120,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大阪でピアノを売るには？府内に拠点がある買取2社と出張3社の搬出費用・府内の買取機種",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-29",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-osaka/",
       },

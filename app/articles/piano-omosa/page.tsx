@@ -93,12 +93,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-omosa/" },
-  title: "ピアノの重さは何kg？アップライト194〜253kg・グランド282〜415kgをメーカー仕様で比較【2026年12月】",
+  title: "ピアノの重さは何kg？アップライト194〜253kg・グランド282〜415kgをメーカー仕様で比較【2027年1月】",
   description:
     "ヤマハ・カワイの公式仕様から、アップライトピアノ6機種とグランドピアノ7機種の重さを一覧に。売る・処分するときに重さが運送費や階段作業費にどう関わるかを、業者の公式料金表で整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノの重さは何kg？アップライト・グランド13機種の公式仕様【2026年12月】",
+    title: "ピアノの重さは何kg？アップライト・グランド13機種の公式仕様【2027年1月】",
     description: "メーカー公式の仕様表で確認した重さと、搬出・運送にかかる費用の目安。",
   },
 };
@@ -111,7 +111,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの重さは何kg？アップライト194〜253kg・グランド282〜415kgをメーカー仕様で比較",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-omosa/",
       },

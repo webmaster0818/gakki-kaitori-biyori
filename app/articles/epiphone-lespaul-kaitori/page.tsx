@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/epiphone-lespaul-kaitori/" },
-  title: "エピフォン レスポールの買取価格｜島村楽器の掲示197型番を集計・中央値34,000円【2026年12月】",
+  title: "エピフォン レスポールの買取価格｜島村楽器の掲示197型番を集計・中央値34,000円【2027年1月】",
   description:
     "Epiphone（エピフォン）レスポールの買取価格を、島村楽器が掲示する197型番で集計。Aランク中央値34,000円、Standard 50s/60s・Studio など現行モデルの価格、傷によるB/Cランクの下がり幅、系統別の違い。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "エピフォン レスポールの買取価格｜掲示197型番を集計【2026年12月】",
+    title: "エピフォン レスポールの買取価格｜掲示197型番を集計【2027年1月】",
     description: "島村楽器の掲示買取価格で、エピフォンのレスポールを型番別・系統別に集計。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "エピフォン レスポールの買取価格｜島村楽器の掲示197型番を集計",
         datePublished: "2026-12-10",
-        dateModified: "2026-12-30",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/epiphone-lespaul-kaitori/",
       },

@@ -5,9 +5,9 @@ import SameGroupArticles from "@/components/SameGroupArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/yokohama-kohoku-gakki-kaitori/' },
-  title: "横浜市港北区の楽器買取はどこがいい？近くの持ち込み店4つと出張の選び方【2026年12月】",
+  title: "横浜市港北区の楽器買取はどこがいい？近くの持ち込み店4つと出張の選び方【2027年1月】",
   description: "横浜市港北区から近い楽器買取店は、都筑区の島村楽器2店（モザイクモール港北・ららぽーと横浜、銀行振込のみ）。現金ならイシバシ楽器 横浜店や楽器の買取屋さん 横浜店。受付時間と支払い方法を公式で確認した早見表です。",
-  openGraph: { images: ["/og-image.png"], title: "横浜市港北区の楽器買取はどこがいい？近くの持ち込み店4つと出張の選び方【2026年12月】", description: "横浜市港北区から近い楽器買取店は、都筑区の島村楽器2店（モザイクモール港北・ららぽーと横浜、銀行振込のみ）。現金ならイシバシ楽器 横浜店や楽器の買取屋さん 横浜店。受付時間と支払い方法を公式で確認した早見表です。" },
+  openGraph: { images: ["/og-image.png"], title: "横浜市港北区の楽器買取はどこがいい？近くの持ち込み店4つと出張の選び方【2027年1月】", description: "横浜市港北区から近い楽器買取店は、都筑区の島村楽器2店（モザイクモール港北・ららぽーと横浜、銀行振込のみ）。現金ならイシバシ楽器 横浜店や楽器の買取屋さん 横浜店。受付時間と支払い方法を公式で確認した早見表です。" },
 };
 
 function Schema() {
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">横浜市港北区の楽器買取はどこがいい？近くの持ち込み店4つと出張の選び方</h1>
           <p className="text-warm-gray text-sm leading-relaxed">横浜市港北区で楽器を売りたい方へ。区内から近い持ち込み先4店の所在地・受付時間・支払い方法を早見表にまとめ、出張買取・宅配買取を使う場合の注意点も整理しました。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月24日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

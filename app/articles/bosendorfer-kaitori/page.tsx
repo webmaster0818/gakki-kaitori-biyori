@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">Bösendorfer買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Bösendorfer（ベーゼンドルファー）はピアノカテゴリで世界的に高い評価を持つメーカーです。グランドピアノ、アップライトピアノなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではBösendorfer（ベーゼンドルファー）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -58,7 +58,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2026年7月更新</a>／<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2027年1月更新</a>／<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
         </section>
 
         <div className="article-body">

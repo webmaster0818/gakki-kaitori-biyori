@@ -86,12 +86,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kemper-kaitori/" },
-  title: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格とランク別の下がり幅【2026年12月】",
+  title: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格とランク別の下がり幅【2027年1月】",
   description:
     "KEMPER Profiler の買取価格を2社の掲示で比較。島村楽器はPower Head/Power Rackが95,000円、Head/Rackが74,000円（Aランク）、イシバシ楽器はStageが80,000円、Playerが55,000円（美品）。状態で有利な店が入れ替わる点も解説します。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格【2026年12月】",
+    title: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格【2027年1月】",
     description: "島村楽器の掲示買取価格で、KEMPER Profiler の型番別・ランク別の価格を確認。",
   },
 };
@@ -104,7 +104,7 @@ export default function Page() {
         "@type": "Article",
         headline: "Kemper（ケンパー）の買取価格｜Profiler 4型番の掲示価格とランク別の下がり幅",
         datePublished: "2026-12-10",
-        dateModified: "2026-12-27",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kemper-kaitori/",
       },

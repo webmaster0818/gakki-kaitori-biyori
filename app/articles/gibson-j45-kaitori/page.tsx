@@ -5,7 +5,7 @@ import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/gibson-j45-kaitori/' },
-  title: "ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2026年12月】",
+  title: "ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2027年1月】",
   description: "ギブソン J-45の買取価格を島村楽器の掲示170型番で比較。J-45 Standardは状態により12.3万〜20.1万円、50s Originalは13.9万〜22.8万円（2026年12月25日確認）。1950〜70年代のヴィンテージの落札額、エピフォン版との差、状態ランクによる下がり幅も整理しました。",
 };
 
@@ -29,11 +29,11 @@ function FaqSchema() {
       { "@type": "Question", name: "ピックアップを付けていると不利ですか？", acceptedAnswer: { "@type": "Answer", text: "致命的ではありませんが、オリジナル状態が最も高評価です。後付けの場合は申告してください。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社は査定・出張・送料・キャンセルすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-25", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2027年1月】", datePublished: "2026-06-05", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
-    { "@type": "ListItem", position: 3, name: "ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2026年12月】", item: "https://gakkikaitori-biyori.com/articles/gibson-j45-kaitori/" },
+    { "@type": "ListItem", position: 3, name: "ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2027年1月】", item: "https://gakkikaitori-biyori.com/articles/gibson-j45-kaitori/" },
   ] };
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
@@ -69,9 +69,9 @@ export default function GibsonJ45KaitoriPage() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">ギブソン J-45買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2026年12月】</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ギブソン J-45の買取相場｜Standard・50s・60sなど掲示価格170型番と年代別の落札額【2027年1月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ギブソン J-45を売りたい方へ。島村楽器が掲示している J-45 170型番の買取価格を、Standard・50s/60s・Studio などモデル別に整理しました。1950〜70年代のヴィンテージの落札額と、状態による査定額の差もまとめています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <ModelSpotPriceCard slug="gibson-j45-kaitori" modelName="Gibson J-45" />

@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">マーシャル JCM800の買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">マーシャル JCM800は、1980年代を象徴する真空管ギターアンプで、ロックの定番サウンドを作り上げた名機です。中古市場でもヴィンテージ的価値があり、買取でも高い人気と安定した需要があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

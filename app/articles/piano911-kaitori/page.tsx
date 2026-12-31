@@ -34,11 +34,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano911-kaitori/" },
-  title: "ピアノ買取911とは？ヤマハ・カワイ専門の条件・対応地域・支払い方法を公式情報で確認【2026年12月】",
+  title: "ピアノ買取911とは？ヤマハ・カワイ専門の条件・対応地域・支払い方法を公式情報で確認【2027年1月】",
   description: "ピアノ買取911（センチュリー・オー・カンパニー）の買取条件を公式サイトで確認。対象はヤマハ・カワイのアコースティックピアノのみ、北海道・沖縄・離島は対象外、引取日に現金払い。他社との条件の違いも整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノ買取911とは？ヤマハ・カワイ専門の条件・対応地域【2026年12月】",
+    title: "ピアノ買取911とは？ヤマハ・カワイ専門の条件・対応地域【2027年1月】",
     description: "運営会社・買取できるピアノ・支払い方法を公式情報で確認。",
   },
 };
@@ -77,7 +77,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノ買取911とは？ヤマハ・カワイ専門の買取条件と対応地域",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-30",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano911-kaitori/",
       },

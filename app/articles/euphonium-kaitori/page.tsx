@@ -4,7 +4,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/euphonium-kaitori/' },
-  title: "ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2026年12月】",
+  title: "ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2027年1月】",
   description: "ユーフォニアムの買取価格を島村楽器の掲示51型番で比較。ヤマハ YEP-201は6.2万円、YEP-642Sは27.1万円、ベッソン SOVEREIGNは41.9万〜44.4万円、ウィルソン TA2900BSは76万円（Aランク・2026年12月25日確認）。状態ランクによる差と売り方も整理しました。",
 };
 
@@ -29,11 +29,11 @@ function FaqSchema() {
       { "@type": "Question", name: "マウスピースも査定対象ですか？", acceptedAnswer: { "@type": "Answer", text: "はい。付属品が揃うと評価が上がります。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-25", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2027年1月】", datePublished: "2026-06-05", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
-    { "@type": "ListItem", position: 3, name: "ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2026年12月】", item: "https://gakkikaitori-biyori.com/articles/euphonium-kaitori/" },
+    { "@type": "ListItem", position: 3, name: "ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2027年1月】", item: "https://gakkikaitori-biyori.com/articles/euphonium-kaitori/" },
   ] };
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
@@ -69,9 +69,9 @@ export default function EuphoniumKaitoriPage() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">ユーフォニアム買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2026年12月】</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ユーフォニアムの買取相場｜ヤマハ・ベッソン・ウィルソンの買取価格51型番とおすすめ3社【2027年1月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ユーフォニアムを売りたい方へ。島村楽器が買取価格を掲示しているユーフォニアム51型番を、ヤマハ・ベッソン・ウィルソンなどメーカー別に整理しました。状態ランクによる差と、売り方の選び方もまとめています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

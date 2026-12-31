@@ -62,10 +62,10 @@
     }
   ],
   "latest": {
-    "date": "2026-12-28",
-    "median_jpy": 222000,
-    "sample_n": 7,
-    "raw_n": 8,
+    "date": "2027-01-01",
+    "median_jpy": 231000,
+    "sample_n": 6,
+    "raw_n": 7,
     "dedup": true,
     "insufficient": true
   },

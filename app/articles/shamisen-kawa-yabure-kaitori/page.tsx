@@ -95,12 +95,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/shamisen-kawa-yabure-kaitori/" },
-  title: "三味線の皮が破れていても売れる？買取6社の公式の扱いを比較・張り替え前に確認すること【2026年12月】",
+  title: "三味線の皮が破れていても売れる？買取6社の公式の扱いを比較・張り替え前に確認すること【2027年1月】",
   description:
     "皮が破れた三味線の扱いを、おたからや・ウリエル・楽器の買取屋さん・ティファナ・ネットオフ・島村楽器の公式サイトで比較。査定で重視される棹・胴の見どころと、張り替える前に確認したいこと。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "三味線の皮が破れていても売れる？買取6社の公式の扱いを比較【2026年12月】",
+    title: "三味線の皮が破れていても売れる？買取6社の公式の扱いを比較【2027年1月】",
     description: "皮が破れた三味線を買取業者がどう扱うかを、各社の公式サイトの記載で比較。",
   },
 };
@@ -113,7 +113,7 @@ export default function Page() {
         "@type": "Article",
         headline: "三味線の皮が破れていても売れる？買取6社の公式の扱いを比較",
         datePublished: "2026-12-10",
-        dateModified: "2026-12-10",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/shamisen-kawa-yabure-kaitori/",
       },

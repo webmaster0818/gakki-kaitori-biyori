@@ -98,12 +98,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-kanagawa/" },
-  title: "神奈川でピアノを売るには？県内に拠点がある買取2社と、県内の買取実績30件の集計【2026年12月】",
+  title: "神奈川でピアノを売るには？県内に拠点がある買取2社と、県内の買取実績30件の集計【2027年1月】",
   description:
     "神奈川県でアップライト・グランドピアノを売る場合に、県内に拠点があるピアノの買取屋さん（横浜）とピアノワン（横浜営業所）の対象地域・搬出費用・支払い方法を公式情報で比較。ピアノワンが公開する県内の買取実績30件をメーカー別・搬出方法別に集計し、三木楽器の対象地域（横浜市・川崎市のみ）も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "神奈川でピアノを売るには？県内に拠点がある買取2社と買取実績30件の集計【2026年12月】",
+    title: "神奈川でピアノを売るには？県内に拠点がある買取2社と買取実績30件の集計【2027年1月】",
     description: "対象地域・搬出費用・支払い方法と、メーカー別・搬出方法別の買取価格。",
   },
 };
@@ -116,7 +116,7 @@ export default function Page() {
         "@type": "Article",
         headline: "神奈川でピアノを売るには？県内に拠点がある買取2社と、県内の買取実績30件の集計",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-kanagawa/",
       },

@@ -31,11 +31,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/hikkoshi-zamurai-piano-kaitori/" },
-  title: "引越し侍のピアノ買取とは？一括査定の仕組みと相場表21機種の価格差を集計【2026年12月】",
+  title: "引越し侍のピアノ買取とは？一括査定の仕組みと相場表21機種の価格差を集計【2027年1月】",
   description: "引越し侍のピアノ買取一括査定の仕組み・運営・利用料を公式ページで確認。公式の相場表からヤマハのアップライト21機種の最高値と最安値の差を計算し、安く見積もられやすい機種ほど業者ごとの差が大きいことを整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "引越し侍のピアノ買取とは？一括査定の仕組みと価格差【2026年12月】",
+    title: "引越し侍のピアノ買取とは？一括査定の仕組みと価格差【2027年1月】",
     description: "ヤマハ21機種で最高値は最安値の中央値1.8倍。U2Hは3.05倍。",
   },
 };
@@ -87,7 +87,7 @@ export default function Page() {
         "@type": "Article",
         headline: "引越し侍のピアノ買取とは？一括査定の仕組みと相場表21機種の価格差",
         datePublished: "2026-12-07",
-        dateModified: "2026-12-07",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/hikkoshi-zamurai-piano-kaitori/",
       },

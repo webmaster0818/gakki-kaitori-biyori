@@ -5,9 +5,9 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/marshall-kaitori/' },
-  title: "【2026年12月 週次相場更新】Marshall買取相場ガイド｜全モデル査定額・高く売るコツ",
+  title: "【2027年1月 週次相場更新】Marshall買取相場ガイド｜全モデル査定額・高く売るコツ",
   description: "Marshall（マーシャル）の真空管アンプ、ソリッドステートアンプ、キャビネット買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。",
-  openGraph: { images: ["/og-image.png"], title: "【2026年12月 週次相場更新】Marshall買取相場ガイド｜全モデル査定額・高く売るコツ", description: "Marshall（マーシャル）の真空管アンプ、ソリッドステートアンプ、キャビネット買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
+  openGraph: { images: ["/og-image.png"], title: "【2027年1月 週次相場更新】Marshall買取相場ガイド｜全モデル査定額・高く売るコツ", description: "Marshall（マーシャル）の真空管アンプ、ソリッドステートアンプ、キャビネット買取相場、人気モデル別の査定額目安、高く売る5つのコツ、おすすめ買取業者3社を解説します。" },
 };
 
 function Schema() {
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">Marshall買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Marshall（マーシャル）はギターアンプカテゴリで世界的に高い評価を持つメーカーです。真空管アンプ、ソリッドステートアンプ、キャビネットなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではMarshall（マーシャル）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

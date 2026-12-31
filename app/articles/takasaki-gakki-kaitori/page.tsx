@@ -5,9 +5,9 @@ import SameGroupArticles from "@/components/SameGroupArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/takasaki-gakki-kaitori/' },
-  title: "高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方【2026年12月】",
+  title: "高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方【2027年1月】",
   description: "高崎市で楽器を持ち込めるのはハードオフ2店（その場で現金）と島村楽器 イオンモール高崎店（銀行振込のみ）。受付時間・出張の可否・支払い方法を各店の公式ページで確認した早見表と、出張・宅配の選び方をまとめました。",
-  openGraph: { images: ["/og-image.png"], title: "高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方【2026年12月】", description: "高崎市で楽器を持ち込めるのはハードオフ2店（その場で現金）と島村楽器 イオンモール高崎店（銀行振込のみ）。受付時間・出張の可否・支払い方法を各店の公式ページで確認した早見表と、出張・宅配の選び方をまとめました。" },
+  openGraph: { images: ["/og-image.png"], title: "高崎の楽器買取はどこがいい？持ち込める3店の早見表と出張・宅配の選び方【2027年1月】", description: "高崎市で楽器を持ち込めるのはハードオフ2店（その場で現金）と島村楽器 イオンモール高崎店（銀行振込のみ）。受付時間・出張の可否・支払い方法を各店の公式ページで確認した早見表と、出張・宅配の選び方をまとめました。" },
 };
 
 function Schema() {

@@ -106,12 +106,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-tokyo/" },
-  title: "東京でピアノを売るには？都内に拠点がある買取3社と、都内の買取実績27件の集計【2026年12月】",
+  title: "東京でピアノを売るには？都内に拠点がある買取3社と、都内の買取実績27件の集計【2027年1月】",
   description:
     "東京都でアップライト・グランドピアノを売る場合に、都内に営業所・店舗があるピアノワン・グランドギャラリー・ピアノの買取屋さんの対象地域・搬出費用・当日減額の扱いを公式情報で比較。ピアノワンが公開する都内の買取実績27件をメーカー別・搬出方法別に集計しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "東京でピアノを売るには？都内に拠点がある買取3社と買取実績27件の集計【2026年12月】",
+    title: "東京でピアノを売るには？都内に拠点がある買取3社と買取実績27件の集計【2027年1月】",
     description: "対象地域・搬出費用・当日減額の扱いと、メーカー別・搬出方法別の買取価格。",
   },
 };
@@ -124,7 +124,7 @@ export default function Page() {
         "@type": "Article",
         headline: "東京でピアノを売るには？都内に拠点がある買取3社と、都内の買取実績27件の集計",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-02",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-tokyo/",
       },

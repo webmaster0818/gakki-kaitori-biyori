@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">BOSS DS-1の買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">BOSS DS-1（Distortion）は、1978年発売の超ロングセラー・ディストーションペダルです。シンプルで使いやすく世界中で定番化しており、特に初期の銀ネジ・日本製個体は中古市場でプレミアが付くことがあります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

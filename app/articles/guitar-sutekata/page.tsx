@@ -100,12 +100,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/guitar-sutekata/" },
-  title: "ギターの捨て方は？粗大ごみの手数料250〜400円を5自治体で比較・売る場合との違い【2026年12月】",
+  title: "ギターの捨て方は？粗大ごみの手数料250〜400円を5自治体で比較・売る場合との違い【2027年1月】",
   description:
     "ギターを粗大ごみに出す場合の手数料を、新宿区・船橋市・京都市・相模原市・広島市の公式の品目一覧で比較（1本250〜400円）。ケースの扱い、捨てる前に買取の査定を受ける方法も整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ギターの捨て方は？粗大ごみの手数料を5自治体で比較【2026年12月】",
+    title: "ギターの捨て方は？粗大ごみの手数料を5自治体で比較【2027年1月】",
     description: "自治体公式の品目一覧で確認したギターの粗大ごみ手数料と、売る場合との違い。",
   },
 };
@@ -118,7 +118,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ギターの捨て方は？粗大ごみの手数料250〜400円を5自治体で比較・売る場合との違い",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-29",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/guitar-sutekata/",
       },

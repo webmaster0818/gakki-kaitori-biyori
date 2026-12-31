@@ -81,12 +81,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-niigata/" },
-  title: "新潟で電子ピアノを売るには？出張買取2社の対応（佐渡市の扱い）と新潟市の粗大ごみ【2026年12月】",
+  title: "新潟で電子ピアノを売るには？出張買取2社の対応（佐渡市の扱い）と新潟市の粗大ごみ【2027年1月】",
   description:
     "新潟県で電子ピアノを出張買取する島村楽器・楽器の買取屋さんの対応を公式情報で比較。島村楽器は離島地域を対象外とし、楽器の買取屋さんは佐渡市を対象の市に挙げています。新潟市の粗大ごみの扱いと、県内のアップライト・グランドピアノの買取実績22件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "新潟で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
+    title: "新潟で電子ピアノを売るには？出張買取2社の対応【2027年1月】",
     description: "新潟県に出張する2社の条件と、新潟市の電子ピアノの出し方。",
   },
 };
@@ -99,7 +99,7 @@ export default function Page() {
         "@type": "Article",
         headline: "新潟で電子ピアノを売るには？出張買取2社の対応と新潟市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-31",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-niigata/",
       },

@@ -5,7 +5,7 @@ import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/fender-jaguar-kaitori/' },
-  title: "フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2026年12月】",
+  title: "フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2027年1月】",
   description: "フェンダー ジャガーの買取価格を島村楽器の掲示64型番で比較。American Vintage 65は17.3万円、日本製 Traditional 60sは7.4万円、Player IIは5.5万円、カート・コバーンモデルは10.9万〜12.8万円（2026年12月25日確認）。ジャグスタングの扱いも記載。",
 };
 
@@ -29,11 +29,11 @@ function FaqSchema() {
       { "@type": "Question", name: "Kurt Cobainモデルなどシグネチャーも対象ですか？", acceptedAnswer: { "@type": "Answer", text: "はい。島村楽器の掲示（Aランク）では、Kurt Cobain Jaguar が109,000円、同 NOS が128,000円、Johnny Marr Jaguar が152,000円です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社は査定・出張・送料・キャンセルすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-25", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2027年1月】", datePublished: "2026-06-05", dateModified: "2027-01-01", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
-    { "@type": "ListItem", position: 3, name: "フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2026年12月】", item: "https://gakkikaitori-biyori.com/articles/fender-jaguar-kaitori/" },
+    { "@type": "ListItem", position: 3, name: "フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2027年1月】", item: "https://gakkikaitori-biyori.com/articles/fender-jaguar-kaitori/" },
   ] };
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
@@ -69,9 +69,9 @@ export default function FenderJaguarKaitoriPage() {
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">フェンダー ジャガー買取</span>
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
-          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2026年12月】</h1>
+          <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">フェンダー ジャガーの買取相場｜American・日本製・Playerなど買取価格64型番【2027年1月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">フェンダー ジャガーを売りたい方へ。島村楽器が掲示しているジャガー64型番の買取価格を、American・日本製・Player などシリーズ別に整理しました。シグネチャーモデルやジャグスタングの扱い、スイッチ類やブリッジの状態が査定に与える影響もまとめています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <ModelSpotPriceCard slug="fender-jaguar-kaitori" modelName="Fender Jaguar" />

@@ -30,11 +30,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kaizou-guitar-kaitori/" },
-  title: "改造ギターは買取できる？店ごとの扱いの違いと純正パーツの残し方【2026年12月】",
+  title: "改造ギターは買取できる？店ごとの扱いの違いと純正パーツの残し方【2027年1月】",
   description: "改造したギターの買取の扱いを、楽器の買取屋さんのFAQとクロサワ楽器店の買取規約で比較。純正パーツを戻すか同梱するか、外したピックアップの落札相場（当サイト集計）、査定で伝える内容を整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "改造ギターは買取できる？店ごとの扱いの違い【2026年12月】",
+    title: "改造ギターは買取できる？店ごとの扱いの違い【2027年1月】",
     description: "カスタム品を評価する店と、宅配で価格がつかない場合がある店。純正パーツの扱いも。",
   },
 };
@@ -73,7 +73,7 @@ export default function Page() {
         "@type": "Article",
         headline: "改造ギターは買取できる？店ごとの扱いの違いと純正パーツの残し方",
         datePublished: "2026-12-07",
-        dateModified: "2026-12-07",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kaizou-guitar-kaitori/",
       },

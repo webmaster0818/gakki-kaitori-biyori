@@ -5,11 +5,11 @@ import UrielVisitBanner from "@/components/UrielVisitBanner";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori/' },
-  title: "【2026年12月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
+  title: "【2027年1月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
   description:
     "電子ピアノの買取相場をYAMAHA・Roland・KAWAI別に解説します。Clavinova・HP・CNシリーズの年式別相場目安、高く売るコツ、おすすめ買取業者3社の比較まで。使わなくなった電子ピアノを最高値で売る方法がわかります。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
+    title: "【2027年1月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
     description: "電子ピアノの買取相場をメーカー別に解説します。年式による価格差、高く売るコツ、おすすめ業者3社比較まで解説します。",
   },
 };
@@ -58,7 +58,7 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "メーカー・モデル・年式によって異なります。ピアノワンの買取価格参考表では、ヤマハ CLP-735が30,000円、ローランド HP704が30,000円、カワイ CA79が53,000円、CA49が20,000〜23,000円です（2026年10月更新・2026年12月27日確認）。" } },
+      { "@type": "Question", name: "電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "メーカー・モデル・年式によって異なります。ピアノワンの買取価格参考表では、ヤマハ CLP-735が30,000円、ローランド HP704が30,000円、カワイ CA79が53,000円、CA49が20,000〜23,000円です（2027年1月更新・2026年12月27日確認）。" } },
       { "@type": "Question", name: "古い電子ピアノでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "店によって年数の条件が違います。島村楽器の出張買取は製造から8年以上経過したものを買取不可とし、高く売れるドットコムは製造から5年ほどを目安としています。ピアノワンの参考表では、ヤマハ CLP-320が3,000円、CLP-340が4,000円と、古い機種にも額が掲載されています。" } },
       { "@type": "Question", name: "電子ピアノの搬出は大変ですか？", acceptedAnswer: { "@type": "Answer", text: "多くの電子ピアノは組み立て式のため、分解して搬出できます。出張買取を利用すれば、業者が分解・搬出まで行ってくれるので安心です。据え置き型の大型モデルでも、プロのスタッフが対応してくれます。" } },
       { "@type": "Question", name: "電子ピアノは宅配買取できますか？", acceptedAnswer: { "@type": "Answer", text: "ポータブルタイプ（YAMAHA P-125等）は宅配買取が可能です。ただし、据え置き型は重量があるため、出張買取の方が適しています。宅配の場合、梱包材の準備が必要になるため、出張買取の方が手軽です。" } },
@@ -68,9 +68,9 @@ function FaqSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "【2026年12月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
+    headline: "【2027年1月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI別",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-27",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -78,7 +78,7 @@ function FaqSchema() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI メーカー別に解説\", \"item\": \"https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2027年1月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI メーカー別に解説\", \"item\": \"https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori/\"}]}" }} />
     </>
   );
 }
@@ -92,20 +92,20 @@ export default function DenshiPianoKaitoriPage() {
         <header className="mb-8" style={{ ["--subhero" as string]: "url(/images/subhero/inst-denshi-piano.webp)", ["--subhero-m" as string]: "url(/images/subhero/inst-denshi-piano-m.webp)" }}>
           <div className="flex flex-wrap gap-2 mb-3">
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">電子ピアノ買取</span>
-            <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年12月更新</span>
+            <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2027年1月更新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">
-            【2026年12月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI メーカー別に解説
+            【2027年1月最新】電子ピアノ買取相場ガイド｜YAMAHA・Roland・KAWAI メーカー別に解説
           </h1>
           <p className="text-warm-gray text-sm leading-relaxed">
             使わなくなった電子ピアノ、そのまま眠らせていませんか？電子ピアノは技術の進化が早く、年数が経つほど価値が下がります。本記事では、YAMAHA・Roland・KAWAIの3大メーカー別に買取相場を解説し、年式による価格差や高く売るためのポイントをお伝えします。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
           <div className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
             <p className="font-bold text-sm mb-2">買取店が公開している電子ピアノの価格</p>
-            <p className="text-sm leading-relaxed mb-3">据え置き型は<strong>ヤマハ CLP-735とローランド HP704が30,000円、カワイ CA79が53,000円</strong>（ピアノワンの参考表・2026年10月更新）、ポータブル型は<strong>ローランド FP-90Xの美品が70,000円、ヤマハ P-225の美品が23,000円</strong>（イシバシ楽器の掲示）です。CLP-320〜340のような古い機種は2,000〜4,000円まで下がります。</p>
+            <p className="text-sm leading-relaxed mb-3">据え置き型は<strong>ヤマハ CLP-735とローランド HP704が30,000円、カワイ CA79が53,000円</strong>（ピアノワンの参考表・2027年1月更新）、ポータブル型は<strong>ローランド FP-90Xの美品が70,000円、ヤマハ P-225の美品が23,000円</strong>（イシバシ楽器の掲示）です。CLP-320〜340のような古い機種は2,000〜4,000円まで下がります。</p>
             <div className="table-wrapper mb-3">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-3 py-2 text-left font-medium whitespace-nowrap">メーカー</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">据え置き型（ピアノワンの参考表）</th><th className="px-3 py-2 text-left font-medium whitespace-nowrap">ポータブル型（イシバシ楽器の美品）</th></tr></thead>
@@ -163,7 +163,7 @@ export default function DenshiPianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray -mt-4 mb-6">表のモデルはすべて旧世代です。現行のCLPはCLP-800シリーズ（CLP-826/836/845/875/885。826と836は2026年10月発売）で、ヤマハのClavinova製品一覧にCLP-700・CLP-600シリーズの掲載はありません（2026年12月29日確認）。買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。参考表にはこのほか、CLP-645が23,000円、CLP-585が20,000円、CLP-545が13,000円、CLP-370が8,000円、CLP-340が4,000円と掲載されています。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">表のモデルはすべて旧世代です。現行のCLPはCLP-800シリーズ（CLP-826/836/845/875/885。826と836は2026年10月発売）で、ヤマハのClavinova製品一覧にCLP-700・CLP-600シリーズの掲載はありません（2026年12月29日確認）。買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新・2026年12月27日確認）の額です。参考表にはこのほか、CLP-645が23,000円、CLP-585が20,000円、CLP-545が13,000円、CLP-370が8,000円、CLP-340が4,000円と掲載されています。</p>
 
           <h3>Clavinova CVPシリーズ</h3>
 
@@ -220,7 +220,7 @@ export default function DenshiPianoKaitoriPage() {
             </table>
           </div>
 
-          <p className="text-xs text-warm-gray -mt-4 mb-6">買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。古いHPシリーズは、HP506が13,000円、HP505が12,000円、HP305が6,000円と掲載されています。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新・2026年12月27日確認）の額です。古いHPシリーズは、HP506が13,000円、HP505が12,000円、HP305が6,000円と掲載されています。</p>
 
           <h3>LXシリーズ（最上位ライン）</h3>
 
@@ -232,7 +232,7 @@ export default function DenshiPianoKaitoriPage() {
             <li><strong>LX705</strong>: 19,000〜30,000円（色で異なる。旧世代・販売完了）</li>
             <li><strong>LX-17（旧モデル）</strong>: 掲示なし（個別査定）</li>
           </ul>
-          <p className="text-xs text-warm-gray">金額はピアノワンの参考表（2026年10月更新・2026年12月27日確認）の額です。現行のLXシリーズはLX-9/LX-6/LX-5です。LX708/LX706/LX705/LX-17はローランドの製品ページに「販売完了」と表示されています（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray">金額はピアノワンの参考表（2027年1月更新・2026年12月27日確認）の額です。現行のLXシリーズはLX-9/LX-6/LX-5です。LX708/LX706/LX705/LX-17はローランドの製品ページに「販売完了」と表示されています（2026年10月31日確認）。</p>
 
           <h3>RPシリーズ / FPシリーズ</h3>
 
@@ -275,7 +275,7 @@ export default function DenshiPianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray -mt-4 mb-6">買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）の額です。古い機種は、CA48が15,000〜17,000円、CA67が10,000円、CA97が7,000円、CA15が2,000円と掲載されています。現行のCAシリーズはCA401/CA501/CA701/CA901で、CA99/CA79/CA49は河合楽器製作所の現行製品一覧に掲載がありません（2026年10月31日確認）。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">買取相場は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新・2026年12月27日確認）の額です。古い機種は、CA48が15,000〜17,000円、CA67が10,000円、CA97が7,000円、CA15が2,000円と掲載されています。現行のCAシリーズはCA401/CA501/CA701/CA901で、CA99/CA79/CA49は河合楽器製作所の現行製品一覧に掲載がありません（2026年10月31日確認）。</p>
 
           <h3>CNシリーズ</h3>
 
@@ -374,7 +374,7 @@ export default function DenshiPianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月27日確認）</p>
+          <p className="text-xs text-warm-gray mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新・2026年12月27日確認）</p>
 
           <h3>製造からの年数で受付が変わる</h3>
 
@@ -392,7 +392,7 @@ export default function DenshiPianoKaitoriPage() {
 
           <div className="space-y-4 mt-6">
             {[
-              { q: "電子ピアノの買取相場はいくらですか？", a: "メーカー・モデル・年式によって異なります。ピアノワンの買取価格参考表では、ヤマハ CLP-735が30,000円、ローランド HP704が30,000円、カワイ CA79が53,000円、CA49が20,000〜23,000円です（2026年10月更新・2026年12月27日確認）。" },
+              { q: "電子ピアノの買取相場はいくらですか？", a: "メーカー・モデル・年式によって異なります。ピアノワンの買取価格参考表では、ヤマハ CLP-735が30,000円、ローランド HP704が30,000円、カワイ CA79が53,000円、CA49が20,000〜23,000円です（2027年1月更新・2026年12月27日確認）。" },
               { q: "古い電子ピアノでも売れますか？", a: "店によって年数の条件が違います。島村楽器の出張買取は製造から8年以上経過したものを買取不可とし、高く売れるドットコムは製造から5年ほどを目安としています。ピアノワンの参考表では、ヤマハ CLP-320が3,000円、CLP-340が4,000円と、古い機種にも額が掲載されています。" },
               { q: "電子ピアノの搬出は大変ですか？", a: "多くの電子ピアノは組み立て式のため分解して搬出できます。出張買取ならスタッフが分解・搬出まで対応してくれるので安心です。" },
               { q: "電子ピアノは宅配買取できますか？", a: "ポータブルタイプ（YAMAHA Pシリーズ等）は宅配買取可能です。据え置き型は重量があるため出張買取の方が適しています。" },

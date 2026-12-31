@@ -5,12 +5,12 @@ import RelatedArticles from "@/components/RelatedArticles";
 import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 
 export const metadata: Metadata = {
-  title: "【2026年12月最新】ヤマハ YAS-62の買取相場｜高く売るコツ・おすすめ業者",
+  title: "【2027年1月最新】ヤマハ YAS-62の買取相場｜高く売るコツ・おすすめ業者",
   description: "ヤマハ YAS-62の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）で世代別にまとめました。現行の62ネック（2013年〜）はイシバシ楽器で125,000〜160,000円、初代は90,000〜130,000円。銀メッキの額と高く売るコツも紹介します。",
   keywords: "ヤマハ YAS-62,YAS-62 買取,ヤマハ アルトサックス 買取,YAS62 相場",
   alternates: { canonical: "/articles/yamaha-yas62-kaitori/" },
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月最新】ヤマハ YAS-62の買取相場｜高く売るコツ・おすすめ業者",
+    title: "【2027年1月最新】ヤマハ YAS-62の買取相場｜高く売るコツ・おすすめ業者",
     description: "ヤマハ YAS-62の買取相場・特徴・高く売るコツ・おすすめ業者を解説します。",
     url: "/articles/yamaha-yas62-kaitori/",
     type: "article",
@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ヤマハ YAS-62の買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ヤマハ YAS-62は、プロフェッショナルモデルへの入口として長年支持されてきたアルトサックスの定番です。確かな品質と扱いやすさで吹奏楽からプロまで幅広く使われ、中古買取でも安定した需要があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

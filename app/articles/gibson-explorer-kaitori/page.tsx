@@ -4,12 +4,12 @@ import RelatedArticles from "@/components/RelatedArticles";
 import ModelSpotPriceCard from "@/components/ModelSpotPriceCard";
 
 export const metadata: Metadata = {
-  title: "ギブソン エクスプローラーの買取相場｜今週の実勢中央値・高く売るコツ【2026年12月最新】",
+  title: "ギブソン エクスプローラーの買取相場｜今週の実勢中央値・高く売るコツ【2027年1月最新】",
   description: "ギブソン エクスプローラーの買取価格は、現行の80s Explorerが8.5万〜16.0万円、Explorer 76が4.3万〜16.5万円、Fadedが3.2万〜5.6万円（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。15モデルの比較表と、ヤフオク落札の中央値、高く売るコツを解説します。",
   keywords: "ギブソン エクスプローラー,Gibson Explorer 買取,Gibson Explorer 相場,Gibson 買取",
   alternates: { canonical: "/articles/gibson-explorer-kaitori/" },
   openGraph: { images: ["/og-image.png"], 
-    title: "ギブソン エクスプローラーの買取相場｜今週の実勢中央値・高く売るコツ【2026年12月最新】",
+    title: "ギブソン エクスプローラーの買取相場｜今週の実勢中央値・高く売るコツ【2027年1月最新】",
     description: "ギブソン エクスプローラーの買取相場・高く売るコツ・おすすめ業者を実勢データで解説します。",
     url: "/articles/gibson-explorer-kaitori/",
     type: "article",
@@ -41,11 +41,11 @@ export default function Page() {
         <header className="mb-8" style={{ ["--subhero" as string]: "url(/images/subhero/inst-eguitar-solid.webp)", ["--subhero-m" as string]: "url(/images/subhero/inst-eguitar-solid-m.webp)" }}>
           <div className="flex flex-wrap gap-2 mb-3">
             <span className="bg-gold/10 text-gold-dark text-xs font-bold px-3 py-1 rounded-full">ギブソン エクスプローラー買取</span>
-            <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年12月最新</span>
+            <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2027年1月最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ギブソン エクスプローラーの買取相場と高く売るコツ</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ギブソン エクスプローラーの買取価格を、島村楽器・イシバシ楽器の掲示額とヤフオク落札の中央値で比べます。モデルと年式で金額が大きく変わります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

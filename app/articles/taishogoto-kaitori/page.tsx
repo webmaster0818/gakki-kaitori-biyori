@@ -114,12 +114,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/taishogoto-kaitori/" },
-  title: "大正琴の買取相場は機種で10倍以上違う｜落札147件の集計と買い取る業者・買い取らない楽器店【2026年12月】",
+  title: "大正琴の買取相場は機種で10倍以上違う｜落札147件の集計と買い取る業者・買い取らない楽器店【2027年1月】",
   description:
     "大正琴のヤフオク落札147件を当サイトが集計。全体の中央値は1,400円、こはく（中央値9,350円）は高め、琴伝流（570円）は低め。島村楽器は買取対象外など各社の対応も公式情報で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "大正琴の買取相場｜落札147件の機種別集計と買い取る業者【2026年12月】",
+    title: "大正琴の買取相場｜落札147件の機種別集計と買い取る業者【2027年1月】",
     description: "ヤフオク落札147件を機種別に集計。島村楽器・イシバシ楽器など各社の大正琴の扱いも整理。",
   },
 };
@@ -132,7 +132,7 @@ export default function Page() {
         "@type": "Article",
         headline: "大正琴の買取相場は機種で10倍以上違う｜落札147件の集計と買い取る業者・買い取らない楽器店",
         datePublished: "2026-11-16",
-        dateModified: "2026-12-14",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/taishogoto-kaitori/",
       },

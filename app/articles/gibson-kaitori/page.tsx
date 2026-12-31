@@ -6,11 +6,11 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/gibson-kaitori/' },
-  title: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
+  title: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2027年1月】",
   description:
     "ギブソンの買取価格を島村楽器の掲示で比較。レスポール・スタンダード（50s）は6.5万〜11.6万円、J-45 Standardは12.3万〜20.1万円、SG Standardは4.8万〜8.5万円（2026年12月24日確認）。17モデルの価格表と、おすすめ業者3社を紹介します。",
   openGraph: { images: ["/og-image.png"], 
-    title: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
+    title: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2027年1月】",
     description: "ギブソンの買取価格を島村楽器の掲示で比較。レスポール・スタンダード（50s）は6.5万〜11.6万円、J-45 Standardは12.3万〜20.1万円、SG Standardは4.8万〜8.5万円（2026年12月24日確認）。17モデルの価格表と、おすすめ業者3社を紹介します。",
   },
 };
@@ -79,9 +79,9 @@ function FaqSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】",
+    headline: "Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2027年1月】",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-25",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -89,7 +89,7 @@ function FaqSchema() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】\", \"item\": \"https://gakkikaitori-biyori.com/articles/gibson-kaitori/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2027年1月】\", \"item\": \"https://gakkikaitori-biyori.com/articles/gibson-kaitori/\"}]}" }} />
     </>
   );
 }
@@ -107,12 +107,12 @@ export default function GibsonKaitoriPage() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">
-            Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2026年12月】
+            Gibson（ギブソン）の買取価格一覧｜レスポール・SG・J-45など17モデルとおすすめ業者3社【2027年1月】
           </h1>
           <p className="text-warm-gray text-sm leading-relaxed">
             Gibson(ギブソン)のギターを売りたいとお考えの方へ。本記事では、Les Paul・SG・ES-335などGibsonの人気モデル別の買取相場を詳しく解説し、おすすめの買取業者3社を比較します。ヴィンテージGibsonの査定ポイントや、少しでも高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月25日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         {/* Table of Contents */}

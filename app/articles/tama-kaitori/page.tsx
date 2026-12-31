@@ -37,7 +37,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">TAMA買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">TAMA（タマ）はドラムカテゴリで世界的に高い評価を持つメーカーです。ドラムセット、シンバルスタンド、ハードウェアなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではTAMA（タマ）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

@@ -31,11 +31,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano1-kaitori/" },
-  title: "ピアノワンの買取とは？古いピアノ63件の実績を集計・運営会社・キャンセル条件を公式情報で確認【2026年12月】",
+  title: "ピアノワンの買取とは？古いピアノ63件の実績を集計・運営会社・キャンセル条件を公式情報で確認【2027年1月】",
   description: "株式会社ピアノ買取ピアノワンの会社概要・買取の流れ・キャンセル条件を公式サイトで確認。古いピアノの買取実績63件を当サイトが集計し、製造年で中央値が3万円と7.75万円に分かれることを整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノワンの買取とは？古いピアノ63件の実績を集計【2026年12月】",
+    title: "ピアノワンの買取とは？古いピアノ63件の実績を集計【2027年1月】",
     description: "運営会社・流れ・キャンセル条件と、公開実績の集計。",
   },
 };
@@ -74,7 +74,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノワンの買取とは？古いピアノ63件の公開実績と買取条件",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-29",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano1-kaitori/",
       },

@@ -76,7 +76,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】楽器買取相場一覧｜全カテゴリの相場まとめ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-27",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -106,7 +106,7 @@ export default function SoubaIchiranPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             楽器を売りたいものの、自分の楽器がいくらで売れるのかわからない方へ。本記事では、ギター・ベース・ピアノ・電子ピアノ・管楽器（サックス・トランペット等）・弦楽器（バイオリン・チェロ等）・ドラム・キーボード/シンセサイザーの全カテゴリについて、代表的なブランド・モデルの買取価格レンジを一覧でまとめました。相場を左右する5つの要因も解説しているので、売却前の参考にしてください。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -220,7 +220,7 @@ export default function SoubaIchiranPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：ピアノワンの<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランドピアノ</a>・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトピアノ</a>の公開額（2026年12月27日確認。グランドの参考表は2026年7月更新）。スタインウェイは<a href="/articles/steinway-kaitori/" className="text-accent-dark underline">スタインウェイの買取相場</a>で型・年式別に確認できます。搬出の条件（階数・クレーンの要否）で変わります。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：ピアノワンの<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランドピアノ</a>・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトピアノ</a>の公開額（2026年12月27日確認。グランドの参考表は2027年1月更新）。スタインウェイは<a href="/articles/steinway-kaitori/" className="text-accent-dark underline">スタインウェイの買取相場</a>で型・年式別に確認できます。搬出の条件（階数・クレーンの要否）で変わります。</p>
 
           <p className="text-sm"><Link href="/articles/piano-kaitori/" className="text-accent hover:underline font-medium">→ ピアノ買取の詳細記事を読む</Link></p>
 

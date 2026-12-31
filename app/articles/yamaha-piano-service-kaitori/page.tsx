@@ -29,11 +29,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/yamaha-piano-service-kaitori/" },
-  title: "ヤマハピアノサービスの買取とは？査定額の保証・振込までの日数・買取できるピアノを公式情報で確認【2026年12月】",
+  title: "ヤマハピアノサービスの買取とは？査定額の保証・振込までの日数・買取できるピアノを公式情報で確認【2027年1月】",
   description: "ヤマハグループのヤマハピアノサービスのピアノ買取を公式サイトで確認。ヤマハ製のみ・査定額100%保証（有効期限1か月）・運搬費込みの総額表示・引取後1週間〜10日で振込。他社との条件の違いも整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ヤマハピアノサービスの買取とは？査定額の保証・振込までの日数【2026年12月】",
+    title: "ヤマハピアノサービスの買取とは？査定額の保証・振込までの日数【2027年1月】",
     description: "ヤマハ公式の買取条件と、他社との違いを公式情報で確認。",
   },
 };
@@ -72,7 +72,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ヤマハピアノサービスの買取とは？査定額の保証と買取できるピアノ",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-31",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/yamaha-piano-service-kaitori/",
       },

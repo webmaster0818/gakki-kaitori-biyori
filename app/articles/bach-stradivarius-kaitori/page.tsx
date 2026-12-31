@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">バック ストラディバリの買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">バック（Bach）ストラディバリ（Stradivarius）は、プロ用トランペットの世界的スタンダードとして君臨する名器です。180ML37をはじめ多彩な仕様があり、中古買取でも高い人気と安定した需要があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

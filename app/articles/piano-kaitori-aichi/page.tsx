@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-aichi/" },
-  title: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績30件の集計【2026年12月】",
+  title: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績30件の集計【2027年1月】",
   description:
     "愛知県でアップライト・グランドピアノを売る場合に、県内に拠点があるグランドギャラリー（岡崎）・ピアノワン（名古屋）・ピアノの買取屋さんの対象地域・搬出費用・支払い方法を公式情報で比較。ピアノワンが公開する県内の買取実績30件をメーカー別・グランド/アップライト別に集計しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "愛知でピアノを売るには？県内に拠点がある買取3社と買取実績30件の集計【2026年12月】",
+    title: "愛知でピアノを売るには？県内に拠点がある買取3社と買取実績30件の集計【2027年1月】",
     description: "対象地域・搬出費用・支払い方法と、メーカー別・グランド/アップライト別の買取価格。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "愛知でピアノを売るには？県内に拠点がある買取3社と、県内の買取実績30件の集計",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-28",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-aichi/",
       },

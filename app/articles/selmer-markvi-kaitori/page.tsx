@@ -69,7 +69,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">セルマー マークVIの買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">セルマー マークVI（Mark VI）は、1954年から製造されたヴィンテージサックスの最高峰として世界中のプレイヤーに憧れられる名器です。製造番号により評価が大きく変わり、中古買取でも非常に高額な査定が期待できます。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月7日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <ModelSpotPriceCard slug="selmer-markvi-kaitori" modelName="Selmer Mark VI" />

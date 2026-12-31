@@ -6,7 +6,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 // 買取の話に絞る（音色・歴史の解説はブランド公式の範囲だけ）。口コミ・評価は載せない（ピアノワンの Google 口コミ欄は転載しない）。
 // ⚠️ 事実はすべて公式（2026-12-06 取得）：
 //   ベヒシュタイン・ジャパン https://www.bechstein.co.jp/（製品ライン）・/bechstein/history（1853年ベルリン）
-//   ピアノワン https://piano1.jp/brand/bechstein/（買取実績3件・買取価格参考表 2026年10月更新 7行。ページ更新日 2026.12.02）
+//   ピアノワン https://piano1.jp/brand/bechstein/（買取実績3件・買取価格参考表 2027年1月更新 7行。ページ更新日 2026.12.02）
 //   島村楽器 https://www.shimamura.co.jp/used/gakki/acoustic-piano（買取取扱ブランド BECHSTEIN・Hoffmann／輸入ピアノの事前訪問査定）
 //   グランドギャラリー https://www.grandg.com/ggblog/ggpianokaitori/（強化買取ブランド C.BECHSTEIN）
 // 価格表の並べ替え・年式との対応の読み取りは当サイトによるもの（件数が少ないため中央値は出さない）。
@@ -39,7 +39,7 @@ const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
 const FAQ = [
   {
     q: "ベヒシュタインのピアノはいくらで売れますか？",
-    a: `ピアノ買取ピアノワンが公開する価格（参考表 2026年10月更新と買取実績）では、グランドピアノが70万〜250万円、アップライトピアノが65万〜120万円です（${ASOF}確認）。同社は状態や搬出状況で金額が上下し、掲載は参考と記載しています。`,
+    a: `ピアノ買取ピアノワンが公開する価格（参考表 2027年1月更新と買取実績）では、グランドピアノが70万〜250万円、アップライトピアノが65万〜120万円です（${ASOF}確認）。同社は状態や搬出状況で金額が上下し、掲載は参考と記載しています。`,
   },
   {
     q: "古いベヒシュタインでも値段は付きますか？",
@@ -83,12 +83,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/bechstein-piano-kaitori/" },
-  title: "ベヒシュタインのピアノ買取価格は？グランド70万〜250万円・アップライト65万〜120万円の公開例【2026年12月】",
+  title: "ベヒシュタインのピアノ買取価格は？グランド70万〜250万円・アップライト65万〜120万円の公開例【2027年1月】",
   description:
     "C.ベヒシュタインのピアノを売るときの買取価格を、買取業者が公開する10件（グランド5・アップライト5）を機種・年式別に整理。島村楽器・グランドギャラリーの扱い、W.ホフマンの見分け方、輸入ピアノの訪問査定も公式情報で確認。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ベヒシュタインのピアノ買取価格は？公開例10件を機種・年式別に【2026年12月】",
+    title: "ベヒシュタインのピアノ買取価格は？公開例10件を機種・年式別に【2027年1月】",
     description: "買取業者の公開価格と、輸入ピアノならではの査定の流れ。",
   },
 };
@@ -128,7 +128,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ベヒシュタインのピアノ買取価格は？グランド70万〜250万円・アップライト65万〜120万円の公開例",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/bechstein-piano-kaitori/",
       },
@@ -186,7 +186,7 @@ export default function Page() {
         <p className="text-xs text-warm-gray mb-6">
           出典：
           <a href={P1} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノ買取ピアノワン C.ベヒシュタイン買取</a>
-          （ページの更新日 2026年12月2日・{ASOF}取得）。「買取実績」3件と「買取価格参考表 2026年10月更新」7行を、当サイトが種類別・金額順に並べました。同社は「状態・搬出状況などにより金額は上下」「あくまでご参考」と記載しています。
+          （ページの更新日 2026年12月2日・{ASOF}取得）。「買取実績」3件と「買取価格参考表 2027年1月更新」7行を、当サイトが種類別・金額順に並べました。同社は「状態・搬出状況などにより金額は上下」「あくまでご参考」と記載しています。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           グランドピアノでは、2007年製の A160（220万円）・2013年製の B190（250万円）と買取実績の A190（200万円）が200万〜250万円で、1975年製の L（100万円）、1889年製の V（70万円）と比べて2倍以上の差があります。

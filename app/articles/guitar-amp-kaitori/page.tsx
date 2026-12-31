@@ -62,7 +62,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ギターアンプの買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">ギターアンプ（Guitar Amplifier）は真空管アンプ（チューブ）はヴィンテージ価値が高い。Marshall・Fender・Voxが三大ブランド。本記事では、メーカー別の買取相場、状態別の査定額、高く売る5つのコツ、おすすめ買取業者3社を解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">

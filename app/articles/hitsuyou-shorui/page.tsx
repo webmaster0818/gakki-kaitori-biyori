@@ -49,7 +49,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">楽器買取に必要な書類リスト</h1>
           <p className="text-warm-gray text-sm leading-relaxed">楽器買取を進める際、業者から「身分証を見せてください」と言われます。古物営業法により、買取業者は本人確認が義務付けられています。本記事では、必要な書類を店別・買取方法別にまとめます。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="answer" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

@@ -81,7 +81,7 @@ export default function Page() {
         <h2 id="decline">楽器は保管しているだけで価値が下がる</h2>
         <p>「使ってないから新品同様」と思っていても、楽器は時間とともに以下の要因で価値が下がります。</p>
         <ul><li><strong>経年劣化</strong>: 木材・接着部分・電子部品の自然な劣化</li><li><strong>市場相場の変動</strong>: 同モデルの後継機が出ると、旧モデルの評価が下がる</li><li><strong>メーカーの新機種投入</strong>: 中古品の供給が増えて単価が下がる</li><li><strong>塗装・金属の酸化</strong>: 保管環境次第では見た目が劣化</li></ul>
-        <p>下がり方は楽器の種類で違います。わかりやすいのが電子ピアノで、ピアノワンの参考表（2026年10月更新）では、同じヤマハのクラビノーバでも<strong>CLP-735 が30,000円、CLP-645 が23,000円、CLP-545 が13,000円、CLP-340 が4,000円</strong>と、世代が古いほど安くなっています。</p>
+        <p>下がり方は楽器の種類で違います。わかりやすいのが電子ピアノで、ピアノワンの参考表（2027年1月更新）では、同じヤマハのクラビノーバでも<strong>CLP-735 が30,000円、CLP-645 が23,000円、CLP-545 が13,000円、CLP-340 が4,000円</strong>と、世代が古いほど安くなっています。</p>
         <p>ギターは、傷や使用感の差が金額に出ます。島村楽器が掲示する Fender American Professional II Stratocaster は、新品同様で140,000円、多少の傷や汚れで113,000円、使用感が目立つと79,000円です。</p>
         <p className="text-xs text-warm-gray">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン 電子ピアノ買取価格参考表</a>・<a href="https://www.shimamura.co.jp/used/search.html?cat=4&amp;inst=&amp;brand=&amp;model=Professional%E2%85%A1&amp;num=100&amp;pg=1" target="_blank" rel="nofollow noopener" className="underline">島村楽器の買取価格検索</a>（2026年12月30日確認）。どちらも目安で、現物の査定で変わります。</p>
 

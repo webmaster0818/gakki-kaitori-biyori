@@ -93,12 +93,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-uru-chuui/" },
-  title: "ピアノを売るときの注意点｜買取3社の見積り条件・当日減額の例・クーリング・オフ【2026年12月】",
+  title: "ピアノを売るときの注意点｜買取3社の見積り条件・当日減額の例・クーリング・オフ【2027年1月】",
   description:
     "ピアノを売る前に控えておく情報（品番・製造番号・ペダル数・搬出条件）、引き取り当日に減額される例、追加費用が出る条件、消音装置の評価、訪問購入のクーリング・オフを、買取業者3社の公式サイトと消費者庁の案内で整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノを売るときの注意点｜買取3社の見積り条件と当日減額の例【2026年12月】",
+    title: "ピアノを売るときの注意点｜買取3社の見積り条件と当日減額の例【2027年1月】",
     description: "買取業者3社の公式の条件と、消費者庁の訪問購入の案内。",
   },
 };
@@ -111,7 +111,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノを売るときの注意点｜買取3社の見積り条件・当日減額の例・クーリング・オフ",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-01",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-uru-chuui/",
       },

@@ -136,12 +136,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kamaka-ukulele-kaitori/" },
-  title: "カマカ（KAMAKA）ウクレレの買取相場｜島村楽器の掲示227型番・ヤフオク落札155件を型番とラベル別に集計【2026年12月】",
+  title: "カマカ（KAMAKA）ウクレレの買取相場｜島村楽器の掲示227型番・ヤフオク落札155件を型番とラベル別に集計【2027年1月】",
   description:
     "カマカ（KAMAKA）のウクレレの買取価格は、HF-1が3.1万〜5.6万円、HF-2が3.8万〜6.8万円、HF-3が4.5万〜8万円（島村楽器の掲示・2026年12月25日確認）。イケベの買取実績、ヤフオク落札155件の型番・ラベル別の相場、年代の見分け方も掲載しています。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "カマカのウクレレの買取相場｜掲示227型番と落札155件【2026年12月】",
+    title: "カマカのウクレレの買取相場｜掲示227型番と落札155件【2027年1月】",
     description: "島村楽器の掲示買取価格とヤフオク落札を型番・ラベル別に集計。",
   },
 };
@@ -154,7 +154,7 @@ export default function Page() {
         "@type": "Article",
         headline: "カマカ（KAMAKA）ウクレレの買取相場｜島村楽器の掲示227型番・ヤフオク落札155件を型番とラベル別に集計",
         datePublished: "2026-11-20",
-        dateModified: "2026-12-25",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kamaka-ukulele-kaitori/",
       },

@@ -80,7 +80,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ピアノ買取おすすめ3社比較｜グランド・アップライト相場",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-28",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,7 +110,7 @@ export default function PianoKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             ピアノを売りたいものの、大きくて運べない、相場がわからない、どこに頼めばよいかわからない。そんな悩みを解決します。本記事では、ピアノ買取の人気3サービスを比較し、グランドピアノ・アップライトピアノ・電子ピアノそれぞれの買取相場から高く売るコツまで解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -132,7 +132,7 @@ export default function PianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト・2026年1月更新</a>／<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2026年7月更新</a>／<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">電子・2026年10月更新</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト・2027年1月更新</a>／<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2027年1月更新</a>／<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">電子・2027年1月更新</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
         </section>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -175,7 +175,7 @@ export default function PianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <p><strong>注意点:</strong> アップライトピアノの買取価格には、搬出環境が影響します。1階でトラック横付け可能な場合と、2階以上でクレーン搬出が必要な場合では、運搬コストの差が買取価格に反映されることがあります。</p>
 
@@ -204,7 +204,7 @@ export default function PianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年7月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。1954〜1967年のヤマハ G2A のように、参考額がマイナス（引き取りに費用がかかる）の型番もあります。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。1954〜1967年のヤマハ G2A のように、参考額がマイナス（引き取りに費用がかかる）の型番もあります。</p>
 
           <p>グランドピアノは<strong>サイズ（奥行き）が大きいほど買取価格が高い</strong>傾向にあります。これは音域の広さや音量が大きさに比例するためです。ただし、搬出が困難な場合は費用が差し引かれることもあります。</p>
 
@@ -230,7 +230,7 @@ export default function PianoKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年10月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <p>電子ピアノは<strong>製造から5年以内</strong>のモデルが最も高く売れます。5年を超えると大幅に価値が下がる傾向があるため、使わなくなったら早めに売却することをおすすめします。詳しくは<Link href="/articles/denshi-piano-kaitori/" className="text-accent hover:underline">電子ピアノ買取ガイド</Link>をご覧ください。</p>
 

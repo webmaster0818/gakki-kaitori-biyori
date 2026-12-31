@@ -39,7 +39,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">楽器買取 vs 個人売買、どちらが得？メリット・デメリット完全比較</h1>
           <p className="text-warm-gray text-sm leading-relaxed">楽器を売る方法は大きく2つ。業者買取と個人売買です。それぞれに長所と短所があり、自分の状況に合った方法を選ぶことが重要。本記事では両者を比較し、最適な売り方を提案します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <div className="article-body">

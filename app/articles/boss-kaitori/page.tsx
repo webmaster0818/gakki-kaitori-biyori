@@ -5,9 +5,9 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/boss-kaitori/' },
-  title: "【2026年12月 週次相場更新】BOSS買取相場ガイド｜全モデル査定額・高く売るコツ",
+  title: "【2027年1月 週次相場更新】BOSS買取相場ガイド｜全モデル査定額・高く売るコツ",
   description: "BOSS（ボス）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。GT-1000CORE（2020年〜）は島村で21,000〜37,000円、DD-8（2019年〜）は島村で6,000〜10,000円。査定のポイントとおすすめ業者3社も紹介します。",
-  openGraph: { images: ["/og-image.png"], title: "【2026年12月 週次相場更新】BOSS買取相場ガイド｜全モデル査定額・高く売るコツ", description: "BOSS（ボス）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。GT-1000CORE（2020年〜）は島村で21,000〜37,000円、DD-8（2019年〜）は島村で6,000〜10,000円。査定のポイントとおすすめ業者3社も紹介します。" },
+  openGraph: { images: ["/og-image.png"], title: "【2027年1月 週次相場更新】BOSS買取相場ガイド｜全モデル査定額・高く売るコツ", description: "BOSS（ボス）の買取価格を、島村楽器とイシバシ楽器の掲示額（2026年12月28日確認）でモデル別にまとめました。GT-1000CORE（2020年〜）は島村で21,000〜37,000円、DD-8（2019年〜）は島村で6,000〜10,000円。査定のポイントとおすすめ業者3社も紹介します。" },
 };
 
 function Schema() {
@@ -38,7 +38,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">BOSS買取相場と高く売るガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">BOSS（ボス）はエフェクターカテゴリで世界的に高い評価を持つメーカーです。コンパクトエフェクター、マルチエフェクターなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではBOSS（ボス）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

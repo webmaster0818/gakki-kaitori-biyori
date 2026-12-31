@@ -31,11 +31,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/kaitori-zamurai-piano/" },
-  title: "買取侍のピアノ買取とは？運営会社・古物商許可・対応地域・口コミ16件の集計を確認【2026年12月】",
+  title: "買取侍のピアノ買取とは？運営会社・古物商許可・対応地域・口コミ16件の集計を確認【2027年1月】",
   description: "ピアノ買取の買取侍（株式会社Precious）の運営会社・古物商許可・買取可能地域9都府県を、参加会社ページと国税庁の法人番号で確認。掲載口コミ16件の契約理由を集計し、訪問買取で確かめる点も整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "買取侍のピアノ買取とは？運営会社・古物商許可・対応地域【2026年12月】",
+    title: "買取侍のピアノ買取とは？運営会社・古物商許可・対応地域【2027年1月】",
     description: "株式会社Precious・東京都渋谷区笹塚・古物商 第305501705591号。口コミ16件を集計。",
   },
 };
@@ -94,7 +94,7 @@ export default function Page() {
         "@type": "Article",
         headline: "買取侍のピアノ買取とは？運営会社・古物商許可・対応地域・口コミ16件の集計",
         datePublished: "2026-12-07",
-        dateModified: "2026-12-07",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kaitori-zamurai-piano/",
       },

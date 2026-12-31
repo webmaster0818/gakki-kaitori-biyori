@@ -31,11 +31,11 @@ const FAQ = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/epco-piano-kaitori/" },
-  title: "エプコ（EPCO）のピアノ買取とは？運営会社・対象エリア・公開実績16件を公式情報で確認【2026年12月】",
+  title: "エプコ（EPCO）のピアノ買取とは？運営会社・対象エリア・公開実績16件を公式情報で確認【2027年1月】",
   description: "埼玉県八潮市のEPCO株式会社のピアノ買取を公式サイトで確認。古物商許可・対象エリア（北海道・四国・沖縄を除く）・査定後の減額なし・その場で現金払いと、公開されている実績16件を整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "エプコ（EPCO）のピアノ買取とは？運営会社・対象エリア・実績【2026年12月】",
+    title: "エプコ（EPCO）のピアノ買取とは？運営会社・対象エリア・実績【2027年1月】",
     description: "会社概要・買取条件・公開実績を公式情報で確認。",
   },
 };
@@ -74,7 +74,7 @@ export default function Page() {
         "@type": "Article",
         headline: "エプコ（EPCO）のピアノ買取とは？運営会社・対象エリア・公開実績",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-06",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/epco-piano-kaitori/",
       },

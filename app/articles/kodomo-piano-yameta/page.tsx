@@ -62,7 +62,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">子供がピアノを辞めた時の処分方法5選｜後悔しないチェックリスト付き</h1>
           <p className="text-warm-gray text-sm leading-relaxed">子供がピアノを辞めた、続かなかった——多くの家庭で起こる悩みです。ピアノは大型かつ高価な楽器ゆえに、安易に処分すると後悔につながる場合があります。本記事では、ピアノを処分する5つの方法と、判断に迷った時のチェックリスト、ヤマハ・カワイの買取相場まで解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <nav className="bg-cream border border-warm-border rounded-xl p-5 mb-8">

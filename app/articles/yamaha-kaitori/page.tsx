@@ -6,11 +6,11 @@ import BrandSpotPrices from "@/components/BrandSpotPrices";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/yamaha-kaitori/' },
-  title: "【2026年12月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選｜ピアノ・ギター・管楽器",
+  title: "【2027年1月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選｜ピアノ・ギター・管楽器",
   description:
     "YAMAHA(ヤマハ)楽器の買取相場を解説します。公開されている額（2026年12月28日確認）は、ピアノのU3Aが150,000円、YAS-62（G1ネック）が美品155,000円。ピアノ・ギター・管楽器・シンセの型番別の額と高く売るコツも紹介します。",
   openGraph: { images: ["/og-image.png"], 
-    title: "【2026年12月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選",
+    title: "【2027年1月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選",
     description: "ヤマハ楽器の買取相場をピアノ・ギター・管楽器別に解説します。人気シリーズの相場と高く売るコツを解説します。",
   },
 };
@@ -78,9 +78,9 @@ function FaqSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "【2026年12月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選",
+    headline: "【2027年1月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-30",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -88,7 +88,7 @@ function FaqSchema() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選｜ピアノ・ギター・管楽器\", \"item\": \"https://gakkikaitori-biyori.com/articles/yamaha-kaitori/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2027年1月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選｜ピアノ・ギター・管楽器\", \"item\": \"https://gakkikaitori-biyori.com/articles/yamaha-kaitori/\"}]}" }} />
     </>
   );
 }
@@ -105,12 +105,12 @@ export default function YamahaKaitoriPage() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">
-            【2026年12月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選｜ピアノ・ギター・管楽器
+            【2027年1月 週次相場更新】YAMAHA(ヤマハ)楽器買取相場・おすすめ業者3選｜ピアノ・ギター・管楽器
           </h1>
           <p className="text-warm-gray text-sm leading-relaxed">
             YAMAHA(ヤマハ)の楽器を売りたい方へ。本記事では、ピアノ・ギター・管楽器・電子ピアノ・ドラムなどYAMAHA製品の買取相場をジャンル別・シリーズ別に解説します。おすすめ買取業者3社の比較や、高く売るためのコツまで網羅しています。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月30日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -186,7 +186,7 @@ export default function YamahaKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <h3>グランドピアノの買取相場</h3>
 
@@ -208,7 +208,7 @@ export default function YamahaKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年7月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <CtaBox />
 
@@ -295,7 +295,7 @@ export default function YamahaKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年10月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。ポータブルの P-125 は、イシバシ楽器の掲示額で14,000〜20,000円（並品〜美品）、P-225 は16,000〜23,000円です。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。ポータブルの P-125 は、イシバシ楽器の掲示額で14,000〜20,000円（並品〜美品）、P-225 は16,000〜23,000円です。</p>
 
           <h3>ドラム・キーボード・シンセサイザー</h3>
 

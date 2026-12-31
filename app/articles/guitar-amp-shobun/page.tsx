@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/guitar-amp-shobun/" },
-  title: "ギターアンプの処分方法｜粗大ごみの品目と手数料250〜400円を6自治体で比較・スピーカー内蔵の扱い【2026年12月】",
+  title: "ギターアンプの処分方法｜粗大ごみの品目と手数料250〜400円を6自治体で比較・スピーカー内蔵の扱い【2027年1月】",
   description:
     "ギターアンプを粗大ごみに出す場合の品目と手数料を、新宿区・中央区・船橋市・相模原市・京都市・広島市の公式一覧で比較（250〜400円）。スピーカー内蔵のコンボアンプの扱い、小型家電回収、売れるかの確かめ方も整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ギターアンプの処分方法｜粗大ごみの品目と手数料を6自治体で比較【2026年12月】",
+    title: "ギターアンプの処分方法｜粗大ごみの品目と手数料を6自治体で比較【2027年1月】",
     description: "自治体公式の品目一覧で確認したアンプ・スピーカーの粗大ごみ手数料と、売る場合との違い。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ギターアンプの処分方法｜粗大ごみの品目と手数料250〜400円を6自治体で比較",
         datePublished: "2026-12-06",
-        dateModified: "2026-12-29",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/guitar-amp-shobun/",
       },

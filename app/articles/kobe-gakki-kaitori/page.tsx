@@ -6,7 +6,7 @@ import KaitoriyasanInfo from "@/components/KaitoriyasanInfo";
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://gakkikaitori-biyori.com/articles/kobe-gakki-kaitori/' },
-  title: "神戸の楽器買取はどこがいい？三宮の専門店・近くの店・出張の選び方とおすすめ業者【2026年12月】",
+  title: "神戸の楽器買取はどこがいい？三宮の専門店・近くの店・出張の選び方とおすすめ業者【2027年1月】",
   description:
     "神戸で楽器を持ち込むなら三宮のQsic神戸本店・島村楽器三宮オーパ店（振込のみ）。楽器の買取屋さんは兵庫県に店舗がなく、神戸市を含む兵庫県全域が出張対象。ギター・管楽器・電子ドラムの買取価格と神戸市の買取事例、各店の受付時間・支払い方法を公式で確認しました。",
   openGraph: { images: ["/og-image.png"], 
@@ -364,7 +364,7 @@ export default function KobeGakkiKaitoriPage() {
           </div>
 
           <h2 id="local-shops">神戸の主要楽器買取店ガイド（店頭・出張・宅配）</h2>
-          <p>神戸で楽器を売れる主な買取店を、2026年12月時点で各社公式の店舗情報から整理しました。価格・在庫・担当状況は変わるため、来店・依頼前に各公式で最新をご確認ください。</p>
+          <p>神戸で楽器を売れる主な買取店を、2027年1月時点で各社公式の店舗情報から整理しました。価格・在庫・担当状況は変わるため、来店・依頼前に各公式で最新をご確認ください。</p>
           <h3>Qsic（キュージック）神戸本店 ── 三宮町さんプラザ3F（三宮・元町から徒歩圏）</h3>
           <p>買取方式：店頭/出張/宅配（宅配は当店着払いで送料無料）。神戸の中古楽器専門店。弦楽器中心(Gibson/Fender/Martin、ヴィンテージも)。営業時間は平日12:00〜19:00・土日祝11:00〜19:30、水曜定休（祝日の場合は翌日）。試奏動画配信（<a href="https://www.qsic.jp/?mode=f9" target="_blank" rel="nofollow noopener" className="underline">公式店舗情報</a>）</p>
           <h3>島村楽器 三宮オーパ店 ── 三宮オーパ5F・7F（三宮駅）</h3>

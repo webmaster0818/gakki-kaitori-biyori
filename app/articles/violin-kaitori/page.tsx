@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】バイオリン買取おすすめ3社比較｜相場・鑑定書の重要性",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-31",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,7 +110,7 @@ export default function ViolinKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             バイオリンやチェロなどの弦楽器を売りたいものの、適正価格がわからない方へ。本記事では、バイオリン・弦楽器買取の人気3サービスを比較し、初心者用からプロ用・オールド楽器までの買取相場、ビオラ・チェロ・コントラバスの相場、ブランド別の価格目安、そして鑑定書の有無による価格差について詳しく解説します。バイオリンは楽器の中でも特に価格帯が幅広く、適正な査定を受けるためには専門知識を持つ業者選びが極めて重要です。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
           <div className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -207,7 +207,7 @@ export default function ViolinKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「バイオリン買取」</a>（2026年8月時点の目安・2026年12月27日確認）。状態・付属品・弓の有無で変わると書かれています。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「バイオリン買取」</a>（2027年1月時点の目安・2026年12月27日確認）。状態・付属品・弓の有無で変わると書かれています。</p>
 
           <p><strong>注意：</strong>「Stradivarius」のラベルが貼られたバイオリンの多くはコピー品（レプリカ）です。「Antonius Stradivarius Cremonenfis」のラベルがあっても、本物である可能性は極めて低いため、過度な期待は禁物です。高く売れるドットコムの実績でも、「Petrus Guarneriu 1695」と書かれた4/4サイズのバイオリンは4,000円でした（2026年10月3日・埼玉県）。一方、「Laberte&amp;Magnie」のフランス製は30,100円です（2026年8月31日・福岡県）。ラベルの名前だけで価格は決まりません。</p>
 

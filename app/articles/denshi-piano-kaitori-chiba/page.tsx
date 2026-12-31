@@ -89,12 +89,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-chiba/" },
-  title: "千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績3件・千葉市の粗大ごみ【2026年12月】",
+  title: "千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績3件・千葉市の粗大ごみ【2027年1月】",
   description:
     "千葉県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域、年式の基準、搬出費を公式情報で比較。千葉県でのクラビノーバ買取実績3件（2007〜2021年製・5,000〜45,000円）と、千葉市の粗大ごみ手数料一覧での扱いも掲載。アップライト・グランドの実績27件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "千葉で電子ピアノを売るには？出張買取3社と県内の買取実績【2026年12月】",
+    title: "千葉で電子ピアノを売るには？出張買取3社と県内の買取実績【2027年1月】",
     description: "千葉県に出張する3社の条件と、県内のクラビノーバ買取実績3件。",
   },
 };
@@ -107,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "千葉で電子ピアノを売るには？出張買取3社と県内のクラビノーバ買取実績",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-30",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-chiba/",
       },

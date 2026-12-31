@@ -105,12 +105,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-gunma/" },
-  title: "群馬でピアノを売るには？県内に拠点がある買取2社の査定方法・費用・前橋市のごみ区分【2026年12月】",
+  title: "群馬でピアノを売るには？県内に拠点がある買取2社の査定方法・費用・前橋市のごみ区分【2027年1月】",
   description:
     "群馬県でアップライト・グランドピアノを売る場合に、高崎市のピアノプラザ群馬（日本ピアノホールディング）と桐生店があるピアノの買取屋さんの査定方法・費用・支払いを公式情報で比較。前橋市のごみ区分でのピアノの扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "群馬でピアノを売るには？県内に拠点がある買取2社【2026年12月】",
+    title: "群馬でピアノを売るには？県内に拠点がある買取2社【2027年1月】",
     description: "電話・メール査定と出張査定の違い、費用と支払い、前橋市のごみ区分でのピアノの扱い。",
   },
 };
@@ -123,7 +123,7 @@ export default function Page() {
         "@type": "Article",
         headline: "群馬でピアノを売るには？県内に拠点がある買取2社の査定方法・費用・前橋市のごみ区分",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-02",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-gunma/",
       },

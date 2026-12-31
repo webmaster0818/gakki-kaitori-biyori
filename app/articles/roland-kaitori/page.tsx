@@ -66,7 +66,7 @@ function FaqSchema() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "Rolandの電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Rolandの電子ピアノの買取相場は、モデルや状態によって異なります。エントリーのRP701が1万円、HP704が3万円、上位機のLX706GPが3.4万円・LX708GPが6.6万円です（ピアノワンの参考表・2026年10月更新）。ポータブルのFP-90Xは5万〜7万円です（イシバシ楽器の掲示・2026年12月26日確認）。GPシリーズは買取価格の公開が見つからないため、個別の査定になります。" } },
+      { "@type": "Question", name: "Rolandの電子ピアノの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "Rolandの電子ピアノの買取相場は、モデルや状態によって異なります。エントリーのRP701が1万円、HP704が3万円、上位機のLX706GPが3.4万円・LX708GPが6.6万円です（ピアノワンの参考表・2027年1月更新）。ポータブルのFP-90Xは5万〜7万円です（イシバシ楽器の掲示・2026年12月26日確認）。GPシリーズは買取価格の公開が見つからないため、個別の査定になります。" } },
       { "@type": "Question", name: "Roland V-Drumsの買取相場は？", acceptedAnswer: { "@type": "Answer", text: "Roland V-Drums（電子ドラム）の買取相場は、島村楽器の掲示でTD-07KVが1.8万〜3.7万円、TD-17KVX2-Sが3.6万〜7.2万円、イシバシ楽器の掲示でTD-27KV2が11万〜15万円、VAD706が27.1万〜38万円です（2026年12月26日確認）。パッド・スタンドの状態やモジュールの世代が査定に影響します。" } },
       { "@type": "Question", name: "Rolandのシンセサイザーは高く売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、Rolandのシンセサイザーは中古市場で人気があります。イシバシ楽器の掲示では、JUNO-106が5.1万〜7.5万円、SH-101が6.2万〜9万円、JUPITER-8が10万〜60万円です。島村楽器の掲示では、FANTOM-08が10.6万〜15.1万円、JUPITER-Xが13.9万〜19.6万円です（2026年12月26日確認）。" } },
       { "@type": "Question", name: "Roland製品を高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "Roland製品を高く売るには、(1)複数業者に査定を依頼する、(2)電源アダプター・ペダル・スタンド等の付属品を揃える、(3)本体をクリーニングする、(4)新モデル発表前に売る、の4つがポイントです。特に電子ピアノは付属品（椅子・ヘッドフォン含む）の有無で大きく変わります。" } },
@@ -78,7 +78,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】Roland買取おすすめ3社比較｜電子ピアノ・シンセ・電子ドラムの相場",
     datePublished: "2026-04-26",
-    dateModified: "2026-12-26",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -108,7 +108,7 @@ export default function RolandKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             Roland（ローランド）の電子ピアノ、シンセサイザー、電子ドラム、ギターアンプを売りたい方へ。本記事では、Roland製品の買取に強い3社を比較し、製品カテゴリ別の買取相場、高く売るコツまで詳しく解説します。1972年創業の老舗電子楽器メーカーRolandは、中古市場でも安定した需要があります。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -202,7 +202,7 @@ export default function RolandKaitoriPage() {
             </table>
           </div>
 
-          <p className="text-xs text-warm-gray -mt-4 mb-6">LX706・LX708・GP609はローランドの製品ページに「販売完了」と表示されています。現行のLXシリーズはLX-9/LX-6/LX-5です（2026年11月1日確認）。RP・HP・LX の金額は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2026年10月更新・2026年12月26日確認）、FP・RD は島村楽器とイシバシ楽器の掲示です。製造年や状態で変わる参考額です。</p>
+          <p className="text-xs text-warm-gray -mt-4 mb-6">LX706・LX708・GP609はローランドの製品ページに「販売完了」と表示されています。現行のLXシリーズはLX-9/LX-6/LX-5です（2026年11月1日確認）。RP・HP・LX の金額は<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「電子ピアノ買取価格参考表」</a>（2027年1月更新・2026年12月26日確認）、FP・RD は島村楽器とイシバシ楽器の掲示です。製造年や状態で変わる参考額です。</p>
 
           <p>電子ピアノは年式が新しいほど買取価格が高くなる傾向があります。発売から5年以上経過したモデルは、音源技術の進歩もあり、買取価格が大きく下がることがあります。<strong>使わなくなったら早めに売却するのが高額買取のコツです。</strong></p>
 
@@ -333,7 +333,7 @@ export default function RolandKaitoriPage() {
                 <span className="pr-4">Rolandの電子ピアノの買取相場はいくらですか？</span>
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
-              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">エントリーのRP701が1万円、HP704が3万円、上位機のLX706GPが3.4万円・LX708GPが6.6万円です（ピアノワンの参考表・2026年10月更新）。ポータブルのFP-90Xは5万〜7万円です（イシバシ楽器の掲示・2026年12月26日確認）。GPシリーズは買取価格の公開が見つからないため、個別の査定になります。</div>
+              <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">エントリーのRP701が1万円、HP704が3万円、上位機のLX706GPが3.4万円・LX708GPが6.6万円です（ピアノワンの参考表・2027年1月更新）。ポータブルのFP-90Xは5万〜7万円です（イシバシ楽器の掲示・2026年12月26日確認）。GPシリーズは買取価格の公開が見つからないため、個別の査定になります。</div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">
               <summary className="flex items-center justify-between px-5 py-4 text-sm font-bold">

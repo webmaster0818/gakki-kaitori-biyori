@@ -81,12 +81,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-ibaraki/" },
-  title: "茨城で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と水戸市の粗大ごみ（50kgまで）【2026年12月】",
+  title: "茨城で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と水戸市の粗大ごみ（50kgまで）【2027年1月】",
   description:
     "茨城県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は茨城県が対象地域に入っていません。水戸市の粗大ごみ（重さ50kgまで・処理券1,000円または2,000円）と、県内のアップライト・グランドピアノの買取実績28件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "茨城で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
+    title: "茨城で電子ピアノを売るには？出張買取2社の対応【2027年1月】",
     description: "茨城県に出張する2社の条件と、水戸市の粗大ごみの重さの上限。",
   },
 };
@@ -99,7 +99,7 @@ export default function Page() {
         "@type": "Article",
         headline: "茨城で電子ピアノを売るには？出張買取2社の対応と水戸市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-31",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-ibaraki/",
       },

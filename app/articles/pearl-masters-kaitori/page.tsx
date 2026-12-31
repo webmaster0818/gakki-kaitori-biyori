@@ -53,7 +53,7 @@ export default function Page() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">パール マスターズの買取相場と高く売るコツガイド</h1>
           <p className="text-warm-gray text-sm leading-relaxed">パール マスターズ（Pearl Masters）は、パールのプロ・上級者向けドラムセットの代表ラインです。メイプル等のシェルによる豊かな鳴りで、レコーディングからライブまで幅広く使われ、中古買取でも安定した需要があります。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2027年1月1日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

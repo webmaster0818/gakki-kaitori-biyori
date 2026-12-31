@@ -112,12 +112,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-kaitori-kyoto/" },
-  title: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法・対象ブランド・京都市の大型ごみ【2026年12月】",
+  title: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法・対象ブランド・京都市の大型ごみ【2027年1月】",
   description:
     "京都府でアップライト・グランドピアノを売る場合に、府内に拠点がある十字屋（JEUGIA）とぴあの屋ドットコム（伏見区）の対象地域・査定の方法・対象ブランド・運送費の扱いを公式情報で比較。府内の買取実績21件の機種別の集計と、京都市の大型ごみ手数料でのピアノの扱いも掲載。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法【2026年12月】",
+    title: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法【2027年1月】",
     description: "訪問査定と写真査定の違い、対象ブランド、京都市の大型ごみでの扱い。",
   },
 };
@@ -130,7 +130,7 @@ export default function Page() {
         "@type": "Article",
         headline: "京都でピアノを売るには？府内に拠点がある買取2社の査定方法・対象ブランド・京都市の大型ごみ",
         datePublished: "2026-12-02",
-        dateModified: "2026-12-30",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-kaitori-kyoto/",
       },

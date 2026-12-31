@@ -116,12 +116,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/piano-shobun/" },
-  title: "ピアノの処分方法と費用｜粗大ごみに出せない4市区の案内と、無料で引き取られる条件【2026年12月】",
+  title: "ピアノの処分方法と費用｜粗大ごみに出せない4市区の案内と、無料で引き取られる条件【2027年1月】",
   description:
     "ピアノ（アップライト・グランド）を粗大ごみとして収集しない4市区（板橋区・名古屋市・広島市・静岡市）の公式案内と相談先、買取業者3社の搬出費用の条件、標準買取価格一覧で「〜無料」とされる機種を整理しました。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "ピアノの処分方法と費用｜粗大ごみに出せない4市区の案内【2026年12月】",
+    title: "ピアノの処分方法と費用｜粗大ごみに出せない4市区の案内【2027年1月】",
     description: "自治体の公式案内と、買取業者3社の搬出費用の条件。",
   },
 };
@@ -134,7 +134,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ピアノの処分方法と費用｜粗大ごみに出せない4市区の案内と、無料で引き取られる条件",
         datePublished: "2026-12-01",
-        dateModified: "2026-12-26",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/piano-shobun/",
       },

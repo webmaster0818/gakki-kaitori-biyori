@@ -112,12 +112,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/koto-shobun/" },
-  title: "琴の処分方法｜粗大ごみ手数料500〜800円を3自治体で比較・買い取る業者と断る楽器店【2026年12月】",
+  title: "琴の処分方法｜粗大ごみ手数料500〜800円を3自治体で比較・買い取る業者と断る楽器店【2027年1月】",
   description:
     "琴を粗大ごみに出す場合の手数料を、堺市・志木市・小金井市の公式一覧で比較（500〜800円・ギターの約1.7〜2.5倍）。品目に琴がない自治体の扱いと、琴を買い取る業者・買取対象外の楽器店。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "琴の処分方法｜粗大ごみ手数料を3自治体で比較【2026年12月】",
+    title: "琴の処分方法｜粗大ごみ手数料を3自治体で比較【2027年1月】",
     description: "自治体公式の品目一覧で確認した琴の粗大ごみ手数料と、売る場合に受け付ける業者。",
   },
 };
@@ -130,7 +130,7 @@ export default function Page() {
         "@type": "Article",
         headline: "琴の処分方法｜粗大ごみ手数料500〜800円を3自治体で比較",
         datePublished: "2026-12-10",
-        dateModified: "2026-12-10",
+        dateModified: "2027-01-01",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/koto-shobun/",
       },

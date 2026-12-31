@@ -85,12 +85,12 @@ function Breadcrumb() {
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/gakki-line-satei/" },
-  title: "楽器のLINE査定を3社で比較｜返答までの時間・出る金額の意味・送る写真【2026年12月】",
+  title: "楽器のLINE査定を3社で比較｜返答までの時間・出る金額の意味・送る写真【2027年1月】",
   description:
     "島村楽器・イシバシ楽器・楽器の買取屋さんの楽器LINE査定を公式ページで比較。返答の目安（当日〜2営業日）、出る金額が「上限額」か「見積もり」か、査定後の申し込み方法、送る写真のポイントを整理。",
   openGraph: {
     images: ["/og-image.png"],
-    title: "楽器のLINE査定を3社で比較【2026年12月】",
+    title: "楽器のLINE査定を3社で比較【2027年1月】",
     description: "楽器店3社のLINE査定の返答時間・金額の意味・申し込み方法を公式ページで比較。",
   },
 };
