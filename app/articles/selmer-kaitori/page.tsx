@@ -37,12 +37,12 @@ function CtaBox() {
 function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
       { "@type": "Question", name: "Selmerサックスの買取相場はいくらですか？", acceptedAnswer: { "@type": "Answer", text: "島村楽器とイシバシ楽器の掲示（2026年12月27日確認）では、アルトの Series II（彫刻入り）が11.3万〜28.5万円、Series III（彫刻入り）が13.0万〜26.0万円、テナーの Series II（彫刻入り）が13.4万〜31.5万円です。Mark VI などヴィンテージは2社とも掲示がなく個体ごとの査定で、買取実績では1972年頃の Mark VI ソプラノが49万円でした（高く売れるドットコム、2026年11月）。" } },
-      { "@type": "Question", name: "Mark VIの買取相場が高い理由は？", acceptedAnswer: { "@type": "Answer", text: "Mark VI（1954-1974年製造）は「サックスの最高傑作」と評されるモデルで、特にジャズ奏者の間で絶大な人気があります。製造終了から50年以上経つ希少性と、独特の音色から高額で取引されています。" } },
+      { "@type": "Question", name: "Mark VIの買取相場が高い理由は？", acceptedAnswer: { "@type": "Answer", text: "Mark VI は1954年から約20年間だけ製造されたモデルで、いまは中古しかありません。セルマー公式の年表は、ジョン・コルトレーンやソニー・ロリンズらが使ったモデルとして紹介しています。島村楽器・イシバシ楽器には掲示がなく個体ごとの査定で、買取実績では1972年頃のソプラノが49万円でした（高く売れるドットコム、2026年11月）。" } },
       { "@type": "Question", name: "Selmerサックスを高く売るコツは？", acceptedAnswer: { "@type": "Answer", text: "複数業者に査定を依頼する、純正マウスピース・ケースを揃える、シリアルナンバーで年式を伝える、管楽器専門の業者に依頼する、の4つが重要です。" } },
       { "@type": "Question", name: "タンポが劣化していても買い取ってもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、タンポの劣化は査定で減額対象になりますが、Selmerクラスのサックスはタンポ交換前提で査定されるため、十分な買取価格がつきます。" } },
       { "@type": "Question", name: "Selmerのクラリネットも買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、島村楽器の買取価格検索にSelmerのクラリネット（Recital、Privilege、Signature）の掲示があります。B♭クラリネットは3機種とも Cランク21.6万〜Aランク34.0万円です（2026年12月27日確認）。" } }
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-28", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場", datePublished: "2026-04-26", dateModified: "2026-12-31", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場\", \"item\": \"https://gakkikaitori-biyori.com/articles/selmer-kaitori/\"}]}" }} /></>);
 }
@@ -59,8 +59,8 @@ export default function Page() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月 週次相場更新】Selmer（セルマー）買取おすすめ3社比較｜サックスの最高峰の相場</h1>
-          <p className="text-warm-gray text-sm leading-relaxed">Selmer（セルマー/セルマーパリ）のサックスを売りたい方へ。本記事では、Selmer製サックスの買取に強い3社を比較し、Series III・Reference・Super Action 80 IIなどモデル別の買取相場、ヴィンテージSelmerの価値、高く売るコツまで詳しく解説します。Selmerは1885年創業のフランスの管楽器メーカーで、サックスの世界で「最高峰」の地位を確立しています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月28日</p>
+          <p className="text-warm-gray text-sm leading-relaxed">Selmer（セルマー/セルマーパリ）のサックスを売りたい方へ。本記事では、Selmer製サックスの買取に強い3社を比較し、Series III・Reference・Super Action 80 IIなどモデル別の買取相場、ヴィンテージSelmerの価値、高く売るコツまで詳しく解説します。Selmerは1885年創業のフランスの管楽器メーカーです。</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         <div className="article-body">
@@ -115,9 +115,10 @@ export default function Page() {
           </div>
 
 
-          <h2 id="about">Selmerブランドの特徴 ── サックスの最高峰</h2>
-          <p>Henri Selmer Paris（アンリ・セルマー・パリ）は1885年にフランス・パリで創業した管楽器メーカーです。サックス、クラリネット、マウスピースなどを製造しており、特にサックスは<strong>プロ奏者の使用率が世界で最も高いブランド</strong>として知られています。</p>
-          <p>Charlie Parker、John Coltrane、Michael Breckerなど、ジャズ史に名を残す巨匠たちがSelmerのサックスを愛用してきました。その伝統と品質は中古市場でも非常に高い評価を受けており、Selmerサックスは<strong>管楽器の中で最も安定した買取価格</strong>がつくブランドです。</p>
+          <h2 id="about">Selmerブランドの特徴 ── サックスは1921年から</h2>
+          <p>Henri Selmer Paris（アンリ・セルマー・パリ）は、1885年にアンリ・セルマーがリードとマウスピースの製作で始めたフランスの管楽器メーカーです。最初のサックス「Série 1922」は1921年12月31日に発表され、1929年にはアドルフ・サックスの工房を買収しました。</p>
+          <p>1936年の Balanced Action はコールマン・ホーキンスが、1954年に始まった Mark VI はソニー・ロリンズ、スタン・ゲッツ、デクスター・ゴードン、ジョン・コルトレーンが使ったと、同社の年表で紹介されています。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.selmer.fr/en-au/pages/notre-histoire" target="_blank" rel="nofollow noopener" className="underline">Henri SELMER Paris 公式サイトの年表</a>（英語・2026年12月31日確認）。</p>
 
           <CtaBox />
 
@@ -186,7 +187,7 @@ export default function Page() {
           <h2 id="faq">Selmer買取に関するよくある質問</h2>
           <div className="space-y-4 mt-6">
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerサックスの買取相場はいくらですか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">島村楽器とイシバシ楽器の掲示（2026年12月27日確認）では、アルトの Series II（彫刻入り）が11.3万〜28.5万円、Series III（彫刻入り）が13.0万〜26.0万円、テナーの Series II（彫刻入り）が13.4万〜31.5万円です。Mark VI などヴィンテージは2社とも掲示がなく個体ごとの査定で、買取実績では1972年頃の Mark VI ソプラノが49万円でした（高く売れるドットコム、2026年11月）。</div></details>
-            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Mark VIの買取相場が高い理由は？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">Mark VI（1954-1974年製造）は「サックスの最高傑作」と評されるモデルで、特にジャズ奏者の間で絶大な人気があります。製造終了から50年以上経つ希少性と、独特の音色から高額で取引されています。</div></details>
+            <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Mark VIの買取相場が高い理由は？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">Mark VI は1954年から約20年間だけ製造されたモデルで、いまは中古しかありません。セルマー公式の年表は、ジョン・コルトレーンやソニー・ロリンズらが使ったモデルとして紹介しています。島村楽器・イシバシ楽器には掲示がなく個体ごとの査定で、買取実績では1972年頃のソプラノが49万円でした（高く売れるドットコム、2026年11月）。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerサックスを高く売るコツは？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">複数業者に査定を依頼する、純正マウスピース・ケースを揃える、シリアルナンバーで年式を伝える、管楽器専門の業者に依頼する、の4つが重要です。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">タンポが劣化していても買い取ってもらえますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、タンポの劣化は査定で減額対象になりますが、Selmerクラスのサックスはタンポ交換前提で査定されるため、十分な買取価格がつきます。</div></details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden"><summary className="flex items-center justify-between px-5 py-4 text-sm font-bold"><span className="pr-4">Selmerのクラリネットも買取できますか？</span><svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">はい、島村楽器の買取価格検索にSelmerのクラリネット（Recital、Privilege、Signature）の掲示があります。B♭クラリネットは3機種とも Cランク21.6万〜Aランク34.0万円です（2026年12月27日確認）。</div></details>

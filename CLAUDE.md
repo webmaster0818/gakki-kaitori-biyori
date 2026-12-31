@@ -1455,3 +1455,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - h3・導入文・比率表（新品同様 90〜100%〜難あり 10〜35%・出典なし）・注記を表ごと削除。title・description・FAQ・JSON-LD に表の値は無かった（dateModified だけ更新）。生成器のひな型からも削除
 - 状態別の額が本文に残らない5頁（u1・u3・yus5・k300・pearl-masters）は、#souba の見出しと目次の「（年式・状態別の目安）」を中身に合わせて変更。ほかの頁は店の A／B／C・美品／良品／並品の掲示額があるため変更なし
 - 未変更（判断待ち）: 「状態別の査定額目安」の表（査定額比率 80〜90% ほか・出典なし）がある33頁（marshall・trombone・trumpet を含む）と、共通部品の「50〜70%」
+
+### 2026-12-31 12:00 成長①: 広島・新潟・滋賀の電子ピアノに買取実績の集計・出典なしの言い切り7頁
+- denshi-piano-kaitori- hiroshima/niigata/shiga: `#acoustic`（ピアノワンの県別実績 21・22・21件＋買取業者の表・FAQ）。有料引取の事例は3県とも無し。三木楽器の対象地域は広島・滋賀が対象、新潟は対象外。ピアノの買取屋さんは新潟店があるのに出張対応エリアの一覧に新潟の記載がない
+- 言い切りの置き換え: selmer（公式の年表）・violin（Museo del Violino、鈴木バイオリンの会社概要）・guitar（gibson.com）・martin（掲示額）・sonor（sonor.com と島村の掲示。FAQ・JSON-LD も）・cornet・gibson-explorer。ストラディバリウスの現存数は si.edu（robots 403）・smithsonianmag.com と britannica.com（本文403）が開けず、数字ごと削除
+- 未変更で残る定型文: 「世界的に高い評価を持つメーカー」「新品以上の値段がつくことも」（bach・boss・korg など14頁）、「業者により査定額は数千〜数万円変わります」（17頁）、「新生活前（1〜3月）…需要のピーク」（78頁）、「最高峰」（selmer の title・h1、selmer-markvi・muramatsu・martin-d45 ほか）
+- 変更なし: bechstein・prefla・kamaka（出典なしの相場・言い切りは見当たらない）

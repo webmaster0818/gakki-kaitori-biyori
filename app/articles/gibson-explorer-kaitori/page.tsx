@@ -20,7 +20,7 @@ function Schema() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"ギブソン エクスプローラーの買取相場はいくらですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"現行の 80s Explorer が8.5万〜16.0万円、Explorer 76 が4.3万〜16.5万円、Explorer Faded が3.2万〜5.6万円、Epiphone の Explorer が2.1万〜3.7万円です（島村楽器・イシバシ楽器の掲示、2026年12月27日確認）。\"}}, {\"@type\": \"Question\", \"name\": \"古いギブソン エクスプローラーでも買い取ってもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。1990〜2002年の Explorer 76 も、イシバシ楽器で13.2万〜16.5万円、島村楽器で4.3万〜7.6万円（クラシックホワイト）の掲示があります。1958年頃のオリジナルなど、掲示のない個体は個別の査定になります。\"}}, {\"@type\": \"Question\", \"name\": \"ギブソン エクスプローラーを高く売るにはどうすればよいですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"(1)複数業者で一括査定して相見積もりを取る、(2)純正ケース・付属品・保証書を揃える、(3)軽い清掃で見た目を整える、(4)需要が高まる時期に売る、の4点が基本です。深い修理・改造は自分で行わず業者に任せてください。\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"ギブソン エクスプローラーの買取相場と高く売るコツ（実勢データ付き）\", \"datePublished\": \"2026-07-16\", \"dateModified\": \"2026-12-27\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"ギブソン エクスプローラーの買取相場と高く売るコツ（実勢データ付き）\", \"datePublished\": \"2026-07-16\", \"dateModified\": \"2026-12-31\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"ギター買取\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"ギブソン エクスプローラー買取\", \"item\": \"https://gakkikaitori-biyori.com/articles/gibson-explorer-kaitori/\"}]}" }} />
     </>
   );
@@ -44,8 +44,8 @@ export default function Page() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年12月最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">ギブソン エクスプローラーの買取相場と高く売るコツ</h1>
-          <p className="text-warm-gray text-sm leading-relaxed">近未来的なシェイプのハードロック／メタル定番モデル。個体差と年式で評価が大きく変わります。中古市場での需要をふまえ、実勢データと高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-warm-gray text-sm leading-relaxed">ギブソン エクスプローラーの買取価格を、島村楽器・イシバシ楽器の掲示額とヤフオク落札の中央値で比べます。モデルと年式で金額が大きく変わります。</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">

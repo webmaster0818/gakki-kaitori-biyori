@@ -43,7 +43,7 @@ function FaqSchema() {
     { "@type": "Question", name: "ヴィンテージMartinの価値はどのように判断しますか？", acceptedAnswer: { "@type": "Answer", text: "ヴィンテージMartinの価値は、年式（シリアルナンバーで特定）、使用木材（特にハカランダの有無）、オリジナルパーツの残存率、ネック状態、リペア歴で判断されます。1969年以前のハカランダモデルは特に高額です。" } },
     { "@type": "Question", name: "Martin以外のアコギブランドとの買取価格の違いは？", acceptedAnswer: { "@type": "Answer", text: "Martinはアコースティックギターのトップブランドであり、同クラスのTaylorやGibsonアコギと比較しても、中古市場での人気が高く安定した買取価格がつきます。特にD-28とD-45はアコギの定番として不動の地位を確立しています。" } },
   ]};
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月最新】Martin買取おすすめ3社比較｜アコギの王様の相場・高く売るコツ", datePublished: "2026-04-26", dateModified: "2026-12-26", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "【2026年12月最新】Martin買取おすすめ3社比較｜アコギの王様の相場・高く売るコツ", datePublished: "2026-04-26", dateModified: "2026-12-31", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"【2026年12月最新】Martin買取おすすめ3社比較｜アコギの王様の相場と高く売るコツ\", \"item\": \"https://gakkikaitori-biyori.com/articles/martin-kaitori/\"}]}" }} /></>);
 }
@@ -61,7 +61,7 @@ export default function MartinKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">【2026年12月最新】Martin買取おすすめ3社比較｜アコギの王様の相場と高く売るコツ</h1>
           <p className="text-warm-gray text-sm leading-relaxed">Martin（マーティン/マーチン）のアコースティックギターを売りたい方へ。本記事では、Martin製アコギの買取に強い3社を比較し、D-28・D-45・000-28などモデル別の買取相場、ヴィンテージMartinの価値、高く売るコツまで詳しく解説します。1833年創業の老舗ブランドMartinは、アコースティックギターの世界で「王様」と称される存在です。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         <section id="kakaku" className="bg-white border border-warm-border rounded-xl p-5 mb-8">
@@ -123,7 +123,7 @@ export default function MartinKaitoriPage() {
           <h2 id="about">Martinブランドの特徴 ── アコースティックギターの原点</h2>
           <p>C.F. Martin & Company（マーティン）は1833年にドイツ移民のクリスチャン・フレデリック・マーティンがアメリカ・ペンシルベニア州で創業したアコースティックギターメーカーです。<strong>ドレッドノートボディの発明者</strong>として知られ、アコースティックギターの歴史そのものを作ってきたブランドです。</p>
           <p>Martinの特徴は、スプルーストップ＋ローズウッド（またはマホガニー）サイド＆バックの伝統的な構造と、長年の経験に裏打ちされた<strong>「鳴り」の良さ</strong>です。新品の時点から豊かな音量と深みのある音色を持ち、弾き込むほどに音が育っていくのがMartinギターの魅力です。</p>
-          <p>中古市場では、Martinは<strong>アコースティックギターブランドの中で最も安定した買取価格</strong>を誇ります。特にD-28、D-45、000-28は中古でも非常に人気が高く、状態が良ければ高額買取が確実です。</p>
+          <p>買取価格はモデルで大きく変わります。現行の D-45 Standard は約46万〜81万円です（島村楽器・イシバシ楽器の掲示額、2026年12月26日確認）。ほかのモデルの掲示額は、このあとの表で確認してください。</p>
 
           <CtaBox />
 

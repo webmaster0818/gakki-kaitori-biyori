@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 function Schema() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Sonor\u306e\u53e4\u3044\u30e2\u30c7\u30eb\u3067\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u306f\u3044\u3001Sonor\uff08\u30bd\u30ca\u30fc\uff09\u306f\u4e2d\u53e4\u5e02\u5834\u3067\u9700\u8981\u304c\u3042\u308b\u30d6\u30e9\u30f3\u30c9\u3067\u3059\u3002\u88fd\u9020\u5f8c10\u5e74\u301c\u6570\u5341\u5e74\u7d4c\u904e\u3057\u305f\u30e2\u30c7\u30eb\u3067\u3082\u3001\u72b6\u614b\u6b21\u7b2c\u3067\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u3002\u7279\u306b\u30f4\u30a3\u30f3\u30c6\u30fc\u30b8\u4fa1\u5024\u304c\u3042\u308b\u30e2\u30c7\u30eb\u306f\u65b0\u54c1\u3088\u308a\u9ad8\u5024\u306b\u306a\u308b\u3053\u3068\u3082\u3042\u308a\u307e\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"Sonor\u306e\u4ed8\u5c5e\u54c1\u304c\u306a\u3044\u3068\u8cb7\u53d6\u3067\u304d\u307e\u305b\u3093\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u672c\u4f53\u306e\u307f\u3067\u3082\u8cb7\u53d6\u53ef\u80fd\u3067\u3059\u304c\u3001\u7d14\u6b63\u30b1\u30fc\u30b9\u30fb\u53d6\u6271\u8aac\u660e\u66f8\u30fb\u4fdd\u8a3c\u66f8\u306a\u3069\u304c\u63c3\u3063\u3066\u3044\u308b\u3068\u67fb\u5b9a\u3067\u8aac\u660e\u3057\u3084\u3059\u304f\u306a\u308a\u307e\u3059\u3002\u53ef\u80fd\u306a\u9650\u308a\u4ed8\u5c5e\u54c1\u3092\u63c3\u3048\u3066\u304f\u3060\u3055\u3044\u3002\"}}, {\"@type\": \"Question\", \"name\": \"Sonor\u3092\u9ad8\u304f\u58f2\u308b\u30bf\u30a4\u30df\u30f3\u30b0\u306f\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u65b0\u751f\u6d3b\u524d\uff081\u301c3\u6708\uff09\u3001\u6587\u5316\u796d\u30b7\u30fc\u30ba\u30f3\uff089\u301c10\u6708\uff09\u304c\u4e2d\u53e4\u9700\u8981\u306e\u30d4\u30fc\u30af\u3002\u307e\u305f\u3001\u65b0\u6a5f\u7a2e\u767a\u8868\u524d\u306f\u65e7\u30e2\u30c7\u30eb\u4fa1\u683c\u304c\u4e0b\u304c\u308b\u524d\u306b\u58f2\u5374\u3059\u308b\u306e\u304c\u304a\u3059\u3059\u3081\u3067\u3059\u3002\"}}, {\"@type\": \"Question\", \"name\": \"\u6545\u969c\u3057\u3066\u3044\u308bSonor\u3067\u3082\u8cb7\u53d6\u3057\u3066\u3082\u3089\u3048\u307e\u3059\u304b\uff1f\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"\u72b6\u614b\u306b\u3088\u308a\u307e\u3059\u3002\u52d5\u4f5c\u3059\u308b\u72b6\u614b\u306a\u3089\u8cb7\u53d6\u53ef\u80fd\u3001\u660e\u3089\u304b\u306a\u6545\u969c\u3067\u3082\u4fee\u7406\u5de5\u623f\u3092\u6301\u3064\u8cb7\u53d6\u696d\u8005\u306a\u3089\u90e8\u54c1\u53d6\u308a\u76ee\u7684\u3067\u8cb7\u53d6\u3057\u3066\u304f\u308c\u308b\u3053\u3068\u304c\u3042\u308a\u307e\u3059\u3002\"}}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"Sonor\u8cb7\u53d6\u76f8\u5834\u3068\u9ad8\u304f\u58f2\u308b\u30ac\u30a4\u30c9\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-26\", \"author\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"\u697d\u5668\u8cb7\u53d6\u3073\u3088\u308a\"}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Sonorの古いモデルでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"型番の掲示があれば目安が分かります。島村楽器は HLD588 のスネアに Aランク52,000円・Bランク39,000円・Cランク21,000円を掲示しています（2026年12月4日確認）。掲示のない古いモデルは個別の査定になるため、型番と口径を伝えて確認してください。\"}}, {\"@type\": \"Question\", \"name\": \"Sonorの付属品がないと買取できませんか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本体のみでも買取可能ですが、純正ケース・取扱説明書・保証書などが揃っていると査定で説明しやすくなります。可能な限り付属品を揃えてください。\"}}, {\"@type\": \"Question\", \"name\": \"Sonorを高く売るタイミングは？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"時期ごとの買取額を比べた公開データは、当サイトでは確認できていません。店の掲示額は変わることがあるため、売ると決めた時点で2店以上の見積もりを比べてください。\"}}, {\"@type\": \"Question\", \"name\": \"故障しているSonorでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"状態によります。動作する状態なら買取可能、明らかな故障でも修理工房を持つ買取業者なら部品取り目的で買取してくれることがあります。\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"Sonor買取相場と高く売るガイド\", \"datePublished\": \"2026-05-17\", \"dateModified\": \"2026-12-31\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"記事一覧\", \"item\": \"https://gakkikaitori-biyori.com/articles/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Sonor買取相場と高く売るガイド\", \"item\": \"https://gakkikaitori-biyori.com/articles/sonor-kaitori/\"}]}" }} />
     </>
   );
@@ -36,8 +36,8 @@ export default function Page() {
             <span className="bg-accent/10 text-accent text-xs font-bold px-3 py-1 rounded-full">2026年最新</span>
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">SONOR（ソナー）買取価格と相場｜型番別の掲示額と高く売るガイド</h1>
-          <p className="text-warm-gray text-sm leading-relaxed">Sonor（ソナー）はドラムカテゴリで世界的に高い評価を持つメーカーです。プロフェッショナルドラムセット、スネアなど、ラインナップが幅広く、中古市場でも安定した需要があります。本記事ではSonor（ソナー）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月26日</p>
+          <p className="text-warm-gray text-sm leading-relaxed">Sonor（ソナー）は1875年創業のドラムメーカーです。本記事ではSonor（ソナー）の買取相場・モデル別査定額・高く売るコツを解説します。</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         <div className="article-body">
@@ -99,8 +99,8 @@ export default function Page() {
 
 
         <h2>1. Sonorのブランド概要</h2>
-        <p>Sonor（ソナー）は、ドラムカテゴリで長年にわたり愛されてきたメーカーです。プロフェッショナルドラムセット、スネアを製造し、プロからアマチュアまで幅広い層に支持されています。</p>
-        <p>中古市場でのSonorは、入門モデルから最上位プロモデルまで価格帯が広く、ヴィンテージ価値のあるモデルは新品以上の値段がつくことも珍しくありません。</p>
+        <p>Sonor（ソナー）は、1875年から楽器を製造しているドラムメーカーです（<a href="https://www.sonor.com/" target="_blank" rel="nofollow noopener" className="underline">SONOR公式サイト</a>・英語・2026年12月31日確認）。</p>
+        <p>買取価格はシリーズで大きく変わります。島村楽器のスネアの掲示（Aランク）は、F314SS の¥7,000から Artist シリーズ AS-1406BRB の¥257,000まで開きがあります（2026年12月4日確認）。</p>
 
         <h2>2. Sonorの人気モデル別買取相場</h2>
         <p>スネアの掲示額は次のとおりです。<strong>SQ2・AQ2・Force などのドラムセットは、島村楽器とイシバシ楽器の検索で掲示が見つかりませんでした</strong>（2026年12月26日確認）。セットは構成とサイズで額が変わるため、口径・点数・シェル材を伝えて個別に査定を受けてください。</p>
@@ -128,7 +128,7 @@ export default function Page() {
           <li><strong>純正ケース・付属品を揃える</strong>: 取扱説明書・保証書・購入時の領収書まで</li>
           <li><strong>軽い清掃で見た目を整える</strong>: 深いクリーニングは業者に任せる</li>
           <li><strong>複数業者で相見積もり</strong>: 1社の査定額を鵜呑みにしない</li>
-          <li><strong>需要期に売る</strong>: 1〜3月（新生活前）、9〜10月（文化祭前）</li>
+          <li><strong>売る直前に掲示額を見直す</strong>: 島村楽器・イシバシ楽器の掲示額は変わることがある</li>
           <li><strong>ドラム専門業者を選ぶ</strong>: Sonorを正しく評価できる業者を選ぶ</li>
         </ol>
 
@@ -152,9 +152,9 @@ export default function Page() {
         </div>
 
         <h2>6. よくある質問</h2>
-        <details className="border border-warm-border rounded-lg p-4 mb-3"><summary className="font-bold cursor-pointer flex justify-between items-center">Sonorの古いモデルでも買取してもらえますか？<svg className="faq-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><p className="mt-3 text-sm">はい、Sonor（ソナー）は中古市場で需要があるブランドです。製造後10年〜数十年経過したモデルでも、状態次第で買取可能です。特にヴィンテージ価値があるモデルは新品より高値になることもあります。</p></details>
+        <details className="border border-warm-border rounded-lg p-4 mb-3"><summary className="font-bold cursor-pointer flex justify-between items-center">Sonorの古いモデルでも買取してもらえますか？<svg className="faq-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><p className="mt-3 text-sm">型番の掲示があれば目安が分かります。島村楽器は HLD588 のスネアに Aランク52,000円・Bランク39,000円・Cランク21,000円を掲示しています（2026年12月4日確認）。掲示のない古いモデルは個別の査定になるため、型番と口径を伝えて確認してください。</p></details>
         <details className="border border-warm-border rounded-lg p-4 mb-3"><summary className="font-bold cursor-pointer flex justify-between items-center">Sonorの付属品がないと買取できませんか？<svg className="faq-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><p className="mt-3 text-sm">本体のみでも買取可能ですが、純正ケース・取扱説明書・保証書などが揃っていると査定で説明しやすくなります。可能な限り付属品を揃えてください。</p></details>
-        <details className="border border-warm-border rounded-lg p-4 mb-3"><summary className="font-bold cursor-pointer flex justify-between items-center">Sonorを高く売るタイミングは？<svg className="faq-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><p className="mt-3 text-sm">新生活前（1〜3月）、文化祭シーズン（9〜10月）が中古需要のピーク。また、新機種発表前は旧モデル価格が下がる前に売却するのがおすすめです。</p></details>
+        <details className="border border-warm-border rounded-lg p-4 mb-3"><summary className="font-bold cursor-pointer flex justify-between items-center">Sonorを高く売るタイミングは？<svg className="faq-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><p className="mt-3 text-sm">時期ごとの買取額を比べた公開データは、当サイトでは確認できていません。店の掲示額は変わることがあるため、売ると決めた時点で2店以上の見積もりを比べてください。</p></details>
         <details className="border border-warm-border rounded-lg p-4 mb-3"><summary className="font-bold cursor-pointer flex justify-between items-center">故障しているSonorでも買取してもらえますか？<svg className="faq-arrow w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg></summary><p className="mt-3 text-sm">状態によります。動作する状態なら買取可能、明らかな故障でも修理工房を持つ買取業者なら部品取り目的で買取してくれることがあります。</p></details>
 
         <RelatedArticles

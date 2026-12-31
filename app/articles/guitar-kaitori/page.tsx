@@ -81,7 +81,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】ギター買取おすすめ3社比較｜相場・高く売るコツ",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-27",
+    dateModified: "2026-12-31",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -112,7 +112,7 @@ export default function GuitarKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             ギターを売りたいものの、どの買取業者を選べばよいかわからない方へ。本記事では、ギター買取の人気3サービスを比較し、エレキギター・アコースティックギターの買取相場、ブランド別の相場目安、そして少しでも高く売るためのコツを詳しく解説します。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         {/* Table of Contents */}
@@ -351,7 +351,7 @@ export default function GuitarKaitoriPage() {
 
           <h3>Gibson（ギブソン）の買取相場</h3>
 
-          <p>Gibsonは世界で最も有名なギターブランドの一つです。特にLes Paul、SG、ES-335などの定番モデルは中古市場でも非常に人気が高く、安定した買取価格がつきます。</p>
+          <p>Gibsonは1894年創業のアメリカのギターメーカーです（<a href="https://www.gibson.com/pages/gibson-leadership" target="_blank" rel="nofollow noopener" className="underline">Gibson公式サイト</a>・2026年12月31日確認）。同じGibsonでも、SG Standard（2018年）の41,000円からLes Paul Customの400,000円まで、モデルと状態で掲示額が大きく変わります。</p>
 
           <ul>
             <li><strong>Les Paul Standard 50s（2019年〜）</strong>: 155,000〜190,000円（イシバシ楽器）</li>

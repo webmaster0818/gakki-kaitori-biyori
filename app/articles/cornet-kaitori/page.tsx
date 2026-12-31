@@ -29,7 +29,7 @@ function FaqSchema() {
       { "@type": "Question", name: "Bessonは高いですか？", acceptedAnswer: { "@type": "Answer", text: "モデルによります。島村楽器の掲示（Aランク）は、PRESTIGE の銀メッキが244,000円、SOVEREIGN の銀メッキが149,000円、入門機の PRODIGE BE120 は41,000〜47,000円です。" } },
       { "@type": "Question", name: "費用はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "掲載3社はすべて無料です。" } }
   ] };
-  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-27", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
+  const articleData = { "@context": "https://schema.org", "@type": "Article", headline: "コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】", datePublished: "2026-06-05", dateModified: "2026-12-31", author: { "@type": "Organization", name: "楽器買取びより" }, publisher: { "@type": "Organization", name: "楽器買取びより" } };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://gakkikaitori-biyori.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gakkikaitori-biyori.com/articles/" },
@@ -71,7 +71,7 @@ export default function CornetKaitoriPage() {
           </div>
           <h1 className="font-display text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-4">コルネットの買取相場｜ベッソン・ヤマハ・バックの買取価格35型番とおすすめ3社【2026年12月】</h1>
           <p className="text-warm-gray text-sm leading-relaxed">コルネットを売りたい方へ。島村楽器が買取価格を掲示しているコルネット35型番を、ベッソン・ヤマハ・バックなどメーカー別に整理しました。状態ランクによる差と、売り方の選び方もまとめています。</p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
         <div className="article-body">
@@ -136,7 +136,7 @@ export default function CornetKaitoriPage() {
 
           <h2 id="kotsu">高く売るためのコツ</h2>
           <ol>
-            <li><strong>複数社で相見積もりを取る</strong> … 業者により査定額は数千〜数万円変わります。</li>
+            <li><strong>複数社で相見積もりを取る</strong> … 同じ型番でも、店によって査定額は変わります。</li>
             <li><strong>付属品・ケースを揃える</strong> … 純正ケース・保証書があると評価が上がります。</li>
             <li><strong>状態を正確に伝える</strong> … 不具合の申告は信頼につながり、結果的に有利です。</li>
             <li><strong>早めに売る</strong> … 楽器は時間とともに状態が劣化しやすいため、売ると決めたら早めの売却をおすすめします。</li>

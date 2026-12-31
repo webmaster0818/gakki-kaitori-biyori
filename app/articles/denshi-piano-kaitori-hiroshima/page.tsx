@@ -55,6 +55,10 @@ const FAQ = [
     q: "古い電子ピアノでも広島で売れますか？",
     a: "島村楽器は製造から8年以上の電子ピアノを買取できないとしています。高く売れるドットコムは製造から5年ほどを目安としつつ人気シリーズは相談可とし、楽器の買取屋さんは公式に年式の基準を記載していません。",
   },
+  {
+    q: "広島でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する広島県の買取実績では、アップライト19件の中央値が120,000円（2,000〜320,000円）です。ヤマハ16件の中央値は135,000円、カワイ3件は75,000円でした（2026年12月31日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -87,7 +91,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-hiroshima/" },
   title: "広島で電子ピアノを売るには？出張買取3社の対象地域（庄原市・神石高原町の扱い）と広島市の大型ごみ【2026年12月】",
   description:
-    "広島県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域を公式情報で比較。島村楽器は庄原市・神石郡を対象外としています。広島市での買取事例（23,000円）と、広島市の大型ごみ手数料表での電子ピアノの扱いも掲載。",
+    "広島県で電子ピアノを出張買取する島村楽器・楽器の買取屋さん・高く売れるドットコムの対象地域を公式情報で比較。島村楽器は庄原市・神石郡を対象外としています。広島市の大型ごみの扱いと、県内のアップライト・グランドピアノの買取実績21件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "広島で電子ピアノを売るには？出張買取3社の対象地域【2026年12月】",
@@ -103,7 +107,7 @@ export default function Page() {
         "@type": "Article",
         headline: "広島で電子ピアノを売るには？出張買取3社の対象地域と広島市の大型ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-31",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-hiroshima/",
       },
@@ -136,7 +140,7 @@ export default function Page() {
           広島で電子ピアノを売るには？出張買取3社の対象地域と広島市の大型ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと広島市の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと広島市の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月31日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -148,6 +152,91 @@ export default function Page() {
             注意したいのは対象地域です。島村楽器は広島県のうち<strong>庄原市と神石郡（神石高原町）を除く地域</strong>でのみ電子ピアノの出張買取を行っています。楽器の買取屋さんは「広島県全域が出張買取の対象」とし、県内には広島店（広島市安佐北区）があります。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを広島県で売る場合（買取実績21件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する広島県の買取実績21件では、<strong>ヤマハのアップライトは中央値135,000円</strong>、カワイは中央値75,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">19件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">120,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜320,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">16件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">135,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜320,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">75,000円</td>
+                <td className="px-3 py-3 leading-relaxed">5,000〜120,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">370,000円・500,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/hiroshima/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 広島県のピアノ買取実績</a>（買取日 2025年7月5日〜2026年11月21日・2026年12月31日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          広島市のアップライトは3件で、U30A（1990年製）220,000円・YU1S（1998年製・消音装置付き）200,000円に対し、UX（1979年製）は40,000円でした。福山市は4件で、YU3SZ（2000年製）320,000円・U30A（1992年製）290,000円と、U1H（1979年製）18,000円・U1H（1978年製）2,000円に分かれています。呉市は U3A（1983年製）130,000円・U3M（1981年製）105,000円・W106（1978年製）28,000円です。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">広島県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/hiroshima/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内のほぼ全域が対象（離島は断る場合あり）。県内に営業所の記載はなく、営業所は東京・埼玉・神奈川・愛知・兵庫・福岡</td>
+                <td className="px-3 py-3 leading-relaxed">運送費等を含めた総支払額を提示。引き取り当日に現金（50万円以上は振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano.miki.co.jp/purchase/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">三木楽器ピアノ買取センター</a></td>
+                <td className="px-3 py-3 leading-relaxed">買取対象地域に広島県（離島を除く）。電子ピアノは「ご相談下さい」</td>
+                <td className="px-3 py-3 leading-relaxed">査定見積りは無料。引き取り時にその場で一括払い（高額品は振込の相談あり）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに広島。店舗一覧に広島店（広島市安佐北区あさひが丘）</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）。搬出日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月31日取得）。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">広島県に出張する電子ピアノ買取3社</h2>
         <div className="overflow-x-auto mb-4">

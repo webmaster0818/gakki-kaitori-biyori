@@ -47,6 +47,10 @@ const FAQ = [
     q: "高く売れるドットコムは新潟で使えますか？",
     a: "高く売れるドットコムの出張買取の対応エリア一覧に新潟県はありません（その他エリアは相談と記載）。電子ピアノの買取実績ページには、2026年11月29日の確認時点で「新潟県で買取」の KORG PA300 15,000円（2026年11月16日）が1件掲載されていましたが、12月23日時点では新潟県の事例はありません。",
   },
+  {
+    q: "新潟でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する新潟県の買取実績では、アップライト19件の中央値が65,000円（1,000〜550,000円）です。ヤマハ17件の中央値は100,000円、グランド3件は140,000〜1,230,000円でした（2026年12月31日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 function Breadcrumb() {
@@ -79,7 +83,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-niigata/" },
   title: "新潟で電子ピアノを売るには？出張買取2社の対応（佐渡市の扱い）と新潟市の粗大ごみ【2026年12月】",
   description:
-    "新潟県で電子ピアノを出張買取する島村楽器・楽器の買取屋さんの対応を公式情報で比較。島村楽器は離島地域を対象外とし、楽器の買取屋さんは佐渡市を対象の市に挙げています。新潟市のごみ分別百科事典での電子ピアノの区分（粗大ごみ）と出し方の条件も掲載。",
+    "新潟県で電子ピアノを出張買取する島村楽器・楽器の買取屋さんの対応を公式情報で比較。島村楽器は離島地域を対象外とし、楽器の買取屋さんは佐渡市を対象の市に挙げています。新潟市の粗大ごみの扱いと、県内のアップライト・グランドピアノの買取実績22件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "新潟で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
@@ -95,7 +99,7 @@ export default function Page() {
         "@type": "Article",
         headline: "新潟で電子ピアノを売るには？出張買取2社の対応と新潟市の粗大ごみ",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-23",
+        dateModified: "2026-12-31",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-niigata/",
       },
@@ -128,7 +132,7 @@ export default function Page() {
           新潟で電子ピアノを売るには？出張買取2社の対応と新潟市の粗大ごみ
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月31日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -140,6 +144,86 @@ export default function Page() {
             島村楽器は<strong>離島地域を対象外</strong>としているため、佐渡市にお住まいの場合は楽器の買取屋さん（佐渡市を対象の市に掲載）が候補です（{ASOF}確認）。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを新潟県で売る場合（買取実績22件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する新潟県の買取実績22件では、<strong>ヤマハのアップライトは中央値100,000円</strong>、カワイの2件は1,000円と20,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">19件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">65,000円</td>
+                <td className="px-3 py-3 leading-relaxed">1,000〜550,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">17件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">100,000円</td>
+                <td className="px-3 py-3 leading-relaxed">2,000〜550,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">2件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">1,000円・20,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">3件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">620,000円</td>
+                <td className="px-3 py-3 leading-relaxed">140,000〜1,230,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/niigata/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 新潟県のピアノ買取実績</a>（買取日 2025年9月14日〜2026年11月21日・2026年12月31日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          長岡市のアップライトは6件で、YU5（1999年製）380,000円・YU10（2005年製）260,000円・YM10S（2000年製）140,000円に対し、U1H（1978年製）は2,000円でした。新潟市は3件で、U3A（1983年製）170,000円・UX（1977年製）65,000円・カワイ KU20AT（1996年製）1,000円です。佐渡市でも YU30SB（2003年製）が360,000円で買い取られています。アップライトの最高は燕市の YUS3（2022年製）550,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">新潟県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/niigata/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内すべての市町村に対応（一部の離島や遠隔地は状況を確認）。県内に営業所の記載はなく、営業所は東京・埼玉・神奈川・愛知・兵庫・福岡</td>
+                <td className="px-3 py-3 leading-relaxed">運送費等を含めた総支払額を提示。引き取り当日に現金（50万円以上は振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">店舗一覧に新潟店（新潟市西区内野西）。出張対応エリアの一覧には新潟の記載がないため、申し込み前に確認が必要</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）。搬出日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月31日取得）。三木楽器ピアノ買取センターの対象地域に新潟県の記載はありません。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">新潟に出張する電子ピアノ買取2社</h2>
         <div className="overflow-x-auto mb-4">

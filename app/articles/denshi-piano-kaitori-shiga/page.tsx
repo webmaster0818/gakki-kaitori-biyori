@@ -46,6 +46,10 @@ const FAQ = [
     q: "古い電子ピアノでも滋賀で売れますか？",
     a: "高く売れるドットコムは製造から5年ほどを目安としつつ人気シリーズは相談可としています。楽器の買取屋さんは公式に年式の基準を記載していません。",
   },
+  {
+    q: "滋賀でアップライトピアノを売るといくらになりますか？",
+    a: "ピアノワンが公開する滋賀県の買取実績では、アップライト16件の中央値が130,000円（3,000〜400,000円）です。ヤマハ15件の中央値は160,000円、グランド5件は400,000円でした（2026年12月31日に当サイトが集計）。公開された事例だけの集計で、査定額を約束するものではありません。",
+  },
 ];
 
 const OTSU: { model: string; kg: string; fee: string }[] = [
@@ -88,7 +92,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shiga/" },
   title: "滋賀で電子ピアノを売るには？出張買取2社の対応（島村楽器は対象外）と大津市の重さ別の大型ごみ料金【2026年12月】",
   description:
-    "滋賀県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は滋賀県が対象地域に入っていません。大津市の大型ごみは重さで料金が決まるため、メーカー公式の重さ7機種で料金区分を当てはめました。",
+    "滋賀県で電子ピアノを出張買取する楽器の買取屋さん・高く売れるドットコムの対応を公式情報で比較。島村楽器の電子ピアノ出張買取は滋賀県が対象地域に入っていません。大津市の大型ごみの料金区分と、県内のアップライト・グランドピアノの買取実績21件の集計も掲載。",
   openGraph: {
     images: ["/og-image.png"],
     title: "滋賀で電子ピアノを売るには？出張買取2社の対応【2026年12月】",
@@ -104,7 +108,7 @@ export default function Page() {
         "@type": "Article",
         headline: "滋賀で電子ピアノを売るには？出張買取2社の対応と大津市の大型ごみ料金",
         datePublished: "2026-11-29",
-        dateModified: "2026-12-15",
+        dateModified: "2026-12-31",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/denshi-piano-kaitori-shiga/",
       },
@@ -137,7 +141,7 @@ export default function Page() {
           滋賀で電子ピアノを売るには？出張買取2社の対応と大津市の大型ごみ料金
         </h1>
         <p className="text-xs text-warm-gray mb-8">
-          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています。
+          各社の公式サイトと自治体の公式ページを{ASOF}に確認して記載しています（アップライト・グランドピアノの節は2026年12月31日確認）。
         </p>
 
         <div className="border-l-4 border-accent bg-white p-5 mb-10">
@@ -149,6 +153,91 @@ export default function Page() {
             なお、島村楽器の電子ピアノ出張買取は、<strong>対象地域に滋賀県が入っていません</strong>（近畿は大阪府・兵庫県・京都府・奈良県のみ、{ASOF}確認）。
           </p>
         </div>
+
+        <h2 id="acoustic" className="text-xl font-bold mt-12 mb-4">アップライト・グランドピアノを滋賀県で売る場合（買取実績21件の集計）</h2>
+        <p className="text-sm leading-relaxed mb-4">
+          アップライト・グランドピアノは、電子ピアノとは金額の幅も比べる業者も異なります。ピアノワンが公開する滋賀県の買取実績21件では、<strong>ヤマハのアップライトは中央値160,000円</strong>、グランドは中央値400,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">区分</th>
+                <th className="text-left px-3 py-3 font-medium">件数</th>
+                <th className="text-left px-3 py-3 font-medium">中央値</th>
+                <th className="text-left px-3 py-3 font-medium">範囲</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">アップライト全体</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">16件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">130,000円</td>
+                <td className="px-3 py-3 leading-relaxed">3,000〜400,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちヤマハ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">15件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">160,000円</td>
+                <td className="px-3 py-3 leading-relaxed">3,000〜400,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">うちカワイ</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">1件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">—</td>
+                <td className="px-3 py-3 leading-relaxed">30,000円</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium">グランド（すべてヤマハ）</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">5件</td>
+                <td className="px-3 py-3 leading-relaxed whitespace-nowrap">400,000円</td>
+                <td className="px-3 py-3 leading-relaxed">280,000〜600,000円</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-4">
+          集計元：<a href="https://piano1.jp/shiga/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン 滋賀県のピアノ買取実績</a>（買取日 2025年8月7日〜2026年11月15日・2026年12月31日取得）。公開された事例だけを当サイトが集計したもので、相場そのものではありません。
+        </p>
+        <p className="text-sm leading-relaxed mb-4">
+          大津市のアップライトは4件で、UX3（1985年製）170,000円・U3A（1985年製）160,000円に対し、U3H は50,000円（1979年製）と30,000円（1972年製）でした。守山市は3件で、U30A（1990年製）が280,000円と230,000円、U3A（1985年製）が180,000円です。アップライトの最高は彦根市の YU30（2005年製）400,000円、グランドの最高は高島市の C3E（1992年製）600,000円でした。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border border-warm-200">
+            <thead className="bg-warm-50">
+              <tr>
+                <th className="text-left px-3 py-3 font-medium">業者</th>
+                <th className="text-left px-3 py-3 font-medium">滋賀県の対応</th>
+                <th className="text-left px-3 py-3 font-medium">費用・支払い</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano1.jp/shiga/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノワン</a></td>
+                <td className="px-3 py-3 leading-relaxed">県内全域が対象（一部の離島や特殊な立地は難しい場合あり）。県内に営業所の記載はなく、営業所は東京・埼玉・神奈川・愛知・兵庫・福岡</td>
+                <td className="px-3 py-3 leading-relaxed">運送費等を含めた総支払額を提示。引き取り当日に現金（50万円以上は振込）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano.miki.co.jp/purchase/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">三木楽器ピアノ買取センター</a></td>
+                <td className="px-3 py-3 leading-relaxed">買取対象地域に滋賀県。電子ピアノは「ご相談下さい」</td>
+                <td className="px-3 py-3 leading-relaxed">査定見積りは無料。引き取り時にその場で一括払い（高額品は振込の相談あり）</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://piano-kaitoriyasan.com/lp/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノの買取屋さん</a></td>
+                <td className="px-3 py-3 leading-relaxed">出張対応エリアに滋賀。県内の店舗の記載はなし</td>
+                <td className="px-3 py-3 leading-relaxed">出張・査定・搬出は基本無料（クレーン専用車などの特殊作業は別料金）。搬出日に現金</td>
+              </tr>
+              <tr className="border-t border-warm-200 align-top">
+                <td className="px-3 py-3 leading-relaxed font-medium min-w-[7rem]"><a href="https://www.takemotopiano.com/kaitori/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">タケモトピアノ</a></td>
+                <td className="px-3 py-3 leading-relaxed">全国47都道府県（一部地域・作業内容により断る場合あり）。電子ピアノも取り扱い</td>
+                <td className="px-3 py-3 leading-relaxed">査定・通常の運送は無料（大型重機などの特殊作業は別途）。引き取り当日に現金</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray mb-10">
+          出典：業者名のリンク先（各社公式・2026年12月31日取得）。機種名と製造番号を伝えると見積りが早く進みます。ヤマハの製造年は<Link href="/articles/yamaha-piano-seizou-bangou/" className="text-accent underline">製造番号から調べられます</Link>。
+        </p>
 
         <h2 id="shops" className="text-xl font-bold mt-12 mb-4">滋賀に出張する電子ピアノ買取2社</h2>
         <div className="overflow-x-auto mb-4">

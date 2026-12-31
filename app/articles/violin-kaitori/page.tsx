@@ -79,7 +79,7 @@ function FaqSchema() {
     "@type": "Article",
     headline: "【2026年最新】バイオリン買取おすすめ3社比較｜相場・鑑定書の重要性",
     datePublished: "2026-04-18",
-    dateModified: "2026-12-27",
+    dateModified: "2026-12-31",
     author: { "@type": "Organization", name: "楽器買取びより" },
     publisher: { "@type": "Organization", name: "楽器買取びより" },
   };
@@ -110,7 +110,7 @@ export default function ViolinKaitoriPage() {
           <p className="text-warm-gray text-sm leading-relaxed">
             バイオリンやチェロなどの弦楽器を売りたいものの、適正価格がわからない方へ。本記事では、バイオリン・弦楽器買取の人気3サービスを比較し、初心者用からプロ用・オールド楽器までの買取相場、ビオラ・チェロ・コントラバスの相場、ブランド別の価格目安、そして鑑定書の有無による価格差について詳しく解説します。バイオリンは楽器の中でも特に価格帯が幅広く、適正な査定を受けるためには専門知識を持つ業者選びが極めて重要です。
           </p>
-          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月27日</p>
+          <p className="text-xs text-warm-gray mt-2">更新日: 2026年12月31日</p>
         </header>
 
           <div className="bg-cream border border-warm-border rounded-xl p-5 mb-8">
@@ -329,9 +329,9 @@ export default function ViolinKaitoriPage() {
 
           <h3>Stradivarius（ストラディヴァリウス）について</h3>
 
-          <p>Antonio Stradivari（1644-1737）が製作したバイオリンは、世界で最も価値のある楽器として知られています。現存する約600挺のうち、ほとんどが美術館や財団、著名な演奏家によって所有されており、市場に出ること自体が極めて稀です。</p>
+          <p>Antonio Stradivari（1644-1737）は、イタリア・クレモナの弦楽器製作家です。クレモナのバイオリン博物館は、ストラディヴァリの工房に由来する図面・道具・型など710点を収蔵しています（<a href="https://museodelviolino.org/collezioni/" target="_blank" rel="nofollow noopener" className="underline">Museo del Violino 公式サイト</a>・イタリア語・2026年12月31日確認）。オールド楽器は店の掲示額がなく、1本ごとの個別の査定になります。</p>
 
-          <p><strong>重要な注意点：</strong>「Stradivarius」のラベルが入ったバイオリンは世界中に数多く存在しますが、そのほとんどがコピー品です。19〜20世紀にかけて、ストラディヴァリウスのラベルをコピーして貼ることが業界の慣例として広く行われていました。お手持ちのバイオリンにストラディヴァリウスのラベルがあっても、本物である可能性は極めて低いことをご理解ください。</p>
+          <p><strong>重要な注意点：</strong>「Stradivarius」のラベルが入っていても、ラベルだけで本物とは判断できません。このページの前半で紹介したとおり、名工の名前が書かれたバイオリンが4,000円で買い取られた実績もあります。鑑定書や購入時の記録があれば、一緒に査定に出してください。</p>
 
           <h3>YAMAHA（ヤマハ）のバイオリン買取相場</h3>
 
@@ -347,7 +347,7 @@ export default function ViolinKaitoriPage() {
 
           <h3>Suzuki（鈴木バイオリン）の買取相場</h3>
 
-          <p>Suzukiは日本最大のバイオリンメーカーで、特に教育用楽器として世界的に知られています。スズキ・メソードの楽器としても有名で、安定した需要があります。</p>
+          <p>Suzuki（鈴木バイオリン製造）は、1887年（明治20年）創業の日本の弦楽器メーカーです（<a href="https://www.suzukiviolin.co.jp/corporate/" target="_blank" rel="nofollow noopener" className="underline">会社概要</a>・2026年12月31日確認）。島村楽器の掲示額は次のとおりです。</p>
 
           <ul>
             <li><strong>No.1100 3/4</strong>: ¥31,000／¥21,000／¥10,000</li>
@@ -363,7 +363,7 @@ export default function ViolinKaitoriPage() {
 
           <h3>Karl Hofner（カール・ヘフナー）の買取相場</h3>
 
-          <p>Karl Hofnerはドイツの老舗弦楽器メーカーで、中級者向けの楽器として世界的に評価されています。ドイツ製の工房品は安定した買取価格がつきます。</p>
+          <p>Karl Hofnerはドイツの弦楽器メーカーです。島村楽器の掲示額は次のとおりで、型番によって差があります。</p>
 
           <ul>
             <li><strong>HS-108</strong>: ¥475,000／¥396,000／¥316,000</li>
