@@ -1474,3 +1474,8 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - 3頁の「状態別の査定額目安」は h2・導入文・表・目次を削除し、見出し番号を振り直した（trumpet は番号の抜けていた「真贋・査定のポイント」を 4 に）。導入文の「状態別の査定額」も削除。dateModified 2027-01-01
 - 「付属品で10〜30%アップ」は 12/28 16時に本文・FAQ から削除済み。生成器2本（generate-phase2-instruments・add-breadcrumb-faq-schema）に残っていた同じ文も外した
 - 未変更（判断待ち）: ほか約30頁の「状態別の査定額目安」の表、「新品以上の値段がつくことも」等の定型文。生成器 phase2／phase4 の比率表のひな型も残っている（再実行すると3頁に表が戻る）
+
+### 2027-01-01 12:00 成長①: 商品6頁に島村楽器の型番別の買取掲示額
+- martin-d45／martin-000／rickenbacker-4003／gibson-firebird／yamaha-ytr8335／buffet-r13 に `#kakaku`（島村楽器の中古買取検索の A・B・C 掲示額。1/1 取得）を `ModelSpotPriceCard` の前に追加。description・リードの「最高峰」「根強い需要」「定番」など出典のない言い切りは掲示額の事実に差し替え。FAQ 1問目にも掲示額。title は変えていない
+- 県別の電子ピアノ頁は東京だけ集計なし（実績は piano-kaitori-tokyo と重なるので入れていない）
+- 同じ型の候補（未着手）: moog-subsequent37・fender-mustang・warwick-thumb・mesaboogie-markv・ibanez-jem など約20頁
