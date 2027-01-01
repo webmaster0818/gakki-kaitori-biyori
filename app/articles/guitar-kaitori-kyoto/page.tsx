@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 function Schema() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"京都でギターの出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。ウリエルなど全国対応の主要業者が京都市内を出張買取の対応エリアとしています。出張料・査定料は無料の業者がほとんどで、アンプ・エフェクターとのまとめ売りも可能です。\"}}, {\"@type\": \"Question\", \"name\": \"弦が切れている・ネックが反っているギターでも京都で売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で査定対象になります。状態に応じた減額はありますが、Gibson・Fenderなど人気ブランドはジャンク扱いでも値が付くことがあります。修理費が買取額の上昇分を上回ることが多いため、修理せずそのまま無料査定に出すのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"京都のギター買取相場はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、京都だけ特別に高い・安いということは基本的にありません。買取店の提示額は中央値の概ね50〜70%が目安です。\"}}, {\"@type\": \"Question\", \"name\": \"ギター1本だけでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"1本から買取可能です。店頭持ち込みならその場で現金化でき、宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"京都でギターの出張買取は対応していますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい。ウリエルなど全国対応の主要業者が京都市内を出張買取の対応エリアとしています。出張料・査定料は無料の業者がほとんどで、アンプ・エフェクターとのまとめ売りも可能です。\"}}, {\"@type\": \"Question\", \"name\": \"弦が切れている・ネックが反っているギターでも京都で売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"多くの業者で査定対象になります。状態に応じた減額はありますが、Gibson・Fenderなど人気ブランドはジャンク扱いでも値が付くことがあります。修理費が買取額の上昇分を上回ることが多いため、修理せずそのまま無料査定に出すのがおすすめです。\"}}, {\"@type\": \"Question\", \"name\": \"京都のギター買取相場はどこで確認できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、京都だけ特別に高い・安いということは基本的にありません。中央値は落札価格で、買取店の提示額とは異なります。\"}}, {\"@type\": \"Question\", \"name\": \"ギター1本だけでも買取してもらえますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"1本から買取可能です。店頭持ち込みならその場で現金化でき、宅配買取なら送料無料の梱包キットを用意している業者もあります。複数本や機材一式なら出張買取でまとめ売りすると交渉しやすくなります。\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"京都のギター買取おすすめ3社を比較【2027年1月】高く売るコツと相場\", \"datePublished\": \"2026-07-04\", \"dateModified\": \"2026-07-04\", \"author\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"楽器買取びより\"}}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"ホーム\", \"item\": \"https://gakkikaitori-biyori.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"ギター買取\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"ギター買取 京都\", \"item\": \"https://gakkikaitori-biyori.com/articles/guitar-kaitori-kyoto/\"}]}" }} />
     </>
@@ -158,7 +158,7 @@ export default function Page() {
           <h2 id="tips">ギターを高く売る4つのコツ</h2>
 
           <h3>コツ1: 複数業者で相見積もりを取る</h3>
-          <p>ギターは査定士の在庫状況・販路によって査定額が変わりやすい楽器です。<strong>一括査定で相場を把握してから、店頭査定と比較する</strong>のが最も確実に高値を引き出す方法です。上の週次相場表の中央値に対して50〜70%が買取額の目安になります。</p>
+          <p>ギターは査定士の在庫状況・販路によって査定額が変わりやすい楽器です。<strong>一括査定で相場を把握してから、店頭査定と比較する</strong>のが最も確実に高値を引き出す方法です。上の週次相場表の中央値は落札価格で、買取店の提示額とは異なります。</p>
 
           <h3>コツ2: 型番・シリアルナンバーを控えて査定に出す</h3>
           <p>ヘッド裏やネックプレートのシリアル、モデル名がわかると査定がスムーズで、年式による上乗せ評価も受けやすくなります。事前のオンライン査定でも正確な金額が出やすくなります。</p>
@@ -198,7 +198,7 @@ export default function Page() {
                 <svg className="w-5 h-5 text-warm-gray shrink-0 faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
               </summary>
               <div className="px-5 pb-4 text-sm text-warm-gray leading-relaxed">
-                本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、京都だけ特別に高い・安いということは基本的にありません。買取店の提示額は中央値の概ね50〜70%が目安です。
+                本ページの週次相場表（ヤフオク!落札データの中央値を当サイトが毎週集計）が目安になります。中古ギターの相場は全国のオンライン市場で決まるため、京都だけ特別に高い・安いということは基本的にありません。中央値は落札価格で、買取店の提示額とは異なります。
               </div>
             </details>
             <details className="bg-white rounded-xl border border-warm-border overflow-hidden">

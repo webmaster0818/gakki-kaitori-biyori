@@ -80,7 +80,7 @@ export function SellTimingSignal() {
         </div>
       </div>
       <p className="text-xs text-warm-gray mt-3">
-        ※前週比はヤフオク!落札中央値の変化。相場は中古実勢で、買取査定額はこの50〜70%が目安（保証しません）。個別モデルの値動きは
+        ※前週比はヤフオク!落札中央値の変化。相場は中古品の落札価格で、買取査定額とは異なります（買取額を保証するものではありません）。個別モデルの値動きは
         <Link href="/souba-ranking/" className="text-accent hover:text-accent-dark underline mx-1">相場ランキング</Link>
         で確認できます。
       </p>

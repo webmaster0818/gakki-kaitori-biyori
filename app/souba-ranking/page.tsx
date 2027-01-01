@@ -88,7 +88,7 @@ export default function Page() {
         <header className="py-6">
           <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-3">楽器買取相場ランキング</h1>
           <p className="text-warm-gray text-sm leading-relaxed">
-            人気楽器モデルの実勢相場を<strong className="text-foreground">毎週更新</strong>しています。ヤフオク!の過去180日落札データから、個別落札額の<strong className="text-foreground">中央値（IQR外れ値除去）</strong>を当サイトが独自集計したものです。買取額は、状態・付属品・時期により中央値の概ね50〜70%が目安です（実際の金額は無料査定でご確認ください）。
+            人気楽器モデルの実勢相場を<strong className="text-foreground">毎週更新</strong>しています。ヤフオク!の過去180日落札データから、個別落札額の<strong className="text-foreground">中央値（IQR外れ値除去）</strong>を当サイトが独自集計したものです。中央値は落札価格で、買取額とは異なります。買取額は状態・付属品・時期により変わります（実際の金額は無料査定でご確認ください）。
             <br />
             <span className="text-xs">最終更新: {updated}／対象 {models.length} モデル。本データは、出典（gakkikaitori-biyori.com）を明記のうえ引用いただけます。</span>
           </p>
@@ -120,7 +120,7 @@ export default function Page() {
 
         <section className="bg-white rounded-lg border border-warm-border p-5 text-sm text-warm-gray leading-relaxed">
           <h2 className="text-base font-bold text-foreground mb-2">集計方法（メソドロジー）</h2>
-          <p>ヤフオク!の「落札済み」検索（過去180日）から各モデルの個別落札額を収集し、四分位範囲(IQR)で外れ値を除去した<strong className="text-foreground">中央値</strong>を算出。毎週自動更新しています。中央値は中古市場の実勢であり、買取店の提示額（一般に中央値の50〜70%目安）とは異なります。金額は変動し、特定の買取額を保証するものではありません。正確な額は各買取業者の無料査定でご確認ください。</p>
+          <p>ヤフオク!の「落札済み」検索（過去180日）から各モデルの個別落札額を収集し、四分位範囲(IQR)で外れ値を除去した<strong className="text-foreground">中央値</strong>を算出。毎週自動更新しています。中央値は中古市場の実勢であり、買取店の提示額とは異なります。金額は変動し、特定の買取額を保証するものではありません。正確な額は各買取業者の無料査定でご確認ください。</p>
         </section>
       </main>
     </div>

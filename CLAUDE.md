@@ -1468,3 +1468,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - studio-kizai: 島村 PA機器 866→867行で区分別・ブランド別を再計算、楽器の買取屋さんの公開事例 43→58件。title・h1 の「866行」は 11/25 の行数（本文に注記）
 - yamaha-piano-service: ピアノワンの U1H 5→8件（金額の幅は同じ）
 - 一致・変更なし: bechstein・piano-plaza・prefla・niko・shamisen-kawa-yabure・piano-omosa（重さ13機種とも一致。ヤマハの仕様ページは jp.yamaha.com/musical-instruments/ 配下へ301）
+
+### 2027-01-01 朝ルーチン: 出典のない「買取額は相場の50〜70%」を全頁から削除・marshall／trombone／trumpet の状態別比率表を削除（12/31 宣言の既定案）
+- 「50〜70%」: 共通部品5つ（PriceDisclaimer・ModelSpotPriceCard・GuitarSpotPrices・BrandSpotPrices・SellTimingSignal）と、都市別ギター10頁（本文・FAQ・FAQPage）・gakki-kaitori-osusume・author・souba-index・souba-ranking・gen-guitar-city.py。代わりに「中央値は落札価格で、買取店の提示額とは異なる」とだけ書いた。本番 HTML の該当 372頁→0
+- 3頁の「状態別の査定額目安」は h2・導入文・表・目次を削除し、見出し番号を振り直した（trumpet は番号の抜けていた「真贋・査定のポイント」を 4 に）。導入文の「状態別の査定額」も削除。dateModified 2027-01-01
+- 「付属品で10〜30%アップ」は 12/28 16時に本文・FAQ から削除済み。生成器2本（generate-phase2-instruments・add-breadcrumb-faq-schema）に残っていた同じ文も外した
+- 未変更（判断待ち）: ほか約30頁の「状態別の査定額目安」の表、「新品以上の値段がつくことも」等の定型文。生成器 phase2／phase4 の比率表のひな型も残っている（再実行すると3頁に表が戻る）

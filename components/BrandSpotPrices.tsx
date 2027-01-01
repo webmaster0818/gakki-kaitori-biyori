@@ -18,7 +18,7 @@ export default function BrandSpotPrices({ brand }: { brand: string }) {
     <section className="my-8 bg-white rounded-lg border border-warm-border p-5">
       <h2 className="text-lg font-bold text-foreground mb-1">主要モデルの実勢買取相場【{updated}更新】</h2>
       <p className="text-xs text-warm-gray mb-3">
-        ヤフオク!落札データ（過去180日）の中央値（IQR外れ値除去）を当サイトが独自に集計しています。買取額は中央値の概ね50〜70%が目安です（実際の金額は無料査定でご確認ください）。
+        ヤフオク!落札データ（過去180日）の中央値（IQR外れ値除去）を当サイトが独自に集計しています。中央値は落札価格で、買取額とは異なります（実際の金額は無料査定でご確認ください）。
       </p>
       <ul>
         {models.map((m) => (

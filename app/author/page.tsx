@@ -105,7 +105,7 @@ export default function AuthorPage() {
             <h3 className="font-bold text-base text-foreground mb-2">2. 中古相場と買取査定額は区別して掲載します</h3>
             <p className="text-sm text-foreground/80 leading-relaxed">
               表示している中央値は「中古品が落札された実取引価格」であり、買取業者の査定額ではありません。
-              一般に買取査定額は中古相場の50〜70%程度が目安になりますが、年式・状態・付属品で変わるため、当サイトは買取額を保証しません。
+              買取査定額は年式・状態・付属品で変わるため、当サイトは買取額を保証しません。
               週次更新と明記していない価格（地域ページなどの目安表）は、自動更新の対象外の参考値です。
             </p>
           </div>

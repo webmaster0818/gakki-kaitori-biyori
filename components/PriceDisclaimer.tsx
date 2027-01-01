@@ -14,7 +14,7 @@ export default function PriceDisclaimer() {
         </li>
         <li>
           <strong className="text-foreground">中古相場の参考値（スポット価格カード）</strong>は、Yahoo!オークションの
-          実取引データの中央値を集計したもので、買取業者の査定額とは異なります（一般に買取額は中古相場の50〜70%程度が目安）。
+          実取引データの中央値を集計したもので、買取業者の査定額とは異なります。
         </li>
         <li>
           実際の買取額は、<strong className="text-foreground">楽器の状態・年式・付属品・市場の需要や買取業者によって変動</strong>します。

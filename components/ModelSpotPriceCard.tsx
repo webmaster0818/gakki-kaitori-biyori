@@ -72,7 +72,7 @@ export default function ModelSpotPriceCard({ slug, modelName }: Props) {
 
         <div className="text-xs text-warm-gray leading-relaxed space-y-1">
           <p>
-            この価格は「中古品が落札された実取引価格の中央値」であり、買取業者の査定額とは異なります。一般的に買取査定額は中古市場相場の 50〜70% 程度が目安とされますが、コンディション・年式・付属品・市場需要で大きく変動します。
+            この価格は「中古品が落札された実取引価格の中央値」であり、買取業者の査定額とは異なります。買取査定額は、コンディション・年式・付属品・市場需要で大きく変動します。
           </p>
           {hasData && (
             <p>

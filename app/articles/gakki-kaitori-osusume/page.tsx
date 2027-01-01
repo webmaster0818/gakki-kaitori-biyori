@@ -144,7 +144,7 @@ export default function GakkiKaitoriOsusumePage() {
           <p className="text-xs text-warm-gray">※各社のサービス内容は公開情報に基づきます。対応エリア・対象楽器の詳細は各公式サイトでご確認ください。</p>
 
           <h2 id="souba-pickup">今週の高額買取相場ピックアップ（ヤフオク実取引データ）</h2>
-          <p>当サイトが毎週更新している中古市場の実取引データ（{soubaData.updated}時点・{soubaData.count}モデル調査）から、中古相場の高いモデルを抜粋します。買取額は一般に中古実勢の50〜70%が目安です（金額は保証されません。正確な額は無料査定でご確認ください）。</p>
+          <p>当サイトが毎週更新している中古市場の実取引データ（{soubaData.updated}時点・{soubaData.count}モデル調査）から、中古相場の高いモデルを抜粋します。表の金額は落札価格の中央値で、買取業者の査定額とは異なります（正確な額は無料査定でご確認ください）。</p>
           <div className="table-wrapper mb-6">
             <table className="w-full text-sm border border-warm-border rounded-lg overflow-hidden">
               <thead className="bg-accent-dark text-white"><tr><th className="px-4 py-3 text-left font-medium">モデル</th><th className="px-4 py-3 text-left font-medium">カテゴリ</th><th className="px-4 py-3 text-left font-medium">中古実勢中央値</th></tr></thead>
