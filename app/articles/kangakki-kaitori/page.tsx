@@ -5,13 +5,13 @@ import medians from "@/data/yahoo-medians-gakki.json";
 
 // kw-expansion（2026-11-14）「管楽器 買取」。管楽器の種類別ハブ（以前は存在せず、リンクは saxophone-kaitori に振り替えていた）。
 // 一次データ: data/yahoo-medians-gakki.json（ヤフオク!落札の中央値・週次取得）。週次の再ビルドで自動更新される。
-// 業者の事実は各社公式（2026-11-14 取得）:
+// 業者の事実は各社公式（2026-11-14 取得・2027-01-02 に4頁とも取り直して照合）:
 //   山野楽器 https://www.yamano-music.co.jp/service/used-purchasing/
 //   イケベリユース https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx ・ /wants/category/sax/ ・ /wants/category/trumpet/
 //   ウリエル https://www.uriel-cuore.co.jp/instrument/
 // ⚠️ 落札中央値は買取額ではない。買取額の目安として書かない。insufficient の型番は表示しない。
 
-const ASOF = "2026年11月14日";
+const ASOF = "2027年1月2日";
 
 type Med = { median?: number | null; filtered_n?: number; insufficient?: boolean; fetched_at?: string; query_used?: string; label?: string };
 const M = medians as unknown as Record<string, Med>;
@@ -40,13 +40,13 @@ const SHOPS: { name: string; wind: string; how: string; src: string }[] = [
   {
     name: "ウリエル",
     wind: "対象（楽器買取ページで管楽器を買取対象として明記。FAQでは「基本的に買取・査定ができない楽器はございません」）",
-    how: "出張買取が中心",
+    how: "出張・店頭（持ち込み）・催事",
     src: "https://www.uriel-cuore.co.jp/instrument/",
   },
   {
     name: "イケベ楽器（イケベリユース）",
     wind: "対象（サックス・トランペットなどジャンル別の各店でも買取・下取りの相談可。通常買取価格の一覧を公開）",
-    how: "店頭・宅配・出張・預かり代行販売",
+    how: "店頭・宅配・出張（査定料・送料は無料。18歳未満と高校生は本人の申し込み不可）、預かり代行販売",
     src: "https://www.ikebe-gakki.com/Page/reuse_purchase_method.aspx",
   },
   {
@@ -139,7 +139,7 @@ export default function Page() {
         "@type": "Article",
         headline: "管楽器の買取はどこがいい？落札相場と業者の掲示買取価格を型番別に比較",
         datePublished: "2026-11-14",
-        dateModified: "2027-01-01",
+        dateModified: "2027-01-02",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/kangakki-kaitori/",
       },
@@ -261,7 +261,8 @@ export default function Page() {
         <h2 id="posted" className="text-xl font-bold mt-12 mb-4">落札中央値と、楽器店の掲示買取価格を並べると</h2>
         <p className="text-sm leading-relaxed mb-4">
           同じ系統の型番について、イケベリユースが公式サイトに掲示している通常買取価格と並べました。
-          掲示価格は<strong>新品に近い状態・付属品の欠品なし</strong>の場合の目安で、型番の世代・仕上げが当サイトの集計と完全には一致しません。
+          掲示価格は<strong>新品に近い状態・付属品の欠品なし</strong>の場合の目安（一覧の注記では「上限金額」）で、型番の世代・仕上げが当サイトの集計と完全には一致しません。
+          同社は、掲示額に実施中のキャンペーン特典が加わる場合があり、店頭・宅配・出張のどの方法でも金額は変わらないと案内しています（{ASOF}確認）。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-warm-200">

@@ -1479,3 +1479,8 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - martin-d45／martin-000／rickenbacker-4003／gibson-firebird／yamaha-ytr8335／buffet-r13 に `#kakaku`（島村楽器の中古買取検索の A・B・C 掲示額。1/1 取得）を `ModelSpotPriceCard` の前に追加。description・リードの「最高峰」「根強い需要」「定番」など出典のない言い切りは掲示額の事実に差し替え。FAQ 1問目にも掲示額。title は変えていない
 - 県別の電子ピアノ頁は東京だけ集計なし（実績は piano-kaitori-tokyo と重なるので入れていない）
 - 同じ型の候補（未着手）: moog-subsequent37・fender-mustang・warwick-thumb・mesaboogie-markv・ibanez-jem など約20頁
+
+### 2027-01-02 朝ルーチン: bookoff の title から月表記を外す（1/1 宣言の既定案）・kangakki を4出典で再照合
+- bookoff-gakki-kaitori: title・og:title の末尾の月表記を削除（ほかは変更なし）。月次の refresh-freshness-gakki.py が 1/1 に【2026年12月】→【2027年1月】へ書き換えていたため、外したのは【2027年1月】。表記が無いので次月以降は付かない
+- kangakki-kaitori（確認日 11/14→1/2）: イケベの掲示4型番（YAS-62 160,000・SA-80II Jubilee 320,000・YTR-8335 100,000・180ML37/25 SP 200,000円）、山野楽器の管楽器対象外、ウリエルの対象は一致。ウリエルの買取方法「出張買取が中心」→公式の3方法「出張・店頭（持ち込み）・催事」、イケベに費用無料・18歳未満/高校生の条件・掲示額は「上限金額」の注記・キャンペーン特典の案内を追加
+- 次の古い頁: yamaha-piano-seizou-bangou（11/14）・gakki-shobun-houhou／hikkoshi-gakki-shobun／piano-no-kaitoriyasan／qsic（11/15）・hardoff（11/16）。yamano-gakki-kaitori の支払い・店舗も同じ公式ページで見られる
