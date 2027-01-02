@@ -207,7 +207,7 @@ export default function ViolinKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「バイオリン買取」</a>（2027年1月時点の目安・2026年12月27日確認）。状態・付属品・弓の有無で変わると書かれています。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://www.takakuureru.com/gakki/violin/" target="_blank" rel="nofollow noopener" className="underline">高く売れるドットコム「バイオリン買取」</a>（2026年8月時点の目安・2026年12月27日確認）。状態・付属品・弓の有無で変わると書かれています。</p>
 
           <p><strong>注意：</strong>「Stradivarius」のラベルが貼られたバイオリンの多くはコピー品（レプリカ）です。「Antonius Stradivarius Cremonenfis」のラベルがあっても、本物である可能性は極めて低いため、過度な期待は禁物です。高く売れるドットコムの実績でも、「Petrus Guarneriu 1695」と書かれた4/4サイズのバイオリンは4,000円でした（2026年10月3日・埼玉県）。一方、「Laberte&amp;Magnie」のフランス製は30,100円です（2026年8月31日・福岡県）。ラベルの名前だけで価格は決まりません。</p>
 

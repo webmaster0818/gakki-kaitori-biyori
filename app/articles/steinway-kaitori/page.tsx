@@ -76,7 +76,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-        <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「スタインウェイピアノ買取価格参考表」</a>（2027年1月更新）、<a href="https://miraipiano.co.jp/pianokaitori_brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">未来ピアノガーデン「スタインウェイピアノ買取・査定実績」</a>（いずれも2026年12月26日確認）。1台ごとの公開額で、同じ型が同じ額になるという意味ではありません。両店とも、運送・搬出の費用を見込んだうえでの提示額が受け取る額になると案内しています。「—」は公開額を確認できなかったものです。C型の公開額は両店とも見つかりませんでした。</p>
+        <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">ピアノワン「スタインウェイピアノ買取価格参考表」</a>（2026年10月更新）、<a href="https://miraipiano.co.jp/pianokaitori_brand/steinway/" target="_blank" rel="nofollow noopener" className="underline">未来ピアノガーデン「スタインウェイピアノ買取・査定実績」</a>（いずれも2026年12月26日確認）。1台ごとの公開額で、同じ型が同じ額になるという意味ではありません。両店とも、運送・搬出の費用を見込んだうえでの提示額が受け取る額になると案内しています。「—」は公開額を確認できなかったものです。C型の公開額は両店とも見つかりませんでした。</p>
 
         <h2>3. 製造年による差</h2>
         <p>ピアノワンの参考表で同じ型を比べると、新しい年式ほど高くなっています。</p>

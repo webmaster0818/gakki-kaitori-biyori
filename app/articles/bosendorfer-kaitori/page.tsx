@@ -58,7 +58,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2027年1月更新</a>／<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの買取価格参考表（<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランド・2026年7月更新</a>／<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライト</a>。いずれも2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
         </section>
 
         <div className="article-body">

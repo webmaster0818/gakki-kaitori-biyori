@@ -73,7 +73,7 @@ export default function Page() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの<a href="https://piano1.jp/brand/kawai/" target="_blank" rel="nofollow noopener" className="underline">カワイの買取価格参考表と買取実績</a>（2026年12月23日更新）・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトの買取価格参考表と買取実績</a>（参考表は2027年1月更新。いずれも2026年12月28日確認）。実績は掲載された事例の額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed ">出典：ピアノ買取ピアノワンの<a href="https://piano1.jp/brand/kawai/" target="_blank" rel="nofollow noopener" className="underline">カワイの買取価格参考表と買取実績</a>（2026年12月23日更新）・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトの買取価格参考表と買取実績</a>（参考表は2026年1月更新。いずれも2026年12月28日確認）。実績は掲載された事例の額で、状態や搬出の状況で上下します。</p>
         </section>
 
         <ModelSpotPriceCard slug="kawai-k300-kaitori" modelName="KAWAI K-300" />

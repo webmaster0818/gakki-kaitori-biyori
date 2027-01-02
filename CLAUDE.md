@@ -1484,3 +1484,9 @@ GSC 28日（8/17〜9/13）: click 68 / imp 5,695 / pos 14.2（前期 48 / 4,252 
 - bookoff-gakki-kaitori: title・og:title の末尾の月表記を削除（ほかは変更なし）。月次の refresh-freshness-gakki.py が 1/1 に【2026年12月】→【2027年1月】へ書き換えていたため、外したのは【2027年1月】。表記が無いので次月以降は付かない
 - kangakki-kaitori（確認日 11/14→1/2）: イケベの掲示4型番（YAS-62 160,000・SA-80II Jubilee 320,000・YTR-8335 100,000・180ML37/25 SP 200,000円）、山野楽器の管楽器対象外、ウリエルの対象は一致。ウリエルの買取方法「出張買取が中心」→公式の3方法「出張・店頭（持ち込み）・催事」、イケベに費用無料・18歳未満/高校生の条件・掲示額は「上限金額」の注記・キャンペーン特典の案内を追加
 - 次の古い頁: yamaha-piano-seizou-bangou（11/14）・gakki-shobun-houhou／hikkoshi-gakki-shobun／piano-no-kaitoriyasan／qsic（11/15）・hardoff（11/16）。yamano-gakki-kaitori の支払い・店舗も同じ公式ページで見られる
+
+### 2027-01-02 12:00 成長①: 商品5頁に島村楽器の掲示額・出典の更新月の誤記20頁を訂正
+- fender-mustang／moog-subsequent37／warwick-thumb／mesaboogie-markv／ibanez-jem に `#kakaku`（島村の A・B・C 掲示額。1/2 取得）。リードの「人気モデル」「需要が高い」など出典のない文は差し替え。title は変えていない
+- bechstein: 全出典を 1/2 に開き直して一致（価格10件も変更なし）。「besson 買取」でも着くため、概要の箱に管楽器のベッソンの掲示額と、ユーフォニアム・コルネットの記事への案内を追加
+- 🚨月次の `refresh-freshness-gakki.py` が 1/1 に、出典の側の日付（ピアノワンの参考表「2026年10月更新」、ローランドの「2026年12月現在」、プリフラの従業員数「2024年9月時点」、高く売れるドットコムの「2026年8月時点」）を「2027年1月」に書き換えていた＝20頁49か所を元の月に戻した（1/2 に各公式で月を確認）。スクリプトは「現在」「時点」とバッジ以外の「更新」を対象から外した
+- 未対応: 同じ実行で「各社公式の店舗情報から（2026年12月時点）」なども「2027年1月時点」になった頁がある（bouonshitsu・gakki-no-kaitoriyasan-hyoban・korg・kougaku-satei-ranking・ikebukuro／kawasaki／kobe／shibuya／shinjuku の地域頁）

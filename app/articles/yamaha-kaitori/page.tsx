@@ -186,7 +186,7 @@ export default function YamahaKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <h3>グランドピアノの買取相場</h3>
 
@@ -208,7 +208,7 @@ export default function YamahaKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年7月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。</p>
 
           <CtaBox />
 
@@ -295,7 +295,7 @@ export default function YamahaKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2027年1月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。ポータブルの P-125 は、イシバシ楽器の掲示額で14,000〜20,000円（並品〜美品）、P-225 は16,000〜23,000円です。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：<a href="https://piano1.jp/item/electronic/" target="_blank" rel="nofollow noopener" className="underline">ピアノ買取ピアノワンの買取価格参考表</a>（2026年10月更新・2026年12月28日確認）。参考額で、状態や搬出の状況で上下します。ポータブルの P-125 は、イシバシ楽器の掲示額で14,000〜20,000円（並品〜美品）、P-225 は16,000〜23,000円です。</p>
 
           <h3>ドラム・キーボード・シンセサイザー</h3>
 

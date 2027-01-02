@@ -220,7 +220,7 @@ export default function SoubaIchiranPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：ピアノワンの<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランドピアノ</a>・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトピアノ</a>の公開額（2026年12月27日確認。グランドの参考表は2027年1月更新）。スタインウェイは<a href="/articles/steinway-kaitori/" className="text-accent-dark underline">スタインウェイの買取相場</a>で型・年式別に確認できます。搬出の条件（階数・クレーンの要否）で変わります。</p>
+          <p className="text-xs text-warm-gray leading-relaxed mb-6">出典：ピアノワンの<a href="https://piano1.jp/item/grandpiano/" target="_blank" rel="nofollow noopener" className="underline">グランドピアノ</a>・<a href="https://piano1.jp/item/uprightpiano/" target="_blank" rel="nofollow noopener" className="underline">アップライトピアノ</a>の公開額（2026年12月27日確認。グランドの参考表は2026年7月更新）。スタインウェイは<a href="/articles/steinway-kaitori/" className="text-accent-dark underline">スタインウェイの買取相場</a>で型・年式別に確認できます。搬出の条件（階数・クレーンの要否）で変わります。</p>
 
           <p className="text-sm"><Link href="/articles/piano-kaitori/" className="text-accent hover:underline font-medium">→ ピアノ買取の詳細記事を読む</Link></p>
 

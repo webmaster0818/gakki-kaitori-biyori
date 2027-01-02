@@ -4,18 +4,19 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 // kw-expansion（2026-12-06 深夜02時の回）「ベヒシュタイン ピアノ」。競合 sellpiano-highprc.net の queue から。
 // 買取の話に絞る（音色・歴史の解説はブランド公式の範囲だけ）。口コミ・評価は載せない（ピアノワンの Google 口コミ欄は転載しない）。
-// ⚠️ 事実はすべて公式（2026-12-06 取得）：
+// ⚠️ 事実はすべて公式（2026-12-06 取得・2027-01-02 に全出典を開き直して一致を確認）：
 //   ベヒシュタイン・ジャパン https://www.bechstein.co.jp/（製品ライン）・/bechstein/history（1853年ベルリン）
-//   ピアノワン https://piano1.jp/brand/bechstein/（買取実績3件・買取価格参考表 2027年1月更新 7行。ページ更新日 2026.12.02）
+//   ピアノワン https://piano1.jp/brand/bechstein/（買取実績3件・買取価格参考表 2026年10月更新 7行。ページ更新日 2026.12.02）
 //   島村楽器 https://www.shimamura.co.jp/used/gakki/acoustic-piano（買取取扱ブランド BECHSTEIN・Hoffmann／輸入ピアノの事前訪問査定）
 //   グランドギャラリー https://www.grandg.com/ggblog/ggpianokaitori/（強化買取ブランド C.BECHSTEIN）
 // 価格表の並べ替え・年式との対応の読み取りは当サイトによるもの（件数が少ないため中央値は出さない）。
 
-const ASOF = "2026年12月6日";
+const ASOF = "2027年1月2日";
 const BJ = "https://www.bechstein.co.jp/";
 const BJ_HIST = "https://www.bechstein.co.jp/bechstein/history";
 const P1 = "https://piano1.jp/brand/bechstein/";
 const SHIMAMURA = "https://www.shimamura.co.jp/used/gakki/acoustic-piano";
+// 管楽器のベッソン（BESSON）を探す人も着くため、島村楽器の掲示額（A ランク・2027-01-02 取得）を1段落で案内する。
 const GG = "https://www.grandg.com/ggblog/ggpianokaitori/";
 
 const GRAND: { model: string; year: string; price: number; note: string }[] = [
@@ -39,7 +40,7 @@ const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
 const FAQ = [
   {
     q: "ベヒシュタインのピアノはいくらで売れますか？",
-    a: `ピアノ買取ピアノワンが公開する価格（参考表 2027年1月更新と買取実績）では、グランドピアノが70万〜250万円、アップライトピアノが65万〜120万円です（${ASOF}確認）。同社は状態や搬出状況で金額が上下し、掲載は参考と記載しています。`,
+    a: `ピアノ買取ピアノワンが公開する価格（参考表 2026年10月更新と買取実績）では、グランドピアノが70万〜250万円、アップライトピアノが65万〜120万円です（${ASOF}確認）。同社は状態や搬出状況で金額が上下し、掲載は参考と記載しています。`,
   },
   {
     q: "古いベヒシュタインでも値段は付きますか？",
@@ -128,7 +129,7 @@ export default function Page() {
         "@type": "Article",
         headline: "ベヒシュタインのピアノ買取価格は？グランド70万〜250万円・アップライト65万〜120万円の公開例",
         datePublished: "2026-12-06",
-        dateModified: "2027-01-01",
+        dateModified: "2027-01-02",
         author: { "@type": "Organization", name: "楽器買取びより編集部" },
         mainEntityOfPage: "https://gakkikaitori-biyori.com/articles/bechstein-piano-kaitori/",
       },
@@ -176,6 +177,11 @@ export default function Page() {
             島村楽器・グランドギャラリーも公式サイトでベヒシュタインを買取対象のブランドとして掲載しています。
             輸入ピアノは事前に訪問査定が入る場合があるため、国産ピアノより見積りに時間がかかることがあります。
           </p>
+          <p id="besson" className="text-sm leading-relaxed mt-3 mb-0">
+            <strong>管楽器のベッソン（BESSON）を売りたい方へ</strong>：ベヒシュタインとは別のブランドです。島村楽器が公開しているベッソンの買取価格（Aランク＝新品同様・税込）は、ユーフォニアムが125,000〜586,000円、コルネットが41,000〜244,000円です（{ASOF}確認）。型番別の金額は
+            <Link href="/articles/euphonium-kaitori/" className="text-accent underline">ユーフォニアムの買取相場</Link>と
+            <Link href="/articles/cornet-kaitori/" className="text-accent underline">コルネットの買取相場</Link>に載せています。
+          </p>
         </div>
 
         <h2 id="price" className="text-xl font-bold mt-12 mb-4">公開されている買取価格（ピアノワン）</h2>
@@ -186,7 +192,7 @@ export default function Page() {
         <p className="text-xs text-warm-gray mb-6">
           出典：
           <a href={P1} target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ピアノ買取ピアノワン C.ベヒシュタイン買取</a>
-          （ページの更新日 2026年12月2日・{ASOF}取得）。「買取実績」3件と「買取価格参考表 2027年1月更新」7行を、当サイトが種類別・金額順に並べました。同社は「状態・搬出状況などにより金額は上下」「あくまでご参考」と記載しています。
+          （ページの更新日 2026年12月2日・{ASOF}取得）。「買取実績」3件と「買取価格参考表 2026年10月更新」7行を、当サイトが種類別・金額順に並べました。同社は「状態・搬出状況などにより金額は上下」「あくまでご参考」と記載しています。
         </p>
         <p className="text-sm leading-relaxed mb-4">
           グランドピアノでは、2007年製の A160（220万円）・2013年製の B190（250万円）と買取実績の A190（200万円）が200万〜250万円で、1975年製の L（100万円）、1889年製の V（70万円）と比べて2倍以上の差があります。
@@ -223,7 +229,7 @@ export default function Page() {
                 <td className="px-3 py-3 align-top whitespace-nowrap">
                   <a href={GG} target="_blank" rel="noopener noreferrer" className="text-accent underline">グランドギャラリー</a>
                 </td>
-                <td className="px-3 py-3 leading-relaxed">強化買取ブランドに C.BECHSTEIN。東京・日本橋茅場町に世界三大ピアノのショールーム</td>
+                <td className="px-3 py-3 leading-relaxed">強化買取ブランドに C.BECHSTEIN。拠点と査定の流れは下の「グランドギャラリーの買取」に記載</td>
               </tr>
             </tbody>
           </table>
